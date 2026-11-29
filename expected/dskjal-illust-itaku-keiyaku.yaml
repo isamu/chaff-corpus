@@ -5,8 +5,8 @@ findings:
     line: 28
     text: 三　差押・仮差押・仮処分・競売・破産・民事再生・会社更生等の申し立てを受けたとき
     message: この文に中黒が 6 個あります（5 個まで）
-    verdict: false-positive
-    note: a fixed list of insolvency and enforcement proceedings joined by nakaguro, the usual form of this clause in Japanese contracts
+    verdict: correct
+    note: re-judged by the maintainer's policy, the rule's test reports a single run of six middle dots in a sentence, and the contract genre runs the rule
   - rule: orthographic-variant
     line: 30
     text: 支払い停止をなしたとき。

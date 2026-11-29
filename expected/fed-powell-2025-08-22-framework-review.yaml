@@ -258,8 +258,8 @@ findings:
     line: 67
     text: There was nothing intentional or moderat
     message: '"There is ..." appears 5 times (limit 3)'
-    verdict: false-positive
-    note: There was nothing ... about is deliberate emphasis, not filler
+    verdict: correct
+    note: re-judged by the maintainer's policy, the rule counts every sentence opening with There is or There was toward its limit and makes no exception for There was nothing ... about; the speaker can still keep it for emphasis
   - rule: max-sentence-length
     line: 67
     text: There was nothing intentional or moderat
@@ -341,8 +341,8 @@ findings:
     line: 83
     text: There is nothing magic about a five-year
     message: '"There is ..." appears 5 times (limit 3)'
-    verdict: false-positive
-    note: There is nothing magic about is an idiom used for emphasis, not filler
+    verdict: correct
+    note: re-judged by the maintainer's policy, the rule counts every sentence opening with There is toward its limit and makes no exception for There is nothing ... about; the speaker can still keep it for emphasis
   - rule: max-sentence-length
     line: 83
     text: That frequency allows policymakers to re

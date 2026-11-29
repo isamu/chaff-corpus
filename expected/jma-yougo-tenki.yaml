@@ -10,8 +10,8 @@ findings:
     line: 321
     text: ”を用いる。
     message: 「”」に対応する開きがありません
-    verdict: false-positive
-    note: 閉じの ” は正しく、誤りは開きの側だけ（一つの誤りを二度数えている）
+    verdict: correct
+    note: re-judged by the maintainer's policy, both ends of a word quoted with two closing quotes are reported, as in tokyo-oss-publication-guideline (lines 26 and 80), section508-alt-text (line 90) and section508-email-messages (line 151), all judged correct
   - rule: unbalanced-bracket
     line: 321
     text: ”天気”を用いる。

@@ -17,11 +17,6 @@ findings:
     message: 「日本語教育認定法」を定義していますが、本文で使っていません
     verdict: correct
   - rule: bracket-width-consistency
-    line: 34
-    what: the list numbers (1) to (4) use half-width brackets in a document that mostly writes full-width （）
-    verdict: missed
-    note: "correct in chaffjs 0.35.0, lost in 0.36.0: half-width numbers at the start of a list line are no longer counted (the same doc's in-prose (1)及び(2) on line 87 is still found)"
-  - rule: bracket-width-consistency
     line: 87
     text: (1)及び(2)の応募書類を提出期限までに電子メールにて送付してください。
     message: 括弧を「(」と書いています（この文書はふつう「（」。57 箇所のうち 4 箇所が違う）

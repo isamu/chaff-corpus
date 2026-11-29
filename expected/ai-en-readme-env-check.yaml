@@ -5,5 +5,5 @@ findings:
     line: 5
     text: "```"
     message: This code block names no language, unlike the others (6 blocks name one)
-    verdict: false-positive
-    note: a sample of terminal output, which has no language to name; the code blocks that name one are commands
+    verdict: correct
+    note: re-judged by the maintainer's policy, a block that types a command ($ npx envguard) is still reported by the rule's design, even with status-marked output after it
