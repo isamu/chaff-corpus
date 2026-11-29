@@ -18,13 +18,15 @@ findings:
     text: This particular legislation is not just
     message: 3 sentences in a row open with a word that points back, such as "This" (limit 2)
     verdict: false-positive
-    note: demonstratives that carry their noun (this legislation), repeated as a speaker emphasises; not a vague reference
+    needs: reading
+    note: demonstratives that carry their noun (this legislation), repeated as a speaker emphasises; not a vague reference; rhetorical repetition for emphasis; runs of the same shape are judged correct elsewhere
   - rule: demonstrative-opener-run
     line: 483
     text: That is what we are here for today on th
     message: 4 sentences in a row open with a word that points back, such as "That" (limit 2)
     verdict: false-positive
-    note: a deliberate rhetorical anaphora in a floor speech
+    needs: reading
+    note: a deliberate rhetorical anaphora in a floor speech; deliberate anaphora in a speech; only reading separates it from a run
   - rule: empty-section
     line: 555
     text: "## [Rollcall Vote No. 75 Leg.]"

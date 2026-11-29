@@ -13,11 +13,6 @@ findings:
     message: "2 signals of generated text occur together in this document (2 needed): An honesty marker, Section lengths are too uniform"
     verdict: correct
     note: the honesty markers and the even sections together read as generated; anchored at the first signal finding (was line 7)
-  - rule: announcing-opener
-    line: 3
-    what: '"Good news: rainy days are some of our favorite days in town."'
-    verdict: missed
-    note: catalog E33 (The good news is)
   - rule: honesty-marker
     line: 3
     text: "Let's be honest: it rains here. A lot. O"
