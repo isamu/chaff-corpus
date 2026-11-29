@@ -18,6 +18,21 @@ const previous: Expected = {
 };
 
 describe("updatedExpected", () => {
+  it("keeps `needs` on the entries that carry it", () => {
+    const marked: Expected = {
+      ...previous,
+      findings: [
+        { verdict: "false-positive", rule: "b", line: 2, text: "y", note: "takes reading", needs: "reading" },
+        { verdict: "missed", rule: "d", line: 4, what: "a gap", note: "takes reading", needs: "reading" },
+      ],
+    };
+    const written = updatedExpected(marked, "doc", "0.33.0", [finding("b", 2, "y"), finding("e", 5, "v")], true);
+    assert.deepEqual(
+      written.findings.map((entry) => entry.needs),
+      ["reading", "reading", undefined],
+    );
+  });
+
   it("writes every finding of a new document as unjudged, with the version it ran", () => {
     const written = updatedExpected(undefined, "doc", "0.33.0", [finding("b", 2, "y"), finding("a", 1, "x")], true);
     assert.equal(written.chaff, "0.33.0");

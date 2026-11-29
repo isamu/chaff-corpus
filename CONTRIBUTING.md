@@ -65,7 +65,7 @@ findings:
 - **The pull request also shows lab's main**: a second, report-only run against chaff as it is on
   isamu/lab's main says whether the case is already fixed there but not yet released.
 - **A lab issue is opened for it.** Once the case is on main here, isamu/lab's daily sync opens one issue per document
-  with open cases, labelled `corpus-case`, and keeps it up to date. A lab pull request that fixes chaff
+  with open cases, labelled `corpus-case`, and keeps it up to date. An entry with `needs: reading` is not one of them. A lab pull request that fixes chaff
   is run against this corpus, and its report says which cases it resolves.
 - **A chaff release closes it.** When a new chaffjs is on npm, a daily workflow here opens a pull request that bumps the
   pin and runs `yarn run-corpus --resolve`: a false positive chaff no longer gives is
@@ -113,6 +113,9 @@ Open `expected/<id>.yaml` beside the document and read each finding **in context
   sign the text was generated, and record each sign a careful reader notices and chaff does not report as `missed`,
   naming it precisely ("every section ends in a summary sentence").
 - `missed`: something chaff should find and does not. Add an entry with `rule`, `line`, `what` and `verdict: missed`.
+- `needs: reading`: add it to a `false-positive` or `missed` entry that no rule can decide without reading the meaning,
+  and say why in its `note`. It stays judged and counted, but lab's issue sync opens no issue for it (see
+  [the README](README.md#expectedidyaml-and-verdicts)).
 
 Do not change `text` or `line`: they are how the run finds the finding again.
 

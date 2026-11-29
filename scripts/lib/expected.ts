@@ -4,7 +4,16 @@ import { isNonEmptyString, isPositiveInteger, isRecord, optionalString, type Unk
 export const JUDGED_VERDICTS = ["correct", "false-positive", "unjudged"] as const;
 export type JudgedVerdict = (typeof JUDGED_VERDICTS)[number];
 
-type JudgedFields = { readonly verdict: JudgedVerdict; readonly rule: string; readonly line: number; readonly note?: string };
+/**
+ * `needs: reading` marks a false positive or a miss no rule can decide without reading the meaning: still judged, still
+ * counted, but not a case for a rule fix (lab's issue sync skips it). Its `note` says why.
+ */
+export const NEEDS_VALUES = ["reading"] as const;
+export type Needs = (typeof NEEDS_VALUES)[number];
+
+const NEEDS_VERDICTS: readonly unknown[] = ["false-positive", "missed"];
+
+type JudgedFields = { readonly verdict: JudgedVerdict; readonly rule: string; readonly line: number; readonly note?: string; readonly needs?: Needs };
 
 /** A finding chaff gives, identified by rule, line and the text at its position. */
 export type TextEntry = JudgedFields & { readonly text: string; readonly message?: string };
@@ -21,6 +30,7 @@ export type MissedEntry = {
   readonly line: number;
   readonly what: string;
   readonly note?: string;
+  readonly needs?: Needs;
 };
 
 export type ExpectedEntry = JudgedEntry | MissedEntry;
@@ -42,9 +52,19 @@ export type Parsed<T> = { readonly value: T } | { readonly problems: readonly st
 
 const isJudgedVerdict = (value: unknown): value is JudgedVerdict => JUDGED_VERDICTS.some((verdict) => verdict === value);
 
+const isNeeds = (value: unknown): value is Needs => NEEDS_VALUES.some((needs) => needs === value);
+
 const withNote = <T extends object>(entry: T, raw: UnknownRecord): T => {
   const note = optionalString(raw["note"]);
-  return note === undefined ? entry : { ...entry, note };
+  const needs = isNeeds(raw["needs"]) ? { needs: raw["needs"] } : {};
+  return note === undefined ? { ...entry, ...needs } : { ...entry, note, ...needs };
+};
+
+const needsProblem = (raw: UnknownRecord): string | undefined => {
+  if (raw["needs"] === undefined) return undefined;
+  if (!isNeeds(raw["needs"])) return `\`needs\` must be ${NEEDS_VALUES.join(", ")}`;
+  if (!NEEDS_VERDICTS.includes(raw["verdict"])) return "`needs` goes only on a false-positive or missed entry";
+  return isNonEmptyString(raw["note"]) ? undefined : "an entry with `needs` needs a `note` saying why";
 };
 
 const missedEntryOf = (raw: UnknownRecord, rule: string, line: number): MissedEntry | string => {
@@ -80,6 +100,8 @@ const entryOf = (raw: unknown): ExpectedEntry | string => {
   if (!isNonEmptyString(rule)) return "an entry needs `rule`";
   if (!isPositiveInteger(line)) return "an entry needs a positive integer `line`";
   if (rule.startsWith(TEST_CHECK_PREFIX) && raw["verdict"] !== "missed") return `a \`${TEST_CHECK_PREFIX}\` entry is a miss: chaff's lint run never gives it`;
+  const needs = needsProblem(raw);
+  if (needs !== undefined) return needs;
   return raw["verdict"] === "missed" ? missedEntryOf(raw, rule, line) : judgedEntryOf(raw, rule, line);
 };
 

@@ -56,6 +56,7 @@ const bodyLines = (entry: ExpectedEntry, sourceLines: readonly string[] | undefi
 const entryLines = (entry: ExpectedEntry, sourceLines: readonly string[] | undefined): string[] => [
   `${entry.verdict}  ${entry.rule}  line ${String(entry.line)}`,
   ...bodyLines(entry, sourceLines),
+  ...(entry.needs === undefined ? [] : [`  needs: ${entry.needs}`]),
   ...(entry.note === undefined ? [] : [`  note: ${entry.note}`]),
 ];
 
