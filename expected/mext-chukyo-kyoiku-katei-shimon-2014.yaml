@@ -294,7 +294,8 @@ findings:
     text: の「総合的な学習の時間」の改善の在り方
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: false-positive
-    note: の around a quoted subject name (「総合的な学習の時間」)
+    needs: reading
+    note: の around a quoted subject name (「総合的な学習の時間」); a の chain of the same shape is judged correct elsewhere in the corpus, so only reading decides it
   - rule: hankaku-kana
     line: 52
     text: ･科目等の在り方

@@ -18,7 +18,8 @@ findings:
     text: 厚生労働省では、競争の導入による公共サービスの改革に関する法律（平成１８年法律第
     message: 最初の見出しまでに 4 段落あります（2 段落まで）
     verdict: false-positive
-    note: a public-comment notice's customary lead (basis, invitation, how to send, publication caveat) before its form sections; an editor would keep it
+    needs: reading
+    note: a public-comment notice's customary lead (basis, invitation, how to send, publication caveat) before its form sections; an editor would keep it; whether the opening is a delay or the point takes reading
   - rule: heading-level-skip
     line: 14
     text: "### 【記載要領等】"
@@ -30,7 +31,8 @@ findings:
     text: の際の整理等のため、別紙様式によるご意見の提出にご協力をお願いします。）
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: false-positive
-    note: the の of 〜のため counted toward a chain of possessive の; the phrase reads naturally
+    needs: reading
+    note: the の of 〜のため counted toward a chain of possessive の; the phrase reads naturally; the の of のため/のための is judged both ways in the corpus, so only reading decides it
   - rule: fullwidth-alnum-consistency
     line: 30
     text: 100-8916　東京都千代田区霞が関１－２－２

@@ -108,7 +108,8 @@ findings:
     text: 令和5年3月に閣議決定された第4期がん対策推進基本計画は、「がん予防」、「がん医
     message: 「は」で出した主題から述語まで 111 字あります（80 字まで）
     verdict: false-positive
-    note: 「基本計画は」の述語「柱とし」は 30 字ほど後にあり、文末の「進めてきた」は国のもの
+    needs: reading
+    note: 「基本計画は」の述語「柱とし」は 30 字ほど後にあり、文末の「進めてきた」は国のもの; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: nominalization
     line: 35
     text: 開発を行う必要がある。

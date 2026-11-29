@@ -75,7 +75,8 @@ findings:
     text: 不確実性というと、目の前に霧があって霧が晴れるまで待っているイメージがあるが、実
     message: 「は」で出した主題から述語まで 86 字あります（80 字まで）
     verdict: false-positive
-    note: は in the adverb 実は (actually) is not a topic waiting for a predicate
+    needs: reading
+    note: は in the adverb 実は (actually) is not a topic waiting for a predicate; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: redundant-expression
     line: 117
     text: 今現在の政策はネガティブなものではなく、賃金も上がり、世の中の明るい構造も見えて

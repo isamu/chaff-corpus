@@ -66,7 +66,8 @@ findings:
     text: 「骨太方針二〇二六」で掲げたとおり、国・地方の債務残高対ＧＤＰ比を安定的に引き下
     message: 「は」で出した主題から述語まで 91 字あります（80 字まで）
     verdict: false-positive
-    note: the topic プライマリーバランスは has its predicate at once (複数年度で管理し); the rest of the sentence is new clauses
+    needs: reading
+    note: the topic プライマリーバランスは has its predicate at once (複数年度で管理し); the rest of the sentence is new clauses; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: max-sentence-length
     line: 49
     text: 「危機管理投資」、「成長投資」については、十七の戦略分野、六十二の製品などのうち
