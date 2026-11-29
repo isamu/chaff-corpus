@@ -1,3 +1,9 @@
 id: plainlanguage-use-tables
 chaff: 0.33.0
-findings: []
+findings:
+  - rule: preamble-length
+    line: 29
+    text: You can shorten and clarify complex mate
+    message: 4 paragraphs before the first heading (limit 2)
+    verdict: false-positive
+    note: a short guidance page whose explanation is its opening (title in front matter); only the examples get headings, so the opening is the point, not a delay
