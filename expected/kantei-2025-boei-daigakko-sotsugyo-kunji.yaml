@@ -6,7 +6,8 @@ findings:
     text: 中国は、東シナ海、南シナ海での力による一方的な現状変更の試みを継続・強化していま
     message: 「〜います」で終わる文が 3 文続いています（2 文まで）
     verdict: false-positive
-    note: 中国・北朝鮮・ロシアの動きを並べた三文で、文末をそろえた並列は演説の意図した形
+    needs: reading
+    note: 中国・北朝鮮・ロシアの動きを並べた三文で、文末をそろえた並列は演説の意図した形; a deliberate parallel; the same ending is judged correct elsewhere
   - rule: max-paragraph-length
     line: 13
     text: 同時に、自衛隊には、最高の規律が求められます。最高の栄誉であり、最高の規律、それ
