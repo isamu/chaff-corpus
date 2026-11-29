@@ -287,7 +287,8 @@ findings:
     text: "There will be:"
     message: '"There will be ..." is one of 7 sentences that open with "There is" or "It is ... that" (limit 3)'
     verdict: false-positive
-    note: a quoted example of model GOV.UK content shown for its numerals, not the guide's own prose
+    needs: reading
+    note: a quoted example of model GOV.UK content shown for its numerals, not the guide's own prose; an example sentence inside the guide's own prose carries no mark, so only reading tells it apart
   - rule: one-sentence-paragraph-run
     line: 1838
     text: Use a 0 where there’s no digit before th

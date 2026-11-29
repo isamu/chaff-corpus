@@ -42,7 +42,8 @@ findings:
     text: 私はそれなりに安全保障について、防衛についてある程度の勉強はしてまいりましたが、
     message: 「は」で出した主題から述語まで 86 字あります（80 字まで）
     verdict: false-positive
-    note: 「私は」の述語「勉強はしてまいりました」は 40 字ほど後にある
+    needs: reading
+    note: 「私は」の述語「勉強はしてまいりました」は 40 字ほど後にある; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: max-sentence-length
     line: 18
     text: その中で、これに対抗する我が国と各国が連携して、強い意思と能力を示すことは、抑止

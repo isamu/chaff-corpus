@@ -27,7 +27,8 @@ findings:
     text: マクロ経済運営、この直近の１年間は閣僚としてお支えされた大臣として、改めて岸田政
     message: 「は」で出した主題から述語まで 115 字あります（80 字まで）
     verdict: false-positive
-    note: the は marks a time phrase inside a modifying clause, whose own predicate follows at once
+    needs: reading
+    note: the は marks a time phrase inside a modifying clause, whose own predicate follows at once; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: max-ten
     line: 26
     text: そして、これまでの流れを総括しつつ、やはり今後、更に、引き続き重点強化していかな
