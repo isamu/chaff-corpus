@@ -5,8 +5,8 @@ findings:
     line: 42
     text: 決定論的チェック（フォント色・背景色・太字・斜体の複数使用検出）は AI の有無
     message: 「〜します」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: different verbs that share only the polite ending します, read as a repeated ending
+    verdict: correct
+    note: by the maintainer's policy, a polite ending shared by different サ変 verbs (〜します, 〜しています) counts as the same ending
   - rule: latin-spacing
     line: 82
     text: AIも見逃す方向（誤検出より見逃しを優先）で設計されています
