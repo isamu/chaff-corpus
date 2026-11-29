@@ -101,7 +101,8 @@ findings:
     text: かと思われるのです。
     message: この文は逃げの表現を 2 つ重ねています（「かと、と思われる」）
     verdict: false-positive
-    note: 「ではないかと思われる」 is one hedge; the と of かと is the と of と思われる, counted twice
+    needs: reading
+    note: 「ではないかと思われる」 is one hedge; the と of かと is the と of と思われる, counted twice; the same かと思われる shape is judged correct in fsa-soudansitu-advice-kashikin
   - rule: max-paragraph-length
     line: 13
     text: 私が落語家から聞いた話の中にこんな諷刺的のがあります。――昔しあるお大名が二人目
@@ -632,7 +633,8 @@ findings:
     text: かと考えられます。それがとりも直さず私のいう個人主義なのです。金力権力の点におい
     message: この文は逃げの表現を 2 つ重ねています（「かと、と考えられます」）
     verdict: false-positive
-    note: 「かと考えられます」 is one hedge; the と of かと is counted twice
+    needs: reading
+    note: 「かと考えられます」 is one hedge; the と of かと is counted twice; the same かと思われる shape is judged correct in fsa-soudansitu-advice-kashikin
   - rule: max-paragraph-length
     line: 57
     text: この個人主義という意味に誤解があってはいけません。ことにあなたがたのようなお若い
