@@ -166,6 +166,23 @@ findings:
 が挙げるもの。`test:invented-detail`、`test:moral-ending` など）。lint の実行がこれを出すことはないので、いつも
 `missed` で、報告では自分の行に数えます。
 
+`false-positive` か `missed` の項目のうち、意味を読まなければどのルールにも決められないもの（同じ形が別の箇所では
+`correct` と判定されている、文の意味でしか見分けられない、など）には `needs: reading` を付け、その理由を `note` に書きます。
+
+```yaml
+  - rule: no-doubled-joshi
+    line: 52
+    text: のための
+    verdict: false-positive
+    needs: reading
+    note: 同じ「の」の連なりが別の箇所では正しい指摘。意味でしか見分けられない
+```
+
+判定済みの誤検出・見逃しであることは変わりません。適合率に数え、レポートにも載ります。ルールの修正では決着しないので、
+isamu/lab のイシュー同期はこの項目のためにイシューを開きません。値は `reading` だけです。`yarn validate` は、`correct` や
+`unjudged` の項目に付いたものと `note` のないものを拒みます。`--update` と `--resolve` はこの値を残します
+（`--resolve` が見つけた見逃しは、この値を持たない `correct` になります）。
+
 ルール・行・位置の本文が同じなら同じ指摘とみなします。`unjudged` が一つもない文書は**全指摘を判定済み**で、そこに新しい
 指摘が出ると CI が失敗します（誰かが判定する必要があるため）。
 

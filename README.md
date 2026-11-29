@@ -170,6 +170,23 @@ A miss that only a reader can find (a detail the request never gave, a neat mora
 as `test:invented-detail` and `test:moral-ending`), not under a lint rule that cannot see it. Such an entry is always
 `missed`, since the lint run never gives it; the report counts it under its own row.
 
+A `false-positive` or `missed` entry that no rule can decide without reading the meaning (the same shape is judged
+correct elsewhere, or only the sense of the sentence tells the two apart) gets `needs: reading`, and its `note` says why:
+
+```yaml
+  - rule: no-doubled-joshi
+    line: 52
+    text: のための
+    verdict: false-positive
+    needs: reading
+    note: the same の chain is judged correct elsewhere; only the meaning tells them apart
+```
+
+It stays a judged false positive or miss: it counts against precision, and the report still lists it. isamu/lab's
+issue sync does not open an issue for it, since a rule fix cannot settle it. `reading` is the only value, `yarn validate`
+rejects the field on a `correct` or `unjudged` entry and on one without a `note`, and `--update` and `--resolve` keep it
+(a miss `--resolve` finds becomes `correct` without it).
+
 A finding is the same finding when its rule, line and text are the same. A document is **fully judged** when its file
 has no `unjudged` entry; a new finding there makes CI fail, because someone has to judge it.
 

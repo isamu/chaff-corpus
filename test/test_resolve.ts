@@ -21,6 +21,22 @@ const previous: Expected = {
 const summary = (expected: Expected): string[][] => expected.findings.map((entry) => [entry.verdict, entry.rule, String(entry.line)]);
 
 describe("resolvedExpected", () => {
+  it("keeps `needs` on a false positive and a miss the run does not settle, and drops it from a miss now found", () => {
+    const marked: Expected = {
+      ...previous,
+      findings: [
+        { verdict: "false-positive", rule: "b", line: 2, text: "y", note: "takes reading", needs: "reading" },
+        { verdict: "missed", rule: "d", line: 4, what: "a gap", note: "takes reading", needs: "reading" },
+        { verdict: "missed", rule: "e", line: 5, what: "another gap", note: "takes reading", needs: "reading" },
+      ],
+    };
+    const resolved = resolvedExpected(marked, "doc", "0.34.0", [finding("b", 2, "y"), finding("e", 5, "v")], true);
+    assert.deepEqual(resolved.expected.findings[0], marked.findings[0]);
+    assert.deepEqual(resolved.expected.findings[1], marked.findings[1]);
+    assert.equal(resolved.expected.findings[2]?.verdict, "correct");
+    assert.equal(resolved.expected.findings[2]?.needs, undefined);
+  });
+
   it("removes a false positive chaff no longer gives, and reports it resolved", () => {
     const resolved = resolvedExpected(previous, "doc", "0.34.0", [finding("a", 1, "x"), finding("c", 3, "z")], true);
     assert.ok(!resolved.expected.findings.some((entry) => entry.verdict === "false-positive"));

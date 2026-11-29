@@ -70,6 +70,50 @@ describe("parseExpected", () => {
   });
 });
 
+describe("needs: reading", () => {
+  const withEntry = (entry: Record<string, unknown>): unknown => ({ id: "doc", chaff: "0.33.0", findings: [entry] });
+  const fp = { rule: "b", line: 2, text: "y", verdict: "false-positive", note: "only reading tells the two readings apart", needs: "reading" };
+  const miss = { rule: "c", line: 3, what: "a gap", verdict: "missed", note: "the gap is in the meaning", needs: "reading" };
+  const hashed = { rule: "d", line: 4, sha256: "a".repeat(64), verdict: "false-positive", note: "takes reading", needs: "reading" };
+
+  it("keeps the field on a false positive, a miss and a hashed entry, and round-trips it through the writer", () => {
+    const parsed = parseExpected({ id: "doc", chaff: "0.33.0", findings: [fp, miss, hashed] }, "doc");
+    assert.ok("value" in parsed);
+    assert.deepEqual(
+      parsed.value.findings.map((entry) => entry.needs),
+      ["reading", "reading", "reading"],
+    );
+    const yaml = expectedYaml(parsed.value);
+    assert.match(yaml, /needs: reading/);
+    assert.deepEqual(parseExpected(parse(yaml), "doc"), parsed);
+  });
+
+  it("leaves the field out when the entry has none", () => {
+    const parsed = parseExpected(withEntry({ ...fp, needs: undefined }), "doc");
+    assert.ok("value" in parsed);
+    assert.equal("needs" in (parsed.value.findings[0] ?? {}), false);
+    assert.doesNotMatch(expectedYaml(parsed.value), /needs/);
+  });
+
+  it("takes only the value reading", () => {
+    ["meaning", "", 1, true, ["reading"], null].forEach((needs) => {
+      assert.deepEqual(parseExpected(withEntry({ ...fp, needs }), "doc"), { problems: ["findings[0]: `needs` must be reading"] });
+    });
+  });
+
+  it("takes it only on a false-positive or missed entry", () => {
+    ["correct", "unjudged"].forEach((verdict) => {
+      assert.deepEqual(parseExpected(withEntry({ ...fp, verdict }), "doc"), { problems: ["findings[0]: `needs` goes only on a false-positive or missed entry"] });
+    });
+  });
+
+  it("needs a non-empty note saying why", () => {
+    [undefined, "", "  ", 3].forEach((note) => {
+      assert.deepEqual(parseExpected(withEntry({ ...miss, note }), "doc"), { problems: ["findings[0]: an entry with `needs` needs a `note` saying why"] });
+    });
+  });
+});
+
 describe("findingsFromSarif", () => {
   const sarif = (results: unknown[]): unknown => ({ runs: [{ results }] });
   const result = (ruleId: string, startLine: number, startColumn: number): unknown => ({
