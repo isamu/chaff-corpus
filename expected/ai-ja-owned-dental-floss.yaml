@@ -33,10 +33,9 @@ findings:
     note: "お気軽にお声がけください: the stock feel-free send-off before the last paragraph"
   - rule: closing-cliche
     line: 37
-    text: できるところから、ぜひ始めてみてくださいね。
-    message: 「てみてくださいね」で締めています
-    verdict: correct
-    note: "catalog J26 (closing exhortation): ぜひ〜てみてくださいね in the last line is not reported, while ぜひ試してみてくださいね in ai-ja-owned-bakery-column is; found by chaffjs 0.55.0"
+    what: 「できるところから、ぜひ始めてみてくださいね。」で締める
+    verdict: missed
+    note: "catalog J26 (closing exhortation): ぜひ〜てみてくださいね in the last line is not reported, while ぜひ試してみてくださいね in ai-ja-owned-bakery-column is"
   - rule: test:moral-ending
     line: 37
     what: 「ほんの1〜2分プラスするだけで、お口の健康は大きく変わります」と教訓でまとめて締める

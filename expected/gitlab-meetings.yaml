@@ -1,6 +1,11 @@
 id: gitlab-meetings
 chaff: 0.34.0
 findings:
+  - rule: bold-label-list
+    line: 16
+    sha256: c37111f5f03a21a2541b66f13b297cf1edb84f949ad896eb65d46f054a060da9
+    verdict: false-positive
+    note: "a human tips list: each bold lead is the advice itself, an imperative sentence the item explains; the handbook's house style"
   - rule: undefined-acronym
     line: 17
     sha256: 8594d89c6c0680abeadbab6e1b3717621cf1a90eb8fdce2af38b53f776d650a3
@@ -41,11 +46,6 @@ findings:
     line: 56
     sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
     verdict: unjudged
-  - rule: bold-label-list
-    line: 70
-    sha256: da8d68dbe4bd730051a46ebd3dade9e6f2f4ba8caaeed45356e5718fd1d6c19d
-    verdict: correct
-    note: a list of bold labels each followed by a colon and its gloss, with no links; the shape the rule names, item after item
   - rule: contraction-consistency
     line: 115
     sha256: 50a093c968cc07b8d9a57a91926c425bf30c32c8c5903c13464a9c13d584957e
