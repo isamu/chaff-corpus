@@ -6,7 +6,8 @@ findings:
     text: DC Public Space Committee
     message: '"DC" is used without an expansion (5 such acronyms)'
     verdict: false-positive
-    note: DC is part of an organisation's proper name (DC Public Space Committee)
+    needs: reading
+    note: DC is part of an organisation's proper name (DC Public Space Committee); DC stays reported on its own because it also means direct current, and whether it names a place takes reading
   - rule: max-paragraph-length
     line: 73
     text: Since the project started, the Board has

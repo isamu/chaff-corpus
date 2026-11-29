@@ -10,7 +10,8 @@ findings:
     line: 13
     what: ASN is used without being spelled out
     verdict: missed
-    note: correct in chaffjs 0.35.0, lost in 0.36.0; why not established
+    needs: reading
+    note: correct in chaffjs 0.35.0, lost in 0.36.0; why not established; below the genre's minimum count a single instance stays quiet by the rule's design, so only reading catches it
   - rule: orthographic-variant
     line: 39
     text: 持ってウェブサイト上で公表するものとします。

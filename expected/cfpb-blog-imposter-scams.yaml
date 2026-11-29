@@ -12,7 +12,8 @@ findings:
     line: 5
     what: CFPB, used without an expansion
     verdict: missed
-    note: CFPB, the publisher's name, is never expanded on the page; organisation names stay reported by the maintainer's decision (names in chaff.yaml, the rule's how_to_fix); lost when the ET false positive went and CFPB was left alone below the rule's minimum count
+    needs: reading
+    note: CFPB, the publisher's name, is never expanded on the page; organisation names stay reported by the maintainer's decision (names in chaff.yaml, the rule's how_to_fix); lost when the ET false positive went and CFPB was left alone below the rule's minimum count; below the genre's minimum count a single instance stays quiet by the rule's design, so only reading catches it
   - rule: space-before-punctuation
     line: 34
     text: " ."

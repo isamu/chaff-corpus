@@ -11,7 +11,8 @@ findings:
     line: 11
     what: '"This setup has several drawbacks:" and "All three offer the core features we need:" (21) hand over to lists'
     verdict: missed
-    note: colon-lead-in is a ja-only rule; the English form is not counted
+    needs: reading
+    note: colon-lead-in is a ja-only rule; the English form is not counted; a single instance stays quiet by the rule's design, so only reading catches it
   - rule: bold-label-list
     line: 13
     text: "- **Information gets out of date.** Upda"
