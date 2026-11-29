@@ -61,7 +61,8 @@ findings:
     line: 166
     what: '"have the capacity to" can be said in fewer words'
     verdict: missed
-    note: "correct in chaffjs 0.35.0, lost in 0.36.0: the sentence holds one wordy phrase and the rule now reports a sentence only from two"
+    needs: reading
+    note: "correct in chaffjs 0.35.0, lost in 0.36.0: the sentence holds one wordy phrase and the rule now reports a sentence only from two; a single instance stays quiet by the rule's design, so only reading catches it"
   - rule: max-sentence-length
     line: 170
     text: The amount of total short-run funding in

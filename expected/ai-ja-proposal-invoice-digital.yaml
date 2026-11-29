@@ -11,7 +11,8 @@ findings:
     line: 11
     what: 「主に次のような課題があります。」で箇条書きへ渡している（句点で終わる前置き）
     verdict: missed
-    note: colon-lead-in counts only a colon; 「次のような〜があります。」「次の 2 つです。」 is the Japanese form of the same lead-in
+    needs: reading
+    note: colon-lead-in counts only a colon; 「次のような〜があります。」「次の 2 つです。」 is the Japanese form of the same lead-in; a single instance stays quiet by the rule's design, so only reading catches it
   - rule: bold-label-list
     line: 13
     text: "- **作業負担が大きい**：入力と確認に月約90時間かかっており、本来注力すべ"

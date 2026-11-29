@@ -10,7 +10,8 @@ findings:
     line: 22
     what: 「1. **音声認識精度の向上**：…」から4項目続く「**札**：説明」
     verdict: missed
-    note: two-part 「**札**：説明」 items in a numbered list; the generated release shape (cf. the proposal case judged correct)
+    needs: reading
+    note: two-part 「**札**：説明」 items in a numbered list; the generated release shape (cf. the proposal case judged correct); a single instance stays quiet by the rule's design, so only reading catches it
   - rule: empty-intensifier
     line: 33
     text: 「介護業界のDXは、社会的にも極めて重要なテーマです。カルテノートは、現場の声に
