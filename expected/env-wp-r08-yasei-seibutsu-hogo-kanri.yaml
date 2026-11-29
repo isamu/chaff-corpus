@@ -114,7 +114,8 @@ findings:
     text: このリスク評価の結果、対策の優先度が高かった感染症等を対象に、鳥獣における感染症
     message: 「鳥獣病原体保有状況調査」は漢字が 11 字続いています（10 字まで）
     verdict: false-positive
-    note: 調査の名称
+    needs: reading
+    note: 調査の名称; a proper or official name with nothing in the text marking it as one; only reading tells it from a long compound the rule should report
   - rule: nominalization
     line: 77
     text: 評価を行いました。このリスク評価の結果、対策の優先度が高かった感染症等を対象に、

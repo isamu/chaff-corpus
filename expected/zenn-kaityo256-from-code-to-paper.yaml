@@ -54,7 +54,8 @@ findings:
     text: これは物性研究所共同利用スパコンのシステムBに投入するためのジョブスクリプトです
     message: 「物性研究所共同利用」は漢字が 9 字続いています（8 字まで）
     verdict: false-positive
-    note: 「物性研究所共同利用（スパコン）」は施設の利用制度の名称で、分けて書けない
+    needs: reading
+    note: 「物性研究所共同利用（スパコン）」は施設の利用制度の名称で、分けて書けない; a proper or official name with nothing in the text marking it as one; only reading tells it from a long compound the rule should report
   - rule: topic-predicate-distance
     line: 277
     text: 現在は計算資源に比べてストレージの方が相対的にコストが高く、大きな計算でも計算結

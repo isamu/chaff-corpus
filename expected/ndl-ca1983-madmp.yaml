@@ -17,7 +17,8 @@ findings:
     text: さらに、2020年度からは日本学術振興会（JSPS）が科学研究費助成事業の一部に
     message: 「科学研究費助成事業」は漢字が 9 字続いています（8 字まで）
     verdict: false-positive
-    note: the official name of a JSPS programme (科学研究費助成事業)
+    needs: reading
+    note: the official name of a JSPS programme (科学研究費助成事業); a proper or official name with nothing in the text marking it as one; only reading tells it from a long compound the rule should report
   - rule: quote-without-source
     line: 29
     text: 機械またはコンピューターがその構造に従ってプログラミングされることができるように

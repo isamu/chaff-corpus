@@ -60,7 +60,8 @@ findings:
     text: CP部品の詳細については、5団体防犯建物部品普及促進協議会「CP部品紹介」で詳し
     message: 「団体防犯建物部品普及促進協議会」は漢字が 15 字続いています（8 字まで）
     verdict: false-positive
-    note: 「5団体防犯建物部品普及促進協議会」は団体の名前
+    needs: reading
+    note: 「5団体防犯建物部品普及促進協議会」は団体の名前; a proper or official name with nothing in the text marking it as one; only reading tells it from a long compound the rule should report
   - rule: no-doubled-joshi
     line: 131
     text: のための一つの方法です。
