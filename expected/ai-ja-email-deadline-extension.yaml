@@ -23,6 +23,7 @@ findings:
     line: 10
     what: 「11月14日（金）」「11月21日（金）」：書いた2026年10月22日から見るとどちらも土曜日（曜日は2025年のもの）
     verdict: missed
+    needs: reading
     note: "candidate pattern (weekday of the wrong year): the text has no year, so the rule cannot check it; a reader in 2026 sees it at once. The model added the weekdays, the request gave none"
   - rule: max-sentence-length
     line: 10
