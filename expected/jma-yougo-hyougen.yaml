@@ -46,7 +46,8 @@ findings:
     text: ３つの階級について、それぞれの予想される確率を表現している。
     message: 全角の「３」と書いています（この文書はふつう半角の「3」。17 箇所のうち 1 箇所が違う）
     verdict: false-positive
-    note: 公用文の書き方（1 桁は全角、2 桁以上は半角）に沿った全角の「３」
+    needs: reading
+    note: 公用文の書き方（1 桁は全角、2 桁以上は半角）に沿った全角の「３」; telling a counted number from a probability value needs reading
   - rule: hankaku-kana
     line: 80
     text: ｢低い(少ない)｣、「平年並」、「高い（多い）」の３つの階級について、それぞれの
