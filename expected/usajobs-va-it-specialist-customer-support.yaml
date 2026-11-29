@@ -197,7 +197,8 @@ findings:
     line: 436
     text: ""
     message: Section "Next steps" has no number, code or link (7 of 22 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: a procedural section describing the steps after applying; the reader takes away the procedure, not a claim to back up
   - rule: max-sentence-length
     line: 442
     text: The Department of Veterans Affairs perfo
@@ -217,7 +218,8 @@ findings:
     line: 539
     text: ""
     message: Section "Next steps" has no number, code or link (7 of 22 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: a procedural section describing the steps after applying; the reader takes away the procedure, not a claim to back up
   - rule: max-sentence-length
     line: 545
     text: The Department of Veterans Affairs perfo
@@ -227,7 +229,8 @@ findings:
     line: 549
     text: ""
     message: Section "Fair and transparent" has no number, code or link (7 of 22 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: a web-page boilerplate block of one sentence plus a navigation label (a link text left by the conversion) counted as sentences
   - rule: hyphen-as-dash
     line: 559
     text: " - we have built a team whose primary mo"
