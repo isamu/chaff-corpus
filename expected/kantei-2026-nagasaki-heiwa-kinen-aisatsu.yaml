@@ -6,7 +6,8 @@ findings:
     text: ８１年前の今日、長崎の地に投下された一発の原子爆弾により、多くの方々の貴い命が失
     message: この段落は 20 文あります（5 文まで）
     verdict: false-positive
-    note: 官邸のページは 1 文ごとに改行（<br>）しており、Markdown では挨拶全体が 1 段落になる
+    needs: reading
+    note: 官邸のページは 1 文ごとに改行（<br>）しており、Markdown では挨拶全体が 1 段落になる; one sentence per line; the same layout is judged correct in other addresses
   - rule: max-sentence-length
     line: 13
     text: 先般の『核兵器不拡散条約（ＮＰＴ）運用検討会議』は、厳しい国際安全保障環境の下で
