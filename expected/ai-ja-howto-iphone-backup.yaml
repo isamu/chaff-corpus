@@ -5,8 +5,8 @@ findings:
     line: 1
     text: ""
     message: 節の長さのばらつきが 32% しかありません（35% 以上ほしい）
-    verdict: false-positive
-    note: "32%: the sections differ in kind (steps, a choice, a checklist); a reader does not notice evenness here"
+    verdict: correct
+    note: re-judged by the maintainer's policy, 32% is under the rule's measured limit of 35%, and the same evenness is judged correct elsewhere (ai-en-essay-quitting-coffee at 32%)
   - rule: list-item-form-mix
     line: 9
     text: 「設定」アプリを開く

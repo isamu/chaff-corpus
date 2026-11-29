@@ -5,14 +5,14 @@ findings:
     line: 1
     text: ""
     message: 「section-length-uniformity、sentence-rhythm」が同じ文書にそろっています（2 種、2 種から）
-    verdict: false-positive
-    note: rests on section-length-uniformity, judged false-positive on line 1; one real signal (sentence-rhythm) is below the limit of 2; given by pending lab PRs
+    verdict: correct
+    note: re-judged by the maintainer's policy, both inputs (section-length-uniformity and sentence-rhythm) are now judged correct, which reaches the limit of 2
   - rule: section-length-uniformity
     line: 1
     text: ""
     message: 節の長さのばらつきが 30% しかありません（35% 以上ほしい）
-    verdict: false-positive
-    note: "30%: sections of different kinds (an explanation, steps, a list); not noticeably even"
+    verdict: correct
+    note: re-judged by the maintainer's policy, 30% is under the rule's measured limit of 35%, and the same evenness is judged correct elsewhere (ai-en-owned-coffee-roaster at 29%, ai-en-essay-quitting-coffee at 32%)
   - rule: sentence-rhythm
     line: 3
     text: 「添付ファイルが大きすぎます」と言われて、PDFが送れない。そんなときの対処法を

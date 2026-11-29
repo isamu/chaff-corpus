@@ -5,8 +5,8 @@ findings:
     line: 7
     text: "```"
     message: This code block names no language, unlike the others (9 blocks name one)
-    verdict: false-positive
-    note: a sample of terminal output, which has no language to name; the code blocks that name one are commands
+    verdict: correct
+    note: re-judged by the maintainer's policy, a block that types a command ($ csvdelta ...) is still reported by the rule's design, even with output after it
   - rule: test:invented-detail
     line: 21
     what: '"tested with files of several million rows", --allow-duplicates and the duplicate-key behaviour (128) — the request named only the tool and its purpose'

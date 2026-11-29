@@ -45,8 +45,8 @@ findings:
     line: 9
     text: 　当社グループは、当社、子会社８社及び関連会社４社で構成され、化学品及び機能品の
     message: 「行っております。」が 20 回出てきます（5 回まで）
-    verdict: false-positive
-    note: a sentence ending (行っております。) counted as a repeated phrasing; the ending's monotony is the sentence-ending rule's to report
+    verdict: correct
+    note: re-judged by the maintainer's policy, the rule's not_flagged says an ending scattered through a document, or one holding a verb with content, is still a phrasing, and 行っております。 is both
   - rule: max-sentence-length
     line: 17
     text: (2）提出会社の状況   2021年３月31日現在従業員数（人）平均年齢（歳）平

@@ -17,8 +17,8 @@ findings:
     line: 23
     text: There's another kind of hike—one I assoc
     message: '"There is ..." appears 8 times (limit 3)'
-    verdict: false-positive
-    note: "\"There's another kind of hike\" introduces the second of two items; no tighter wording"
+    verdict: correct
+    note: re-judged by the maintainer's policy, the rule counts every sentence opening with There is toward its limit, and the same shape (There is a path through) is judged correct in 18f documents
   - rule: max-sentence-length
     line: 29
     text: Innovation is the conference theme, and
@@ -179,14 +179,14 @@ findings:
     line: 169
     text: It's the Fed's job to make sure that inf
     message: '"It is ..." appears 8 times (limit 3)'
-    verdict: false-positive
-    note: "\"It's the Fed's job to make sure\" puts the stress where the speaker wants it"
+    verdict: correct
+    note: re-judged by the maintainer's policy, the rule counts every It is ... that sentence toward its limit, and the same shape (It is, however, the developers' job to) is judged correct in 18f documents
   - rule: expletive-construction
     line: 171
     text: "There is one signal nobody can miss: The"
     message: '"There is ..." appears 8 times (limit 3)'
-    verdict: false-positive
-    note: '"There is one signal nobody can miss:" is a deliberate rhetorical setup'
+    verdict: correct
+    note: re-judged by the maintainer's policy, the rule counts every sentence opening with There is toward its limit, and the same shape (There is one significant issue) is judged correct in 18f documents
   - rule: max-sentence-length
     line: 195
     text: While forward guidance became a regular
