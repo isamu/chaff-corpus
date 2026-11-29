@@ -63,7 +63,8 @@ findings:
     text: RED data, customer identifying informati
     message: '"RED" is used without an expansion (9 such acronyms)'
     verdict: false-positive
-    note: RED is a data-classification level written in capitals (a colour label), not an acronym
+    needs: reading
+    note: RED is a data-classification level written in capitals (a colour label), not an acronym; RED is also an acronym in the same field (the RED method), so only reading tells them apart
   - rule: max-sentence-length
     line: 126
     text: Where Operational Excellence reviews a s
