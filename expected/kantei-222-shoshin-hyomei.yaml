@@ -108,7 +108,8 @@ findings:
     text: 国内投資を引き出し、日本の潜在成長率を引き上げ、物価高に負けない賃上げを継続する
     message: 「不可欠です」は、中身を言わずに強調だけしています
     verdict: false-positive
-    note: 「〜のためには、Ｘが不可欠です」 states a necessary condition, not empty emphasis
+    needs: reading
+    note: 「〜のためには、Ｘが不可欠です」 states a necessary condition, not empty emphasis; whether the sentence states a necessary condition depends on context
   - rule: max-sentence-length
     line: 99
     text: ＡＸ・ＤＸの恩恵が行き渡る社会を構築するため、政府の司令塔機能を強化することで、

@@ -16,7 +16,8 @@ findings:
     text: 千年単位で見ても類を見ない人口減少、生成ＡＩ等の登場による急激なデジタルの進化、
     message: 本文に体言止めが 7 文あります（4 文まで）
     verdict: false-positive
-    note: a long policy address whose few noun-ending sentences are slogans and enumerated policy headings; the count is not scaled to the length
+    needs: reading
+    note: a long policy address whose few noun-ending sentences are slogans and enumerated policy headings; the count is not scaled to the length; slogans and enumerated policy headings in an address; only reading separates them
   - rule: max-ten
     line: 18
     text: そのために、私は、「ルールを守る」、「日本を守る」、「国民を守る」、「地方を守る

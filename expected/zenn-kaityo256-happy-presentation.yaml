@@ -36,7 +36,8 @@ findings:
     text: この不満点の解決/軽減を目指すのが発表の主要なテーマとなるので、不満の共有は非常
     message: 「非常に重要」は、中身を言わずに強調だけしています
     verdict: false-positive
-    note: the reason for the importance is given in the same sentence (〜となるので)
+    needs: reading
+    note: the reason for the importance is given in the same sentence (〜となるので); a reason in the same sentence is judged both ways elsewhere, so only reading tells whether the word is empty
   - rule: max-paragraph-length
     line: 63
     text: 自分の発表しようとしている研究分野の重要性と、現状の問題点について聴衆と共有でき
