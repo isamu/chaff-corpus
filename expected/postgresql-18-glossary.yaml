@@ -20,7 +20,8 @@ findings:
     line: 73
     text: WAL archiver, the WAL receiver (but not
     message: '"WAL" is used without an expansion (7 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: WAL is never spelled out in the glossary
   - rule: wordy-phrase
     line: 89
     text: It wakes up periodically, but works only
@@ -40,7 +41,8 @@ findings:
     line: 229
     text: PGDATA is commonly used to refer to the
     message: '"PGDATA" is used without an expansion (7 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: an environment variable's name (the environment variable PGDATA), not an acronym
   - rule: wordy-phrase
     line: 229
     text: The base directory on the file system of
@@ -65,7 +67,8 @@ findings:
     line: 365
     text: "DBMS: read and write access to files and"
     message: '"DBMS" is used without an expansion (7 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DBMS is never spelled out in the glossary
   - rule: all-caps-shouting
     line: 433
     text: INSERT, UPDATE, DELETE, or MERGE operati
@@ -100,7 +103,8 @@ findings:
     line: 669
     text: TOAST
     message: '"TOAST" is used without an expansion (7 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: TOAST is a headword whose entry never says what it stands for
   - rule: all-caps-shouting
     line: 693
     text: INSERT, UPDATE, DELETE, TRUNCATE) is app

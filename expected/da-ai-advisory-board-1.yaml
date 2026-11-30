@@ -25,12 +25,14 @@ findings:
     line: 53
     text: LLMの分析について、職員はそもそも利用できる国産モデルを知らないのではないか。
     message: 「LLM」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: LLM は議事録の中で説明されていない
   - rule: undefined-acronym
     line: 55
     text: CAIOとの連携をしているため、CAIO経由での情報発信は考えられる。府省庁別の
     message: 「CAIO」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: CAIO は議事録の中で説明されていない
   - rule: katakana-long-vowel
     line: 59
     text: ユーザ等も具体的に取れるかは検討していきたい。
@@ -55,12 +57,14 @@ findings:
     line: 77
     text: AISIの評価ツールについて、自動レッドチーミングを含むOSSを出した。詳細はG
     message: 「AISI」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: AISI は議事録の中で説明されていない
   - rule: undefined-acronym
     line: 77
     text: OSSを出した。詳細はGitHubに公開している。生成AIの導入状況について、ド
     message: 「OSS」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: OSS は議事録の中で説明されていない
   - rule: max-paragraph-length
     line: 79
     text: 吉永構成員： 令和7年9月15日に、OpenAIとデューク大学、ハーバード大学か
@@ -80,12 +84,14 @@ findings:
     line: 83
     text: CDOやCISO等があるなかで、CAIOに過度な負担が集中しないよう、有識者とし
     message: 「CDO」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: CDO は議事録の中で説明されていない
   - rule: undefined-acronym
     line: 83
     text: CISO等があるなかで、CAIOに過度な負担が集中しないよう、有識者として我々ア
     message: 「CISO」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: CISO は議事録の中で説明されていない
   - rule: max-paragraph-length
     line: 85
     text: 生田目構成員： AI基本計画に始まったこの1年の動きは極めて前向き、受益者である
@@ -105,7 +111,8 @@ findings:
     line: 87
     text: GLで各府省庁のなかで役割を定め、それぞれの役割も定めている。運用の中でモニタリ
     message: 「GL」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: GL（ガイドライン）は議事録の中で説明されていない
   - rule: max-paragraph-length
     line: 101
     text: 永沼構成員： 経団連デジタルエコノミー推進委員会 国際戦略WG主査をしている。昨
@@ -115,12 +122,14 @@ findings:
     line: 101
     text: ISMAPのような基準の整備等についても声をいただいている。国内技術の育成は産業
     message: 「ISMAP」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: ISMAP は議事録の中で説明されていない
   - rule: undefined-acronym
     line: 101
     text: WG主査をしている。昨年度、AI制度研究会へ経団連として産業界の立場で参画してい
     message: 「WG」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: correct
+    note: WG は議事録の中で説明されていない
   - rule: adversative-ga-repeat
     line: 103
     text: 1点目、生田目構成員からも上がったが、AIに無謬性はないというのは周知の事実であ
@@ -220,7 +229,8 @@ findings:
     line: 133
     text: IEC 42001との対応関係を精緻にするのは今ではない。ISO/IEC 420
     message: 「IEC」が説明なしで使われています（説明のない略語 10 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: IEC is part of the standard's designation (ISO/IEC 42001), cited by number
   - rule: orthographic-variant
     line: 137
     text: 取り組みを進めていく必要があると考える。

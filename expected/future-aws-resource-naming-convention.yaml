@@ -10,12 +10,14 @@ findings:
     line: 90
     text: ELB は最大 32 文字である)
     message: 「ELB」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: ELB は文書の中で説明されていない
   - rule: undefined-acronym
     line: 121
     text: CI/CD サーバに `jenkins` といった名称を使っても良い。
     message: 「CI」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: CI/CD は文書の中で説明されていない
   - rule: bracket-width-consistency
     line: 125
     text: ）など。
@@ -25,7 +27,8 @@ findings:
     line: 160
     text: VPC のサブネットは、パブリックサブネットの場合インターネットに直接アクセスで
     message: 「VPC」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: VPC は文書の中で説明されていない
   - rule: heading-echo
     line: 193
     text: リソース名に AWS サービス名を含めない。
@@ -46,17 +49,20 @@ findings:
     line: 304
     text: ALB と NLB のセット内で一意である必要がある
     message: 「ALB」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: ALB は文書の中で説明されていない
   - rule: undefined-acronym
     line: 304
     text: NLB のセット内で一意である必要がある
     message: 「NLB」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: NLB は文書の中で説明されていない
   - rule: undefined-acronym
     line: 309
     text: CLB などの種類があるが、いずれも以下の命名規約に従う。また、Internal
     message: 「CLB」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: CLB は文書の中で説明されていない
   - rule: undefined-acronym
     line: 309
     text: LB には ALB/NLB/CLB などの種類があるが、いずれも以下の命名規約に
@@ -71,7 +77,8 @@ findings:
     line: 345
     text: ECS の命名規約は以下のとおりである
     message: 「ECS」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: ECS は文書の中で説明されていない
   - rule: undefined-acronym
     line: 426
     text: RDS の命名に関する制約](https://docs.aws.amazon.c
@@ -81,7 +88,8 @@ findings:
     line: 467
     text: IAM ロール
     message: 「IAM」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: IAM は文書の中で説明されていない
   - rule: stray-space
     line: 498
     text: " を持つことができるが、インデックスの数は最小限に抑えることが鉄則であるため、0"
@@ -96,7 +104,8 @@ findings:
     line: 498
     text: RDB とは異なりアカウント単位での一意性は不要なため、テーブル名は含めなくても
     message: 「RDB」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: RDB は文書の中で説明されていない
   - rule: orthographic-variant
     line: 551
     text: 毎に分離することもあるため、デバイス名やセンサー名などの発生源の名前を持たせる。
@@ -106,7 +115,8 @@ findings:
     line: 580
     text: FIFO キューの場合には `.fifo` のサフィックスで終わる必要がある
     message: 「FIFO」が説明なしで使われています（説明のない略語 19 個）
-    verdict: unjudged
+    verdict: correct
+    note: FIFO は文書の中で説明されていない
   - rule: orthographic-variant
     line: 607
     text: 付けることは不可

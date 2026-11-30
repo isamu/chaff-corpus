@@ -40,7 +40,8 @@ findings:
     line: 90
     text: URG](/handbook/total-rewards/compensatio
     message: '"URG" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: URG is never spelled out on the page
   - rule: wordy-phrase
     line: 102
     text: The Sales Development organization revie
@@ -55,7 +56,8 @@ findings:
     line: 115
     text: HRIS by the 5th day of each effective mo
     message: '"HRIS" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: HRIS is never spelled out on the page
   - rule: wordy-phrase
     line: 120
     text: In order to have insight into upcoming p
@@ -82,7 +84,8 @@ findings:
     line: 141
     text: ACR opens to planners (promotion approva
     message: '"ACR" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ACR is never spelled out on the page
   - rule: orthographic-variant
     line: 143
     text: eGroup / PBP comp approvals
@@ -125,7 +128,8 @@ findings:
     line: 188
     text: OKR? a key investment theme? etc.).
     message: '"OKR" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: OKR is never spelled out and is not on chaff's common-acronym list
   - rule: pseudo-heading
     line: 192
     text: "**Team member’s direct contribution**"
@@ -136,17 +140,20 @@ findings:
     line: 194
     text: DRI for the global cross functional team
     message: '"DRI" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DRI is never spelled out on the page
   - rule: undefined-acronym
     line: 198
     text: GTM motions for the product launch while
     message: '"GTM" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GTM is never spelled out on the page
   - rule: undefined-acronym
     line: 208
     text: XYZ business reason.
     message: '"XYZ" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: XYZ stands in for any business reason (a placeholder), not an acronym
   - rule: spelling-consistency
     line: 214
     text: behaviours](/handbook/values/#values-com
@@ -156,7 +163,8 @@ findings:
     line: 214
     text: DIB behaviours](/handbook/values/#values
     message: '"DIB" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: the sentence writes Diversity Inclusion & Belonging after DIB but never ties the two
   - rule: which-that-consistency
     line: 214
     text: which provides examples of how to demons
@@ -176,7 +184,8 @@ findings:
     line: 270
     text: HPT Pillars
     message: '"HPT" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: HPT is never spelled out on the page
   - rule: orthographic-variant
     line: 272
     text: off-site date*.
@@ -186,7 +195,8 @@ findings:
     line: 272
     text: VP+ leadership level, as opposed to at t
     message: '"VP" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: VP is not tied to the Vice President of the next sentence, and is not on the common-acronym list
   - rule: max-sentence-length
     line: 274
     text: If external candidates have been conside
@@ -196,7 +206,8 @@ findings:
     line: 290
     text: FP&A tracks budget impact by Department/
     message: '"FP&A" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FP&A is never spelled out on the page
   - rule: name-variant
     line: 318
     text: E-Group approval, and off-cycle promotio
@@ -212,7 +223,8 @@ findings:
     line: 342
     text: IC Career Matrix](/handbook/engineering/
     message: '"IC" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IC (individual contributor) is never tied to its name
   - rule: wordy-phrase
     line: 344
     text: What work will they stop doing in order
@@ -237,7 +249,8 @@ findings:
     line: 364
     text: CISO Directs calibration session.**
     message: '"CISO" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CISO is never spelled out on the page
   - rule: max-sentence-length
     line: 381
     text: The reason we require feedback providers
@@ -292,7 +305,8 @@ findings:
     line: 489
     text: CES team and signed.
     message: '"CES" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CES is never spelled out on the page
   - rule: name-variant
     line: 503
     text: GitLab Ltd team member has a change bein
@@ -302,7 +316,8 @@ findings:
     line: 505
     text: RSU information is included with the job
     message: '"RSU" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: RSU is never spelled out on the page
   - rule: max-sentence-length
     line: 509
     text: Add radio button (Delete the additional
@@ -312,7 +327,8 @@ findings:
     line: 531
     text: SSOT for tracking interim start and end
     message: '"SSOT" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SSOT is never spelled out on the page
   - rule: max-sentence-length
     line: 532
     text: "Current Manager*: In the instance that t"
@@ -327,7 +343,8 @@ findings:
     line: 532
     text: EQ and discretion to have direct reports
     message: '"EQ" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: EQ is never spelled out on the page
   - rule: space-before-punctuation
     line: 539
     text: " ."
@@ -403,7 +420,8 @@ findings:
     line: 654
     text: EBA to update senior leadership:**
     message: '"EBA" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: EBA is never spelled out on the page
   - rule: max-sentence-length
     line: 665
     text: If not, check whether the `Job Specialit
@@ -413,12 +431,14 @@ findings:
     line: 680
     text: BDR 12 months in role
     message: '"BDR" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: BDR is never spelled out on the page
   - rule: undefined-acronym
     line: 680
     text: SDR/BDR 12 months in role
     message: '"SDR" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SDR is never spelled out on the page
   - rule: sentence-spacing-consistency
     line: 691
     text: "  If you have any questions about the ro"
@@ -428,7 +448,8 @@ findings:
     line: 694
     text: GHP ID](/handbook/finance/financial-plan
     message: '"GHP" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GHP is never spelled out on the page
   - rule: person-consistency
     line: 714
     text: one must be created and shared in the `#
@@ -483,7 +504,8 @@ findings:
     line: 788
     text: AR process documented [here](/handbook/e
     message: '"AR" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: AR (access request) is never spelled out
   - rule: vague-link-text
     line: 788
     text: "[here](/handbook/eta/corporate-it/end-us"
@@ -513,7 +535,8 @@ findings:
     line: 853
     text: ASM assigns them a territory (at which p
     message: '"ASM" is used without an expansion (27 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ASM is never spelled out on the page
   - rule: max-sentence-length
     line: 861
     text: Sharing your most recent 360 feedback re

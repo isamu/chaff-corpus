@@ -10,7 +10,8 @@ findings:
     line: 23
     text: TTS Incident Response Process](https://h
     message: '"TTS" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: an organisation's name never spelled out; organisation names stay reported by the maintainer's decision
   - rule: max-sentence-length
     line: 25
     text: (If you're a member of the public who ha
@@ -25,7 +26,8 @@ findings:
     line: 60
     text: GSA, TTS, and cloud.gov coordinate on no
     message: '"GSA" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: an organisation's name never spelled out; organisation names stay reported by the maintainer's decision
   - rule: name-variant
     line: 70
     text: GitHub (PII, etc.).
@@ -40,7 +42,8 @@ findings:
     line: 78
     text: NIST SP 800-61](https://nvlpubs.nist.gov
     message: '"NIST" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: an organisation's name never spelled out; organisation names stay reported by the maintainer's decision
   - rule: sentence-initial-so
     line: 102
     text: So, we should actually refer to this as
@@ -50,17 +53,20 @@ findings:
     line: 108
     text: US-CERT. That is handled by
     message: '"US-CERT" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: US-CERT is never spelled out in the guide
   - rule: undefined-acronym
     line: 128
     text: JAB TR reps)][FedRAMP ISSO TRR reps], cc
     message: '"JAB" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: JAB is never spelled out in the guide
   - rule: undefined-acronym
     line: 128
     text: "TR reps)][FedRAMP ISSO TRR reps], cc: fe"
     message: '"TR" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: TR is not tied to the Technical Reviewers written later
   - rule: undefined-acronym
     line: 145
     text: DM'ing people in Slack. The response tea
@@ -115,7 +121,8 @@ findings:
     line: 323
     text: "VPC Flow Logs: from the Amazon AWS conso"
     message: '"VPC" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: VPC is never spelled out in the guide
   - rule: max-sentence-length
     line: 329
     text: If we've leaked secrets in Github, _once

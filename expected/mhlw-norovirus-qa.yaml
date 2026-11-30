@@ -60,7 +60,8 @@ findings:
     line: 45
     text: RNAを遺伝子として持っています。ノロウイルスには多くの遺伝子の型があること、ま
     message: 「RNA」が説明なしで使われています（説明のない略語 5 個）
-    verdict: unjudged
+    verdict: correct
+    note: RNA は一般の読み手に説明されていない
   - rule: no-mixed-desumasu
     line: 102
     text: 資料：報告数は「感染症発生動向調査事業」に基づく全国約3,000の小児科医療機関
@@ -90,12 +91,16 @@ findings:
     line: 119
     text: GII）、さらにGIは9種類（GI.1～GI.9）、GIIは22種類（GII.1
     message: 「GII」が説明なしで使われています（説明のない略語 5 個）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: GI and GII name the two genogroups the sentence introduces (遺伝子群（GIとGII）), labels rather than words to spell out; only reading tells a label from an acronym
   - rule: undefined-acronym
     line: 119
     text: GIとGII）、さらにGIは9種類（GI.1～GI.9）、GIIは22種類（GI
     message: 「GI」が説明なしで使われています（説明のない略語 5 個）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: GI and GII name the two genogroups the sentence introduces (遺伝子群（GIとGII）), labels rather than words to spell out; only reading tells a label from an acronym
   - rule: orthographic-variant
     line: 121
     text: とくに、GII.4は、2006年以降、ノロウイルスによる胃腸炎患者の大半から検出
@@ -120,12 +125,14 @@ findings:
     line: 167
     text: PCR法などの遺伝子を検出する方法でウイルスの検出を行い、診断します（リアルタイ
     message: 「PCR」が説明なしで使われています（説明のない略語 5 個）
-    verdict: unjudged
+    verdict: correct
+    note: PCR は一般の読み手に説明されていない
   - rule: undefined-acronym
     line: 167
     text: RT-PCR法、リアルタイムPCR法などの遺伝子を検出する方法でウイルスの検出を
     message: 「RT-PCR」が説明なしで使われています（説明のない略語 5 個）
-    verdict: unjudged
+    verdict: correct
+    note: RT-PCR は一般の読み手に説明されていない
   - rule: fullwidth-alnum-consistency
     line: 173
     text: 7割では原因食品が特定できていません。ウイルスに感染した食品取扱者を介して食品が
