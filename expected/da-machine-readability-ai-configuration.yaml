@@ -11,7 +11,8 @@ findings:
     text: " プロジェクトの認証を設定:"
     message: 日本語と英字のあいだを空けています（この文書はふつう詰める。51 箇所のうち 2 箇所が違う）
     verdict: false-positive
-    note: a space after a multi-word Latin name (one that itself contains a space) read as the minority spacing
+    needs: reading
+    note: a space after a multi-word Latin name (one that itself contains a space) read as the minority spacing; reading a multi-word Latin name as one was tried and reverted; where such a name ends takes reading
   - rule: heading-numbering-mix
     line: 134
     text: "### 3. AI機能の確認"

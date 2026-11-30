@@ -26,7 +26,8 @@ findings:
     text: 訓練を行う者（以下「訓練実施機関」という。）の申請に基づき、訓練実施機関が行う職
     message: 「訓練を行う」は「訓練する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: false-positive
-    note: 職業訓練を行う者 is the statute's own wording, quoted as it defines 訓練実施機関
+    needs: reading
+    note: 職業訓練を行う者 is the statute's own wording, quoted as it defines 訓練実施機関; a narrowing that spares quoted statute wording drops the document under the density limit and loses its correct findings (lab PR 2408 held)
   - rule: topic-predicate-distance
     line: 35
     text: 求職者支援法によれば、厚生労働大臣は、職業訓練を行う者（以下「訓練実施機関」とい

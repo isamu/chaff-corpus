@@ -60,7 +60,8 @@ findings:
     text: 繁殖を実施するなど生息域外保全の取組を進めています。
     message: 「繁殖を実施する」は「繁殖する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: false-positive
-    note: 「繁殖を実施する」を「繁殖する」にすると主体が動物になり、意味が変わる
+    needs: reading
+    note: 「繁殖を実施する」を「繁殖する」にすると主体が動物になり、意味が変わる; whether the short verb changes the subject takes reading; the narrowing in held lab PR 2408 loses the document's correct findings
   - rule: nominalization
     line: 51
     text: 保存を実施しています。
