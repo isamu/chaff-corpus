@@ -10,7 +10,8 @@ findings:
     line: 42
     text: また，各都道府県教育委員会におかれては所管の学校（専修学校・各種学校を含む。以下
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "every join counted is the honorific topic phrase におかれては (= については), which ends no clause"
   - rule: max-sentence-length
     line: 42
     text: また，各都道府県教育委員会におかれては所管の学校（専修学校・各種学校を含む。以下

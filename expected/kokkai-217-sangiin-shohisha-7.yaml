@@ -16,7 +16,7 @@ findings:
   - rule: clause-chain
     line: 123
     sha256: 201ea5bd5c1d35a9f5c8acf4fe7bcda0747b4d27f5751a5ae7fd361d006dcde4
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 123
     sha256: 201ea5bd5c1d35a9f5c8acf4fe7bcda0747b4d27f5751a5ae7fd361d006dcde4
@@ -28,7 +28,7 @@ findings:
   - rule: clause-chain
     line: 127
     sha256: 2fe6b583e5450c63e7aeff15d61f90ecdcd94630471920983d26055545333e3c
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 127
     sha256: 2fe6b583e5450c63e7aeff15d61f90ecdcd94630471920983d26055545333e3c
@@ -36,7 +36,7 @@ findings:
   - rule: clause-chain
     line: 131
     sha256: a609416b3198d91f9deabfef4a21742acb49969b892f22c69d633d5cdfce9fa2
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 131
     sha256: a609416b3198d91f9deabfef4a21742acb49969b892f22c69d633d5cdfce9fa2
@@ -44,7 +44,7 @@ findings:
   - rule: clause-chain
     line: 133
     sha256: 848ada1850bf478bcb2cee523df2f8714c6268c966fb986c36f1e94aee9bf65b
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 133
     sha256: 848ada1850bf478bcb2cee523df2f8714c6268c966fb986c36f1e94aee9bf65b
@@ -56,7 +56,7 @@ findings:
   - rule: clause-chain
     line: 135
     sha256: d4a608ae2f49f7fd2f0210276663d2274f5ddca4fca2dd8cd482012364795bae
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 135
     sha256: 0ea76768d527808962c5a1ce3348bdbbb8dc762e635c3caba8b0f907dd595ead
@@ -68,7 +68,7 @@ findings:
   - rule: clause-chain
     line: 137
     sha256: 7a70769251d1a0e920bd47701dadc493ea58bcca60e4b9c563d42b2bb87e187f
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 137
     sha256: 7a70769251d1a0e920bd47701dadc493ea58bcca60e4b9c563d42b2bb87e187f
@@ -76,11 +76,11 @@ findings:
   - rule: clause-chain
     line: 139
     sha256: 5fe4dd96e421eda1eb191a8b8879bf83c2bcf15ed09a4959deef965c4474335c
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 139
     sha256: 74c8fc2237d92bb8bdcd0f91853eadd8b49a56a81229a7074de495bbd29c20e1
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 139
     sha256: 5fe4dd96e421eda1eb191a8b8879bf83c2bcf15ed09a4959deef965c4474335c
@@ -92,7 +92,7 @@ findings:
   - rule: clause-chain
     line: 141
     sha256: 2c8fc81e69eb4ea4d103704065452f6f4c87a6a865cdbd8aa50a5cd94e224208
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 141
     sha256: 6edda480751ebf920c3322a5439232dd32eb87b11745c571876f6a3101bd5a23
@@ -112,7 +112,8 @@ findings:
   - rule: clause-chain
     line: 147
     sha256: 2ab9debd81b785d31abbf02379c80f6d40b4b9fa75eb25f799a132a6e3c86464
-    verdict: unjudged
+    verdict: false-positive
+    note: "compound particles (を含めて, に基づいて) are counted as て joins; without them the sentence is within the limit"
   - rule: clause-chain
     line: 149
     sha256: 35de357b3066d9f6e6841014df9546f62964237ee32fdad76192b2c787942b24
@@ -120,7 +121,7 @@ findings:
   - rule: clause-chain
     line: 149
     sha256: a66a630d7acdbca592c508578732deca9e67a40143d42bfb7c90d0c1ad220166
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 149
     sha256: 35de357b3066d9f6e6841014df9546f62964237ee32fdad76192b2c787942b24
@@ -128,7 +129,7 @@ findings:
   - rule: clause-chain
     line: 159
     sha256: 54c8728f81421b72e96b73e2023648b0299a64206bf29ff8034e92111cdfa1eb
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 159
     sha256: 54c8728f81421b72e96b73e2023648b0299a64206bf29ff8034e92111cdfa1eb
@@ -140,7 +141,7 @@ findings:
   - rule: clause-chain
     line: 163
     sha256: e94d014b0add8ab811fa956e316cf10467e2030bf1cfd11b1b3878ae547f111a
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 163
     sha256: e94d014b0add8ab811fa956e316cf10467e2030bf1cfd11b1b3878ae547f111a
@@ -152,7 +153,7 @@ findings:
   - rule: clause-chain
     line: 167
     sha256: 8a43895ee773cf4b929e8576803ca1106a903fb20250ab6a8bb8c55f364440a5
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 171
     sha256: af9fd84e0f5ef9c589786652e7a6d9b6b42e4ca3aaa7cfa2956bf6b99eb311cd
@@ -180,7 +181,8 @@ findings:
   - rule: clause-chain
     line: 211
     sha256: 49ae43def124a26a2253ac00500a186d311d9ffdb219795c0267c93e5152bac8
-    verdict: unjudged
+    verdict: false-positive
+    note: "the compound particle にしても is counted as a concessive て join; without it the sentence is at the limit"
   - rule: topic-predicate-distance
     line: 213
     sha256: 4eab359c005c83c6064bd1617ebe1fe5e89c53ddc884e6be4a8b5751db0ace91
@@ -200,7 +202,7 @@ findings:
   - rule: clause-chain
     line: 277
     sha256: 3fcedfe2c3713b106d1a20ca8b9d3c3be51c622ec432e3e361ea6bd0c1738a28
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 277
     sha256: 3fcedfe2c3713b106d1a20ca8b9d3c3be51c622ec432e3e361ea6bd0c1738a28
@@ -208,7 +210,7 @@ findings:
   - rule: clause-chain
     line: 281
     sha256: 464271f1d067d130e65e5cab4ff33ad541791e12c090c229afd46b3bd5a99bb9
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 281
     sha256: 464271f1d067d130e65e5cab4ff33ad541791e12c090c229afd46b3bd5a99bb9

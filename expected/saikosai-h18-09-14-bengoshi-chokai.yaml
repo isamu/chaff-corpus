@@ -25,7 +25,8 @@ findings:
     line: 69
     text: 被上告人は，Eにも，Dにも，その主張に係る前記2 (2) コ記載の意図を説明する
     message: 一文に節が 9 つつながっています（8 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the compound particle をもって is counted as a て join; without it the sentence is at the limit"
   - rule: doubled-word
     line: 82
     text: かがわれない。

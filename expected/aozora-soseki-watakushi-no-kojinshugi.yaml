@@ -10,7 +10,7 @@ findings:
     line: 8
     text: その時念のためこの次はいつごろになりますかと岡田さんに伺いましたら、此年の十月だ
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 8
     text: さきほど岡田さんが紹介かたがたちょっとお話になった通りこの春何か講演をというご注
@@ -80,7 +80,7 @@ findings:
     line: 12
     text: この会はいつごろから始まって今日まで続いているのか存じませんが、そのつどあなたが
     message: 一文に節が 9 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 12
     text: この会はいつごろから始まって今日まで続いているのか存じませんが、そのつどあなたが
@@ -90,12 +90,12 @@ findings:
     line: 13
     text: ――昔しあるお大名が二人目黒辺へ鷹狩に行って、所々方々を馳け廻った末、大変空腹に
     message: 一文に節が 8 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 13
     text: しかし主命ですから反抗する訳にも行きませんので、料理人に命じて秋刀魚の細い骨を毛
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: excessive-hedging
     line: 13
     text: かと思われるのです。
@@ -127,7 +127,7 @@ findings:
     line: 14
     text: この席におられる大森教授は私と同年かまたは前後して大学を出られた方ですが、その大
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 14
     text: この席におられる大森教授は私と同年かまたは前後して大学を出られた方ですが、その大
@@ -137,7 +137,8 @@ findings:
     line: 15
     text: もっとも私の主意はその時の大森君には通じていなかったかも知れませんから、この機会
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the modal 〜と云っても好い (may be said) is counted as a concessive て join; without it the sentence is at the limit"
   - rule: max-paragraph-length
     line: 15
     text: ここで繰り返していうのもお恥ずかしい訳ですが、私はその時、君などの講義をありがた
@@ -167,7 +168,8 @@ findings:
     line: 17
     text: それだのに私みたようなものを、ことさらによそから連れて来て、講演を聴こうとなされ
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the sentence-opening connective それだのに and the volitional 〜ようとなされる are counted as joins"
   - rule: max-sentence-length
     line: 17
     text: それだのに私みたようなものを、ことさらによそから連れて来て、講演を聴こうとなされ
@@ -187,7 +189,7 @@ findings:
     line: 18
     text: その時分の私は卒業する間際まで何をして衣食の道を講じていいか知らなかったほどの迂
     message: 一文に節が 8 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 18
     text: 私がなぜそんな仮定をするかというと、この私は現に昔しこの学習院の教師になろうとし
@@ -217,7 +219,7 @@ findings:
     line: 20
     text: するとある日当時の高等学校長、今ではたしか京都の理科大学長をしている久原さんから
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: demonstrative-opener-run
     line: 20
     text: それよりほかに着るべき洋服は持っていなかったのだから仕方がありません。そのモーニ
@@ -297,7 +299,7 @@ findings:
     line: 28
     text: 私は私の手にただ一本の錐さえあればどこか一カ所突き破って見せるのだがと、焦燥り抜
     message: 一文に節が 8 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 28
     text: 私はこの世に生れた以上何かしなければならん、といって何をして好いか少しも見当がつ
@@ -317,12 +319,13 @@ findings:
     line: 29
     text: 私はこうした不安を抱いて大学を卒業し、同じ不安を連れて松山から熊本へ引越し、また
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 30
     text: つまり鵜呑と云ってもよし、また機械的の知識と云ってもよし、とうていわが所有とも血
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the modal 〜と云ってもよし (one may call it) is counted twice as a concessive て join"
   - rule: max-paragraph-length
     line: 30
     text: この時私は始めて文学とはどんなものであるか、その概念を根本的に自力で作り上げるよ

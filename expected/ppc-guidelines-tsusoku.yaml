@@ -590,7 +590,8 @@ findings:
     line: 3543
     text: １　委員会は、個人情報取扱事業者が第18条から第20条まで、第21条（第1項、第
     message: 一文に節が 11 つつながっています（8 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses"
   - rule: topic-predicate-distance
     line: 3543
     text: １　委員会は、個人情報取扱事業者が第18条から第20条まで、第21条（第1項、第
@@ -605,7 +606,8 @@ findings:
     line: 3563
     text: すなわち、本ガイドラインの中で、「しなければならない」及び「してはならない」と記
     message: 一文に節が 11 つつながっています（8 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses"
   - rule: repeated-conjunction
     line: 3595
     text: ただし、上記に定める各主体は、安全管理措置、苦情処理等、個人情報等の適正な取扱い

@@ -150,7 +150,8 @@ findings:
     line: 81
     text: (3)  こうした流れを踏まえ，国の事前規制である設置認可制度を見直し，学問の自
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "compound particles (を含めて, を踏まえ) are counted as joins; without them the sentence is within the limit"
   - rule: no-doubled-joshi
     line: 86
     text: の教育研究の質の維持向上を図り，その一層の活性化が可能となるような新たなシステム
@@ -250,7 +251,7 @@ findings:
     line: 152
     text: (1)  国による事前規制を最小限のものとし，設置後の大学の組織運営や教育研究活
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 152
     text: (1)  国による事前規制を最小限のものとし，設置後の大学の組織運営や教育研究活
