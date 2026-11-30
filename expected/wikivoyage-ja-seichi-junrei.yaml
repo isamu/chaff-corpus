@@ -9,5 +9,5 @@ findings:
   - rule: no-em-dash
     line: 28
     sha256: 96906fd766beab22dd634209286407b8a3f9d51a2c62e768c3d9844e22cc146f
-    verdict: false-positive
-    note: 「作品名 ― 地名」の区切りとして全項目で使うダッシュで、文中のダッシュの多用ではない
+    verdict: correct
+    note: 規則の方針で判定し直し。規則はダッシュの字形そのものを指し、語を区切らないダッシュだけを除く設計で、作品名と地名を区切るダッシュは語を区切っている
