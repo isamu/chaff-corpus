@@ -5,11 +5,11 @@ findings:
     line: 30
     text: GSA business cards, which don't reflect
     message: '"GSA" is used without an expansion (2 such acronyms)'
-    verdict: false-positive
-    note: the agency's name in an internal handbook written for its own staff, an everyday name for that audience
+    verdict: correct
+    note: re-judged by the maintainer's policy, an organisation's name is never expanded and is not an everyday word; the team can list it under names in chaff.yaml
   - rule: undefined-acronym
     line: 30
     text: TTS or 18F branding.
     message: '"TTS" is used without an expansion (2 such acronyms)'
-    verdict: false-positive
-    note: the name of the reader's own organisation in an internal handbook, an everyday name for that audience
+    verdict: correct
+    note: re-judged by the maintainer's policy, an organisation's name is never expanded and is not an everyday word; the team can list it under names in chaff.yaml

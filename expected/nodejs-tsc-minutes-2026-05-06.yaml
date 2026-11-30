@@ -3,12 +3,12 @@ chaff: 0.34.0
 findings:
   - rule: undefined-acronym
     line: 25
-    sha256: a16c7fc9dc9f1724d3398dbc80836e00e1cdf7896c025894df8cc5183ae12a21
+    sha256: ad3267ec131e132ba764029856609bfbc0b9f6c8278cd89a01ceb632b05dda57
     verdict: false-positive
     note: a word in capitals for emphasis (the release is out) read as an acronym
   - rule: undefined-acronym
     line: 25
-    sha256: ad3267ec131e132ba764029856609bfbc0b9f6c8278cd89a01ceb632b05dda57
+    sha256: a16c7fc9dc9f1724d3398dbc80836e00e1cdf7896c025894df8cc5183ae12a21
     verdict: correct
     note: LTS (long-term support) is never expanded; that this audience knows it is the team's to say under names in chaff.yaml
   - rule: undefined-acronym
