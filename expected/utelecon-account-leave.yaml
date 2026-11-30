@@ -4,13 +4,13 @@ findings:
   - rule: ngram-repetition
     line: 3
     sha256: f86c40d917e61bfaf5b6f4a4650657dba97bdc69ff0cbdda14ca83cc40814bd0
-    verdict: false-positive
-    note: a sentence-final predicate the subject matter requires (losing access), spread over the whole page, counted as a repeated phrasing
+    verdict: correct
+    note: re-judged by the maintainer's policy, a sentence ending repeated far apart through a document is reported by the rule's tested design; only consecutive repeats are left to repeated-sentence-ending
   - rule: preamble-length
     line: 3
     sha256: f86c40d917e61bfaf5b6f4a4650657dba97bdc69ff0cbdda14ca83cc40814bd0
-    verdict: false-positive
-    note: three short paragraphs under the page title (what happens, what to do, the exception) form the lead of a notice page
+    verdict: correct
+    note: re-judged by the maintainer's policy, three paragraphs before the first heading is the rule's own example of a long preamble, over the business limit of 2
   - rule: undefined-acronym
     line: 3
     sha256: 8f269597fd5c1c9db7a44da9d871e1ba29fd568d62c8eb0bbd804638c2149cfc

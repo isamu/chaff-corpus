@@ -204,7 +204,8 @@ findings:
     text: 名称住所資本金（千円）主要な事業の内容議決権の所有割合又は被所有割合（％）関係内
     message: 「一部委託経営管理運営管理管理業務」は漢字が 16 字続いています（10 字まで）
     verdict: false-positive
-    note: flattened table cells (several entries of a relationship column) joined into one kanji run
+    needs: reading
+    note: flattened table cells (several entries of a relationship column) joined into one kanji run; the conversion lost the cell boundaries, so text alone cannot tell joined cells from one run; skipping flattened tables loses a correct finding elsewhere
   - rule: max-sentence-length
     line: 13
     text: 名称住所資本金（千円）主要な事業の内容議決権の所有割合又は被所有割合（％）関係内
