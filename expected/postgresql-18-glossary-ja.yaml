@@ -21,8 +21,8 @@ findings:
     line: 67
     text: WALアーカイバ、WAL受信（WAL送信ではありません）、WAL要約処理、WAL
     message: 「WAL」が説明なしで使われています（説明のない略語 24 個）
-    verdict: correct
-    note: WAL は用語集の中で説明されていない
+    verdict: false-positive
+    note: "the glossary's WAL entry refers the reader to Write-ahead log (WAL / See Write-ahead log.), which spells it out"
   - rule: no-doubled-joshi
     line: 99
     text: の許可された権限の発生元のロールでもあります。 これらのことから、このロールは削

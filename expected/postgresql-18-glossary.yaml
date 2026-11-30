@@ -20,8 +20,8 @@ findings:
     line: 73
     text: WAL archiver, the WAL receiver (but not
     message: '"WAL" is used without an expansion (7 such acronyms)'
-    verdict: correct
-    note: WAL is never spelled out in the glossary
+    verdict: false-positive
+    note: "the glossary's WAL entry refers the reader to Write-ahead log (WAL / See Write-ahead log.), which spells it out"
   - rule: wordy-phrase
     line: 89
     text: It wakes up periodically, but works only
