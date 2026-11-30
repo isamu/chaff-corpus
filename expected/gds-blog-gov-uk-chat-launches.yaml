@@ -48,13 +48,15 @@ findings:
     text: "## Why we’re launching GOV.UK Chat now"
     message: '"rule-of-three, section-length-uniformity, ai-structure" occur together in this document (3 signals, 3 needed)'
     verdict: false-positive
-    note: a GDS staff post (2026-05-14); stock headings and lists of three are the blog's house form, not AI signals
+    needs: reading
+    note: a GDS staff post (2026-05-14); stock headings and lists of three are the blog's house form, not AI signals; a house form against an AI signal
   - rule: ai-structure
     line: 15
     text: "## Why we’re launching GOV.UK Chat now"
     message: "3 structure measures lie past 90% of human articles (3 needed): section length variation, headings in a stock form, three-item lists"
     verdict: false-positive
-    note: a GDS staff post; question headings and lists of three are the blog's house form
+    needs: reading
+    note: a GDS staff post; question headings and lists of three are the blog's house form; a house form against an AI signal
   - rule: colon-lead-in
     line: 19
     text: In the weeks that have followed the soft

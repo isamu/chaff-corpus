@@ -21,7 +21,8 @@ findings:
     line: 251
     sha256: 55d2d741978f8510e704a7e581c3a19ab4e05b97d987857aa0232b9c20b81b65
     verdict: false-positive
-    note: the condition is fixed by the protocol (a relative reference is resolved first), not an unmeasured amount
+    needs: reading
+    note: the condition is fixed by the protocol (a relative reference is resolved first), not an unmeasured amount; whether the protocol fixes the bracketed condition takes reading
   - rule: max-sentence-length
     line: 286
     sha256: 9308833439d5b2131a875a505f2526efb556f95b22d95d6cc9792e340b363e52

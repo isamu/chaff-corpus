@@ -4,8 +4,8 @@ findings:
   - rule: empty-section
     line: 1
     sha256: 30ac03ff33731529441be8fbe52a3bd0d4c5ec830e806d54692168ebb7f98ada
-    verdict: false-positive
-    note: the section's content was a wikitext template or table that the wikitext converter drops; the source section is not empty
+    verdict: correct
+    note: re-judged by the maintainer's policy, the section is empty in the text chaff reads; the wikitext converter dropped its template content
   - rule: undefined-acronym
     line: 6
     sha256: 513c07dec1f61fd9cc11f3071216eda53fbd2ca1ba21e12162de6611ef54970a
