@@ -20,11 +20,13 @@ findings:
     line: 35
     sha256: 79558846675df88696ae5f6ee7f1b6ff6b3c56f2aec9b1025e7f05880f95606e
     verdict: false-positive
-    note: a profile header's name with a space between family and given names and its reading in brackets, the usual press-release form; running text writes it without the space
+    needs: reading
+    note: a profile header's name with a space between family and given names and its reading in brackets, the usual press-release form; running text writes it without the space; whether the profile header's form is the house style takes reading
   - rule: undefined-acronym
     line: 38
     what: NSC, the name of a comedians' school, used without expansion
     verdict: missed
+    needs: reading
     note: "lost in chaffjs 0.43.0: organisation names stay reported by the maintainer's decision (names in chaff.yaml)"
   - rule: bracket-width-consistency
     line: 39
