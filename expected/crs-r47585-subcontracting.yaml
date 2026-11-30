@@ -35,7 +35,8 @@ findings:
     line: 45
     text: APEX Accelerators program for contractor
     message: '"APEX" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: APEX is never spelled out in the report
   - rule: wordy-phrase
     line: 51
     text: When the Small Business Act of 1953 auth
@@ -110,12 +111,14 @@ findings:
     line: 211
     text: EDWOSB contract, a subcontractor that is
     message: '"EDWOSB" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: EDWOSB is never spelled out in the report
   - rule: undefined-acronym
     line: 211
     text: SDVOSB contract, a subcontractor that is
     message: '"SDVOSB" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SDVOSB is never spelled out in the report
   - rule: undefined-acronym
     line: 211
     text: VOSB contract, a subcontractor that is a
@@ -150,7 +153,8 @@ findings:
     line: 265
     text: SOP 60 03 7), "it is the responsibility
     message: '"SOP" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the same sentence writes out standard operating procedures right before the bracketed SOP 60 03 7
   - rule: undefined-acronym
     line: 267
     text: FY 2024 Congressional Budget Justificati

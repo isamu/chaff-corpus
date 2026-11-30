@@ -105,7 +105,8 @@ findings:
     line: 36
     text: USD**" means United States Dollar.
     message: '"USD" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: "a definition: \"USD\" means United States Dollar"
   - rule: defined-term-form
     line: 42
     text: Sponsored Developers.
@@ -130,7 +131,8 @@ findings:
     line: 48
     text: FBO Sponsored Developers established and
     message: '"FBO" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FBO is never spelled out in the terms
   - rule: defined-term-form
     line: 57
     text: Sponsored Developer acknowledges that us
@@ -345,7 +347,8 @@ findings:
     line: 186
     text: ACH transfer or wire transfer, you will
     message: '"ACH" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ACH is never spelled out in the terms
   - rule: defined-term-form
     line: 188
     text: Sponsored Developers participating in a
@@ -385,7 +388,8 @@ findings:
     line: 194
     text: SEPA or wire to an account that you spec
     message: '"SEPA" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SEPA is never spelled out in the terms
   - rule: defined-term-form
     line: 206
     text: Sponsored Developer Payment any related

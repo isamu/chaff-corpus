@@ -5,7 +5,8 @@ findings:
     line: 13
     text: RNA in amounts which are large compared
     message: '"RNA" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: RNA is never spelled out and is not on the common-acronym list
   - rule: which-that-consistency
     line: 93
     text: that are randomly distributed throughout
@@ -30,7 +31,8 @@ findings:
     line: 115
     text: TTP are also added to the synthesis mixt
     message: '"TTP" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: TTP is never spelled out in the patent
   - rule: max-paragraph-length
     line: 127
     text: The present invention can be performed i
@@ -60,7 +62,8 @@ findings:
     line: 273
     text: EP 63,879 to Ward. In this procedure bio
     message: '"EP" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: EP 63,879 is a European patent cited by its number
   - rule: numeral-sentence-start
     line: 287
     text: 12.5 pmoles of α-P32 -deoxycytidine trip
@@ -70,7 +73,8 @@ findings:
     line: 307
     text: HPLC column and a 10% acetonitrile, 1% a
     message: '"HPLC" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: HPLC is never spelled out in the patent
   - rule: unknown-word
     line: 307
     text: quantitation of the derived nucleosides
@@ -80,7 +84,8 @@ findings:
     line: 349
     text: SSPE, 5×Denhardt's, 5% sodium dodecyl su
     message: '"SSPE" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SSPE is never spelled out in the patent
   - rule: unknown-word
     line: 411
     text: indiciates the cycle number in which a p
@@ -100,12 +105,14 @@ findings:
     line: 481
     text: TCA precipitation of the reaction produc
     message: '"TCA" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: TCA is never spelled out in the patent
   - rule: undefined-acronym
     line: 489
     text: EBV-transformed B cell line homozygous f
     message: '"EBV" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: EBV is never spelled out in the patent
   - rule: unknown-word
     line: 489
     text: persistance of fetal hemoglobin (HPFH) a

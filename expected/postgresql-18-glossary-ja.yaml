@@ -5,7 +5,8 @@ findings:
     line: 7
     text: ACID
     message: 「ACID」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: a glossary headword; the entry right below spells out Atomicity, Consistency, Isolation, Durability
   - rule: orthographic-variant
     line: 9
     text: 及び電源障害などによるエラーの際にも正当性を保証することを意図しています。
@@ -20,7 +21,8 @@ findings:
     line: 67
     text: WALアーカイバ、WAL受信（WAL送信ではありません）、WAL要約処理、WAL
     message: 「WAL」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the glossary's WAL entry refers the reader to Write-ahead log (WAL / See Write-ahead log.), which spells it out"
   - rule: no-doubled-joshi
     line: 99
     text: の許可された権限の発生元のロールでもあります。 これらのことから、このロールは削
@@ -35,7 +37,8 @@ findings:
     line: 115
     text: CASTを参照してください。
     message: 「CAST」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: CREATE CAST is the name of an SQL command, not an acronym
   - rule: no-doubled-joshi
     line: 127
     text: のリレーションの別の行は参照できません。
@@ -80,7 +83,8 @@ findings:
     line: 223
     text: PGDATAは、通常データディレクトリを参照するために使用されます。
     message: 「PGDATA」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: an environment variable's name (環境変数PGDATA), not an acronym
   - rule: bracket-width-consistency
     line: 231
     text: (clean)になります。 最初はメモリ上にのみ存在したページも書き出されるまで
@@ -140,7 +144,8 @@ findings:
     line: 359
     text: DBMSのすべての重要な機能を管理します。
     message: 「DBMS」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: correct
+    note: DBMS は用語集の中で説明されていない
   - rule: topic-predicate-distance
     line: 423
     text: またこの用語は、与えられたステップを実行した結果のデータをメモリに格納し（ディス
@@ -155,12 +160,14 @@ findings:
     line: 473
     text: NULLにならない属性を持つ複数の一意性制約を持つことも可能です。
     message: 「NULL」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: the SQL value NULL, a word in capitals, not an acronym
   - rule: undefined-acronym
     line: 481
     text: CALLコマンドを通じて呼び出されます。
     message: 「CALL」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: the SQL command CALL (CALLコマンド), not an acronym
   - rule: no-doubled-joshi
     line: 507
     text: の全てのオブジェクトの総称。 テーブル、シーケンス、ビュー、外部テーブル、マテリ
@@ -185,7 +192,8 @@ findings:
     line: 543
     text: ROLEを参照してください。
     message: 「ROLE」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: CREATE ROLE is the name of an SQL command, not an acronym
   - rule: hiragana-fukushi
     line: 553
     text: データベースシステムに格納され、実行するために起動可能な予め定義された操作の集合
@@ -235,7 +243,8 @@ findings:
     line: 663
     text: TOAST
     message: 「TOAST」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: correct
+    note: TOAST は用語集の項目にあるが、何の略かは書かれていない
   - rule: orthographic-variant
     line: 677
     text: ときにはエポックとxidの値を組み合わせて、単一の64ビット値として扱うこともあ
@@ -265,7 +274,8 @@ findings:
     line: 717
     text: LOGIN権限を持つロール。 （21.2を参照）。
     message: 「LOGIN」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: the role attribute LOGIN (LOGIN権限), an SQL keyword, not an acronym
   - rule: orthographic-variant
     line: 731
     text: おこなうプロセス。 これはVACUUMコマンドを使用して開始できますが、自動バキ
@@ -275,7 +285,8 @@ findings:
     line: 731
     text: VACUUMコマンドを使用して開始できますが、自動バキュームプロセスを介して自動
     message: 「VACUUM」が説明なしで使われています（説明のない略語 24 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: the SQL command VACUUM (VACUUMコマンド), a word in capitals, not an acronym
   - rule: bracket-width-consistency
     line: 743
     text: (all-frozen)は、ページ内のすべてのタプルが凍結とマークされていること

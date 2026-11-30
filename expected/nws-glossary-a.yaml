@@ -10,7 +10,8 @@ findings:
     line: 7
     text: CPC to indicate areas that are likely to
     message: '"CPC" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CPC is never spelled out in this part of the glossary
   - rule: article-sound
     line: 9
     text: A AMS
@@ -45,7 +46,8 @@ findings:
     line: 69
     text: ACK-kis) - AltoCumulus CAStellanus; mid-
     message: '"ACK" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: ACK-kis is the headword's pronunciation written in capitals, not an acronym
   - rule: hyphen-as-dash
     line: 157
     text: " - A large-scale circulation of winds ar"
@@ -80,7 +82,8 @@ findings:
     line: 411
     text: VHF radio link when precipitation occurs
     message: '"VHF" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: VHF is never spelled out in this part of the glossary
   - rule: unknown-word
     line: 423
     text: instensity in this area. It is most acti
@@ -90,7 +93,8 @@ findings:
     line: 435
     text: VIL, accumulated rainfall, and several o
     message: '"VIL" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: VIL is never spelled out in this part of the glossary
   - rule: number-style-consistency
     line: 471
     text: 8000 to 20,000 ft (2400-6100 m).
@@ -175,7 +179,8 @@ findings:
     line: 859
     text: AU)- The mean earth-sun distance, equal
     message: '"AU" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the headword just above (Astronomical Unit) spells it out, and the entry gives the abbreviation (abbrev. AU)
   - rule: hyphen-as-dash
     line: 867
     text: " - Data collection system where cooperat"
@@ -205,7 +210,8 @@ findings:
     line: 971
     text: GFS model.
     message: '"GFS" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GFS is never spelled out in this part of the glossary
   - rule: hyphen-as-dash
     line: 1007
     text: " - a semi-permanent, subtropical area of"

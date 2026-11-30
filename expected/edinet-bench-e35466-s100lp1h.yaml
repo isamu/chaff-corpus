@@ -61,12 +61,14 @@ findings:
     line: 5
     text: BPOセンターを大阪市港区に開設平成30年11月高松オフィスを香川県高松市に開設
     message: 「BPO」が説明なしで使われています（説明のない略語 9 個）
-    verdict: unjudged
+    verdict: correct
+    note: BPO は報告書の中で説明されていない
   - rule: undefined-acronym
     line: 5
     text: ERP事業部を立ち上げ、現在のERPソリューションサービスを開始平成16年７月高
     message: 「ERP」が説明なしで使われています（説明のない略語 9 個）
-    verdict: unjudged
+    verdict: correct
+    note: ERP は報告書の中で説明されていない
   - rule: undefined-acronym
     line: 5
     text: JIS Q 15001個人情報保護マネジメントシステム－要求事項」に適合して、個
@@ -178,7 +180,8 @@ findings:
     line: 9
     text: BI分析、システム化提案(BPO改善提案)、ネットワーク保守、データクレンジング
     message: 「BI」が説明なしで使われています（説明のない略語 9 個）
-    verdict: unjudged
+    verdict: correct
+    note: BI は報告書の中で説明されていない
   - rule: undefined-acronym
     line: 9
     text: ECサイトとの連携はもとよりビッグデータの利活用のための分析ツールの提案といった
@@ -188,7 +191,8 @@ findings:
     line: 9
     text: RPA等についてもシステムソリューションサービスの提供を行っております。当社グル
     message: 「RPA」が説明なしで使われています（説明のない略語 9 個）
-    verdict: unjudged
+    verdict: correct
+    note: RPA は報告書の中で説明されていない
   - rule: undefined-acronym
     line: 9
     text: SAP S/4HANA、中堅企業向けSAP Business ByDesign及
@@ -331,7 +335,8 @@ findings:
     line: 21
     text: PMP資格（Project Management Professional）の取
     message: 「PMP」が説明なしで使われています（説明のない略語 9 個）
-    verdict: unjudged
+    verdict: false-positive
+    note: the bracket right after PMP資格 spells it out (Project Management Professional)
   - rule: max-sentence-length
     line: 25
     text: システム開発においては、開発規模の「大型化」と顧客の要求の「高度化」、更にオープ
@@ -449,7 +454,8 @@ findings:
     line: 25
     text: QMS認証部所の部所長又は担当者から技術統括部へ毎月20日にプロジェクトの進捗状
     message: 「QMS」が説明なしで使われています（説明のない略語 9 個）
-    verdict: unjudged
+    verdict: correct
+    note: QMS は報告書の中で説明されていない
   - rule: bracket-width-consistency
     line: 37
     text: (仙台市青葉区)事務所設備4104665593231（注）１．上記の金額には消費

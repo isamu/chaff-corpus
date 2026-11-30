@@ -10,7 +10,8 @@ findings:
     line: 1
     text: POB 533, Yokneam 20692, Israel. Hereinaf
     message: '"POB" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: POB 533 is the post office box of an address, as the PO of PO Box
   - rule: space-before-punctuation
     line: 9
     text: " . During the term of this Agreement, th"
@@ -20,7 +21,8 @@ findings:
     line: 9
     text: ABC buy policy and long lead time compon
     message: '"ABC" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ABC (the inventory classification) is never spelled out
   - rule: bracket-nesting
     line: 19
     text: 6.5 In the event of termination of this
@@ -101,12 +103,14 @@ findings:
     line: 59
     text: QA/QC certificate). Upon delivery to Cus
     message: '"QA" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: QA is never spelled out in the agreement
   - rule: undefined-acronym
     line: 59
     text: QC certificate). Upon delivery to Custom
     message: '"QC" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: QC is never spelled out in the agreement
   - rule: max-paragraph-length
     line: 69
     text: 12.6 Subject to the above limitations, t
@@ -121,12 +125,14 @@ findings:
     line: 69
     text: BS and Cash Flow statements). Contractor
     message: '"BS" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: BS (balance sheet) is never spelled out
   - rule: undefined-acronym
     line: 69
     text: P&L, BS and Cash Flow statements). Contr
     message: '"P&L" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: P&L is never spelled out in the agreement
   - rule: vague-deadline
     line: 79
     text: promptly return to the other party, all.
