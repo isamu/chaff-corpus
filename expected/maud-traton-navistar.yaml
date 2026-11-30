@@ -32,7 +32,8 @@ findings:
   - rule: undefined-term
     line: 253
     sha256: 1cfb08339cf0212a37b52a12c99be222db23fe4f9fc0d15277ccf71a52d018bd
-    verdict: unjudged
+    verdict: false-positive
+    note: a bank's name (Citibank, N.A.)
   - rule: undefined-term
     line: 253
     sha256: 9c0c17674b2595b3752b81aef0f020a2bb164a48d2e3d4efb4af350358b18902
@@ -40,15 +41,18 @@ findings:
   - rule: undefined-term
     line: 253
     sha256: b3dbb7456863bfa7970e36501c20edcc4fc7272b647beb5ae97f92fb0dabc4f3
-    verdict: unjudged
+    verdict: false-positive
+    note: a trust's name
   - rule: undefined-term
     line: 253
     sha256: ea2a8f060f5c239b06b2d25b4ecada85d1fb6495305ae4750ce7d9ff5a582cec
-    verdict: unjudged
+    verdict: false-positive
+    note: a company's name (Navistar Financial, S.A. de C.V.)
   - rule: undefined-term
     line: 253
     sha256: fa36a3ee740c27aff977b9b4e397c721ed6b25d6fd28fe4727ee971e3d0da02c
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of a Spanish company form (Sociedad Financiera de Objeto Multiple), read from the word after "de"
   - rule: undefined-acronym
     line: 265
     sha256: 5ca585737a6b5237b65c82067e4f4e4436a1b767a3fa4ffd3fd676a20b547710
@@ -56,7 +60,8 @@ findings:
   - rule: undefined-term
     line: 265
     sha256: 16f4592b8171d9d79508ee08c734a4abf86c9217f0aa215e411ff853bc9920eb
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of an exchange's name (Bolsa Mexicana de Valores), read from the word after "de"
   - rule: undefined-term
     line: 265
     sha256: 1940078b706873d727410387f05a4ba9fd036d644f7ae895e841a001b0c29b3b
@@ -64,7 +69,8 @@ findings:
   - rule: undefined-term
     line: 265
     sha256: a1c8f88854d847eaa69ea3a573fd65fce58e8c514dec98c205cc3eacebd01a4e
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of a bank's name (Banco Nacional de Comercio Exterior), read from the word after "de"
   - rule: undefined-term
     line: 265
     sha256: a4b082bc41127f645ac9b5f93003ed57cda94922e231ea9a874f5223cb603215
@@ -72,15 +78,18 @@ findings:
   - rule: undefined-term
     line: 265
     sha256: a8033a2d59b3c50a37792892be6aedf72820382944dacef2217e2022763fa26a
-    verdict: unjudged
+    verdict: false-positive
+    note: an exchange's name
   - rule: undefined-term
     line: 265
     sha256: acc32935728e5654441c20c2ea5d136ad30731fb90d7c7abc85226be358df83d
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of a Spanish company form (Sociedad Nacional de Crédito), read from the word after "de"
   - rule: undefined-term
     line: 265
     sha256: f8652d68eebf5d0200a97d6a692f8d9c65d72e016d2f95263e31f5c0b575fb8a
-    verdict: unjudged
+    verdict: false-positive
+    note: a development bank's name
   - rule: undefined-acronym
     line: 292
     sha256: 8f1adc4bef7fd2909b39f056948a3f583c8a58f216d3dd686a582490c9985f9f
@@ -88,7 +97,8 @@ findings:
   - rule: undefined-term
     line: 307
     sha256: 87aaac42f3437b13b620bbadde2200b5e36731ef3ffcf274002cbe86c7395427
-    verdict: unjudged
+    verdict: false-positive
+    note: the title of a government manual, a name
   - rule: use-before-definition
     line: 307
     sha256: e629f1342bef51e500003c9bc5a0288e6cbfb222331e6156c9acc5d88723985c
@@ -100,7 +110,8 @@ findings:
   - rule: defined-term-form
     line: 409
     sha256: 45d11af36a086116161fa038e0487b993fe4dc0aa9bd1a9979ad309fd0fab322
-    verdict: unjudged
+    verdict: false-positive
+    note: the ordinary word after an adjective (other companies in the industries), not the defined Company
   - rule: dangling-reference
     line: 415
     sha256: b53d216f410756115f5c90d492cb56cc359c46f2b4901335798fa2853faa4f5b
@@ -108,7 +119,8 @@ findings:
   - rule: undefined-term
     line: 415
     sha256: ad4c513b1566b8fe73f62f6c51cf9358d86c08f4fb30e9bab0da86aa3b1b84ff
-    verdict: unjudged
+    verdict: false-positive
+    note: a partnership's name (Olive Investor, L.P)
   - rule: use-before-definition
     line: 415
     sha256: c123bb812d131f785fdc8f5e0ab727912e06f314897fadb942de6a3a440d1050
@@ -124,7 +136,8 @@ findings:
   - rule: undefined-term
     line: 442
     sha256: 2a169626a0a574be0be11305d14b48d2aed8930502abd8c081261bf1888ef93a
-    verdict: unjudged
+    verdict: correct
+    note: a slip in the source (Shy for any) that a reader should fix
   - rule: unused-definition
     line: 517
     sha256: bbb2fadce5492d97ab1cae679cf65516f18471751c9243e12b79d2e7131186c7
@@ -156,7 +169,8 @@ findings:
   - rule: undefined-term
     line: 553
     sha256: 5944c528ad78acac68584e4b5f531affcf588941e8daf765d84056655b4d19a5
-    verdict: unjudged
+    verdict: false-positive
+    note: a newspaper's name
   - rule: use-before-definition
     line: 568
     sha256: b05ab034b6053850a9ad4af52218456dc73301bfc968b63a78b6105a03bcfe5f
@@ -224,7 +238,8 @@ findings:
   - rule: defined-term-form
     line: 1375
     sha256: 84aa140726586ee13ac665271881100e744ace0e64bc63a92c09c77dae34d6e5
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: unbalanced-bracket
     line: 1387
     sha256: 5af4dfa956d0f46cdabafc3128cef5f1c3de8dc94727ffd849cc586c3a508ded
@@ -232,11 +247,13 @@ findings:
   - rule: defined-term-form
     line: 1423
     sha256: 298a1b3bf63bd30b00778a25cd567f3a07f017ca3d98f4a7d9dcc275aea34ebe
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: defined-term-form
     line: 1429
     sha256: 007431b7010ac1ae59342a7fdd702d0eac549ca81e73d79666eddd08f721aa77
-    verdict: unjudged
+    verdict: correct
+    note: the defined term "Tax Return" written with a lower-case second word
   - rule: dangling-reference
     line: 1492
     sha256: 5004896bf93dfc21378b1982c3ea7785b0d97cd97c175e3539613202e9d282c0
@@ -268,7 +285,8 @@ findings:
   - rule: undefined-term
     line: 1600
     sha256: 6e88fc39fa137b454f13faf99469e99e6394961315484b91957becdf099a8e40
-    verdict: unjudged
+    verdict: false-positive
+    note: "extraction artefact: a form's name (Notification and Report Form) cut by a page number"
   - rule: requirement-smell
     line: 1633
     sha256: 75db26313409c1b8b94bff61f39c405d7d4f3dfd84053884a1aab47fb8bb066d
@@ -313,15 +331,18 @@ findings:
   - rule: undefined-term
     line: 1831
     sha256: 503df5eb16205dd0313545ee34759de913e0b05f89fe2837bc66a347f737a296
-    verdict: unjudged
+    verdict: false-positive
+    note: "extraction artefact: a person's name in the notices joined to the label of the next field"
   - rule: defined-term-form
     line: 1834
     sha256: c313736fc00b5c18e3ba2dc70fe365836010cc2e0bf659a77cf4aa14f171d2a6
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: defined-term-form
     line: 1846
     sha256: c6342f0c87e3ed47c9bca447b8785cc80d5d06773914b156c51a9e4a18ba4217
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: dangling-reference
     line: 1861
     sha256: 128229d14030397b388dc7c87d0aaa90a62cae8a43f569295ba2a33adde8f0c4
@@ -361,7 +382,8 @@ findings:
   - rule: undefined-term
     line: 1882
     sha256: d7b8495501b3b9fb6446eb506c883d545ae1a0a2bcae60216fa45ab0a96b5d6a
-    verdict: unjudged
+    verdict: correct
+    note: a capitalised term used and never defined
   - rule: requirement-smell
     line: 1900
     sha256: 10d14ba727795a22d2a795b1eaf86a0ddf5445dc9f01f45babf661b10630fda9
@@ -385,11 +407,13 @@ findings:
   - rule: defined-term-form
     line: 2155
     sha256: 7f4fa656145938ede273a70811a0cd5d42a53018d727e9519d36d724ec5f380f
-    verdict: unjudged
+    verdict: false-positive
+    note: a definition of its own in the attached certificate ((referred to herein as the "Series B Stock")), not a quoted use
   - rule: defined-term-form
     line: 2176
     sha256: 9b5cdc0a65ac9492e007f8a42b10458ee372c4e3bd82ae8981695140d0214505
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: max-paragraph-length
     line: 2179
     sha256: 4719e62be9ffaefa7b2f610785082b4a48f1449af4b0b75a49e0c25b16c3d54f

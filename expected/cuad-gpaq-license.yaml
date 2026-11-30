@@ -70,7 +70,8 @@ findings:
     line: 19
     text: Exploited by the Village Media Company,
     message: '"Exploited" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Exploited" is the past participle of the defined term "Exploit"'
   - rule: date-format-consistency
     line: 29
     text: June 25, 2013 among NFL Enterprises LLC,
@@ -185,12 +186,14 @@ findings:
     line: 79
     text: Closing Date during the Term.
     message: '"Closing Date" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: a capitalised term used and never defined
   - rule: defined-term-form
     line: 89
     text: license agreement to be entered into on
     message: '"License Agreement" is defined with a capital on line 79, but written in lower case here'
-    verdict: unjudged
+    verdict: false-positive
+    note: another, unnamed agreement after a noun modifier (branding license agreement), not the defined License Agreement
   - rule: numbering-gap
     line: 89
     text: 5.2 In consideration of any license gran
@@ -260,7 +263,8 @@ findings:
     line: 145
     text: Door (Trademarked sold to social media c
     message: '"Door" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of a trademark's title (Knock on the Door) in a list of names, read from the word after "the"
   - rule: undefined-term
     line: 145
     text: Enshrinement Ceremony or the Enshrinemen
@@ -270,17 +274,20 @@ findings:
     line: 145
     text: Enshrinement Selection Process For the a
     message: '"Enshrinement Selection Process For" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: the run swallows "For" of the next sentence (extraction artefact); the rest names an event in a list of excluded properties
   - rule: undefined-term
     line: 145
     text: Five One Hour Gold Jacket Contender Show
     message: '"Five One Hour Gold Jacket Contender Shows" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: a programme's title in a list of excluded properties
   - rule: undefined-term
     line: 145
     text: Gold Jacket Show one hour (2019 - 2 hour
     message: '"Gold Jacket Show" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: a programme's title in a list of excluded properties
   - rule: undefined-acronym
     line: 155
     text: EA Sports (or its successor) with respec
@@ -290,9 +297,11 @@ findings:
     line: 155
     text: Greatness · Inspiration Project · The Mi
     message: '"Greatness" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of a property's title (Salute to Greatness) in a list of names, read from the word after "to"
   - rule: undefined-term
     line: 155
     text: Hall · Super Bowl Luncheon · Salute to G
     message: '"Hall" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of a property's title (State of the Hall) in a list of names, read from the word after "the"

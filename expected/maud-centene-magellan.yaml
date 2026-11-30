@@ -399,7 +399,8 @@ findings:
     line: 65
     text: Taxes required by reason of the payment
     message: '"Taxes" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: vague-deadline
     line: 65
     text: promptly as reasonably practicable after
@@ -434,7 +435,8 @@ findings:
     line: 81
     text: Stock Award Exchange Ratio, with any fra
     message: '"Stock Award Exchange Ratio" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: max-paragraph-length
     line: 89
     text: (b)          Company PSUs. As of the Eff
@@ -490,7 +492,8 @@ findings:
     line: 105
     text: Constituent Documents that are in effect
     message: '"Constituent Documents" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: dangling-reference
     line: 113
     text: Section 5.1, no Equity Securities in the
@@ -506,7 +509,8 @@ findings:
     line: 113
     text: Equity Securities of the Company describ
     message: '"Equity Securities" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: numbering-gap
     line: 121
     text: (c)          Except for acquisitions, or
@@ -521,7 +525,8 @@ findings:
     line: 121
     text: Indebtedness of any Company Entity provi
     message: '"Indebtedness" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: undefined-term
     line: 121
     text: Ordinary Course of Business, of Equity S
@@ -531,7 +536,8 @@ findings:
     line: 121
     text: Permitted Liens). All outstanding Equity
     message: '"Permitted Liens" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: dangling-reference
     line: 129
     text: Section 5.4, the Company Board has not r
@@ -547,7 +553,8 @@ findings:
     line: 129
     text: Lien on any of the respective properties
     message: '"Lien" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: unused-definition
     line: 129
     text: (the “Company Recommendation”). Subject
@@ -562,12 +569,14 @@ findings:
     line: 137
     text: Nasdaq;   (iv)          the Filings and
     message: '"Nasdaq" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: the name of a stock exchange
   - rule: undefined-term
     line: 153
     text: Affiliate (except for any Company Entity
     message: '"Affiliate" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: undefined-acronym
     line: 161
     text: SAP Statements”) or (ii) the Company Sub
@@ -577,7 +586,8 @@ findings:
     line: 161
     text: Applicable SAP applied on a consistent b
     message: '"Applicable SAP" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
   - rule: use-before-definition
     line: 161
     text: Company Regulated Subsidiary that submit
@@ -622,7 +632,8 @@ findings:
     line: 201
     text: Internal Revenue Service and most recent
     message: '"Internal Revenue Service" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: the name of a government agency
   - rule: which-that-consistency
     line: 201
     text: which is subject to Section 412 of the C
@@ -729,4 +740,5 @@ findings:
     line: 267
     text: Personal Information, which shall be cov
     message: '"Personal Information" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: correct
+    note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
