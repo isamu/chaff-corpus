@@ -13,7 +13,8 @@ findings:
     text: 子どものころの私は、正直それほど好きではなかった。黒くて地味だし、甘いのかしょっ
     message: 「honesty-marker、sentence-rhythm」が同じ文書にそろっています（2 種、2 種から）
     verdict: false-positive
-    note: one of its two inputs, sentence-rhythm, is judged false-positive here, so only one real signal stands
+    needs: reading
+    note: one of its two inputs, sentence-rhythm, is judged false-positive here, so only one real signal stands; one of its inputs, sentence-rhythm, is itself marked needs reading, so the composite cannot decide without reading
   - rule: honesty-marker
     line: 13
     text: 子どものころの私は、正直それほど好きではなかった。黒くて地味だし、甘いのかしょっ
