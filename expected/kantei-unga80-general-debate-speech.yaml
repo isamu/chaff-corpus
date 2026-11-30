@@ -6,7 +6,8 @@ findings:
     text: 歴史上初めての総力戦となった第一次世界大戦。その再来を防ぐべく設立された国際連盟
     message: 本文に体言止めが 9 文あります（4 文まで）
     verdict: false-positive
-    note: a long address whose few noun-ending sentences are a deliberate historical roll call; the count is not scaled to the length
+    needs: reading
+    note: a long address whose few noun-ending sentences are a deliberate historical roll call; the count is not scaled to the length; the count works as designed; whether a deliberate roll call excuses it takes reading
   - rule: max-sentence-length
     line: 11
     text: その主要な責任を負うのが安全保障理事会であり、国連の設立に主導的な役割を果たした
