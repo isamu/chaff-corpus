@@ -13,8 +13,8 @@ findings:
   - rule: date-without-year
     line: 51
     sha256: cbfa6c1b1d2985205f9ca6f3df1b4ba32708c7227865d880be2eb844abe8e79d
-    verdict: false-positive
-    note: a dated monthly issue; a month and day without a year refers to the issue's own year
+    verdict: correct
+    note: re-judged by the maintainer's policy, owned-media is not a dated genre, so a page's top date does not fix the year of its months and days by the rule's design
   - rule: bracket-width-consistency
     line: 99
     sha256: 8b135770df3f9b1cffab4b46112c1926891e572a73e7e958e2462c47e7c19654
