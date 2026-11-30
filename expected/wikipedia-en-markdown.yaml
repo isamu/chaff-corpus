@@ -5,7 +5,8 @@ findings:
     line: 1
     sha256: 7e18cae74768cbb51438dbe3c24a42842b020da10384c1b218c549b9482bc29c
     verdict: false-positive
-    note: ordinary adverbs in an encyclopaedia article, with the count raised by the syntax table repeating its sample sentence in every column
+    needs: reading
+    note: ordinary adverbs in an encyclopaedia article, with the count raised by the syntax table repeating its sample sentence in every column; ordinary adverbs counted up by a converted table that repeats cells
   - rule: max-sentence-length
     line: 10
     sha256: fa0f7bac0f3cb92f7d21b18478c2ae04ef8231addfe470e02b62575644d95c4c
@@ -30,19 +31,20 @@ findings:
     line: 74
     sha256: 0bc01f00db6e9975d1fa6f67232435352dce05bbe3ff404d79887a70db5b4814
     verdict: false-positive
-    note: the link is a sample inside a table showing Markdown syntax, not a link for the reader
+    needs: reading
+    note: the link is a sample inside a table showing Markdown syntax, not a link for the reader; a sample link inside a flattened syntax table
   - rule: empty-section
     line: 90
     sha256: 8d6017a4bf1ba2c4deeea6bff31d64adfbc3d205dadd8e1d62b8f60ac30de4e5
-    verdict: false-positive
-    note: the section's content was a reference template that the extraction drops; the source section is not empty
+    verdict: correct
+    note: re-judged by the maintainer's policy, the section is empty in the text chaff reads; the extraction dropped its reference template
   - rule: empty-section
     line: 92
     sha256: 65b72d86eeeb214ab8ca5fd24cb7cd7773e58084e95b670040df03e21e8c6fa7
-    verdict: false-positive
-    note: the section's content was a reference template that the extraction drops; the source section is not empty
+    verdict: correct
+    note: re-judged by the maintainer's policy, the section is empty in the text chaff reads; the extraction dropped its reference template
   - rule: empty-section
     line: 94
     sha256: b5ec036c8e3531b9dcba8a3c3d310e6e91ef9e66df138f4ff82b4f40efac81ee
-    verdict: false-positive
-    note: the section's content was a reference template that the extraction drops; the source section is not empty
+    verdict: correct
+    note: re-judged by the maintainer's policy, the section is empty in the text chaff reads; the extraction dropped its reference template
