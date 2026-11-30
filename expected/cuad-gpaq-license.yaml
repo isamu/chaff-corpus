@@ -10,7 +10,8 @@ findings:
     line: 1
     text: December 11, 2018, as amended of even da
     message: The date "December 11, 2018" is written differently from 17 other dates in the document (such as "1/23/2020")
-    verdict: unjudged
+    verdict: false-positive
+    note: "the majority is a filing stamp repeated on every page (Source: ..., 1/23/2020), which outnumbers the contract's own dates"
   - rule: undefined-acronym
     line: 1
     text: HOF Media Company"). AGREEMENT NOW THERE
@@ -20,7 +21,8 @@ findings:
     line: 9
     text: September 16, 2019, by and among GPAQ Ac
     message: The date "September 16, 2019" is written differently from 17 other dates in the document (such as "1/23/2020")
-    verdict: unjudged
+    verdict: false-positive
+    note: "the majority is a filing stamp repeated on every page (Source: ..., 1/23/2020), which outnumbers the contract's own dates"
   - rule: undefined-acronym
     line: 9
     text: GPAQ Acquisition Holdings, Inc., a Delaw
@@ -75,7 +77,8 @@ findings:
     line: 29
     text: June 25, 2013 among NFL Enterprises LLC,
     message: The date "June 25, 2013" is written differently from 17 other dates in the document (such as "1/23/2020")
-    verdict: unjudged
+    verdict: false-positive
+    note: "the majority is a filing stamp repeated on every page (Source: ..., 1/23/2020), which outnumbers the contract's own dates"
   - rule: numbering-gap
     line: 29
     text: 2.4 The Village Media Company shall have
@@ -140,7 +143,8 @@ findings:
     line: 69
     text: December 31, 2034 (such period, includin
     message: The date "December 31, 2034" is written differently from 17 other dates in the document (such as "1/23/2020")
-    verdict: unjudged
+    verdict: false-positive
+    note: "the majority is a filing stamp repeated on every page (Source: ..., 1/23/2020), which outnumbers the contract's own dates"
   - rule: max-paragraph-length
     line: 69
     text: 3.4 The Advisory Board shall meet regula
@@ -175,7 +179,8 @@ findings:
     line: 79
     text: September 16, 2019 between PFHOF and HOF
     message: The date "September 16, 2019" is written differently from 17 other dates in the document (such as "1/23/2020")
-    verdict: unjudged
+    verdict: false-positive
+    note: "the majority is a filing stamp repeated on every page (Source: ..., 1/23/2020), which outnumbers the contract's own dates"
   - rule: numbering-gap
     line: 79
     text: 4.4 In addition to and without limiting
@@ -245,7 +250,8 @@ findings:
     line: 145
     text: September 1st 2021 (and any extension, r
     message: The date "September 1st 2021" is written differently from 17 other dates in the document (such as "1/23/2020")
-    verdict: unjudged
+    verdict: false-positive
+    note: "the majority is a filing stamp repeated on every page (Source: ..., 1/23/2020), which outnumbers the contract's own dates"
   - rule: quantity-range-reversed
     line: 145
     text: 2019 - 2 hours co-copyright NFLN PFHOF)
