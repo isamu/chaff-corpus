@@ -77,7 +77,8 @@ findings:
     text: JPG, PDF or PNG
     message: '"JPG" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: an example in the guide's list of abbreviations that need no explanation (file types, like JPG)
+    note: an example in the guide's list of abbreviations that need no explanation (file types, like JPG); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
+    needs: reading
   - rule: undefined-acronym
     line: 107
     text: BA, GCSE or PhD
@@ -95,13 +96,15 @@ findings:
     text: KC or OBE
     message: '"KC" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: an example in the guide's list of abbreviations that need no explanation (letters after names)
+    note: an example in the guide's list of abbreviations that need no explanation (letters after names); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
+    needs: reading
   - rule: undefined-acronym
     line: 108
     text: OBE
     message: '"OBE" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: an example in the guide's list of abbreviations that need no explanation (letters after names)
+    note: an example in the guide's list of abbreviations that need no explanation (letters after names); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
+    needs: reading
   - rule: expletive-construction
     line: 110
     text: There are other abbreviations you do not
@@ -259,7 +262,8 @@ findings:
     text: EC should be used when it’s EC directive
     message: '"EC" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: the entry's heading just above writes out European Community
+    note: the entry's heading just above writes out European Community; a heading that only writes the name (Official languages above OL, judged correct elsewhere) does not tie letters to it, so only reading tells this entry from that one
+    needs: reading
   - rule: hyphen-as-dash
     line: 1027
     text: " - you’ll get points on your licence, go"
@@ -286,7 +290,8 @@ findings:
     text: LA.
     message: '"LA" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: the entry's heading just above writes out local authority, and the line tells the reader not to use LA
+    note: the entry's heading just above writes out local authority, and the line tells the reader not to use LA; a heading that only writes the name (Official languages above OL, judged correct elsewhere) does not tie letters to it, so only reading tells this entry from that one
+    needs: reading
   - rule: hyphen-as-dash
     line: 1552
     text: " - you do not need to spell it out."
