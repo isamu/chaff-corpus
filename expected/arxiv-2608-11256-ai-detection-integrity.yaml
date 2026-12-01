@@ -79,8 +79,7 @@ findings:
     line: 134
     text: gpt-zero’s accuracy in identifying ai vs
     message: '"gpt-zero" here, where the document usually writes "GPTZero" (1 of 71)'
-    verdict: false-positive
-    note: "an entry of the References list: a cited title keeps its own spelling"
+    verdict: unjudged
   - rule: orthographic-variant
     line: 135
     text: arxiv. arXiv preprint arXiv:2601.17036.
@@ -97,8 +96,8 @@ findings:
     line: 139
     text: ChatGPT for good? on opportunities and c
     message: '"ChatGPT" here, where the document usually writes "chatgpt" (1 of 5)'
-    verdict: false-positive
-    note: "an entry of the References list: a cited title keeps its own spelling"
+    verdict: correct
+    note: "ChatGPT beside chatgpt in reference titles: the citing style lowercased some, a lost capital the rule counts as the document's"
   - rule: orthographic-variant
     line: 140
     text: llm-assisted writing in biomedical publi
@@ -109,14 +108,14 @@ findings:
     line: 152
     text: ai-generated content. Authorea Preprints
     message: '"ai-generated" here, where the document usually writes "AI-generated" (3 of 11)'
-    verdict: false-positive
-    note: "an entry of the References list: a cited title keeps its own spelling"
+    verdict: correct
+    note: "ai-generated in a reference title beside AI-generated: the citing style lost the capital"
   - rule: orthographic-variant
     line: 153
     text: ai-generated essays in writing assessmen
     message: '"ai-generated" here, where the document usually writes "AI-generated" (3 of 11)'
-    verdict: false-positive
-    note: "an entry of the References list: a cited title keeps its own spelling"
+    verdict: correct
+    note: "ai-generated in a reference title beside AI-generated: the citing style lost the capital"
   - rule: contraction-consistency
     line: 155
     text: Zhang, S. Li, B. Hauer, N. Shi, and G. K
