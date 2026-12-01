@@ -55,7 +55,8 @@ findings:
     line: 9
     text: 物ピアノ線等の製造・販売を行っております。 ［自動車関連製品］（日本、北米、アジ
     message: 「物」と書いています（この文書はふつう「もの」と書く語です。8 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 細物 is part of the product name 精密細物ピアノ線, not the noun もの
   - rule: bracket-width-consistency
     line: 13
     text: )プリンター関連及び通信関連の一部を製造・販売しております。当社より債務の保証を
@@ -326,7 +327,8 @@ findings:
     line: 25
     text: 取組んでいます。 (8) 訴訟に関するリスク　当社グループは、事業を遂行するうえ
     message: 「取組む」と書いています（この文書はふつう「取り組む」と書く語です。4 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 取組んで beside 取り組む
   - rule: orthographic-variant
     line: 25
     text: 為の適切な人材確保と育成が重要な課題であると認識しております。しかし、少子高齢化
@@ -656,7 +658,8 @@ findings:
     line: 77
     text: 参ります。当社は、中間配当と期末配当の年２回の剰余金の配当を行なうことを基本方針
     message: 「参る」と書いています（この文書はふつう「まいる」と書く語です。22 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 行なう beside 行う
   - rule: orthographic-variant
     line: 77
     text: 行なうことを基本方針としております。これらの剰余金の配当の決定機関は、期末配当に

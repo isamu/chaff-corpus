@@ -26,7 +26,8 @@ findings:
     line: 133
     text: github[dot]com and follow the instructio
     message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
+    verdict: false-positive
+    note: privacy[at]github[dot]com is an obfuscated email address, spelled as an address
   - rule: orthographic-variant
     line: 133
     text: github[dot]com for any feedback or conce
@@ -46,7 +47,8 @@ findings:
     line: 149
     text: github[dot]com.
     message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
+    verdict: false-positive
+    note: dpo[at]github[dot]com is an obfuscated email address
   - rule: contraction-consistency
     line: 161
     text: We’ll retain your Personal Data as long
@@ -57,7 +59,8 @@ findings:
     line: 169
     text: github[dot]com.
     message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
+    verdict: false-positive
+    note: dpo[at]github[dot]com is an obfuscated email address
   - rule: which-that-consistency
     line: 253
     text: which set non-essential cookies.
@@ -97,7 +100,8 @@ findings:
     line: 287
     text: github[dot]com and follow the instructio
     message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
+    verdict: false-positive
+    note: privacy[at]github[dot]com is an obfuscated email address
   - rule: quote-style-consistency
     line: 289
     text: '" link on the footer of our Websites or'
@@ -122,19 +126,23 @@ findings:
     line: 307
     text: github[dot]com). Please note that busine
     message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
+    verdict: false-positive
+    note: privacy[at]github[dot]com is an obfuscated email address
   - rule: orthographic-variant
     line: 311
     text: github[dot]com.
     message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
+    verdict: false-positive
+    note: privacy[at]github[dot]com is an obfuscated email address
   - rule: orthographic-variant
     line: 313
     text: github[dot]com.
     message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
+    verdict: false-positive
+    note: dpo[at]github[dot]com is an obfuscated email address
   - rule: orthographic-variant
     line: 324
     text: github[dot]com.
     message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
+    verdict: false-positive
+    note: privacy[at]github[dot]com is an obfuscated email address

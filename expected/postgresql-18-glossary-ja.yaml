@@ -11,7 +11,8 @@ findings:
     line: 9
     text: 及び電源障害などによるエラーの際にも正当性を保証することを意図しています。
     message: 「及び」と書いています（この文書はふつう「および」と書く語です。6 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 及び beside および
   - rule: orthographic-variant
     line: 61
     text: 及びアナライズ操作を定期的に実行する一連のバックグラウンドプロセス。 作業を調整
@@ -177,7 +178,8 @@ findings:
     line: 507
     text: 全てのオブジェクトの総称。 テーブル、シーケンス、ビュー、外部テーブル、マテリア
     message: 「全て」と書いています（この文書はふつう「すべて」と書く語です。35 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 全て beside すべて
   - rule: orthographic-variant
     line: 509
     text: 例えば問い合わせの結果もリレーションです。
@@ -249,7 +251,8 @@ findings:
     line: 677
     text: ときにはエポックとxidの値を組み合わせて、単一の64ビット値として扱うこともあ
     message: 「ときには」と書いています（この文書はふつう「時には」と書く語です。4 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: ときには beside 時には
   - rule: fullwidth-alnum-consistency
     line: 683
     text: １秒あたりに実行されたトランザクションの平均数。 測定された実行中にアクティブな
@@ -280,7 +283,8 @@ findings:
     line: 731
     text: おこなうプロセス。 これはVACUUMコマンドを使用して開始できますが、自動バキ
     message: 「おこなう」と書いています（この文書はふつう「行う」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: おこなう beside 行う
   - rule: undefined-acronym
     line: 731
     text: VACUUMコマンドを使用して開始できますが、自動バキュームプロセスを介して自動

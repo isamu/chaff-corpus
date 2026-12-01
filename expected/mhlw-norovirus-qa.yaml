@@ -40,7 +40,8 @@ findings:
     line: 43
     text: おこす「小型球形ウイルス」には2種類あることが分かりました。ほとんどが、ノーウォ
     message: 「おこす」と書いています（この文書はふつう「起こす」と書く語です。4 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: おこす beside 起こす
   - rule: fullwidth-alnum-consistency
     line: 45
     text: 1本鎖RNAを遺伝子として持っています。ノロウイルスには多くの遺伝子の型があるこ
@@ -55,7 +56,8 @@ findings:
     line: 45
     text: 事が困難です。特に食品中に含まれるウイルスを検出することが難しく、食中毒の原因究
     message: 「事」と書いています（この文書はふつう「こと」と書く語です。47 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 特定する事 beside こと
   - rule: undefined-acronym
     line: 45
     text: RNAを遺伝子として持っています。ノロウイルスには多くの遺伝子の型があること、ま
@@ -105,7 +107,8 @@ findings:
     line: 121
     text: とくに、GII.4は、2006年以降、ノロウイルスによる胃腸炎患者の大半から検出
     message: 「とくに」と書いています（この文書はふつう「特に」と書く語です。10 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: とくに beside 特に
   - rule: orthographic-variant
     line: 129
     text: みると、一年を通して発生はみられますが11月くらいから発生件数は増加しはじめ、1
@@ -187,7 +190,8 @@ findings:
     line: 207
     text: オムツ交換等を行った後（手袋をして直接触れないようにしていても）には必ず行いまし
     message: 「オムツ」と書いています（この文書はふつう「おむつ」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: オムツ beside おむつ
   - rule: orthographic-variant
     line: 207
     text: 又はペーパータオルで拭きます。石けん自体にはノロウイルスを直接失活化する効果はあ
@@ -202,7 +206,8 @@ findings:
     line: 215
     text: 石鹸（塩化ベンザルコニウム）が用いられることがありますが、ノロウイルスを完全に失
     message: 「石鹸」と書いています（この文書はふつう「石けん」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 石鹸 beside 石けん
   - rule: topic-predicate-distance
     line: 217
     text: 調理器具等は洗剤などを使用し十分に洗浄した後、次亜塩素酸ナトリウム※（塩素濃度約
@@ -252,7 +257,8 @@ findings:
     line: 251
     text: 物とともにウイルスが逆流して、吐ぶつとともに排泄されます。このため、ふん便と同様
     message: 「物」と書いています（この文書はふつう「ぶつ」と書く語です。20 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 内容物 (a kanji compound) is compared with the ぶつ of 吐ぶつ; 内容物 is never written in kana
   - rule: topic-predicate-distance
     line: 255
     text: 拭き取った後は、次亜塩素酸ナトリウム※（塩素濃度約200 ppm）や亜塩素酸水（
@@ -272,7 +278,8 @@ findings:
     line: 257
     text: 物が充分に浸る量の次亜塩素酸ナトリウム※（塩素濃度約1,000 ppm）や亜塩素
     message: 「物」と書いています（この文書はふつう「ぶつ」と書く語です。20 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 廃棄物 (a kanji compound) is compared with the ぶつ of 吐ぶつ; 廃棄物 is never written in kana
   - rule: clause-chain
     line: 259
     text: また、ノロウイルスは乾燥すると容易に空中に漂い、これが口に入って感染することがあ
@@ -297,7 +304,9 @@ findings:
     line: 269
     text: しぶきを吸い込まないよう注意してください。下洗いしたリネン類の消毒は85℃・１分
     message: 「しぶき」と書いています（この文書はふつう「飛沫」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: しぶき (splash) is compared with 飛沫 read ひまつ in 飛沫感染; two readings, two words
+    needs: reading
   - rule: no-doubled-joshi
     line: 277
     text: の厨房等多人数の食事の調理、配食等をする部署へ感染者の使用した食器類や吐ぶつが付
@@ -307,7 +316,8 @@ findings:
     line: 295
     text: 下さい。
     message: 「下さる」と書いています（この文書はふつう「くださる」と書く語です。12 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: ご相談下さい beside ください
   - rule: orthographic-variant
     line: 297
     text: 下さい。

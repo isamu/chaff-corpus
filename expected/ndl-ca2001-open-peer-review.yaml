@@ -16,7 +16,8 @@ findings:
     line: 29
     text: あらわれている。ただ、依然として多数派は、著者には査読者の名前を伏せるが査読者に
     message: 「あらわれる」と書いています（この文書はふつう「現れる」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: あらわれる beside 現れる
   - rule: clause-chain
     line: 33
     text: 古くから指摘されているのは査読者の不正で、ライバルの論文を査読でわざと却下したり
@@ -102,7 +103,8 @@ findings:
     line: 83
     text: もって「オープン査読」である、としている雑誌が多かったと言える。
     message: 「もつ」と書いています（この文書はふつう「持つ」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: をもって is 以て (by), not the verb 持つ
   - rule: clause-chain
     line: 107
     text: 当初は、投稿論文に対するコメントを2人の研究者が執筆し、それを同協会の発行する別
