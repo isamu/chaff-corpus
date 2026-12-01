@@ -8,7 +8,8 @@ findings:
   - rule: clause-chain
     line: 61
     sha256: a1620ffd4864db87cee25c7e9adad405557ca5ff7acb0b66011a86be2fb6812c
-    verdict: correct
+    verdict: false-positive
+    note: 「に沿って」は動詞を含んだ助詞で、節のつなぎ目ではない。これを除くと上限の5節に収まる
   - rule: max-ten
     line: 61
     sha256: a1620ffd4864db87cee25c7e9adad405557ca5ff7acb0b66011a86be2fb6812c

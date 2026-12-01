@@ -17,8 +17,8 @@ findings:
     line: 69
     text: GitHub Actionsを使って自動化しても良いのですが、とりあえずローカル
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: correct
-    note: 節が六つつながる一文
+    verdict: false-positive
+    note: 「しても良い」は許可を言う一つの述語で、節のつなぎ目ではない。これを除くと上限の5節に収まる
   - rule: no-doubled-joshi
     line: 73
     text: の最初の三回分のディレクトリ構造は以下のようになっています。
