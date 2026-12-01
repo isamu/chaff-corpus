@@ -64,7 +64,8 @@ findings:
     text: User-Generated Content and Your Content;
     message: '"User-Generated Content and Your Content" is written like a defined term, but the document defines it nowhere'
     verdict: false-positive
-    note: the document says capitalised terms it does not define take the meanings in the GitHub Terms of Service, which defines these
+    needs: reading
+    note: the document gives undefined capitalised terms the GitHub Terms of Service's meanings; only reading that document says whether it defines this one, and another judged agreement with the same clause keeps such findings correct
   - rule: unused-definition
     line: 28
     text: ("**Sponsored Developer Marks**"); and d
@@ -515,7 +516,8 @@ findings:
     text: Feedback to GitHub regarding the Program
     message: '"Feedback" is written like a defined term, but the document defines it nowhere'
     verdict: false-positive
-    note: the document says capitalised terms it does not define take the meanings in the GitHub Terms of Service
+    needs: reading
+    note: the document gives undefined capitalised terms the GitHub Terms of Service's meanings; only reading that document says whether it defines this one, and another judged agreement with the same clause keeps such findings correct
   - rule: unused-definition
     line: 319
     text: ("Service Fee") of 3% per transaction wi
@@ -546,4 +548,5 @@ findings:
     text: Website. Your continued participation in
     message: '"Website" is written like a defined term, but the document defines it nowhere'
     verdict: false-positive
-    note: the document says capitalised terms it does not define take the meanings in the GitHub Terms of Service, which defines Website
+    needs: reading
+    note: the document gives undefined capitalised terms the GitHub Terms of Service's meanings; only reading that document says whether it defines this one, and another judged agreement with the same clause keeps such findings correct
