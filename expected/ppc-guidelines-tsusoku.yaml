@@ -125,7 +125,8 @@ findings:
     line: 581
     text: 関わる場合には、契約等の実態によって、どの個人情報取扱事業者が開示等に応じる権限
     message: 「関わる」と書いています（この文書はふつう「かかわる」と書く語です。33 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the verb 関わる is compared with the set phrase にかかわらず, which is every かかわ in the document"
   - rule: duplicate-definition
     line: 591
     text: 「個人に関する情報」とは、ある個人の身体、財産、職種、肩書等の属性に関して、事実
@@ -255,7 +256,8 @@ findings:
     line: 1756
     text: おくこと。
     message: 「おく」と書いています（この文書はふつう「置く」と書く語です。58 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 期間をおく beside 置く
   - rule: unused-definition
     line: 1762
     text: 以下「光ディスク等」という。）を提出する方法

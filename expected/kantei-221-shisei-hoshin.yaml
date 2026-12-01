@@ -21,7 +21,8 @@ findings:
     line: 60
     text: 取りまとめる「日本成長戦略」で定量的に明らかにするとともに、ＧＤＰの伸びや税収増
     message: 「取りまとめる」と書いています（この文書はふつう「とりまとめる」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 取りまとめる beside とりまとめる
   - rule: repeated-sentence-ending
     line: 68
     text: 世界が依存し、民生用にも広く用いられるサプライチェーン上流の物資を管理下に置くこ
@@ -76,7 +77,8 @@ findings:
     line: 149
     text: いま、大きく揺らいでいます。
     message: 「いま」と書いています（この文書はふつう「今」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: いま beside 今
   - rule: repeated-sentence-ending
     line: 150
     text: そうした中、我が国は、戦後最も厳しく複雑な安全保障環境に直面しています。中国は、
@@ -116,7 +118,9 @@ findings:
     line: 195
     text: こども誰でも通園制度の本格実施や保育士の処遇改善などの取組を推進します。
     message: 「こども」と書いています（この文書はふつう「子供」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: こども誰でも通園制度 is the name of a government programme, written as its name
+    needs: reading
   - rule: bracket-width-consistency
     line: 202
     text: (むしば)んでいく「静かな有事」です。少子化傾向を反転させるための対策を強化しま
@@ -141,4 +145,5 @@ findings:
     line: 244
     text: 達には、その大きな責任があります。
     message: 「達」と書いています（この文書はふつう「たち」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 私達 beside たち

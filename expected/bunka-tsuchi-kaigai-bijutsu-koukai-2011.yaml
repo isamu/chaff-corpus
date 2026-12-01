@@ -91,7 +91,9 @@ findings:
     line: 50
     text: 在る絵画，彫刻，工芸品その他の有形の文化的所産である動産等と定義することとしたこ
     message: 「在る」と書いています（この文書はふつう「ある」と書く語です。11 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: "海外に在る repeats the statute's definition wording (法第2条) without quotation marks"
+    needs: reading
   - rule: max-sentence-length
     line: 56
     text: ただし，当該指定に係る海外の美術品等を公開するため貸与した者の申立てにより強制執
@@ -181,7 +183,8 @@ findings:
     line: 180
     text: または，文化庁から最高裁判所に対して通知するとともに，最高裁判所から管下の各裁判
     message: 「または」と書いています（この文書はふつう「又は」と書く語です。14 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: または once where the notice writes 又は
   - rule: topic-predicate-distance
     line: 180
     text: 指定美術品等は，強制執行等の措置が禁止されることとなるため，指定美術品等が強制執

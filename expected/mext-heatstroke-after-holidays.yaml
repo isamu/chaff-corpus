@@ -30,17 +30,20 @@ findings:
     line: 11
     text: 置く各国立大学法人担当課
     message: 「置く」と書いています（この文書はふつう「おく」と書く語です。12 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 附属学校を置く (establish) is compared with the honorific におかれては, a set address form
   - rule: orthographic-variant
     line: 12
     text: 置く各公立大学法人担当課
     message: 「置く」と書いています（この文書はふつう「おく」と書く語です。12 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 附属学校を置く (establish) is compared with the honorific におかれては, a set address form
   - rule: orthographic-variant
     line: 18
     text: 置く各国立大学法人担当課
     message: 「置く」と書いています（この文書はふつう「おく」と書く語です。12 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 専修学校を置く (establish) is compared with the honorific におかれては, a set address form
   - rule: max-sentence-length
     line: 30
     text: 7月～8月にかけては休業日を設定している学校も多いと思いますが、休業日明けの時期
@@ -101,7 +104,8 @@ findings:
     line: 42
     text: なれるまでの順化期間を設ける等、適切に取り入れること。（暑熱順化を含むスポーツ活
     message: 「なれる」と書いています（この文書はふつう「慣れる」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 暑さになれる beside 慣れる
   - rule: vague-word-density
     line: 42
     text: ・　熱中症対策には、暑熱順化（暑さに徐々にならしていくこと）も有効であることから
@@ -181,7 +185,8 @@ findings:
     line: 71
     text: 置くようにすること（詳細は別添1のとおり）
     message: 「置く」と書いています（この文書はふつう「おく」と書く語です。12 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 水筒を置く (put down) is compared with the honorific におかれては, a set address form
   - rule: vague-word-density
     line: 71
     text: ・　児童生徒等の腹部に水筒がある状態で転倒した場合、内臓を損傷する等重篤な事故が

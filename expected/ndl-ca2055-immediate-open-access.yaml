@@ -31,7 +31,8 @@ findings:
     line: 29
     text: かかわらず、その実現に至らないと予想されること、2）契約金額が、大学がそれまでに
     message: 「かかわる」と書いています（この文書はふつう「関わる」と書く語です。13 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: にもかかわらず is the set phrase (拘わらず), not the verb 関わる
   - rule: sentence-initial-conjunction-run
     line: 29
     text: しかし、転換契約については、1）当初、当該出版社の学術雑誌が最終的には全てフルO
@@ -86,12 +87,14 @@ findings:
     line: 75
     text: かかわらず、機関リポジトリや個人のウェブサイトにおける論文の公開はおろか、学生や
     message: 「かかわる」と書いています（この文書はふつう「関わる」と書く語です。13 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: にもかかわらず is the set phrase (拘わらず), not the verb 関わる
   - rule: orthographic-variant
     line: 75
     text: 出来なくなる。
     message: 「出来る」と書いています（この文書はふつう「できる」と書く語です。22 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 出来なくなる beside できる
   - rule: topic-predicate-distance
     line: 75
     text: このため、論文著者は、自身の著作物であるにもかかわらず、機関リポジトリや個人のウ
@@ -131,7 +134,8 @@ findings:
     line: 165
     text: 無いと言うのはおかしい。紙媒体の印刷物を印刷郵送しなければいけなかった時代であれ
     message: 「無い」と書いています（この文書はふつう「ない」と書く語です。16 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 無い beside ない
   - rule: bracket-width-consistency
     line: 171
     text: ), Katie Steen-James (SPARC), 鈴木康平（人間文化研
@@ -216,7 +220,8 @@ findings:
     line: 291
     text: Coalition for Responsible Sharing. 2023-
     message: 「Coalition」と書いています（この文書はふつう「cOAlition」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: "\"Coalition for Responsible Sharing\" is another body's name in a reference entry, not a spelling of \"cOAlition S\""
   - rule: bracket-width-consistency
     line: 298
     text: (参照 2023-10-27).

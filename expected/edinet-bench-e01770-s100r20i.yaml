@@ -453,12 +453,14 @@ findings:
     line: 117
     text: 事会において解散および清算することを決議し、清算手続を進めてまいりましたが、20
     message: 「事」と書いています（この文書はふつう「ごと」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the 事 of 董事会 (a Chinese company's board) read as ごと"
   - rule: orthographic-variant
     line: 117
     text: 手続を進めてまいりましたが、2022年12月13日に清算を結了いたしましたので、
     message: 「手続」と書いています（この文書はふつう「手続き」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 手続 beside 手続き
   - rule: repeated-sentence-ending
     line: 117
     text: (ロ)ヘッジ手段とヘッジ対象ヘッジ手段……金利スワップ取引ヘッジ対象……借入金に

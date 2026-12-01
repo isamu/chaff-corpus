@@ -41,7 +41,8 @@ findings:
     line: 69
     text: AltoCumulus CAStellanus; mid-level cloud
     message: '"AltoCumulus" here, where the document usually writes "Altocumulus" (1 of 3)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the letters of the acronym ACCAS picked out in its expansion (AltoCumulus CAStellanus)
   - rule: undefined-acronym
     line: 69
     text: ACK-kis) - AltoCumulus CAStellanus; mid-
@@ -144,7 +145,8 @@ findings:
     line: 647
     text: nonstandard propagation of the radar bea
     message: '"nonstandard" here, where the document usually writes "Non-standard" (1 of 3)'
-    verdict: unjudged
+    verdict: correct
+    note: nonstandard beside non-standard
   - rule: max-paragraph-length
     line: 727
     text: (abbrev. AO)- The Arctic Oscillation is

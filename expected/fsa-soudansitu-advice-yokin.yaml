@@ -15,7 +15,8 @@ findings:
     line: 38
     text: 手続きに時間を要した。どうにかならないでしょうか。
     message: 「手続き」と書いています（この文書はふつう「手続」と書く語です。8 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 手続き beside 手続
   - rule: orthographic-variant
     line: 43
     text: 出来るよう対策を進めているところです。
@@ -50,12 +51,14 @@ findings:
     line: 65
     text: かかわらず、入学金、授業料と同時に支払われるもの）が対象となります。
     message: 「かかわる」と書いています（この文書はふつう「関わる」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 費目にかかわらず is the set phrase (拘わらず), not the verb 関わる (relate)
   - rule: orthographic-variant
     line: 97
     text: 振り込みを利用して行われた、オレオレ詐欺、架空請求詐欺、融資保証金詐欺、還付金等
     message: 「振り込み」と書いています（この文書はふつう「振込み」と書く語です。6 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 振り込み beside 振込み
   - rule: orthographic-variant
     line: 102
     text: 手続きを行ってから被害金が支払われるまでどれくらいかかりますか。

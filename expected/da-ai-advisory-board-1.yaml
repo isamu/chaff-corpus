@@ -42,7 +42,8 @@ findings:
     line: 77
     text: 取り組みが進んでおり、次のステージに向けた競争が激しさを増していることを意識する
     message: 「取り組み」と書いています（この文書はふつう「取組」と書く語です。7 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 取り組み beside 取組 for the same noun
   - rule: sasete-itadaku
     line: 77
     text: 北村構成員： 2点補足させていただく。AISIの評価ツールについて、自動レッドチ
@@ -74,7 +75,8 @@ findings:
     line: 79
     text: なかで、そのような調査は今後シンクタンクを使わなくてもよくなると考えられる。ただ
     message: 「なか」と書いています（この文書はふつう「中」と書く語です。15 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: あるなかで beside 運用の中で, the same noun
   - rule: orthographic-variant
     line: 83
     text: なかで、CAIOに過度な負担が集中しないよう、有識者として我々アドバイザリーボー
@@ -101,7 +103,8 @@ findings:
     line: 85
     text: 上で、継続的変革として、今後の運用がどれだけダイナミックに進められるか重要。AI
     message: 「上」と書いています（この文書はふつう「うえ」と書く語です。4 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: その上で beside したうえで
   - rule: orthographic-variant
     line: 87
     text: なかで役割を定め、それぞれの役割も定めている。運用の中でモニタリングの記載もある
@@ -184,7 +187,8 @@ findings:
     line: 115
     text: かくことができてしまうため、一定の歯止めにはなるが究極の解決策にはならない。AI
     message: 「かく」と書いています（この文書はふつう「書く」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 裏をかく is 掻く, not 書く; kana かく reads as several verbs
   - rule: sasete-itadaku
     line: 115
     text: 鳥澤構成員： 幾つかコメントさせていただきたい。調達チェックシートに関して、AI
@@ -194,7 +198,8 @@ findings:
     line: 117
     text: すすめるが、構成員の皆様からも今後とも意見をいただき改善してまいりたい。
     message: 「すすめる」と書いています（この文書はふつう「進める」と書く語です。11 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: 確認をすすめる beside 進める elsewhere
   - rule: topic-predicate-distance
     line: 119
     text: AIは地理的な境界を持たないという中で、越境規制の困難さを見ると、王室認可英国品
@@ -219,7 +224,8 @@ findings:
     line: 127
     text: ほうで別途議論がされているかもしれないが、三重県の児童虐待保護の事件もあった。A
     message: 「ほう」と書いています（この文書はふつう「方」と書く語です。8 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: ガイドラインのほうで beside 方 before で elsewhere
   - rule: latin-spacing
     line: 133
     text: " に関しては検討にも関与したメンバーの一人であるが、調達の文脈としても矛盾はして"

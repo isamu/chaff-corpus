@@ -265,7 +265,8 @@ findings:
     line: 21
     text: めざし、現状に甘えず、チャレンジしていく精神が人格を高め、良い商品を世に送り出す
     message: 「めざす」と書いています（この文書はふつう「目指す」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
+    note: めざす beside 目指す
   - rule: repeated-sentence-ending
     line: 21
     text: また、エンドユーザーへの売上比率は大手Sierと遜色ない関西圏に比べ、首都圏では
@@ -550,7 +551,8 @@ findings:
     line: 53
     text: マネージメント社員持株会２．株式分割（１：３）によるものであります。３．有償一般
     message: 「マネージメント」と書いています（この文書はふつう「マネジメント」と書く語です。7 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: "コンピューターマネージメント is the company's name (its employee shareholding association)"
   - rule: latin-spacing
     line: 57
     text: " 1,015,400－－総株主の議決権 －10,140－（注）自己株式80株は、"
