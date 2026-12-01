@@ -110,7 +110,8 @@ findings:
     line: 48
     text: このように様々な履修形態上の工夫が行われているものの，正規の学生として卒業・修了
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the compound particle に応じて is counted twice as a て join; few real clauses remain"
   - rule: max-sentence-length
     line: 48
     text: このように様々な履修形態上の工夫が行われているものの，正規の学生として卒業・修了
@@ -601,7 +602,8 @@ findings:
     line: 128
     text: また，現在通信制修士課程を開設している大学院においては，社会人が主な対象であり，
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the compound particle と比較して is counted as a て join; without it the sentence is at the limit"
   - rule: max-sentence-length
     line: 128
     text: また，大学院における研究指導についても，通学制では「直接の対面指導を行うことが原
@@ -654,7 +656,8 @@ findings:
     line: 129
     text: 今後，我が国の大学院においては，社会人の多様な学習需要への対応を積極的に図ってい
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the compound particle に基づき is counted as a comma-stopped verb; without it the sentence is at the limit"
   - rule: comparative-without-baseline
     line: 129
     text: より高度な研究を行う機会を拡大し，社会の多様な方面で活躍し得る高度の能力と豊かな

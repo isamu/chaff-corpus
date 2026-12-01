@@ -116,7 +116,8 @@ findings:
     line: 21
     text: このような経済情勢にあって、物流業界におきましては保管残高数量・金額ともに前年同
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "compound particles (にあって, に加えて) and the aspect form つつある are counted as joins; few real clauses remain"
   - rule: connective-hierarchy
     line: 21
     text: 並びに株主共同の利益確保・向上に向けて、安定的かつ持続的成長を果たすため様々な施

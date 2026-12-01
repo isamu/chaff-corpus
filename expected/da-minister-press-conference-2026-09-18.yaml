@@ -8,11 +8,13 @@ findings:
   - rule: clause-chain
     line: 15
     sha256: 80131d22de61dbd11b3bcb10d1a34ad37b7582d6fdb8c6b77dbca8f3e4de6238
-    verdict: unjudged
+    verdict: false-positive
+    note: "compound particles (につきましては, に基づき, に向けて) are counted as joins; few real clauses remain"
   - rule: clause-chain
     line: 22
     sha256: 7894a37fbdf53f59970481de90d263db2746e122eb7f31bf493d50e45cb9e490
-    verdict: unjudged
+    verdict: false-positive
+    note: "the compound particle に向けて is counted as a て join; without it the sentence is at the limit"
   - rule: repeated-sentence-ending
     line: 27
     sha256: 18bf180e75ca2f0b19a841885692ccfd5448107c1ec96ca72e02fb33489fd0fd
@@ -36,7 +38,7 @@ findings:
   - rule: clause-chain
     line: 37
     sha256: e57b623044ad48975e58c21911e560573d58bed099381afcbdbbc9bbd660addf
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 37
     sha256: e57b623044ad48975e58c21911e560573d58bed099381afcbdbbc9bbd660addf
@@ -60,15 +62,15 @@ findings:
   - rule: clause-chain
     line: 45
     sha256: 265f933c7c7205bc91177f900125164fe3ad20cd2decd338594b14b1376e59b8
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 45
     sha256: 93847c011e164e6d3ad5e6300e9a31e97a786058ad9003c37f475a9ae20e748d
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 45
     sha256: b037def88ba89bfc51ba4541a99ae93aac3f581b9d5842ee49ee49b2c50a33ff
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 45
     sha256: 93847c011e164e6d3ad5e6300e9a31e97a786058ad9003c37f475a9ae20e748d
@@ -88,7 +90,8 @@ findings:
   - rule: clause-chain
     line: 49
     sha256: 0c77d0d72ee4f1f7ff4b32c38291e56f33f9a5ea473a185736646b076850cb82
-    verdict: unjudged
+    verdict: false-positive
+    note: "compound particles (に基づいて, に向かって) are counted as て joins; few real clauses remain"
   - rule: topic-predicate-distance
     line: 49
     sha256: 43cfc9bb7af9ccb96bf9c376767138f4c74bd8d2153f7affb9f8ee54fa5e7c73
@@ -108,7 +111,8 @@ findings:
   - rule: clause-chain
     line: 57
     sha256: 6d58f5f2d2b152bf97c6e2abcf18438a368c845239cdb950b93d71c8708470a6
-    verdict: unjudged
+    verdict: false-positive
+    note: "the compound particle を含めて is counted as a て join; without it the sentence is within the limit"
   - rule: topic-predicate-distance
     line: 57
     sha256: 6d58f5f2d2b152bf97c6e2abcf18438a368c845239cdb950b93d71c8708470a6
@@ -120,15 +124,15 @@ findings:
   - rule: clause-chain
     line: 61
     sha256: 185b67f70b64405dec2e840831e3f88c88a4255b092d83183b940ab1b2136720
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 61
     sha256: 7ed4a193af09e845fbaf72dcdc475cfaf650ffceefa97e61e0fe513773b369d8
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 61
     sha256: 9b867fb0e8d38b0a01b23869791b19cc4af45dc5ac4aa1ac5769d45bcd3fe0b0
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 61
     sha256: 185b67f70b64405dec2e840831e3f88c88a4255b092d83183b940ab1b2136720

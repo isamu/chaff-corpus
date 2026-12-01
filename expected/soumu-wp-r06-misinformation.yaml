@@ -16,7 +16,8 @@ findings:
   - rule: clause-chain
     line: 15
     sha256: 5ce39efc523f916b0aa1e0c3d5c4ad6d3a93c2c2b35c8ec5ea543ee76abf3554
-    verdict: unjudged
+    verdict: false-positive
+    note: "the compound particle に比して is counted as a て join; without it the sentence is at the limit"
   - rule: max-sentence-length
     line: 15
     sha256: 5ce39efc523f916b0aa1e0c3d5c4ad6d3a93c2c2b35c8ec5ea543ee76abf3554
