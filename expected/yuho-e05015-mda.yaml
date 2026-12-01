@@ -15,7 +15,8 @@ findings:
     line: 1
     text: 当連結会計年度の受注高は、防災・減災及び社会資本整備事業などの需要増加を見込み受
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: correct
+    verdict: false-positive
+    note: 「に向けて」は動詞を含んだ助詞（計画達成に向けて）で、節のつなぎ目ではない。これを除くと上限の5節に収まる
   - rule: max-kanji-continuous
     line: 1
     text: ａ．繰延税金資産の回収可能性繰延税金資産の計上にあたっては、将来の課税所得見込み

@@ -8,7 +8,8 @@ findings:
   - rule: clause-chain
     line: 139
     sha256: e4fc1d2d9469b450a4d957bf0a070618dbabcd713728693478247acb85bdd8be
-    verdict: correct
+    verdict: false-positive
+    note: 「をもって」は動詞を含んだ助詞で、節のつなぎ目ではない。これを除くと上限の5節に収まる
   - rule: max-ten
     line: 139
     sha256: e4fc1d2d9469b450a4d957bf0a070618dbabcd713728693478247acb85bdd8be
