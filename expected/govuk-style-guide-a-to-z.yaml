@@ -5,7 +5,8 @@ findings:
     line: 5
     text: There’s a new version of this content in
     message: '"There is ..." appears 6 times (limit 3)'
-    verdict: unjudged
+    verdict: correct
+    note: "\"There's a new version of this content\" opens on an empty there in the guide's own prose"
   - rule: hyphen-as-dash
     line: 49
     text: " - for example, user insights or researc"
@@ -105,7 +106,8 @@ findings:
     line: 110
     text: There are other abbreviations you do not
     message: '"There is ..." appears 6 times (limit 3)'
-    verdict: unjudged
+    verdict: correct
+    note: "\"There are other abbreviations you do not need to explain\" opens on an empty there in the guide's own prose"
   - rule: ngram-repetition
     line: 120
     text: Only use upper case when referring to th
@@ -165,7 +167,8 @@ findings:
     line: 400
     text: there is no full stop after the last bul
     message: '"there is ..." appears 6 times (limit 3)'
-    verdict: unjudged
+    verdict: correct
+    note: "the last bullet breaks the list's parallel you-openers with there is; the last bullet has no full stop says it directly"
   - rule: which-that-consistency
     line: 407
     text: which apply to the most users and removi
@@ -276,7 +279,8 @@ findings:
     line: 1431
     text: It’s important that users understand con
     message: '"It is ..." appears 6 times (limit 3)'
-    verdict: unjudged
+    verdict: correct
+    note: "\"It's important that users understand content\" is an anticipatory it with a that-clause"
   - rule: undefined-acronym
     line: 1472
     text: LA.
@@ -322,7 +326,8 @@ findings:
     line: 1872
     text: "There are 4 Ofsted grades:"
     message: '"There is ..." appears 6 times (limit 3)'
-    verdict: unjudged
+    verdict: correct
+    note: "\"There are 4 Ofsted grades:\" opens on an empty there in the guide's own prose, not a quoted example"
   - rule: list-item-form-mix
     line: 1876
     text: requires improvement (or grade 3)
@@ -347,7 +352,8 @@ findings:
     line: 2057
     text: There’s usually no need to say ‘please’
     message: '"There is ..." appears 6 times (limit 3)'
-    verdict: unjudged
+    verdict: correct
+    note: "\"There's usually no need to say please\" opens on an empty there"
   - rule: hyphen-as-dash
     line: 2109
     text: " - say what it is in plain English: a te"
