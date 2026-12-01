@@ -28,7 +28,8 @@ findings:
   - rule: undefined-term
     line: 155
     sha256: 27eb78c861eb1aafc85d37dd39385ee5de08f7c53858c5ac41bb132a8998c3b5
-    verdict: unjudged
+    verdict: correct
+    note: 「本事業」はどこにも定義が無い
   - rule: requirement-smell
     line: 168
     sha256: ecaee0e2198e7ffea748a116c4010451034379ff0db3259f92273832d5ab1a8f
@@ -104,7 +105,8 @@ findings:
   - rule: defined-term-form
     line: 388
     sha256: 5ce8db836578ed523abbbfee66911fda46f38e379ff4a7a0d1c0e9ccc8f23a05
-    verdict: unjudged
+    verdict: false-positive
+    note: 法律の条が定義する語を、その条を挙げて引いたもので、定義した語に括弧を付け直したものではない
   - rule: duplicate-definition
     line: 388
     sha256: 528d49d090659d18d5fd40f9c2fb6bfea582d80262dcee218105a50ca7c61e2f

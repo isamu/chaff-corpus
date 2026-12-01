@@ -10,7 +10,8 @@ findings:
     line: 24
     text: Sponsored Developer Payments while parti
     message: '"Sponsor" is defined on line 22, but written "Sponsored" here, longer with a word of its definition'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Sponsored Developer" is a defined term of its own, not "Sponsor" made longer'
   - rule: defined-term-form
     line: 24
     text: Sponsored Developer**" means the individ
@@ -20,7 +21,8 @@ findings:
     line: 26
     text: Sponsored Developer Account**" means the
     message: '"Sponsor" is defined on line 22, but written "Sponsored" here, longer with a word of its definition'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Sponsored Developer" is a defined term of its own, not "Sponsor" made longer'
   - rule: defined-term-form
     line: 26
     text: Sponsored Developer establishes through
@@ -35,7 +37,8 @@ findings:
     line: 28
     text: Sponsored Developer Account.
     message: '"Sponsor" is defined on line 22, but written "Sponsored" here, longer with a word of its definition'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Sponsored Developer" is a defined term of its own, not "Sponsor" made longer'
   - rule: defined-term-form
     line: 28
     text: Sponsored Developer Content**" means all
@@ -60,7 +63,9 @@ findings:
     line: 28
     text: User-Generated Content and Your Content;
     message: '"User-Generated Content and Your Content" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the document gives undefined capitalised terms the GitHub Terms of Service's meanings; only reading that document says whether it defines this one, and another judged agreement with the same clause keeps such findings correct
   - rule: unused-definition
     line: 28
     text: ("**Sponsored Developer Marks**"); and d
@@ -70,17 +75,20 @@ findings:
     line: 30
     text: Sponsored Developer through the Program
     message: '"Sponsor" is defined on line 22, but written "Sponsored" here, longer with a word of its definition'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Sponsored Developer" is a defined term of its own, not "Sponsor" made longer'
   - rule: defined-term-form
     line: 32
     text: Sponsored Developer provides to Sponsors
     message: '"Sponsor" is defined on line 22, but written "Sponsored" here, longer with a word of its definition'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Sponsored Developer" is a defined term of its own, not "Sponsor" made longer'
   - rule: defined-term-form
     line: 34
     text: Sponsored Developer Account, and other E
     message: '"Sponsor" is defined on line 22, but written "Sponsored" here, longer with a word of its definition'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Sponsored Developer" is a defined term of its own, not "Sponsor" made longer'
   - rule: defined-term-form
     line: 34
     text: Sponsored Developer Accounts, plus any a
@@ -111,12 +119,14 @@ findings:
     line: 42
     text: Sponsored Developers.
     message: '"Sponsor" is defined on line 22, but written "Sponsored" here, longer with a word of its definition'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Sponsored Developer" is a defined term of its own, not "Sponsor" made longer'
   - rule: defined-term-form
     line: 46
     text: Sponsored Developer, you enter into a di
     message: '"Sponsor" is defined on line 22, but written "Sponsored" here, longer with a word of its definition'
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Sponsored Developer" is a defined term of its own, not "Sponsor" made longer'
   - rule: defined-term-form
     line: 46
     text: Sponsored Developers.
@@ -182,7 +192,8 @@ findings:
     line: 104
     text: Open Source Software (OSS) ecosystem to
     message: '"Open Source Software" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: the initials in brackets right after it (OSS) name it
   - rule: defined-term-form
     line: 112
     text: Sponsored Developer Account must be, bas
@@ -267,7 +278,8 @@ findings:
     line: 154
     text: Endorsements and Testimonials.
     message: '"Endorsements and Testimonials" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of a document's title (Guides on Endorsements and Testimonials), read from the word after "on"
   - rule: defined-term-form
     line: 160
     text: Sponsored Developers are processed and d
@@ -332,7 +344,8 @@ findings:
     line: 182
     text: program. Payments thereafter will be rem
     message: '"Program" is defined with a capital on line 12, but written in lower case here'
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: defined-term-form
     line: 182
     text: Sponsored Developer Accounts and helps e
@@ -506,7 +519,9 @@ findings:
     line: 309
     text: Feedback to GitHub regarding the Program
     message: '"Feedback" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the document gives undefined capitalised terms the GitHub Terms of Service's meanings; only reading that document says whether it defines this one, and another judged agreement with the same clause keeps such findings correct
   - rule: unused-definition
     line: 319
     text: ("Service Fee") of 3% per transaction wi
@@ -536,4 +551,6 @@ findings:
     line: 403
     text: Website. Your continued participation in
     message: '"Website" is written like a defined term, but the document defines it nowhere'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the document gives undefined capitalised terms the GitHub Terms of Service's meanings; only reading that document says whether it defines this one, and another judged agreement with the same clause keeps such findings correct

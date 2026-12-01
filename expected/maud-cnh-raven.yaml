@@ -30,7 +30,8 @@ findings:
   - rule: undefined-term
     line: 130
     sha256: 17537b4ccbc1be80f45d1a13f9b3b0a640d3802844f9b7ee234488d51ad8a130
-    verdict: unjudged
+    verdict: false-positive
+    note: the end of an agency's name (Committee on Foreign Investment in the United States), read from the word after "on"
   - rule: use-before-definition
     line: 154
     sha256: bd9cfc2a33d4cab1e73a284069b7778d886bff93bba2aa8ab77652a7d7398480
@@ -38,7 +39,8 @@ findings:
   - rule: undefined-term
     line: 214
     sha256: 87aaac42f3437b13b620bbadde2200b5e36731ef3ffcf274002cbe86c7395427
-    verdict: unjudged
+    verdict: false-positive
+    note: the title of a government manual, a name
   - rule: use-before-definition
     line: 214
     sha256: b101ed50595f50914638261e51259105c87c340063e5282113bb71be0cf75ee9
@@ -54,11 +56,13 @@ findings:
   - rule: defined-term-form
     line: 334
     sha256: 6a3b51266d2b5dd3d98efe38dbc54e8377c3cdbe3921ef9f82a06a7822229c61
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Taxing Authority" is a defined term of its own, not "Tax" made longer'
   - rule: defined-term-form
     line: 337
     sha256: cde1fb455bf391181d6283d9bc863aca4bc2d4950a3fd536d2ff1b7871614a7b
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Taxing Authority" is a defined term of its own (this is its definition), not "Tax" made longer'
   - rule: dangling-reference
     line: 343
     sha256: 9fb7202797258c0f1c778ce914a753f7f1eeebca75db9e64b39f916c4f5a0719
@@ -134,7 +138,8 @@ findings:
   - rule: defined-term-form
     line: 529
     sha256: c2744a3403f71b2001d44cc9a085e6f6c3f138474bc7c459e3680522d7b6c412
-    verdict: unjudged
+    verdict: correct
+    note: the defined term "Applicable Law" written with a lower-case first word
   - rule: max-paragraph-length
     line: 529
     sha256: de254f9a6599b4a49006c0c1e28e9e790c4f02f504e40ee6e9fefd8edd0f2443
@@ -170,11 +175,13 @@ findings:
   - rule: defined-term-form
     line: 655
     sha256: 2e9eeca59733de5f07123e1bb6306b4219f6e5cbd1c6d528eb5b0d31f421bd33
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Taxing Authority" is a defined term of its own, not "Tax" made longer'
   - rule: defined-term-form
     line: 655
     sha256: f4215294b17465ed9e782675eeb0787f0464832c97c6cff2972f1f755ff5052f
-    verdict: unjudged
+    verdict: false-positive
+    note: '"Taxing Authority" is a defined term of its own, not "Tax" made longer'
   - rule: max-paragraph-length
     line: 655
     sha256: e11af9017ce6de19f7dd1bcacb3b86126e5e156273b18ce0258a65142cb1374a
@@ -226,7 +233,8 @@ findings:
   - rule: undefined-term
     line: 802
     sha256: 0d3a16c6f9501dd095513072d4c024d3d63cbee42254e667d0e582622fb34b3f
-    verdict: unjudged
+    verdict: false-positive
+    note: a company's name (Goldman Sachs & Co. LLC)
   - rule: use-before-definition
     line: 805
     sha256: fab40bf20cdbfab7ee479bed7dc9898ff8bf6dc5adcdb096f32a3286012ef636
@@ -318,7 +326,8 @@ findings:
   - rule: defined-term-form
     line: 1003
     sha256: 2ec24d5aba320e60b6562432b88c06f5bcc2ef28de47482462171bc4ad6e891d
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: dangling-reference
     line: 1015
     sha256: 49e48db7a89b385f3fc3f65dfba282e93e9f7952f69b0cdc9bf52f9b4fa9fc60
@@ -330,7 +339,8 @@ findings:
   - rule: defined-term-form
     line: 1042
     sha256: f88a7131f2cfc3af35389d12aef340e2c9c08708c38cccc6b39b0a929a7179de
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: defined-term-form
     line: 1042
     sha256: f88a7131f2cfc3af35389d12aef340e2c9c08708c38cccc6b39b0a929a7179de
@@ -415,11 +425,13 @@ findings:
   - rule: defined-term-form
     line: 1204
     sha256: 2301da35294eb0180e8cd5a31f57f8bca93a096fc92fcb2c2a76627de9f2d23e
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: defined-term-form
     line: 1204
     sha256: 5e72c1b92e8267df95f7a0b81744791d2f72011cded4c0fc5ea7a98be5d2c5f9
-    verdict: unjudged
+    verdict: correct
+    note: the defined term written in lower case
   - rule: dangling-reference
     line: 1210
     sha256: 2374d46231db45b404c9687352cc08b62fd21de5b9f62f66accb5697f3a23ddf
@@ -471,7 +483,8 @@ findings:
   - rule: undefined-term
     line: 1225
     sha256: fb2be9bb483dbe6c2d34ffcd659c2bc9baeff81d78c9887c2809e568f055f588
-    verdict: unjudged
+    verdict: false-positive
+    note: a bank's name (Citibank, N.A.)
   - rule: vague-deadline
     line: 1225
     sha256: 92bc80f112df1503f4e37ffbde54b5b68a5b35e29ac66dc037133c6cf3148546
