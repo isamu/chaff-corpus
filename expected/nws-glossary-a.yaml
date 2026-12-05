@@ -177,12 +177,6 @@ findings:
     text: a four character identifier assigned to
     message: '"an a" doubles a word; one of the two is left over'
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 859
-    text: AU)- The mean earth-sun distance, equal
-    message: '"AU" is used without an expansion (10 such acronyms)'
-    verdict: false-positive
-    note: the headword just above (Astronomical Unit) spells it out, and the entry gives the abbreviation (abbrev. AU)
   - rule: hyphen-as-dash
     line: 867
     text: " - Data collection system where cooperat"

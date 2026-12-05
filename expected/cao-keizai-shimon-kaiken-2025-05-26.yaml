@@ -59,12 +59,6 @@ findings:
     message: 「は」で出した主題から述語まで 116 字あります（80 字まで）
     verdict: correct
   - rule: clause-chain
-    line: 109
-    text: 社会の変化に応じて必要なサービスが必要な方に提供され、保険料を抑制せず、公平な負
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: 「に応じて」は動詞を含んだ助詞（社会の変化に応じて）で、節のつなぎ目ではない。これを除くと上限の5節に収まる
-  - rule: clause-chain
     line: 114
     text: 不確実性というと、目の前に霧があって霧が晴れるまで待っているイメージがあるが、実
     message: 一文に節が 9 つつながっています（5 つまで）

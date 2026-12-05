@@ -195,12 +195,6 @@ findings:
     text: NW
     message: '"NW" is used without an expansion (18 such acronyms)'
     verdict: unjudged
-  - rule: concrete-evidence-density
-    line: 436
-    text: ""
-    message: Section "Next steps" has no number, code or link (7 of 22 sections)
-    verdict: false-positive
-    note: a procedural section describing the steps after applying; the reader takes away the procedure, not a claim to back up
   - rule: max-sentence-length
     line: 442
     text: The Department of Veterans Affairs perfo
@@ -216,23 +210,11 @@ findings:
     text: Your responses to the USA Hire Assessmen
     message: '"Your responses to the USA Hire Assessments will be reused for one year (in most cases) from the date you complete an assessment." opens with a noun phrase; the other items in this list open with a verb (1 of 3)'
     verdict: unjudged
-  - rule: concrete-evidence-density
-    line: 539
-    text: ""
-    message: Section "Next steps" has no number, code or link (7 of 22 sections)
-    verdict: false-positive
-    note: a procedural section describing the steps after applying; the reader takes away the procedure, not a claim to back up
   - rule: max-sentence-length
     line: 545
     text: The Department of Veterans Affairs perfo
     message: This sentence runs 54 words (limit 45)
     verdict: unjudged
-  - rule: concrete-evidence-density
-    line: 549
-    text: ""
-    message: Section "Fair and transparent" has no number, code or link (7 of 22 sections)
-    verdict: false-positive
-    note: a web-page boilerplate block of one sentence plus a navigation label (a link text left by the conversion) counted as sentences
   - rule: hyphen-as-dash
     line: 559
     text: " - we have built a team whose primary mo"

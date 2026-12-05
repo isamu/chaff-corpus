@@ -18,93 +18,26 @@ findings:
     message: '"-" stands in for a dash'
     verdict: unjudged
   - rule: undefined-acronym
-    line: 77
-    text: BBC, not B.B.C.
-    message: '"BBC" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    needs: reading
-    note: "a mention, not a use: the guide shows how to write BBC (BBC, not B.B.C.); only reading tells a mention from a use"
-  - rule: undefined-acronym
-    line: 82
-    text: CCTV
-    message: '"CCTV" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: listed under the guide's sentence saying these abbreviations need no explanation; the list mentions them as words
-  - rule: undefined-acronym
-    line: 84
-    text: DVLA
-    message: '"DVLA" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: listed under the guide's sentence saying these abbreviations need no explanation; the list mentions them as words
-  - rule: undefined-acronym
-    line: 86
-    text: GP
-    message: '"GP" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: listed under the guide's sentence saying these abbreviations need no explanation; the list mentions them as words
-  - rule: undefined-acronym
-    line: 92
-    text: MOT
-    message: '"MOT" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: listed under the guide's sentence saying these abbreviations need no explanation; the list mentions them as words
-  - rule: undefined-acronym
-    line: 93
-    text: MP
-    message: '"MP" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: listed under the guide's sentence saying these abbreviations need no explanation; the list mentions them as words
-  - rule: undefined-acronym
-    line: 94
-    text: NHS
-    message: '"NHS" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: listed under the guide's sentence saying these abbreviations need no explanation; the list mentions them as words
-  - rule: undefined-acronym
-    line: 95
-    text: PAYE
-    message: '"PAYE" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: listed under the guide's sentence saying these abbreviations need no explanation; the list mentions them as words
-  - rule: undefined-acronym
-    line: 96
-    text: SORN
-    message: '"SORN" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: listed under the guide's sentence saying these abbreviations need no explanation; the list mentions them as words
-  - rule: undefined-acronym
     line: 106
     text: JPG, PDF or PNG
     message: '"JPG" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: an example in the guide's list of abbreviations that need no explanation (file types, like JPG); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
     needs: reading
-  - rule: undefined-acronym
-    line: 107
-    text: BA, GCSE or PhD
-    message: '"BA" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: an example in the guide's list of abbreviations that need no explanation (qualification abbreviations)
-  - rule: undefined-acronym
-    line: 107
-    text: GCSE or PhD
-    message: '"GCSE" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: an example in the guide's list of abbreviations that need no explanation (qualification abbreviations)
+    note: an example in the guide's list of abbreviations that need no explanation (file types, like JPG); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
   - rule: undefined-acronym
     line: 108
     text: KC or OBE
     message: '"KC" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: an example in the guide's list of abbreviations that need no explanation (letters after names); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
     needs: reading
+    note: an example in the guide's list of abbreviations that need no explanation (letters after names); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
   - rule: undefined-acronym
     line: 108
     text: OBE
     message: '"OBE" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: an example in the guide's list of abbreviations that need no explanation (letters after names); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
     needs: reading
+    note: an example in the guide's list of abbreviations that need no explanation (letters after names); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
   - rule: expletive-construction
     line: 110
     text: There are other abbreviations you do not
@@ -171,7 +104,7 @@ findings:
     text: there is no full stop after the last bul
     message: '"there is ..." appears 6 times (limit 3)'
     verdict: correct
-    note: "the last bullet breaks the list's parallel you-openers with there is; the last bullet has no full stop says it directly"
+    note: the last bullet breaks the list's parallel you-openers with there is; the last bullet has no full stop says it directly
   - rule: which-that-consistency
     line: 407
     text: which apply to the most users and removi
@@ -262,8 +195,8 @@ findings:
     text: EC should be used when it’s EC directive
     message: '"EC" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: the entry's heading just above writes out European Community; a heading that only writes the name (Official languages above OL, judged correct elsewhere) does not tie letters to it, so only reading tells this entry from that one
     needs: reading
+    note: the entry's heading just above writes out European Community; a heading that only writes the name (Official languages above OL, judged correct elsewhere) does not tie letters to it, so only reading tells this entry from that one
   - rule: hyphen-as-dash
     line: 1027
     text: " - you’ll get points on your licence, go"
@@ -290,8 +223,8 @@ findings:
     text: LA.
     message: '"LA" is used without an expansion (32 such acronyms)'
     verdict: false-positive
-    note: the entry's heading just above writes out local authority, and the line tells the reader not to use LA; a heading that only writes the name (Official languages above OL, judged correct elsewhere) does not tie letters to it, so only reading tells this entry from that one
     needs: reading
+    note: the entry's heading just above writes out local authority, and the line tells the reader not to use LA; a heading that only writes the name (Official languages above OL, judged correct elsewhere) does not tie letters to it, so only reading tells this entry from that one
   - rule: hyphen-as-dash
     line: 1552
     text: " - you do not need to spell it out."
@@ -364,12 +297,6 @@ findings:
     text: " - say what it is in plain English: a te"
     message: '"-" stands in for a dash'
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 2180
-    text: RTI’ or use the abbreviation, for exampl
-    message: '"RTI" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: a sentence about the abbreviation, telling the reader not to use it; the same sentence writes real time
   - rule: dangling-reference
     line: 2330
     text: section 2

@@ -23,7 +23,7 @@ findings:
     text: 古くから指摘されているのは査読者の不正で、ライバルの論文を査読でわざと却下したり
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "a verb stopped by a comma before といった (〜する、といった行為) is counted; it closes the description that といった names, not a chained clause"
+    note: a verb stopped by a comma before といった (〜する、といった行為) is counted; it closes the description that といった names, not a chained clause
   - rule: topic-predicate-distance
     line: 33
     text: 古くから指摘されているのは査読者の不正で、ライバルの論文を査読でわざと却下したり
@@ -110,7 +110,7 @@ findings:
     text: 当初は、投稿論文に対するコメントを2人の研究者が執筆し、それを同協会の発行する別
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "verbs stopped by a comma before という (〜する、という制度) are counted; they close the content that という names, not chained clauses"
+    note: verbs stopped by a comma before という (〜する、という制度) are counted; they close the content that という names, not chained clauses
   - rule: topic-predicate-distance
     line: 115
     text: この議論の過程で、NSFや公聴会で意見を聞かれた科学者らの多くは、助成対象を審査
@@ -121,7 +121,7 @@ findings:
     text: これも逆に言えば、米国での一連の動向がなければ、外部の専門家が審査する、現在のよ
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "と同時に is counted as a conditional と; without it the sentence is at the limit"
+    note: と同時に is counted as a conditional と; without it the sentence is at the limit
   - rule: topic-predicate-distance
     line: 117
     text: これも逆に言えば、米国での一連の動向がなければ、外部の専門家が審査する、現在のよ

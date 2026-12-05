@@ -241,11 +241,6 @@ findings:
     text: 下記の表となる。
     message: 「下記の表」ではなく、番号で指してください（この文書は表に番号を付けています）
     verdict: correct
-  - rule: undefined-acronym
-    line: 268
-    text: MPLライセンスへと変更した。準コピーレフトのライセンスを選択することで、企業が
-    message: 「MPL」が説明なしで使われています（説明のない略語 6 個）
-    verdict: unjudged
   - rule: pseudo-heading
     line: 275
     text: "**(1) ライセンスの選定**"
@@ -263,11 +258,6 @@ findings:
     text: １つのライセンスでは、OSS化の趣旨や運用の際の実態と適合できない場合には、複数
     message: 全角の「１」と書いています（この文書はふつう半角の「1」。30 箇所のうち 6 箇所が違う）
     verdict: correct
-  - rule: undefined-acronym
-    line: 283
-    text: GPLと不整合となるライセンスを選定した際に、GPLを用いる関連ソースコードとの
-    message: 「GPL」が説明なしで使われています（説明のない略語 6 個）
-    verdict: unjudged
   - rule: image-alt-text
     line: 294
     text: "![](https://i.imgur.com/qqLEMet.png)"
@@ -293,11 +283,6 @@ findings:
     text: )**
     message: 括弧を「)」と書いています（この文書はふつう「）」。72 箇所のうち 6 箇所が違う）
     verdict: correct
-  - rule: undefined-acronym
-    line: 319
-    text: GDPR等）が含まれる場合は、利用者に責任があるものとし、都は一切の責任を負わな
-    message: 「GDPR」が説明なしで使われています（説明のない略語 6 個）
-    verdict: unjudged
   - rule: orthographic-variant
     line: 320
     text: 又は利用不可となる可能性がありますので、あらかじめご了承願います。

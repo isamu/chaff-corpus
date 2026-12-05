@@ -27,11 +27,6 @@ findings:
     line: 79
     sha256: 62809f7f6aa877745a571c9120c4e8374b6b38026a06ace975ab07e553ef2e04
     verdict: unjudged
-  - rule: undefined-term
-    line: 130
-    sha256: 17537b4ccbc1be80f45d1a13f9b3b0a640d3802844f9b7ee234488d51ad8a130
-    verdict: false-positive
-    note: the end of an agency's name (Committee on Foreign Investment in the United States), read from the word after "on"
   - rule: use-before-definition
     line: 154
     sha256: bd9cfc2a33d4cab1e73a284069b7778d886bff93bba2aa8ab77652a7d7398480
@@ -53,16 +48,6 @@ findings:
     line: 292
     sha256: 5acbc390fc22ca0bdee3ba799f7d150e1d525aa716b3fe1199cabe1423a9e7ff
     verdict: correct
-  - rule: defined-term-form
-    line: 334
-    sha256: 6a3b51266d2b5dd3d98efe38dbc54e8377c3cdbe3921ef9f82a06a7822229c61
-    verdict: false-positive
-    note: '"Taxing Authority" is a defined term of its own, not "Tax" made longer'
-  - rule: defined-term-form
-    line: 337
-    sha256: cde1fb455bf391181d6283d9bc863aca4bc2d4950a3fd536d2ff1b7871614a7b
-    verdict: false-positive
-    note: '"Taxing Authority" is a defined term of its own (this is its definition), not "Tax" made longer'
   - rule: dangling-reference
     line: 343
     sha256: 9fb7202797258c0f1c778ce914a753f7f1eeebca75db9e64b39f916c4f5a0719
@@ -172,16 +157,6 @@ findings:
     line: 631
     sha256: f41afb1ccc9a0f0478540e11e9f56a7b5dc0e6f13396f205d1e594f78d840206
     verdict: unjudged
-  - rule: defined-term-form
-    line: 655
-    sha256: 2e9eeca59733de5f07123e1bb6306b4219f6e5cbd1c6d528eb5b0d31f421bd33
-    verdict: false-positive
-    note: '"Taxing Authority" is a defined term of its own, not "Tax" made longer'
-  - rule: defined-term-form
-    line: 655
-    sha256: f4215294b17465ed9e782675eeb0787f0464832c97c6cff2972f1f755ff5052f
-    verdict: false-positive
-    note: '"Taxing Authority" is a defined term of its own, not "Tax" made longer'
   - rule: max-paragraph-length
     line: 655
     sha256: e11af9017ce6de19f7dd1bcacb3b86126e5e156273b18ce0258a65142cb1374a
@@ -230,11 +205,6 @@ findings:
     line: 802
     sha256: fb80dac12b1d2ec80f8bf1a6f8d759b3170f34595bd0ef2591463e28466dab79
     verdict: unjudged
-  - rule: undefined-term
-    line: 802
-    sha256: 0d3a16c6f9501dd095513072d4c024d3d63cbee42254e667d0e582622fb34b3f
-    verdict: false-positive
-    note: a company's name (Goldman Sachs & Co. LLC)
   - rule: use-before-definition
     line: 805
     sha256: fab40bf20cdbfab7ee479bed7dc9898ff8bf6dc5adcdb096f32a3286012ef636
@@ -480,11 +450,6 @@ findings:
     line: 1225
     sha256: 41a79c35dec64bed3d3d94ab3be66d459e1419ed93c9ebbec2230562613fb4ca
     verdict: unjudged
-  - rule: undefined-term
-    line: 1225
-    sha256: fb2be9bb483dbe6c2d34ffcd659c2bc9baeff81d78c9887c2809e568f055f588
-    verdict: false-positive
-    note: a bank's name (Citibank, N.A.)
   - rule: vague-deadline
     line: 1225
     sha256: 92bc80f112df1503f4e37ffbde54b5b68a5b35e29ac66dc037133c6cf3148546

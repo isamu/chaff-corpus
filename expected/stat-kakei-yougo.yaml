@@ -31,12 +31,6 @@ findings:
     text: すなわち、調整係数を用いて地域間の補正を行った後、調査世帯の属性分布の偏りを、労
     message: この文は 142 文字あります（140 文字まで）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 177
-    text: 月々の1世帯当たりの世帯人員、世帯主の年齢階級別消費支出額を基準年の世帯分布で加
-    message: 「年齢階級別消費支出額」は漢字が 10 字続いています（8 字まで）
-    verdict: false-positive
-    note: a fixed statistical term (年齢階級別消費支出額) that cannot be split
   - rule: no-doubled-joshi
     line: 187
     text: の季節調整値の計算の際に、当該年の12月までのデータから計算される季節指数を用い

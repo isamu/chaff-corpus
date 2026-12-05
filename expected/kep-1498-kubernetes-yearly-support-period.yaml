@@ -53,7 +53,7 @@ findings:
     text: There are many unknowns about changing t
     message: '"There is ..." appears 8 times (limit 3)'
     verdict: correct
-    note: "\"There are many unknowns about changing the support windows\" opens on an empty there"
+    note: '"There are many unknowns about changing the support windows" opens on an empty there'
   - rule: max-sentence-length
     line: 98
     text: There are many unknowns about changing t
@@ -84,7 +84,7 @@ findings:
     text: It is currently specified that oldest re
     message: '"It is ..." appears 8 times (limit 3)'
     verdict: correct
-    note: "\"It is currently specified that ...\" is an anticipatory it with a passive and a that-clause; the agent is dropped"
+    note: '"It is currently specified that ..." is an anticipatory it with a passive and a that-clause; the agent is dropped'
   - rule: undefined-acronym
     line: 158
     text: CVE or upgrade issue is encountered and
@@ -111,13 +111,13 @@ findings:
     text: There is discussion beyond this KEP for
     message: '"There is ..." appears 8 times (limit 3)'
     verdict: correct
-    note: "\"There is discussion beyond this KEP\" opens on an empty there"
+    note: '"There is discussion beyond this KEP" opens on an empty there'
   - rule: expletive-construction
     line: 205
     text: It is recognized that this is currently
     message: '"It is ..." appears 8 times (limit 3)'
     verdict: correct
-    note: "\"It is recognized that this is currently a pain point\" drops who recognises it"
+    note: '"It is recognized that this is currently a pain point" drops who recognises it'
   - rule: heading-echo
     line: 213
     text: Unchanged from existing Kubernetes proje
@@ -133,19 +133,19 @@ findings:
     text: There is a risk this KEP is a slippery s
     message: '"There is ..." appears 8 times (limit 3)'
     verdict: correct
-    note: "\"There is a risk this KEP is a slippery slope\" opens on an empty there"
+    note: '"There is a risk this KEP is a slippery slope" opens on an empty there'
   - rule: expletive-construction
     line: 247
     text: There is a finite limit to the resources
     message: '"There is ..." appears 8 times (limit 3)'
     verdict: correct
-    note: "\"There is a finite limit to the resources\" opens on an empty there"
+    note: '"There is a finite limit to the resources" opens on an empty there'
   - rule: expletive-construction
     line: 249
     text: There is already active community resist
     message: '"There is ..." appears 8 times (limit 3)'
     verdict: correct
-    note: "\"There is already active community resistance\" opens on an empty there"
+    note: '"There is already active community resistance" opens on an empty there'
   - rule: bare-url-mix
     line: 260
     text: https://kubernetes.io/docs/concepts/over
@@ -186,4 +186,4 @@ findings:
     text: It is possible that the cadence is slowe
     message: '"It is ..." appears 8 times (limit 3)'
     verdict: correct
-    note: "\"It is possible that the cadence is slowed\" is an anticipatory it with a that-clause"
+    note: '"It is possible that the cadence is slowed" is an anticipatory it with a that-clause'

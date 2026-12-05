@@ -106,12 +106,6 @@ findings:
     text: また，大学等が提供する授業科目等を学生が自らの希望に応じて適宜選択し単位を修得す
     message: 「適宜」など、あいまいな語が 1000 字あたり 3 個あります（2 個まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 48
-    text: このように様々な履修形態上の工夫が行われているものの，正規の学生として卒業・修了
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: "the compound particle に応じて is counted twice as a て join; few real clauses remain"
   - rule: max-sentence-length
     line: 48
     text: このように様々な履修形態上の工夫が行われているものの，正規の学生として卒業・修了
@@ -298,11 +292,6 @@ findings:
     line: 84
     text: 今後，社会，経済の各分野において，世界的規模での競争が激化するとともに，国際的な
     message: 一文に「〜的」が 5 個あります（2 個まで）
-    verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 85
-    text: 平成13年度現在，4大学4研究科4専攻（一橋大学大学院国際企業戦略研究科経営・金
-    message: 「京都大学大学院医学研究科社会健康医学系専攻」は漢字が 21 字続いています（10 字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 85
@@ -603,7 +592,7 @@ findings:
     text: また，現在通信制修士課程を開設している大学院においては，社会人が主な対象であり，
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "the compound particle と比較して is counted as a て join; without it the sentence is at the limit"
+    note: the compound particle と比較して is counted as a て join; without it the sentence is at the limit
   - rule: max-sentence-length
     line: 128
     text: また，大学院における研究指導についても，通学制では「直接の対面指導を行うことが原
@@ -647,17 +636,6 @@ findings:
     text: 研究を行う能力を備えていると考えており，通信制博士課程の制度化を望んでいる。通信
     message: 「研究を行う」は「研究する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 128
-    text: また，現在通信制修士課程を開設している大学院においては，社会人が主な対象であり，
-    message: 「は」で出した主題から述語まで 96 字あります（80 字まで）
-    verdict: unjudged
-  - rule: clause-chain
-    line: 129
-    text: 今後，我が国の大学院においては，社会人の多様な学習需要への対応を積極的に図ってい
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: "the compound particle に基づき is counted as a comma-stopped verb; without it the sentence is at the limit"
   - rule: comparative-without-baseline
     line: 129
     text: より高度な研究を行う機会を拡大し，社会の多様な方面で活躍し得る高度の能力と豊かな

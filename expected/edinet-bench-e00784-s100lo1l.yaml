@@ -47,11 +47,6 @@ findings:
     message: 「行っております。」が 20 回出てきます（5 回まで）
     verdict: correct
     note: re-judged by the maintainer's policy, the rule's not_flagged says an ending scattered through a document, or one holding a verb with content, is still a phrasing, and 行っております。 is both
-  - rule: max-sentence-length
-    line: 17
-    text: (2）提出会社の状況   2021年３月31日現在従業員数（人）平均年齢（歳）平
-    message: この文は 165 文字あります（140 文字まで）
-    verdict: unjudged
   - rule: topic-predicate-distance
     line: 17
     text: 当社の労働組合は日本化学工業労働組合と称し、本社及び工場ごとに支部が置かれ、20
@@ -237,11 +232,6 @@ findings:
     text: (1）提出会社2021年３月31日現在 事業所名（所在地）セグメントの名称設備の
     message: この文は 857 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: max-sentence-length
-    line: 37
-    text: (2）国内子会社2021年３月31日現在 会社名事業所名（所在地）セグメントの名
-    message: この文は 196 文字あります（140 文字まで）
-    verdict: unjudged
   - rule: unbalanced-bracket
     line: 37
     text: )22,591－(注)１．帳簿価額のうち「その他」は、工具、器具及び備品、リース
@@ -286,11 +276,6 @@ findings:
     line: 61
     text: ②【自己株式等】    2021年３月31日現在所有者の氏名又は名称所有者の住所
     message: 「日本化学工業株式会社東京都江東区亀戸九丁目」は漢字が 21 字続いています（10 字まで）
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 69
-    text: （3）【株主総会決議又は取締役会決議に基づかないものの内容】区分株式数（株）価額
-    message: この文は 153 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 73

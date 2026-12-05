@@ -12,6 +12,12 @@ findings:
     message: "\"it's\" is written \"it is\" elsewhere in the document"
     verdict: correct
   - rule: title-case-consistency
+    line: 40
+    text: ""
+    message: This heading's capitalisation differs from the rest (2 in this document)
+    verdict: correct
+    note: "\"that\" is lower-case in a Title Case heading, like line 46; found by chaffjs 0.55.0"
+  - rule: title-case-consistency
     line: 46
     text: ""
     message: This heading's capitalisation differs from the rest (1 in this document)

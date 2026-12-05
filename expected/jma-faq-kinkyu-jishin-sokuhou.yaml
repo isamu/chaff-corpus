@@ -11,12 +11,6 @@ findings:
     text: （詳しくは、「緊急地震速報（警報）の内容・発表条件」をご覧ください。）
     message: 括弧が 3 重になっています（2 重まで）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 11
-    text: 気象庁は、最大震度が５弱以上または最大長周期地震動階級が３以上と予想された場合に
-    message: 「最大長周期地震動階級」は漢字が 10 字続いています（8 字まで）
-    verdict: false-positive
-    note: 「最大長周期地震動階級」は気象庁の用語
   - rule: topic-predicate-distance
     line: 11
     text: 気象庁は、最大震度が５弱以上または最大長周期地震動階級が３以上と予想された場合に
@@ -73,12 +67,6 @@ findings:
     text: また、地震による強い揺れは、東北地方太平洋沖地震のように数分続く事例もありますが
     message: 一文に節が 7 つつながっています（5 つまで）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 47
-    text: また、地震による強い揺れは、東北地方太平洋沖地震のように数分続く事例もありますが
-    message: 「東北地方太平洋沖地震」は漢字が 10 字続いています（8 字まで）
-    verdict: false-positive
-    note: 「東北地方太平洋沖地震」は気象庁が定めた地震の名前
   - rule: topic-predicate-distance
     line: 47
     text: また、地震による強い揺れは、東北地方太平洋沖地震のように数分続く事例もありますが
@@ -89,9 +77,3 @@ findings:
     text: 5～10回程度）発表されます。
     message: 半角の「5」と書いています（この文書はふつう全角の「５」。15 箇所のうち 1 箇所が違う）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 54
-    text: 「緊急地震速報（警報）」は、特に強い地震が発生した場合（最大震度が５弱以上または
-    message: 「最大長周期地震動階級」は漢字が 10 字続いています（8 字まで）
-    verdict: false-positive
-    note: 「最大長周期地震動階級」は気象庁の用語

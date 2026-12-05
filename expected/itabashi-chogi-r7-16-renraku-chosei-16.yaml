@@ -24,8 +24,9 @@ findings:
     note: five agenda items (10) to (14) run together in one 172-character heading
   - rule: unbalanced-bracket
     line: 162
-    what: a closing corner bracket with no opening one, in the title of agenda item 11 inside the merged heading
-    verdict: missed
+    sha256: cf32aaf8d13f52d2e9c38592eb1955b0d0622ea798f7868636f04fe1afb724fa
+    verdict: correct
+    note: a closing corner bracket with no opening one, in the title of agenda item 11 inside the merged heading; found by chaffjs 0.55.0
   - rule: max-sentence-length
     line: 166
     sha256: 1877db5f15c0135c6ad49d99ebfd20a7b317e1b764ebc28b0c2b476a21cd109a

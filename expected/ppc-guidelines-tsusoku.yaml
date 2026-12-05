@@ -121,12 +121,6 @@ findings:
     text: ③ 「精神保健及び精神障害者福祉に関する法律（昭和25年法律第123号）にいう精
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 581
-    text: 関わる場合には、契約等の実態によって、どの個人情報取扱事業者が開示等に応じる権限
-    message: 「関わる」と書いています（この文書はふつう「かかわる」と書く語です。33 箇所のうち 1 箇所が違う）
-    verdict: false-positive
-    note: "the verb 関わる is compared with the set phrase にかかわらず, which is every かかわ in the document"
   - rule: duplicate-definition
     line: 591
     text: 「個人に関する情報」とは、ある個人の身体、財産、職種、肩書等の属性に関して、事実
@@ -578,6 +572,12 @@ findings:
     text: ）「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」につい
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 3386
+    text: )】
+    message: 「（」を「)」で閉じています（全角と半角が違います）
+    verdict: correct
+    note: "a full-width opening bracket closed by a half-width one; found by chaffjs 0.55.0"
   - rule: topic-predicate-distance
     line: 3390
     text: ２　個人情報取扱事業者は、仮名加工情報を作成したとき、又は仮名加工情報及び当該仮
@@ -593,7 +593,7 @@ findings:
     text: １　委員会は、個人情報取扱事業者が第18条から第20条まで、第21条（第1項、第
     message: 一文に節が 11 つつながっています（8 つまで）
     verdict: false-positive
-    note: "provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses"
+    note: provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses
   - rule: topic-predicate-distance
     line: 3543
     text: １　委員会は、個人情報取扱事業者が第18条から第20条まで、第21条（第1項、第
@@ -609,7 +609,7 @@ findings:
     text: すなわち、本ガイドラインの中で、「しなければならない」及び「してはならない」と記
     message: 一文に節が 11 つつながっています（8 つまで）
     verdict: false-positive
-    note: "provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses"
+    note: provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses
   - rule: repeated-conjunction
     line: 3595
     text: ただし、上記に定める各主体は、安全管理措置、苦情処理等、個人情報等の適正な取扱い

@@ -81,6 +81,12 @@ findings:
     message: "\"don't\" is written differently from the rest of the document"
     verdict: correct
     note: the page writes 'do not' three times and 'don’t' once
+  - rule: title-case-consistency
+    line: 85
+    text: ""
+    message: This heading's capitalisation differs from the rest (2 in this document)
+    verdict: correct
+    note: "a Title Case heading (Variable Day) among sentence-case headings, like the OPM Fact Sheets heading judged correct; found by chaffjs 0.55.0"
   - rule: doubled-word
     line: 87
     text: work can be slightly longer or shorter t

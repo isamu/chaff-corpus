@@ -56,12 +56,6 @@ findings:
     text: 第七十一条　行政機関の長等は、外国（本邦の域外にある国又は地域をいう。以下この条
     message: 「は」で出した主題から述語まで 395 字あります（200 字まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 487
-    text: ４　行政機関の長等は、仮名加工情報を取り扱うに当たっては、法令に基づく場合を除き
-    message: 一文に節が 9 つつながっています（8 つまで）
-    verdict: false-positive
-    note: "the prohibition 〜してはならない is counted as a て join; without it the sentence is at the limit"
   - rule: topic-predicate-distance
     line: 487
     text: ４　行政機関の長等は、仮名加工情報を取り扱うに当たっては、法令に基づく場合を除き
@@ -102,7 +96,7 @@ findings:
     text: 第百四十八条　委員会は、個人情報取扱事業者が第十八条から第二十条まで、第二十一条
     message: 一文に節が 11 つつながっています（8 つまで）
     verdict: false-positive
-    note: "provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses"
+    note: provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses
   - rule: topic-predicate-distance
     line: 954
     text: 第百四十八条　委員会は、個人情報取扱事業者が第十八条から第二十条まで、第二十一条

@@ -34,22 +34,7 @@ findings:
     line: 122
     sha256: 316bc8647cb1a54b63f8ade35f27f5b45808beb468cd6c549770875173a69d2a
     verdict: correct
-  - rule: no-doubled-joshi
-    line: 123
-    sha256: 92d20920454969f8532bde499c35e031eb2a96fb8773d0e99e55b5b857dc0ca4
-    verdict: false-positive
-    note: three の across a coordination with や (AのBのCやDのE), not one genitive chain
-  - rule: comparative-without-baseline
-    line: 128
-    sha256: 95f68782dc94455f847415dde6501da5ef255caa88d46f736f1d824ccc2b8aa9
-    verdict: false-positive
-    note: the baseline (without the shared notes) is given by the sentence itself
   - rule: latin-spacing
     line: 132
     sha256: 1c7cf2d74ec40d94555434cd75e6855b4179f881c4c612c90a5a6b588e937042
     verdict: correct
-  - rule: undefined-acronym
-    line: 132
-    sha256: 4b890abb48e4181ed8e484350f15bff3c499c05300faaba6829791fa57ad6bf9
-    verdict: false-positive
-    note: a department's proper name, introduced in the same sentence as its design department

@@ -3,8 +3,10 @@ chaff: 0.36.0
 findings:
   - rule: agreement-slip
     line: 94
-    what: "'how to safely watch and photography wildlife': the noun photography where the verb photograph is meant"
-    verdict: missed
+    text: to safely watch and photography wildlife
+    message: '"to safely watch and photography" puts a noun where a second verb belongs ("photograph" may be meant)'
+    verdict: correct
+    note: "'how to safely watch and photography wildlife': the noun photography where the verb photograph is meant; found by chaffjs 0.55.0"
   - rule: heading-level-skip
     line: 100
     text: "#### Play these Trail Games"

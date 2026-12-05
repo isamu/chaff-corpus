@@ -1,26 +1,6 @@
 id: moriguchi-satsuki-gakuen-ijime-houshin
 chaff: 0.34.0
 findings:
-  - rule: max-sentence-length
-    line: 5
-    sha256: 550d52da9ce26c646487d9611acee9869c56a085f35c538b8cbcbc6ac2cae04a
-    verdict: false-positive
-    note: a statute provision quoted verbatim makes up most of the sentence's length
-  - rule: max-sentence-length
-    line: 9
-    sha256: 556df6dc509012edcfe71665c9df5ff400697e4496d1120b276a79a4d97e0807
-    verdict: false-positive
-    note: two statute provisions quoted verbatim, each followed by its citation in brackets; the boundary after the citation is not seen and the quotes make up the length
-  - rule: concrete-evidence-density
-    line: 11
-    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-    verdict: false-positive
-    note: a section of a school policy (examples, members, roles, procedures) that describes by nature and needs no figures, code or links
-  - rule: concrete-evidence-density
-    line: 46
-    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-    verdict: false-positive
-    note: a section of a school policy (examples, members, roles, procedures) that describes by nature and needs no figures, code or links
   - rule: no-doubled-joshi
     line: 51
     sha256: c2afe2536fea2fb75e78b3d4caff763ab1125ff680f45e29f10c2c179e230f32

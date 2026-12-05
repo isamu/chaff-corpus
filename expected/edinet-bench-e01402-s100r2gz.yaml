@@ -77,11 +77,6 @@ findings:
     text: ＨＤＤ用サスペンション関連製品の生産設備設計・製造及び製造受託を行っております。
     message: 全角の「ＨＤＤ」と書いています（この文書はふつう半角の「HDD」。197 箇所のうち 23 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 13
-    text: 役員の兼任等…無しサンコール菊池株式会社熊本県菊池市70自動車関連製品の製造及び
-    message: 「菊池株式会社熊本県菊池市」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
   - rule: bracket-width-consistency
     line: 17
     text: )管理職に占める女性労働者の割合、男性労働者の育児休業取得率及び労働者の男女の賃
@@ -111,17 +106,6 @@ findings:
     line: 17
     text: 組合の名称　　　サンコール労働組合　　　組合員数 515名組織の状況　　　単一組
     message: 「提出会社当事業年度補足説明管理職」は漢字が 16 字続いています（10 字まで）
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 17
-    text: 　(1) 連結会社の状況2023年３月31日現在 製品区分の名称セグメントの名称
-    message: この文は 234 文字あります（140 文字まで）
-    verdict: false-positive
-    note: a flattened table (headcount by segment) read as one sentence
-  - rule: max-sentence-length
-    line: 17
-    text: (2) 提出会社の状況   2023年３月31日現在従業員（人）平均年齢（歳）平
-    message: この文は 197 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 17
@@ -544,11 +528,6 @@ findings:
     text: ＨＤＤ用サスペンションプリンター関連通信関連その他製品1,7275,633183
     message: 全角の「ＨＤＤ」と書いています（この文書はふつう半角の「HDD」。197 箇所のうち 23 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 37
-    text: (1) 提出会社2023年３月31日現在事業所名（所在地）セグメントの名称製品区
-    message: 「日本材料関連製品自動車関連製品」は漢字が 15 字続いています（10 字まで）
-    verdict: unjudged
   - rule: max-sentence-length
     line: 37
     text: (1) 提出会社2023年３月31日現在事業所名（所在地）セグメントの名称製品区
@@ -623,11 +602,6 @@ findings:
     line: 69
     text: １０（注）　当期間における取得自己株式には、2023年６月１日からこの有価証券報
     message: 全角の「１０」と書いています（この文書はふつう半角の「10」。705 箇所のうち 2 箇所が違う）
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 69
-    text: (3) 【株主総会決議又は取締役会決議に基づかないものの内容】　会社法第155条
-    message: この文は 169 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 73
@@ -850,12 +824,6 @@ findings:
     text: ４．会計方針に関する事項(1) 重要な資産の評価基準及び評価方法① 有価証券　そ
     message: 「は」で出した主題から述語まで 233 字あります（80 字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 121
-    text: 当社グループは、主として自動車分野、電子情報通信分野における製品等の製造及び販売
-    message: 「は」で出した主題から述語まで 138 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic is answered by the predicate of the first clause; the distance is measured on to the predicate of a later clause with its own topic (については)
   - rule: max-sentence-length
     line: 125
     text: １．連結の範囲に関する事項連結子会社の数　11社連結子会社の名称サンコールエンジ

@@ -6,11 +6,6 @@ findings:
     text: （現　京三エレコス株式会社）を設立。1964年４月京三興業株式会社を設立。197
     message: 丸括弧を、全角で 127 箇所、半角で 237 箇所書いています。この文書には書き方が二通りあります
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 5
-    text: 1962年12月京三電設工業株式会社（現　京三エレコス株式会社）を設立。1964
-    message: 「月京三電設工業株式会社」は漢字が 11 字続いています（10 字まで）
-    verdict: unjudged
   - rule: max-paragraph-length
     line: 5
     text: ２ 【沿革】1917年９月商号を東京電機工業株式会社と称し、東京神田淡路町に創立
@@ -40,11 +35,6 @@ findings:
     line: 13
     text: ４ 【関係会社の状況】　名称住所資本金(百万円)主要な事業の内容議決権の所有(被
     message: この文は 867 文字あります（140 文字まで）
-    verdict: unjudged
-  - rule: repeated-sentence-ending
-    line: 13
-    text: ３　京三システム株式会社2022年10月25日に清算を結了いたしました。
-    message: 「〜いたしました」で終わる文が 3 文続いています（2 文まで）
     verdict: unjudged
   - rule: undefined-acronym
     line: 13
@@ -110,11 +100,6 @@ findings:
     line: 17
     text: ２　「育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律」（平成
     message: この文は 154 文字あります（140 文字まで）
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 17
-    text: ② 連結子会社2023年３月31日現在 当事業年度補足説明名称管理職に占める女性
-    message: この文は 198 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 17
@@ -360,11 +345,6 @@ findings:
     message: 「株式会社京三製作所横浜市鶴見区平安町二丁目」は漢字が 21 字続いています（10 字まで）
     verdict: unjudged
   - rule: max-sentence-length
-    line: 69
-    text: （３）【株主総会決議又は取締役会決議に基づかないものの内容】 区分株式数(株)価
-    message: この文は 149 文字あります（140 文字まで）
-    verdict: unjudged
-  - rule: max-sentence-length
     line: 73
     text: （４）【取得自己株式の処理状況及び保有状況】 区分当事業年度当期間株式数(株)処
     message: この文は 247 文字あります（140 文字まで）
@@ -454,7 +434,7 @@ findings:
     text: 事会において解散および清算することを決議し、清算手続を進めてまいりましたが、20
     message: 「事」と書いています（この文書はふつう「ごと」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: false-positive
-    note: "the 事 of 董事会 (a Chinese company's board) read as ごと"
+    note: the 事 of 董事会 (a Chinese company's board) read as ごと
   - rule: orthographic-variant
     line: 117
     text: 手続を進めてまいりましたが、2022年12月13日に清算を結了いたしましたので、
