@@ -619,12 +619,6 @@ findings:
     message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「支援を行う」は「支援する」で足りる
-  - rule: max-kanji-continuous
-    line: 297
-    text: あわせて、介護保険制度において、被災者を経済的に支援する観点から、東京電力福島第
-    message: 「東京電力福島第一原子力発電所事故」は漢字が 16 字続いています（10 字まで）
-    verdict: false-positive
-    note: 固有の事故の名前
   - rule: max-sentence-length
     line: 297
     text: あわせて、介護保険制度において、被災者を経済的に支援する観点から、東京電力福島第

@@ -21,12 +21,6 @@ findings:
     text: そこで，被上告人はG弁護士に対し，本件建物の売却についての疑問等を指摘し，造作買
     message: 「は」で出した主題から述語まで 208 字あります（200 字まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 69
-    text: 被上告人は，Eにも，Dにも，その主張に係る前記2 (2) コ記載の意図を説明する
-    message: 一文に節が 9 つつながっています（8 つまで）
-    verdict: false-positive
-    note: "the compound particle をもって is counted as a て join; without it the sentence is at the limit"
   - rule: doubled-word
     line: 82
     text: かがわれない。

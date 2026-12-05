@@ -6,17 +6,6 @@ findings:
     text: ",..."
     message: 'Punctuation is doubled: ",..."'
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 48
-    text: JHA.
-    message: '"JHA" is used without an expansion (4 such acronyms)'
-    verdict: false-positive
-    note: JHA is part of the instrument's number (Council Framework Decision 2008/977/JHA)
-  - rule: undefined-acronym
-    line: 191
-    text: FOI public authority, see Chapter 3 of t
-    message: '"FOI" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
   - rule: doubled-punctuation
     line: 202
     text: ",..."
@@ -236,11 +225,6 @@ findings:
     line: 3508
     text: ;...
     message: 'Punctuation is doubled: ";..."'
-    verdict: unjudged
-  - rule: undefined-acronym
-    line: 3525
-    text: NHS foundation trust;
-    message: '"NHS" is used without an expansion (4 such acronyms)'
     verdict: unjudged
   - rule: doubled-punctuation
     line: 3544

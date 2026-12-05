@@ -13,12 +13,6 @@ findings:
     message: 「なくはありません」は二重否定です
     verdict: correct
     note: 「できなくはありませんが」は二重否定で、「できますが」で足りる
-  - rule: clause-chain
-    line: 69
-    text: GitHub Actionsを使って自動化しても良いのですが、とりあえずローカル
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: 「しても良い」は許可を言う一つの述語で、節のつなぎ目ではない。これを除くと上限の5節に収まる
   - rule: no-doubled-joshi
     line: 73
     text: の最初の三回分のディレクトリ構造は以下のようになっています。

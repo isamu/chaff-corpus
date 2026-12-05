@@ -7,6 +7,11 @@ findings:
     message: Section length varies by only 21% (want at least 35%)
     verdict: correct
     note: a short personal essay cut into four headed sections of one size; a reader takes the template outline as generated
+  - rule: inline-triad
+    line: 11
+    text: scrambled eggs, roasted vegetables, a ba
+    message: '"scrambled eggs, roasted vegetables, a basic tomato soup" and other threes strung on commas: 7 per 1000 words (limit 3)'
+    verdict: unjudged
   - rule: ai-generated-composite
     line: 15
     text: I began to understand that salt isn't ju
@@ -19,12 +24,22 @@ findings:
     message: "\"isn't just\" and other contrast frames: 7.3% of sentences (limit 4.8%)"
     verdict: correct
     note: contrast-framing does not match these forms (isn't just about; wasn't X. It was Y; don't X. They Y); found by lab main; found by chaffjs 0.40.0
+  - rule: inline-triad
+    line: 15
+    text: an onion, some garlic, a little oil in a
+    message: '"an onion, some garlic, a little oil in a pan" and other threes strung on commas: 7 per 1000 words (limit 3)'
+    verdict: unjudged
   - rule: contrast-framing
     line: 21
     text: What surprised me most wasn't the food i
     message: "\"wasn't\" and other contrast frames: 7.3% of sentences (limit 4.8%)"
     verdict: correct
     note: found by lab main; found by chaffjs 0.40.0
+  - rule: inline-triad
+    line: 21
+    text: I was chopping, stirring, paying attenti
+    message: '"I was chopping, stirring, paying attention" and other threes strung on commas: 7 per 1000 words (limit 3)'
+    verdict: unjudged
   - rule: contrast-framing
     line: 23
     text: But people don't really come over for th
@@ -33,9 +48,10 @@ findings:
     note: found by lab main; found by chaffjs 0.40.0
   - rule: inline-triad
     line: 23
-    what: 'inline triads: "the table, the conversation, the feeling of being cared for"; "cooking, a language, or an instrument" (29); "scrambled eggs, roasted vegetables, a basic tomato soup" (11)'
-    verdict: missed
-    note: "moved from rule-of-three to the rule built for this shape (lab PR 2992): inline triads in prose"
+    text: They come for the table, the conversatio
+    message: '"They come for the table, the conversation, the feeling of being cared for" and other threes strung on commas: 7 per 1000 words (limit 3)'
+    verdict: correct
+    note: "moved from rule-of-three to the rule built for this shape (lab PR 2992): inline triads in prose; found by chaffjs 0.55.0"
   - rule: test:moral-ending
     line: 29
     what: the moral for the reader ("I'd gently suggest that it isn't", "one of the quiet joys of life") and the quip "just a really good bowl of soup" (31)

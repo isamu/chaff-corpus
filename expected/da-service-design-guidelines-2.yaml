@@ -147,7 +147,7 @@ findings:
     text: 例えばイラストや事例を増やす、全部読まずとも必要に応じて読めるようにする、最低限
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "the compound particle に応じて is counted as a て join; without it the sentence is at the limit"
+    note: the compound particle に応じて is counted as a て join; without it the sentence is at the limit
   - rule: comparative-without-baseline
     line: 146
     text: より深い情報を求める人向けに出典をつけたほうが良い。
@@ -163,12 +163,6 @@ findings:
     text: 行政において悪意を持ったダークパターンが入ることは前提としていないと思うが、意図
     message: 「は」で出した主題から述語まで 97 字あります（80 字まで）
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 150
-    text: IEC 250xx）について言及されているが、ウェブ系の出自の人間からすると慣れ
-    message: 「IEC」が説明なしで使われています（説明のない略語 6 個）
-    verdict: false-positive
-    note: IEC is part of the standard series' designation (ISO/IEC 250xx), cited by number
   - rule: orthographic-variant
     line: 174
     text: よいかが分かりづらいと感じた。なぜ困っているか等の具体例をもう少し説明した方が良

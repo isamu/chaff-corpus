@@ -102,12 +102,6 @@ findings:
     text: ネット経由での取引は、業者やインターネットサービスプロバイダー、通信回線の障害等
     message: 「は」で出した主題から述語まで 84 字あります（80 字まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 111
-    text: いずれの業であっても、金融商品取引業として一つの登録制で一つの登録手続を受ければ
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: "the compound particle に応じて is counted as a て join; without it the sentence is at the limit"
   - rule: max-sentence-length
     line: 111
     text: いずれの業であっても、金融商品取引業として一つの登録制で一つの登録手続を受ければ

@@ -168,7 +168,7 @@ findings:
     line: 992
     sha256: 0286436069876b7ddcb4e0873579ce0550b814f0c688f814f1453ba810d0d058
     verdict: correct
-    note: "an empty there-opener on a slack channel; the channel can be the subject"
+    note: an empty there-opener on a slack channel; the channel can be the subject
   - rule: undefined-acronym
     line: 1008
     sha256: 2dfed35cb9d679c47f8431cc67ea546f3dfabfa6d44c084739f5e04733f568a0
@@ -292,7 +292,7 @@ findings:
     line: 1357
     sha256: a6f8ad5f716260da862748bfca088386531a7edaf1c466f17b581d1889a57e53
     verdict: correct
-    note: "an empty there-opener on new features; the features can be the subject"
+    note: an empty there-opener on new features; the features can be the subject
   - rule: max-sentence-length
     line: 1401
     sha256: 89cfb80b03a37450075ef934a26ada6009df646f8b0a74b4ed36ab573c027b54
@@ -381,7 +381,7 @@ findings:
     line: 1806
     sha256: c8d5e52724c4f687a4574299271260e981cf8358674875a6facc90ad923a8221
     verdict: correct
-    note: "an empty there-opener with a past be reporting no release; can be said directly"
+    note: an empty there-opener with a past be reporting no release; can be said directly
   - rule: unknown-word
     line: 1816
     sha256: ae21927b1899665167243b11ae7b4f4f597ade19a9adcd4e73df51b4c70d2d84
@@ -455,7 +455,7 @@ findings:
     line: 2054
     sha256: 7bd677a1678aa4af6ea3c17257d958c363651c76461bb8e377fab71b5607091a
     verdict: correct
-    note: "an empty there-opener with a past be on a discussion; the discussion can be the subject"
+    note: an empty there-opener with a past be on a discussion; the discussion can be the subject
   - rule: undefined-acronym
     line: 2071
     sha256: 8f46c52707dbef508af593137eb84db83550a3307d4a34101559900b29361ccf
@@ -638,7 +638,7 @@ findings:
     line: 2584
     sha256: 1317b7011d0e163fd28e6f67d4115019d2a99fc8ef5d2558365b330d4cc840ae
     verdict: correct
-    note: "an empty there-opener with a past be reporting no meetups; can be said directly"
+    note: an empty there-opener with a past be reporting no meetups; can be said directly
   - rule: expletive-construction
     line: 2610
     sha256: 3f925a2ae82db79a319429e59a9db6fe62dff513ad317afe3f1b9eda48f2444b
@@ -663,7 +663,7 @@ findings:
     line: 2712
     sha256: bdcfbd13d708def14a52a81b5e9c97219c5ec53930c903fc4c89fe63e9b08032
     verdict: correct
-    note: "an empty there-opener on a committer count; the project can be the subject"
+    note: an empty there-opener on a committer count; the project can be the subject
   - rule: undefined-acronym
     line: 2768
     sha256: d067ffff463a134994b9a3ef1fdcb646f9fd79d36fd51aa7a217819997aa800c
@@ -732,11 +732,6 @@ findings:
     line: 3148
     sha256: 9ebf4041e1f684cf6565b9b2292d5ba6d2e50d27af1a8b7c69ef3c8aaf16d124
     verdict: unjudged
-  - rule: ngram-repetition
-    line: 3202
-    sha256: 4f4350af55326476f25dbfe6b6444e6da561bc58f2d5d0e475589f61d6e2f921
-    verdict: false-positive
-    note: "\"<Name> is in maintenance mode.\" is one stock status line per subproject, lines that differ only in the leading name"
   - rule: orthographic-variant
     line: 3204
     sha256: bbeab5e64785129af93f77b745a9f154ca2c4c7c66d8a6646e2eb7c0dc652386

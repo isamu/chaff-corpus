@@ -27,9 +27,20 @@ findings:
     note: each section opens by restating its heading; found by chaffjs 0.45.0
   - rule: section-reflection-ending
     line: 13
-    what: どの節も「〜のだと思う。」「〜かもしれない。」「〜と心から思っている。」の総括文で終わる（13・21・27行）
-    verdict: missed
-    note: "moved from ai-tell to the rule built for this shape (lab PR 2982): most sections close on a reflection"
+    text: 毎日同じ道を歩くからこそ、小さな違いが目に入るのだと思う。
+    message: 「と思う」など、5 節のうち 3 節が所感の文で閉じています（60%、50% から）
+    verdict: correct
+    note: "moved from ai-tell to the rule built for this shape (lab PR 2982): most sections close on a reflection; found by chaffjs 0.55.0"
+  - rule: section-reflection-ending
+    line: 21
+    text: その30分が、一日のなかでいちばん頭がすっきりしている時間かもしれない。
+    message: 「かもしれない」など、5 節のうち 3 節が所感の文で閉じています（60%、50% から）
+    verdict: unjudged
+  - rule: section-reflection-ending
+    line: 27
+    text: それでも、朝の散歩を始めてよかったと心から思っている。
+    message: 「思っている」など、5 節のうち 3 節が所感の文で閉じています（60%、50% から）
+    verdict: unjudged
   - rule: test:empty-conclusion
     line: 31
     what: 「おわりに」が本文の要約（見える景色や一日の過ごし方が変わった）を繰り返す

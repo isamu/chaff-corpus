@@ -1,12 +1,6 @@
 id: postgresql-18-glossary-ja
 chaff: 0.35.0
 findings:
-  - rule: undefined-acronym
-    line: 7
-    text: ACID
-    message: 「ACID」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: a glossary headword; the entry right below spells out Atomicity, Consistency, Isolation, Durability
   - rule: orthographic-variant
     line: 9
     text: 及び電源障害などによるエラーの際にも正当性を保証することを意図しています。
@@ -18,12 +12,6 @@ findings:
     text: 及びアナライズ操作を定期的に実行する一連のバックグラウンドプロセス。 作業を調整
     message: 「及び」と書いています（この文書はふつう「および」と書く語です。6 箇所のうち 2 箇所が違う）
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 67
-    text: WALアーカイバ、WAL受信（WAL送信ではありません）、WAL要約処理、WAL
-    message: 「WAL」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: "the glossary's WAL entry refers the reader to Write-ahead log (WAL / See Write-ahead log.), which spells it out"
   - rule: no-doubled-joshi
     line: 99
     text: の許可された権限の発生元のロールでもあります。 これらのことから、このロールは削
@@ -34,12 +22,6 @@ findings:
     text: バッファアクセスストラテジは、大きなテーブルのシーケンシャルスキャン、VACUU
     message: 「は」で出した主題から述語まで 113 字あります（80 字まで）
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 115
-    text: CASTを参照してください。
-    message: 「CAST」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: CREATE CAST is the name of an SQL command, not an acronym
   - rule: no-doubled-joshi
     line: 127
     text: のリレーションの別の行は参照できません。
@@ -80,12 +62,6 @@ findings:
     text: (cluster owner)、クラスタのオペレーティングシステム所有者、および
     message: 括弧を「(」と書いています（この文書はふつう「（」。170 箇所のうち 27 箇所が違う）
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 223
-    text: PGDATAは、通常データディレクトリを参照するために使用されます。
-    message: 「PGDATA」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: an environment variable's name (環境変数PGDATA), not an acronym
   - rule: bracket-width-consistency
     line: 231
     text: (clean)になります。 最初はメモリ上にのみ存在したページも書き出されるまで
@@ -157,18 +133,6 @@ findings:
     text: (parent)であるパーティション化テーブルの一部のデータを持つテーブルを意味
     message: 括弧を「(」と書いています（この文書はふつう「（」。170 箇所のうち 27 箇所が違う）
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 473
-    text: NULLにならない属性を持つ複数の一意性制約を持つことも可能です。
-    message: 「NULL」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: the SQL value NULL, a word in capitals, not an acronym
-  - rule: undefined-acronym
-    line: 481
-    text: CALLコマンドを通じて呼び出されます。
-    message: 「CALL」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: the SQL command CALL (CALLコマンド), not an acronym
   - rule: no-doubled-joshi
     line: 507
     text: の全てのオブジェクトの総称。 テーブル、シーケンス、ビュー、外部テーブル、マテリ
@@ -190,12 +154,6 @@ findings:
     text: ２つの形式が可能です。
     message: 全角の「２」と書いています（この文書はふつう半角の「2」。78 箇所のうち 3 箇所が違う）
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 543
-    text: ROLEを参照してください。
-    message: 「ROLE」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: CREATE ROLE is the name of an SQL command, not an acronym
   - rule: hiragana-fukushi
     line: 553
     text: データベースシステムに格納され、実行するために起動可能な予め定義された操作の集合
@@ -273,24 +231,12 @@ findings:
     text: の複数の列の組み合わせで許可される値を制限して、各値または組み合わせの値がリレー
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 717
-    text: LOGIN権限を持つロール。 （21.2を参照）。
-    message: 「LOGIN」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: the role attribute LOGIN (LOGIN権限), an SQL keyword, not an acronym
   - rule: orthographic-variant
     line: 731
     text: おこなうプロセス。 これはVACUUMコマンドを使用して開始できますが、自動バキ
     message: 「おこなう」と書いています（この文書はふつう「行う」と書く語です。5 箇所のうち 1 箇所が違う）
     verdict: correct
     note: おこなう beside 行う
-  - rule: undefined-acronym
-    line: 731
-    text: VACUUMコマンドを使用して開始できますが、自動バキュームプロセスを介して自動
-    message: 「VACUUM」が説明なしで使われています（説明のない略語 24 個）
-    verdict: false-positive
-    note: the SQL command VACUUM (VACUUMコマンド), a word in capitals, not an acronym
   - rule: bracket-width-consistency
     line: 743
     text: (all-frozen)は、ページ内のすべてのタプルが凍結とマークされていること

@@ -22,17 +22,6 @@ findings:
     message: "\"it's\" is written \"it is\" elsewhere in the document"
     verdict: correct
     note: the minority form of this word in the writer's own prose; the document mostly writes the other form
-  - rule: orthographic-variant
-    line: 133
-    text: github[dot]com and follow the instructio
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: false-positive
-    note: privacy[at]github[dot]com is an obfuscated email address, spelled as an address
-  - rule: orthographic-variant
-    line: 133
-    text: github[dot]com for any feedback or conce
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: unjudged
   - rule: quote-style-consistency
     line: 133
     text: ’s Office website.
@@ -43,24 +32,12 @@ findings:
     text: and/or the Swiss-U.S. DPF Principles, th
     message: '"and/or" does not say whether both are meant or either is enough'
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 149
-    text: github[dot]com.
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: false-positive
-    note: dpo[at]github[dot]com is an obfuscated email address
   - rule: contraction-consistency
     line: 161
     text: We’ll retain your Personal Data as long
     message: "\"we'll\" is written \"we will\" elsewhere in the document"
     verdict: correct
     note: the minority form of this word in the writer's own prose; the document mostly writes the other form
-  - rule: orthographic-variant
-    line: 169
-    text: github[dot]com.
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: false-positive
-    note: dpo[at]github[dot]com is an obfuscated email address
   - rule: which-that-consistency
     line: 253
     text: which set non-essential cookies.
@@ -96,12 +73,6 @@ findings:
     text: '"Services" which includes GitHub applica'
     message: The quote mark " here, where the document usually writes “” (6 of 46)
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 287
-    text: github[dot]com and follow the instructio
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: false-positive
-    note: privacy[at]github[dot]com is an obfuscated email address
   - rule: quote-style-consistency
     line: 289
     text: '" link on the footer of our Websites or'
@@ -122,27 +93,3 @@ findings:
     text: '"GPC") if available. Authorized agents c'
     message: The quote mark " here, where the document usually writes “” (6 of 46)
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 307
-    text: github[dot]com). Please note that busine
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: false-positive
-    note: privacy[at]github[dot]com is an obfuscated email address
-  - rule: orthographic-variant
-    line: 311
-    text: github[dot]com.
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: false-positive
-    note: privacy[at]github[dot]com is an obfuscated email address
-  - rule: orthographic-variant
-    line: 313
-    text: github[dot]com.
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: false-positive
-    note: dpo[at]github[dot]com is an obfuscated email address
-  - rule: orthographic-variant
-    line: 324
-    text: github[dot]com.
-    message: '"github" here, where the document usually writes "GitHub" (9 of 80)'
-    verdict: false-positive
-    note: privacy[at]github[dot]com is an obfuscated email address

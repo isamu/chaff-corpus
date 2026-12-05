@@ -566,12 +566,6 @@ findings:
     message: '"HSR" is used without an expansion (16 such acronyms)'
     verdict: unjudged
   - rule: undefined-term
-    line: 137
-    text: Nasdaq;   (iv)          the Filings and
-    message: '"Nasdaq" is written like a defined term, but the document defines it nowhere'
-    verdict: false-positive
-    note: the name of a stock exchange
-  - rule: undefined-term
     line: 153
     text: Affiliate (except for any Company Entity
     message: '"Affiliate" is written like a defined term, but the document defines it nowhere'
@@ -628,12 +622,6 @@ findings:
     text: Section 3.9          Employee Benefit Pl
     message: This paragraph runs 10 sentences (limit 8)
     verdict: unjudged
-  - rule: undefined-term
-    line: 201
-    text: Internal Revenue Service and most recent
-    message: '"Internal Revenue Service" is written like a defined term, but the document defines it nowhere'
-    verdict: false-positive
-    note: the name of a government agency
   - rule: which-that-consistency
     line: 201
     text: which is subject to Section 412 of the C

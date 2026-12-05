@@ -113,7 +113,7 @@ findings:
     line: 147
     sha256: 2ab9debd81b785d31abbf02379c80f6d40b4b9fa75eb25f799a132a6e3c86464
     verdict: false-positive
-    note: "compound particles (を含めて, に基づいて) are counted as て joins; without them the sentence is within the limit"
+    note: compound particles (を含めて, に基づいて) are counted as て joins; without them the sentence is within the limit
   - rule: clause-chain
     line: 149
     sha256: 35de357b3066d9f6e6841014df9546f62964237ee32fdad76192b2c787942b24
@@ -182,7 +182,7 @@ findings:
     line: 211
     sha256: 49ae43def124a26a2253ac00500a186d311d9ffdb219795c0267c93e5152bac8
     verdict: false-positive
-    note: "the compound particle にしても is counted as a concessive て join; without it the sentence is at the limit"
+    note: the compound particle にしても is counted as a concessive て join; without it the sentence is at the limit
   - rule: topic-predicate-distance
     line: 213
     sha256: 4eab359c005c83c6064bd1617ebe1fe5e89c53ddc884e6be4a8b5751db0ace91
@@ -250,10 +250,6 @@ findings:
   - rule: topic-predicate-distance
     line: 293
     sha256: 0e796d22ae198a9d209df280d54cfa68ec77ae4c2f8825e7dcf3651dc349967d
-    verdict: unjudged
-  - rule: orthographic-variant
-    line: 297
-    sha256: ed7078fc06745396566ecd8e380c10941d8b94eed480339714a8f38cd83dfe52
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 297
@@ -359,14 +355,6 @@ findings:
     line: 443
     sha256: 427b7cb1eb3ee8a1b8e28dbc76ad638c10c02a999678e8c6e29f8efb4fddda8c
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 449
-    sha256: b16d0277ae00b0d7388d3ce20dd380364c7c7902b23b191600744abb4aebf3dc
-    verdict: unjudged
-  - rule: orthographic-variant
-    line: 451
-    sha256: 9d0c6dfcb887ad26fc3f39ce0df0f7267340d9dec2b349eb391cf2f6cfd482ed
-    verdict: unjudged
   - rule: max-ten
     line: 457
     sha256: 8d4a1652c3756b9c7a0852aedeb533d73dc7994a0c39fad56e707fc844ed8369
@@ -470,10 +458,6 @@ findings:
   - rule: orthographic-variant
     line: 533
     sha256: c28a7c10d9823a1769272de8ebc5c373408fa877ebd09a6eb13dc7fdf2ccda2e
-    verdict: unjudged
-  - rule: orthographic-variant
-    line: 533
-    sha256: c9361b8d510edd1151bcd9943e539a52afad3b4d63c18160b3f4d23a0dbb7818
     verdict: unjudged
   - rule: clause-chain
     line: 535

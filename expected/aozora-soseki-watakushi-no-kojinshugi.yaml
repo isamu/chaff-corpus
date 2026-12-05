@@ -138,7 +138,7 @@ findings:
     text: もっとも私の主意はその時の大森君には通じていなかったかも知れませんから、この機会
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "the modal 〜と云っても好い (may be said) is counted as a concessive て join; without it the sentence is at the limit"
+    note: the modal 〜と云っても好い (may be said) is counted as a concessive て join; without it the sentence is at the limit
   - rule: max-paragraph-length
     line: 15
     text: ここで繰り返していうのもお恥ずかしい訳ですが、私はその時、君などの講義をありがた
@@ -169,7 +169,7 @@ findings:
     text: それだのに私みたようなものを、ことさらによそから連れて来て、講演を聴こうとなされ
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "the sentence-opening connective それだのに and the volitional 〜ようとなされる are counted as joins"
+    note: the sentence-opening connective それだのに and the volitional 〜ようとなされる are counted as joins
   - rule: max-sentence-length
     line: 17
     text: それだのに私みたようなものを、ことさらによそから連れて来て、講演を聴こうとなされ
@@ -322,12 +322,6 @@ findings:
     text: 私はこうした不安を抱いて大学を卒業し、同じ不安を連れて松山から熊本へ引越し、また
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: correct
-  - rule: clause-chain
-    line: 30
-    text: つまり鵜呑と云ってもよし、また機械的の知識と云ってもよし、とうていわが所有とも血
-    message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: false-positive
-    note: "the modal 〜と云ってもよし (one may call it) is counted twice as a concessive て join"
   - rule: max-paragraph-length
     line: 30
     text: この時私は始めて文学とはどんなものであるか、その概念を根本的に自力で作り上げるよ

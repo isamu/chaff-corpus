@@ -26,12 +26,6 @@ findings:
     text: ２．プライバシーマーク制度とは、日本産業規格「JIS Q 15001個人情報保護
     message: この文は 150 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: max-sentence-length
-    line: 5
-    text: 昭和56年11月コンピューターマネージメント株式会社を大阪市西区に設立（資本金3
-    message: この文は 998 文字あります（140 文字まで）
-    verdict: false-positive
-    note: a flattened chronology table (dates and events with no full stops) read as one sentence
   - rule: repeated-sentence-ending
     line: 5
     text: ２．プライバシーマーク制度とは、日本産業規格「JIS Q 15001個人情報保護
@@ -210,12 +204,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: flattened table cells (several entries of a relationship column) joined into one kanji run; the conversion lost the cell boundaries, so text alone cannot tell joined cells from one run; skipping flattened tables loses a correct finding elsewhere
-  - rule: max-sentence-length
-    line: 13
-    text: 名称住所資本金（千円）主要な事業の内容議決権の所有割合又は被所有割合（％）関係内
-    message: この文は 161 文字あります（140 文字まで）
-    verdict: false-positive
-    note: a flattened table (affiliated company row) read as one sentence
   - rule: no-doubled-joshi
     line: 13
     text: の一部委託経営管理運営管理管理業務の一部受託役員の兼任 ３名（注）「主要な事業の
@@ -332,12 +320,6 @@ findings:
     text: ）経営環境当社グループが属する情報サービス産業は、新型コロナウイルス感染症の拡大
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 21
-    text: PMP資格（Project Management Professional）の取
-    message: 「PMP」が説明なしで使われています（説明のない略語 9 個）
-    verdict: false-positive
-    note: the bracket right after PMP資格 spells it out (Project Management Professional)
   - rule: max-sentence-length
     line: 25
     text: システム開発においては、開発規模の「大型化」と顧客の要求の「高度化」、更にオープ
@@ -552,7 +534,7 @@ findings:
     text: マネージメント社員持株会２．株式分割（１：３）によるものであります。３．有償一般
     message: 「マネージメント」と書いています（この文書はふつう「マネジメント」と書く語です。7 箇所のうち 2 箇所が違う）
     verdict: false-positive
-    note: "コンピューターマネージメント is the company's name (its employee shareholding association)"
+    note: コンピューターマネージメント is the company's name (its employee shareholding association)
   - rule: latin-spacing
     line: 57
     text: " 1,015,400－－総株主の議決権 －10,140－（注）自己株式80株は、"
@@ -562,11 +544,6 @@ findings:
     line: 61
     text: ②【自己株式等】令和３年３月31日現在所有者の氏名又は名称所有者の住所自己名義所
     message: 「住所自己名義所有株式数」は漢字が 11 字続いています（10 字まで）
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 69
-    text: （３）【株主総会決議又は取締役会決議に基づかないものの内容】区分株式数（株）価額
-    message: この文は 152 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 73
@@ -667,11 +644,6 @@ findings:
     line: 121
     text: 1社連結子会社の名称　ノックス株式会社 ２．持分法の適用に関する事項該当事項はあ
     message: 半角の「1」と書いています（この文書はふつう全角の「１」。287 箇所のうち 83 箇所が違う）
-    verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 121
-    text: イ　退職給付見込額の期間帰属方法退職給付債務の算定にあたり、退職給付見込額を当連
-    message: 「期間帰属方法退職給付債務」は漢字が 12 字続いています（10 字まで）
     verdict: unjudged
   - rule: max-kanji-continuous
     line: 121

@@ -27,12 +27,6 @@ findings:
     text: 更に、フルOA誌と、ハイブリッド誌へのOA出版に分け、グリーンOAと合わせ、3通
     message: 「更に」と書いています（この文書はふつう「さらに」と書く語です。4 箇所のうち 1 箇所が違う）
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 29
-    text: かかわらず、その実現に至らないと予想されること、2）契約金額が、大学がそれまでに
-    message: 「かかわる」と書いています（この文書はふつう「関わる」と書く語です。13 箇所のうち 2 箇所が違う）
-    verdict: false-positive
-    note: にもかかわらず is the set phrase (拘わらず), not the verb 関わる
   - rule: sentence-initial-conjunction-run
     line: 29
     text: しかし、転換契約については、1）当初、当該出版社の学術雑誌が最終的には全てフルO
@@ -85,12 +79,6 @@ findings:
     verdict: unjudged
   - rule: orthographic-variant
     line: 75
-    text: かかわらず、機関リポジトリや個人のウェブサイトにおける論文の公開はおろか、学生や
-    message: 「かかわる」と書いています（この文書はふつう「関わる」と書く語です。13 箇所のうち 2 箇所が違う）
-    verdict: false-positive
-    note: にもかかわらず is the set phrase (拘わらず), not the verb 関わる
-  - rule: orthographic-variant
-    line: 75
     text: 出来なくなる。
     message: 「出来る」と書いています（この文書はふつう「できる」と書く語です。22 箇所のうち 1 箇所が違う）
     verdict: correct
@@ -104,6 +92,11 @@ findings:
     line: 104
     text: なお、この要請に対しては9社が回答し、OA誌／購読誌に関わらず、概ね、1）各社が
     message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: orthographic-variant
+    line: 104
+    text: 関わらず、概ね、1）各社が求めるライセンスが、プランSの求める著者最終稿へのCC
+    message: 「関わらず」と書いています（この文書はふつう「かかわらず」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 119

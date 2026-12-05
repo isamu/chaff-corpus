@@ -57,11 +57,6 @@ findings:
     text: 運送業務……東北丸八運輸㈱は貨物自動車運送事業法に基づき営業している運送会社で、
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 13
-    text: 東北丸八運輸株式会社売上高954,699千円経常利益20,915千円当期純利益1
-    message: 「東北丸八運輸株式会社売上高」は漢字が 13 字続いています（10 字まで）
-    verdict: unjudged
   - rule: max-paragraph-length
     line: 13
     text: ４ 【関係会社の状況】　名称住所資本金(千円)主要な事業の内容議決権の所有割合(
@@ -77,12 +72,6 @@ findings:
     text: 行なっております。当社より本社及び倉庫の建物等の賃貸を受けております。東北丸八運
     message: 「行なう」と書いています（この文書はふつう「行う」と書く語です。19 箇所のうち 4 箇所が違う）
     verdict: unjudged
-  - rule: repeated-sentence-ending
-    line: 13
-    text: 当社より本社及び倉庫の建物等の賃貸を受けております。東北丸八運輸株式会社(連結子
-    message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: "a flattened table: the three sentences are the relationship cells of two subsidiaries' rows, counted as one run of prose"
   - rule: max-kanji-continuous
     line: 17
     text: 丸八倉庫労働組合と全日本建設交運一般労働組合とが併存しております。 (4) 管理
@@ -92,11 +81,6 @@ findings:
     line: 17
     text: ５ 【従業員の状況】(1) 連結会社の状況2023年11月30日現在セグメントの
     message: この段落は 6 文あります（5 文まで）
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 17
-    text: (2) 提出会社の状況2023年11月30日現在従業員数(名)平均年齢(才)平均
-    message: この文は 142 文字あります（140 文字まで）
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 17
@@ -118,7 +102,7 @@ findings:
     text: このような経済情勢にあって、物流業界におきましては保管残高数量・金額ともに前年同
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "compound particles (にあって, に加えて) and the aspect form つつある are counted as joins; few real clauses remain"
+    note: compound particles (にあって, に加えて) and the aspect form つつある are counted as joins; few real clauses remain
   - rule: connective-hierarchy
     line: 21
     text: 並びに株主共同の利益確保・向上に向けて、安定的かつ持続的成長を果たすため様々な施
@@ -231,11 +215,6 @@ findings:
     message: 「丸八倉庫株式会社東京都江東区富岡」は漢字が 16 字続いています（10 字まで）
     verdict: unjudged
   - rule: max-sentence-length
-    line: 69
-    text: (3) 【株主総会決議又は取締役会決議に基づかないものの内容】区分株式数(株)価
-    message: この文は 148 文字あります（140 文字まで）
-    verdict: unjudged
-  - rule: max-sentence-length
     line: 73
     text: (4) 【取得自己株式の処理状況及び保有状況】区分当事業年度当期間株式数(株)処
     message: この文は 250 文字あります（140 文字まで）
@@ -279,11 +258,6 @@ findings:
     line: 117
     text: ④【連結キャッシュ・フロー計算書】           (単位：千円)
     message: この文は 1068 文字あります（140 文字まで）
-    verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 121
-    text: (連結財務諸表作成のための基本となる重要な事項)１　連結の範囲に関する事項連結子
-    message: 「東北丸八運輸株式会社丸八」は漢字が 12 字続いています（10 字まで）
     verdict: unjudged
   - rule: max-kanji-continuous
     line: 121
@@ -349,9 +323,4 @@ findings:
     line: 121
     text: ４　会計方針に関する事項(1) 重要な資産の評価基準及び評価方法有価証券満期保有
     message: 「は」で出した主題から述語まで 93 字あります（80 字まで）
-    verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 125
-    text: 連結子会社の数2社東北丸八運輸株式会社丸八クリエイト株式会社
-    message: 「東北丸八運輸株式会社丸八」は漢字が 12 字続いています（10 字まで）
     verdict: unjudged
