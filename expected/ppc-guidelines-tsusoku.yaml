@@ -576,7 +576,8 @@ findings:
     line: 3386
     text: )】
     message: 「（」を「)」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
+    note: "a full-width opening bracket closed by a half-width one; found by chaffjs 0.55.0"
   - rule: topic-predicate-distance
     line: 3390
     text: ２　個人情報取扱事業者は、仮名加工情報を作成したとき、又は仮名加工情報及び当該仮
