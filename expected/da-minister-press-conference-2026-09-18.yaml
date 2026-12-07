@@ -37,6 +37,11 @@ findings:
     line: 37
     sha256: e57b623044ad48975e58c21911e560573d58bed099381afcbdbbc9bbd660addf
     verdict: unjudged
+  - rule: clause-chain
+    line: 41
+    sha256: 5f1fa19e306ff928ff2a86ec2bed4e506f321216c8f98fda1aa8c67a6cb5cd08
+    verdict: false-positive
+    note: a clause closed by a comma and taken up by a resumptive そういう + noun is counted as a join, as the one before という is not; without it the sentence is at the limit
   - rule: repeated-sentence-ending
     line: 41
     sha256: 7a98673cd795d438dc79c08e84fe34893b9df97edb3426f2849cc7fc831e5059

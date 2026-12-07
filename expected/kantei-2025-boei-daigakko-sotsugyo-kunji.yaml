@@ -68,6 +68,12 @@ findings:
     message: 一文に読点が 7 個あります（6 個まで）
     verdict: correct
     note: 一文に読点 7 個
+  - rule: clause-chain
+    line: 19
+    text: 最後になりましたが、平素より防衛大学校への御厚情を賜っております御来賓の皆様に心
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: false-positive
+    note: a manner phrase (abstract noun + を持って, with affection) inside a relative clause is counted as a て join; without it the sentence is at the limit
   - rule: max-sentence-length
     line: 19
     text: 最後になりましたが、平素より防衛大学校への御厚情を賜っております御来賓の皆様に心
