@@ -1,6 +1,11 @@
 id: mlit-press-planned-suspension
 chaff: 0.33.0
 findings:
+  - rule: clause-chain
+    line: 7
+    what: the sentence chains six clauses (a て join, two とともに after a predicate and two verbs stopped by a comma) before its predicate on line 10
+    verdict: missed
+    note: given by lab main (とともに after a predicate counted as a join), not by the pinned chaffjs
   - rule: max-sentence-length
     line: 7
     text: 国土交通省では、昨年９月の台風第２１号や第２４号の襲来に備え鉄道事業者各社が行っ

@@ -11,6 +11,11 @@ findings:
     text: また，各都道府県教育委員会におかれては所管の学校（専修学校・各種学校を含む。以下
     message: この文は 221 文字あります（70 文字まで）
     verdict: unjudged
+  - rule: clause-chain
+    line: 52
+    what: the statute's purpose sentence chains its clauses with three とともに and two verbs stopped by a comma, over the limit even without the compound particles (に鑑み, に関し) also counted
+    verdict: missed
+    note: given by lab main (とともに after a predicate counted as a join), not by the pinned chaffjs
   - rule: max-sentence-length
     line: 52
     text: この法律は，日本語教育の推進が，我が国に居住する外国人が日常生活及び社会生活を国
