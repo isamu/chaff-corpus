@@ -20,7 +20,8 @@ findings:
     line: 16
     text: TTS, 1:1s help managers fulfill our
     message: '"TTS" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: "an organisation's name never spelled out; organisation names stay reported by the maintainer's decision (names in chaff.yaml)"
   - rule: expletive-construction
     line: 20
     text: There are many ways of holding 1:1s. As
@@ -192,12 +193,14 @@ findings:
     line: 340
     text: XD chapter developed for 1:1s. It covers
     message: '"XD" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: "XD is never tied to the Experience Design guide linked just above; the rule asks for the expansion in brackets at first use"
   - rule: undefined-acronym
     line: 389
     text: VP at a manufacturing plant. She doesn’t
     message: '"VP" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: "VP is never spelled out and is not on the common-acronym list"
   - rule: excessive-hedging
     line: 397
     text: it seems likely that a similar model cou
