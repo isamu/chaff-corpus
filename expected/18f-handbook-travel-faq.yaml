@@ -17,7 +17,8 @@ findings:
     line: 82
     text: If any part of the fare that you chose i
     message: This sentence runs 49 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 49-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: step-statement-mix
     line: 107
     text: This will take you to the **Trip Overvie
@@ -33,7 +34,8 @@ findings:
     line: 145
     text: \*Note:** if you are coming back to this
     message: This sentence runs 42 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 42-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: vague-link-text
     line: 161
     text: "[here](https://www.gsa.gov/travel/plan-b"
@@ -53,7 +55,8 @@ findings:
     line: 186
     text: When you are attending a conference wher
     message: This sentence runs 52 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 52-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: undefined-acronym
     line: 192
     text: TMS or ETS (Concur).
@@ -64,7 +67,8 @@ findings:
     line: 209
     text: Before booking a rental car** ensure tha
     message: This sentence runs 45 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 45-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: vague-link-text
     line: 214
     text: "[here](https://docs.google.com/document/"
@@ -74,7 +78,8 @@ findings:
     line: 240
     text: Rental car companies participating in th
     message: This sentence runs 73 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 73-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: undefined-acronym
     line: 250
     text: CONUS will not be reimbursed for
@@ -116,12 +121,14 @@ findings:
     line: 348
     text: Mileage:** You must [add this in as an e
     message: This sentence runs 41 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 41-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 352
     text: Mileage from your home to the airport (p
     message: This sentence runs 50 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 50-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: vague-link-text
     line: 378
     text: "[here](https://docs.google.com/document/"
@@ -141,7 +148,8 @@ findings:
     line: 413
     text: You must formally request your authorizi
     message: This sentence runs 45 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 45-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: undefined-acronym
     line: 415
     text: IRL" or large team gathering, in which
@@ -151,22 +159,26 @@ findings:
     line: 475
     text: If more than one authorizing official
     message: This sentence runs 47 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 47-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 504
     text: However, if you will be [extending your
     message: This sentence runs 56 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 56-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 550
     text: If you'd like to schedule personal trave
     message: This sentence runs 58 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 58-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 556
     text: \*Note that while GSA travel policy does
     message: This sentence runs 46 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 46-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: wordy-phrase
     line: 565
     text: Please reach out to
@@ -196,7 +208,8 @@ findings:
     line: 611
     text: If you changed your trip such that trip
     message: This sentence runs 47 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 47-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: contraction-consistency
     line: 643
     text: Do not use your travel card.
@@ -261,12 +274,14 @@ findings:
     line: 764
     text: If it didn't work, just go
     message: This sentence runs 41 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 41-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 798
     text: If you are seeking reimbursement for per
     message: This sentence runs 53 words (limit 40)
-    verdict: unjudged
+    verdict: correct
+    note: 53-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: wordy-phrase
     line: 807
     text: In order to claim reimbursement, get an
@@ -296,7 +311,8 @@ findings:
     line: 889
     text: Note:** Vouchers should NOT be amended i
     message: This sentence runs 54 words (limit 40)
-    verdict: unjudged
+    verdict: false-positive
+    note: an opening parenthesis the source never closes keeps the sentence break inside it, so two sentences of about half the limit each are counted as one (the unclosed parenthesis is the slip, not the length)
   - rule: unbalanced-bracket
     line: 890
     text: ([IBA to CASH](#positive-balance-on-trav

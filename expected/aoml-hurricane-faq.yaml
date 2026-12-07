@@ -74,7 +74,8 @@ findings:
   - rule: max-sentence-length
     line: 127
     sha256: 6703cf6646da45f68f1204ece23c0abf9e1283ccf11b58069ecdf075ed6f8f5e
-    verdict: unjudged
+    verdict: correct
+    note: 47-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: excessive-hedging
     line: 129
     sha256: 7ff9b99143ac425f67c0e4c61fd0f234fe8ddb432f4c798a4db0a3cd61cd4a06
@@ -98,7 +99,8 @@ findings:
   - rule: max-sentence-length
     line: 135
     sha256: d3fdd516d82d5a4ccac42b40b1e6cfc1fb7b0053a947fc8721699cefba1c1a0f
-    verdict: unjudged
+    verdict: correct
+    note: 50-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: name-variant
     line: 137
     sha256: 73fc537b56c70b508014dc28b0fb4a549e290073817912d56e384ae7a267fa4f
@@ -139,7 +141,8 @@ findings:
   - rule: max-sentence-length
     line: 168
     sha256: ba8dfcce4fe7758a8abd69d41e0872fe9f82622818f07dc23e1d86ae3476d007
-    verdict: unjudged
+    verdict: correct
+    note: 43-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: name-variant
     line: 170
     sha256: a06f54db5e580417c6c22daf03e31655afd805437fb116bcd83a03497c0967c2
@@ -147,7 +150,8 @@ findings:
   - rule: max-sentence-length
     line: 174
     sha256: dfb1f9943b736b217c3d122c7af03d42fb46be68b5e7316be18b37f0281ed94c
-    verdict: unjudged
+    verdict: correct
+    note: 42-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: sentence-initial-so
     line: 174
     sha256: 27a859e672ab80b642066ab76f2be017ee847223214fca9dcfb904518253feb6
@@ -163,7 +167,8 @@ findings:
   - rule: max-sentence-length
     line: 184
     sha256: 1a4a6712f9c735fc301f3e34e1202b4f17407f8785f7027086462d4beead0336
-    verdict: unjudged
+    verdict: correct
+    note: 50-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: sentence-initial-so
     line: 184
     sha256: 2eeecae258a6c4b6f550c6ee59ea5a7a0a621362e76f4bd5d34c250b3851d4bd
@@ -223,7 +228,8 @@ findings:
   - rule: max-sentence-length
     line: 332
     sha256: 2dc27a78eb08ee3d1f531c5b09e4c0b494512034f5e4e6f77bdabb2dc2dc2e2f
-    verdict: unjudged
+    verdict: false-positive
+    note: a colon followed by a comma list of single-word spellings, a catalogue of forms rather than a long sentence; no clause to split
   - rule: unknown-word
     line: 332
     sha256: 55e6d78363435cfefef44f39d03c3bdba00414d66e3ef7d36b5cfb48a44a235b
@@ -299,7 +305,8 @@ findings:
   - rule: max-sentence-length
     line: 418
     sha256: 5a0cf3e35e7e0aeda72e383d7fa0138aeb109a9fb189319d6aff4a0d1a8dc1b6
-    verdict: unjudged
+    verdict: correct
+    note: 43-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-paragraph-length
     line: 422
     sha256: d5e59aea04444b73a0bd8a616e24261c4a1e364b127ac0a8a56267de0dd70c7a
@@ -307,11 +314,13 @@ findings:
   - rule: max-sentence-length
     line: 426
     sha256: dd8b4dad34cb715403759f3d5fb13ac1bd424fabf776e52adee80bf48be28aef
-    verdict: unjudged
+    verdict: correct
+    note: 42-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 438
     sha256: 538b4c55842134eb6c7c78360805ca819deb8b642cebbf78b4cca2953b7f8254
-    verdict: unjudged
+    verdict: correct
+    note: 42-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: vague-figure-reference
     line: 438
     sha256: 00d816b4a30226564802a1e02a80a4bbf8b8aab036b6763a20e31741b2b03767
@@ -319,7 +328,8 @@ findings:
   - rule: max-sentence-length
     line: 446
     sha256: ab17d5bba70763e9fb4a6d67d5c75fa10f754727abdeff9e7f1cb82eafe2491f
-    verdict: unjudged
+    verdict: correct
+    note: 45-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: number-style-consistency
     line: 446
     sha256: 859af4f0fa140a733828a6ac10460eef004d5282135b611175eecb7663d948bd
@@ -327,7 +337,8 @@ findings:
   - rule: max-sentence-length
     line: 448
     sha256: aa35b5199ec0ebfe1120d1618163609e910768513d533a7db5094353dcece0ed
-    verdict: unjudged
+    verdict: correct
+    note: 46-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: demonstrative-opener-run
     line: 454
     sha256: 8f9b54d2b2a569a645e7020861174d029316ee2132f7cc01782e2ffae1dda9a3
@@ -343,15 +354,18 @@ findings:
   - rule: max-sentence-length
     line: 480
     sha256: ac64f483ca728840bd10f66f4a5f5952fd1e6596b364d5406d386f99c432b183
-    verdict: unjudged
+    verdict: correct
+    note: 45-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 484
     sha256: 5f8f4d1203f836816d199ac32c9055a764a156c27f7610e102571b8969510cd6
-    verdict: unjudged
+    verdict: correct
+    note: 50-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 488
     sha256: 2f8a385e4e7e08debc5a2c362d1ea21d6744275d8c8510f59d62ee0452b4c5d3
-    verdict: unjudged
+    verdict: correct
+    note: 46-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: orthographic-variant
     line: 488
     sha256: 7e4ebe3ce046b381cb94bcea11f710aab95027d53fdd0d1000b3d2e5496a8ec9
@@ -364,7 +378,8 @@ findings:
   - rule: max-sentence-length
     line: 492
     sha256: d42fc2653ccf8bb279ca8887a7a67d729948ecc56e2facbf3cc05ae07f706a9d
-    verdict: unjudged
+    verdict: correct
+    note: 42-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: orthographic-variant
     line: 492
     sha256: 2f3c9023a6ff972527ebd5eb2c8c81b548623bedd2f028c4e7925406c05d57e3
@@ -372,7 +387,8 @@ findings:
   - rule: max-sentence-length
     line: 494
     sha256: 8621853921fae25ff5b15b8490cabb86052080180f896cbb33f91894aec22ab4
-    verdict: unjudged
+    verdict: correct
+    note: 41-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-paragraph-length
     line: 514
     sha256: 3d05b7398a5cb45ec494f43ce94f6b62e1351c486bc824d367f990f29b3f2e90
@@ -392,7 +408,8 @@ findings:
   - rule: max-sentence-length
     line: 520
     sha256: 504712ed9e2f14cd6bd725833e4f3345ed84e178de047b0b9a13bba6a42a7abb
-    verdict: unjudged
+    verdict: correct
+    note: 57-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: weasel-word
     line: 520
     sha256: 98323cc11bc7b01a869c43d8acc390d4ee3f45e775e8a769681750bcedbbbd72
@@ -428,7 +445,8 @@ findings:
   - rule: max-sentence-length
     line: 567
     sha256: e25357b6c1807636c3b0740553be0294bf2fbcc1211ec6d3ddce71eafafe92c2
-    verdict: unjudged
+    verdict: correct
+    note: 42-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: heading-end-punctuation-mix
     line: 571
     sha256: a4b262b2a7e5164f8c443fe145c0c8e538641561aa3bba352125bd0970ee274e
@@ -480,15 +498,18 @@ findings:
   - rule: max-sentence-length
     line: 687
     sha256: 74d8913d853abd50b2705b649de7210f72c1da8a296bc5aa223380baa63af501
-    verdict: unjudged
+    verdict: correct
+    note: 41-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 707
     sha256: 457670b2c166c0faa56eb9a9d013bbb94f11501f794cdb8faec024aad277f29b
-    verdict: unjudged
+    verdict: false-positive
+    note: three sentences inside one parenthesis are counted as one; each sentence alone is under the limit
   - rule: max-sentence-length
     line: 707
     sha256: d4bcf782df56b3229ceb2ab0e68b7b2c0a45a488c1ffeab3c332352c083d5d3b
-    verdict: unjudged
+    verdict: correct
+    note: 41-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: wordy-phrase
     line: 725
     sha256: 79d09a546679d3999f78f7a67c4f43f232dad3f709d16e79327ba918ce9072bc
@@ -500,7 +521,8 @@ findings:
   - rule: max-sentence-length
     line: 769
     sha256: 755a450e08012b02508d6aaf0f377fde3303fe4a1206d7bc8e4dcbc1c907ef52
-    verdict: unjudged
+    verdict: correct
+    note: 66-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: sentence-spacing-consistency
     line: 775
     sha256: 45ab872c383ca35a9a2d5b48138d88954660a656c5c310814cf5d3f4eb7abbbe
@@ -520,7 +542,8 @@ findings:
   - rule: max-sentence-length
     line: 795
     sha256: f5f994d50e5189f698871dfd13785bdb2067cf25db66458af0ee4c6912cebaf1
-    verdict: unjudged
+    verdict: correct
+    note: 41-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: unbalanced-bracket
     line: 803
     sha256: 0a3aace4154f65b3d703c64bdcb9f529802b9e966b98099f60f3b65d47301271
@@ -568,7 +591,8 @@ findings:
   - rule: max-sentence-length
     line: 858
     sha256: 0fc46dbdcc50a415b5b49b57188f8cddafd533fa69bc7613e1b1f09c72665a05
-    verdict: unjudged
+    verdict: correct
+    note: 45-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: sentence-spacing-consistency
     line: 859
     sha256: 94766e2321fb5108de24701b0d4749e607369e437df6315f5e0e01ed6aa08b54
@@ -616,7 +640,8 @@ findings:
   - rule: max-sentence-length
     line: 925
     sha256: 173375ba13b663df5bc1677d691b76bab6dfdd2c73c1029f29a8c1fd2a8327ff
-    verdict: unjudged
+    verdict: correct
+    note: 46-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: person-consistency
     line: 925
     sha256: dde01f5b3c51577d2282cfa9340e296aa377b170d91d7e0d18832972b8621fb9
@@ -628,7 +653,8 @@ findings:
   - rule: max-sentence-length
     line: 933
     sha256: 9cd39818b607359a562c00326a62964bb455e7e601614688e856eadec90b777f
-    verdict: unjudged
+    verdict: correct
+    note: 84-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: contraction-consistency
     line: 937
     sha256: dbb045d4471d42f3ee0ef845e0db94bc78c83ffbf3aa81a66176b1c125c140d9
@@ -640,7 +666,8 @@ findings:
   - rule: max-sentence-length
     line: 941
     sha256: f4162decbe128a1269e188964ba52314244781e1acd344591e5c51d67efe15fe
-    verdict: unjudged
+    verdict: correct
+    note: 42-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: wordy-phrase
     line: 941
     sha256: c3b5f67b4c0d7a57a52b3039284f20f0bdeecd831673f090eca311ad5d749f7b
@@ -664,7 +691,8 @@ findings:
   - rule: max-sentence-length
     line: 961
     sha256: a17e3a6eb86c2fdb29ccbc4b2745fbebd0a65403cde53bedc121a9d86aa1ecd5
-    verdict: unjudged
+    verdict: correct
+    note: 48-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: contraction-consistency
     line: 963
     sha256: dbb045d4471d42f3ee0ef845e0db94bc78c83ffbf3aa81a66176b1c125c140d9
@@ -692,7 +720,8 @@ findings:
   - rule: max-sentence-length
     line: 983
     sha256: 876081ff49c9ff5e7422d8623f7e74c3428be4096448b8ca45a0880bb34374f4
-    verdict: unjudged
+    verdict: correct
+    note: 42-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-paragraph-length
     line: 985
     sha256: 74236c6f958c95676e54cd251289f8043c6d5935fb11e266ca124300075bbeaf
@@ -736,7 +765,8 @@ findings:
   - rule: max-sentence-length
     line: 1021
     sha256: c91ff91c2556ffd7714f45be97e9c59cd013843804881fd323031bed89c1d25a
-    verdict: unjudged
+    verdict: correct
+    note: 55-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: all-caps-shouting
     line: 1037
     sha256: f94b30cf4c0c2ba962ecf11bf84d9eccf6393cb9472b84488a65fe677e39a055
@@ -764,7 +794,8 @@ findings:
   - rule: max-sentence-length
     line: 1078
     sha256: 145afad45f90371852f296ecb41d8a6579db75128f244968416c4d18e653d48d
-    verdict: unjudged
+    verdict: correct
+    note: 46-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: undefined-acronym
     line: 1080
     sha256: 0f484cf27e3c703b9812ebecc53f6d7fb8a5f68f1a28288a76e70030be2e2d06
@@ -772,7 +803,8 @@ findings:
   - rule: max-sentence-length
     line: 1082
     sha256: eabdd96d86726b5ffaef633dca7c56fd39b6f97b9f604219b1fa730a81e0e8f2
-    verdict: unjudged
+    verdict: correct
+    note: 43-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: undefined-acronym
     line: 1084
     sha256: e9d94dcdf016d8fc84e23c51edd4076eff06ab64a90df1c37fec4df1e122c963
@@ -780,7 +812,8 @@ findings:
   - rule: max-sentence-length
     line: 1094
     sha256: 68134f37c67b6a11256ef81900172116e0e68ad16511f225ae7d38ebc8c095a8
-    verdict: unjudged
+    verdict: correct
+    note: 53-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: wordy-phrase
     line: 1094
     sha256: b4c32073dc4523eab51ea97cd904bfff40f6ffc38a4b3d9b927004e8dd85e1c6
@@ -804,7 +837,8 @@ findings:
   - rule: max-sentence-length
     line: 1116
     sha256: 39671ad3c80e7d823649bddcc9f57e4a65a3f5f5ac245341c956cd7c32f20a1e
-    verdict: unjudged
+    verdict: correct
+    note: 55-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: person-consistency
     line: 1116
     sha256: 8f2e70145b2de19a7e92adda18dd4916db3bdcc520d9d7caaa7dd3d05525fab7
@@ -836,7 +870,8 @@ findings:
   - rule: max-sentence-length
     line: 1137
     sha256: 4f63ff81383a9b95fbea59a92d40bc0e56ca44ddc6e0c0210f6fa02bcd4fb492
-    verdict: unjudged
+    verdict: false-positive
+    note: a legend of definitions, one per line with no closing punctuation, is run together as one sentence
   - rule: undefined-acronym
     line: 1140
     sha256: 68fc47484b55060e2262d2d659fc7d7fe82248ce41533ea00e8e4c65166740f1
@@ -844,15 +879,18 @@ findings:
   - rule: max-sentence-length
     line: 1154
     sha256: 4f63ff81383a9b95fbea59a92d40bc0e56ca44ddc6e0c0210f6fa02bcd4fb492
-    verdict: unjudged
+    verdict: false-positive
+    note: a legend of definitions, one per line with no closing punctuation, is run together as one sentence
   - rule: max-sentence-length
     line: 1177
     sha256: b27bb4b7c1cbf147c4e1d7983e416f1884fa2dae684f7369339ef1c04bfddb68
-    verdict: unjudged
+    verdict: correct
+    note: 63-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 1179
     sha256: dff3d82aba1d28593357578e8b24f107bf06b1b7dbfaa8a88c939c30be97e9fa
-    verdict: unjudged
+    verdict: correct
+    note: 45-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: person-consistency
     line: 1179
     sha256: bc61c18ec4828c7259eadf7913e586195d2a24d8b96efc0fd2ea052aec20bbf5
@@ -860,7 +898,8 @@ findings:
   - rule: max-sentence-length
     line: 1185
     sha256: 1617b83c0718d75fa36b5f31317b4233f0f1a4ed912e724ac4749beb3d749cfb
-    verdict: unjudged
+    verdict: correct
+    note: 54-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-paragraph-length
     line: 1193
     sha256: 281b3398cb81bb194c868b573f09d13c5f5bd6f152d365237fd7dd4ec951693d
@@ -884,15 +923,18 @@ findings:
   - rule: max-sentence-length
     line: 1207
     sha256: 34b848ab5af5cc042867b2fb29a6cc1d1bf71403074796d1dd929058a73b5eb1
-    verdict: unjudged
+    verdict: correct
+    note: 47-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 1213
     sha256: 9879895695bc6c8bb64b72160c6763af2d91491ea4ce3d5156531156338ba8fd
-    verdict: unjudged
+    verdict: correct
+    note: 53-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 1223
     sha256: d1b22de57d3cbfb7909ee859b410439649f2768a11a6ceebbb25f7bbd45d0a69
-    verdict: unjudged
+    verdict: correct
+    note: 64-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: range-notation-consistency
     line: 1229
     sha256: c67f93300993931b2176d621111da897a100c75bdbfca96a47559d4adca82ab3
@@ -908,7 +950,8 @@ findings:
   - rule: max-sentence-length
     line: 1255
     sha256: 503ec0c153edddf4bd6ff4ee8027e2384d9b0a6f4329615078c21542a69ab361
-    verdict: unjudged
+    verdict: correct
+    note: 61-word sentence, one prose sentence over the limit of 40 that docs/faq sets
   - rule: max-sentence-length
     line: 1287
     sha256: ad1b8605466acffb9d7d9accb9a15ede26937b958359556840507d30ca553f33
