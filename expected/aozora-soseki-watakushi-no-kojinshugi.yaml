@@ -133,12 +133,6 @@ findings:
     text: この席におられる大森教授は私と同年かまたは前後して大学を出られた方ですが、その大
     message: この文は 110 文字あります（100 文字まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 15
-    text: もっとも私の主意はその時の大森君には通じていなかったかも知れませんから、この機会
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: the modal 〜と云っても好い (may be said) is counted as a concessive て join; without it the sentence is at the limit
   - rule: max-paragraph-length
     line: 15
     text: ここで繰り返していうのもお恥ずかしい訳ですが、私はその時、君などの講義をありがた
@@ -164,12 +158,6 @@ findings:
     text: もっとも私の主意はその時の大森君には通じていなかったかも知れませんから、この機会
     message: 「は」で出した主題から述語まで 138 字あります（80 字まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 17
-    text: それだのに私みたようなものを、ことさらによそから連れて来て、講演を聴こうとなされ
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: the sentence-opening connective それだのに and the volitional 〜ようとなされる are counted as joins
   - rule: max-sentence-length
     line: 17
     text: それだのに私みたようなものを、ことさらによそから連れて来て、講演を聴こうとなされ

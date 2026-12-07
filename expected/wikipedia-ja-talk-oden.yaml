@@ -37,11 +37,6 @@ findings:
     line: 31
     sha256: c66fa4ae74c70469a53065b330f97d2d04847b6cb3d1e81f401675088d15eb98
     verdict: unjudged
-  - rule: clause-chain
-    line: 32
-    sha256: c4a6798c4818c3a088c0547e7b690001176bb19aafe5898f6745f210869759d2
-    verdict: false-positive
-    note: two numbered reasons closed by 〜する、という, and および read as a conjunctive particle, are counted as chained clauses
   - rule: date-without-year
     line: 32
     sha256: 2f3611fb952fd5fb4c934bc29094b38eaf5f8f47d0df6d64dfe5f7fd386b2ca9
@@ -62,11 +57,6 @@ findings:
     line: 34
     sha256: fbfbcc267360e0c39dc3616afa5614a7db1639f71dae16b86b38cd7b854dab33
     verdict: unjudged
-  - rule: clause-chain
-    line: 38
-    sha256: fbe8f0526e7452806c9311bcf9b2e843bb5d1f02e2d0029c5cc69aeaaa1cb914
-    verdict: false-positive
-    note: the sentence-final 〜からです (because) is counted as a join; without it the sentence is at the limit
   - rule: max-paragraph-length
     line: 38
     sha256: fbe8f0526e7452806c9311bcf9b2e843bb5d1f02e2d0029c5cc69aeaaa1cb914

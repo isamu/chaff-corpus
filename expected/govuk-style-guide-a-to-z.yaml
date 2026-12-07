@@ -230,12 +230,6 @@ findings:
     text: " - you do not need to spell it out."
     message: '"-" stands in for a dash'
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 1668
-    text: MS.
-    message: '"MS" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: the same sentence writes out Member of the Senedd before MS
   - rule: hyphen-as-dash
     line: 1717
     text: " - use ‘Ms’ for women without another ti"
@@ -312,12 +306,6 @@ findings:
     text: " - say what the user actually needs to e"
     message: '"-" stands in for a dash'
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 2442
-    text: SME for the singular.
-    message: '"SME" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    note: the previous sentence of the paragraph spells out small and medium-sized enterprises
   - rule: heading-echo
     line: 2458
     text: See junk and spam emails.

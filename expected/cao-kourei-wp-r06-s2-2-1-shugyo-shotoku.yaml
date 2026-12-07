@@ -301,12 +301,6 @@ findings:
     message: 「エイジフレンドリーガイドライン」を定義していますが、本文で使っていません
     verdict: correct
     note: この節で「以下〜という」と定義した略称を、節の中で一度も使っていない
-  - rule: max-kanji-continuous
-    line: 77
-    text: 公務部門における高齢者雇用において、国家公務員については、60歳の定年を段階的に
-    message: 「人事管理運営協議会決定」は漢字が 11 字続いています（10 字まで）
-    verdict: false-positive
-    note: 会議の名前に「決定」が付いた出典表記（人事管理運営協議会決定）
   - rule: max-sentence-length
     line: 77
     text: 公務部門における高齢者雇用において、国家公務員については、60歳の定年を段階的に

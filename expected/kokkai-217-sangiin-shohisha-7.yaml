@@ -110,11 +110,6 @@ findings:
     sha256: 7e6f5baa0cb77727bde89c9402492dbbd9a57b8dc18abe4bea30fb3b52893dd1
     verdict: unjudged
   - rule: clause-chain
-    line: 147
-    sha256: 2ab9debd81b785d31abbf02379c80f6d40b4b9fa75eb25f799a132a6e3c86464
-    verdict: false-positive
-    note: compound particles (を含めて, に基づいて) are counted as て joins; without them the sentence is within the limit
-  - rule: clause-chain
     line: 149
     sha256: 35de357b3066d9f6e6841014df9546f62964237ee32fdad76192b2c787942b24
     verdict: unjudged
@@ -178,11 +173,6 @@ findings:
     line: 199
     sha256: 4a47cdb54ebd6cbd97a7fe1f5852e844af6fc456585e6f4efb586822f27c5ed9
     verdict: unjudged
-  - rule: clause-chain
-    line: 211
-    sha256: 49ae43def124a26a2253ac00500a186d311d9ffdb219795c0267c93e5152bac8
-    verdict: false-positive
-    note: the compound particle にしても is counted as a concessive て join; without it the sentence is at the limit
   - rule: topic-predicate-distance
     line: 213
     sha256: 4eab359c005c83c6064bd1617ebe1fe5e89c53ddc884e6be4a8b5751db0ace91
@@ -622,10 +612,6 @@ findings:
   - rule: orthographic-variant
     line: 645
     sha256: 160233dbebfae434b155a9c88fa8e4c13177860eef049223b3c498ddd4831fa5
-    verdict: unjudged
-  - rule: clause-chain
-    line: 647
-    sha256: 1a2ee32d86374b53cf9ae2c3153b343825b3ef4bfad937da7a5c0ba4d63b1fb9
     verdict: unjudged
   - rule: clause-chain
     line: 651

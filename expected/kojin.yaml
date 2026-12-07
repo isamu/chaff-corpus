@@ -91,12 +91,6 @@ findings:
     text: 第百四十六条　委員会は、第四章（第五節を除く。次条及び第百五十一条において同じ。
     message: 「は」で出した主題から述語まで 281 字あります（200 字まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 954
-    text: 第百四十八条　委員会は、個人情報取扱事業者が第十八条から第二十条まで、第二十一条
-    message: 一文に節が 11 つつながっています（8 つまで）
-    verdict: false-positive
-    note: provision citations (読み替えて適用する場合を含む, 読み替えて準用する) are counted as clause joins; they name a provision, they do not chain clauses
   - rule: topic-predicate-distance
     line: 954
     text: 第百四十八条　委員会は、個人情報取扱事業者が第十八条から第二十条まで、第二十一条

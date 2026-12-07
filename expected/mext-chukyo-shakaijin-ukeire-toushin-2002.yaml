@@ -587,12 +587,6 @@ findings:
     text: また，大学院における研究指導についても，通学制では「直接の対面指導を行うことが原
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 128
-    text: また，現在通信制修士課程を開設している大学院においては，社会人が主な対象であり，
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: the compound particle と比較して is counted as a て join; without it the sentence is at the limit
   - rule: max-sentence-length
     line: 128
     text: また，大学院における研究指導についても，通学制では「直接の対面指導を行うことが原

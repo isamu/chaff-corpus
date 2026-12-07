@@ -33,11 +33,6 @@ findings:
     line: 253
     sha256: 9c0c17674b2595b3752b81aef0f020a2bb164a48d2e3d4efb4af350358b18902
     verdict: unjudged
-  - rule: undefined-term
-    line: 253
-    sha256: b3dbb7456863bfa7970e36501c20edcc4fc7272b647beb5ae97f92fb0dabc4f3
-    verdict: false-positive
-    note: a trust's name
   - rule: undefined-acronym
     line: 265
     sha256: 5ca585737a6b5237b65c82067e4f4e4436a1b767a3fa4ffd3fd676a20b547710
@@ -46,25 +41,10 @@ findings:
     line: 265
     sha256: a4b082bc41127f645ac9b5f93003ed57cda94922e231ea9a874f5223cb603215
     verdict: unjudged
-  - rule: undefined-term
-    line: 265
-    sha256: a8033a2d59b3c50a37792892be6aedf72820382944dacef2217e2022763fa26a
-    verdict: false-positive
-    note: an exchange's name
-  - rule: undefined-term
-    line: 265
-    sha256: f8652d68eebf5d0200a97d6a692f8d9c65d72e016d2f95263e31f5c0b575fb8a
-    verdict: false-positive
-    note: a development bank's name
   - rule: undefined-acronym
     line: 292
     sha256: 8f1adc4bef7fd2909b39f056948a3f583c8a58f216d3dd686a582490c9985f9f
     verdict: unjudged
-  - rule: undefined-term
-    line: 307
-    sha256: 87aaac42f3437b13b620bbadde2200b5e36731ef3ffcf274002cbe86c7395427
-    verdict: false-positive
-    note: the title of a government manual, a name
   - rule: use-before-definition
     line: 307
     sha256: e629f1342bef51e500003c9bc5a0288e6cbfb222331e6156c9acc5d88723985c
@@ -73,11 +53,6 @@ findings:
     line: 406
     sha256: 61865b90eeb09bcce9813ea18b3af04d3770c2bad0d31563bcb097adff627015
     verdict: unjudged
-  - rule: defined-term-form
-    line: 409
-    sha256: 45d11af36a086116161fa038e0487b993fe4dc0aa9bd1a9979ad309fd0fab322
-    verdict: false-positive
-    note: the ordinary word after an adjective (other companies in the industries), not the defined Company
   - rule: dangling-reference
     line: 415
     sha256: b53d216f410756115f5c90d492cb56cc359c46f2b4901335798fa2853faa4f5b
@@ -238,11 +213,6 @@ findings:
     line: 1597
     sha256: 83d73a31e7b533102d96b39218794caa24bbed2f7bec6d894816987219444b81
     verdict: unjudged
-  - rule: undefined-term
-    line: 1600
-    sha256: 6e88fc39fa137b454f13faf99469e99e6394961315484b91957becdf099a8e40
-    verdict: false-positive
-    note: "extraction artefact: a form's name (Notification and Report Form) cut by a page number"
   - rule: requirement-smell
     line: 1633
     sha256: 75db26313409c1b8b94bff61f39c405d7d4f3dfd84053884a1aab47fb8bb066d
@@ -284,11 +254,6 @@ findings:
     line: 1804
     sha256: f2f8c7c43e92dfe27e6a3f8bb843f624a7f56454fe1a64180238ecb72720f5d1
     verdict: unjudged
-  - rule: undefined-term
-    line: 1831
-    sha256: 503df5eb16205dd0313545ee34759de913e0b05f89fe2837bc66a347f737a296
-    verdict: false-positive
-    note: "extraction artefact: a person's name in the notices joined to the label of the next field"
   - rule: defined-term-form
     line: 1834
     sha256: c313736fc00b5c18e3ba2dc70fe365836010cc2e0bf659a77cf4aa14f171d2a6
@@ -360,11 +325,6 @@ findings:
     line: 2140
     sha256: 2fbd5c8d348df5252b6f42d7c93c9774110a22f5eeebae81798d587dc5c9aa3b
     verdict: unjudged
-  - rule: defined-term-form
-    line: 2155
-    sha256: 7f4fa656145938ede273a70811a0cd5d42a53018d727e9519d36d724ec5f380f
-    verdict: false-positive
-    note: a definition of its own in the attached certificate ((referred to herein as the "Series B Stock")), not a quoted use
   - rule: defined-term-form
     line: 2176
     sha256: 9b5cdc0a65ac9492e007f8a42b10458ee372c4e3bd82ae8981695140d0214505
