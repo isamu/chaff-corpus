@@ -98,7 +98,7 @@ findings:
     text: 関わらず、概ね、1）各社が求めるライセンスが、プランSの求める著者最終稿へのCC
     message: 「関わらず」と書いています（この文書はふつう「かかわらず」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
-    note: "the document writes にもかかわらず twice in kana; this one writes に関わらず; found by chaffjs 0.55.0"
+    note: the document writes にもかかわらず twice in kana; this one writes に関わらず; found by chaffjs 0.55.0
   - rule: topic-predicate-distance
     line: 119
     text: このような条項は、一般的には、大学のOAポリシーに盛り込まれるが、英・ケンブリッ
@@ -210,12 +210,6 @@ findings:
     text: Coalition for Responsible Sharing. 2023-
     message: 「Coalition」は、ほかの所では「cOAlition」と書いています（字の大小・幅・記号の違い）
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 291
-    text: Coalition for Responsible Sharing. 2023-
-    message: 「Coalition」と書いています（この文書はふつう「cOAlition」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: false-positive
-    note: "\"Coalition for Responsible Sharing\" is another body's name in a reference entry, not a spelling of \"cOAlition S\""
   - rule: bracket-width-consistency
     line: 298
     text: (参照 2023-10-27).

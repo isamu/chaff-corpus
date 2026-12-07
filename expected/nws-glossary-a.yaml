@@ -37,18 +37,6 @@ findings:
     text: " - AltoCumulus CAStellanus; mid-level cl"
     message: '"-" stands in for a dash'
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 69
-    text: AltoCumulus CAStellanus; mid-level cloud
-    message: '"AltoCumulus" here, where the document usually writes "Altocumulus" (1 of 3)'
-    verdict: false-positive
-    note: the letters of the acronym ACCAS picked out in its expansion (AltoCumulus CAStellanus)
-  - rule: undefined-acronym
-    line: 69
-    text: ACK-kis) - AltoCumulus CAStellanus; mid-
-    message: '"ACK" is used without an expansion (10 such acronyms)'
-    verdict: false-positive
-    note: ACK-kis is the headword's pronunciation written in capitals, not an acronym
   - rule: hyphen-as-dash
     line: 157
     text: " - A large-scale circulation of winds ar"

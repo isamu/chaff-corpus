@@ -68,12 +68,6 @@ findings:
     message: 「来る」と書いています（この文書はふつう「くる」と書く語です。9 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 返って来る beside くる
-  - rule: clause-chain
-    line: 95
-    text: この実験では査読者を（1）査読期限を6週間とする（従来の査読）、（2）査読期限を
-    message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: false-positive
-    note: numbered group descriptions (1)…(4) and 〜する、という are counted as chained clauses; the sentence itself has two
   - rule: topic-predicate-distance
     line: 95
     text: また、査読にかかった期間の公開は、報酬の支払いや締め切りを短くするほどの効果はな

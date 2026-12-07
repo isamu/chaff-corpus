@@ -253,12 +253,6 @@ findings:
     text: ２３の通りです。
     message: 全角の「２３」と書いています（この文書はふつう半角の「23」。81 箇所のうち 1 箇所が違う）
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 251
-    text: 物とともにウイルスが逆流して、吐ぶつとともに排泄されます。このため、ふん便と同様
-    message: 「物」と書いています（この文書はふつう「ぶつ」と書く語です。20 箇所のうち 2 箇所が違う）
-    verdict: false-positive
-    note: 内容物 (a kanji compound) is compared with the ぶつ of 吐ぶつ; 内容物 is never written in kana
   - rule: topic-predicate-distance
     line: 255
     text: 拭き取った後は、次亜塩素酸ナトリウム※（塩素濃度約200 ppm）や亜塩素酸水（
@@ -274,12 +268,6 @@ findings:
     text: （この際、ビニール袋に廃棄物が充分に浸る量の次亜塩素酸ナトリウム※（塩素濃度約1
     message: この文だけ他と文末の調子が違います（本文の中で 3 文）
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 257
-    text: 物が充分に浸る量の次亜塩素酸ナトリウム※（塩素濃度約1,000 ppm）や亜塩素
-    message: 「物」と書いています（この文書はふつう「ぶつ」と書く語です。20 箇所のうち 2 箇所が違う）
-    verdict: false-positive
-    note: 廃棄物 (a kanji compound) is compared with the ぶつ of 吐ぶつ; 廃棄物 is never written in kana
   - rule: clause-chain
     line: 259
     text: また、ノロウイルスは乾燥すると容易に空中に漂い、これが口に入って感染することがあ
