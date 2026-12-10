@@ -13,9 +13,10 @@ findings:
     verdict: unjudged
   - rule: clause-chain
     line: 52
-    what: the statute's purpose sentence chains its clauses with three とともに and two verbs stopped by a comma, over the limit even without the compound particles (に鑑み, に関し) also counted
-    verdict: missed
-    note: given by lab main (とともに after a predicate counted as a join), not by the pinned chaffjs
+    text: この法律は，日本語教育の推進が，我が国に居住する外国人が日常生活及び社会生活を国
+    message: 一文に節が 8 つつながっています（5 つまで）
+    verdict: correct
+    note: given by lab main (とともに after a predicate counted as a join), not by the pinned chaffjs; found by chaffjs 1.1.0
   - rule: max-sentence-length
     line: 52
     text: この法律は，日本語教育の推進が，我が国に居住する外国人が日常生活及び社会生活を国

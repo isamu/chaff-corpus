@@ -41,12 +41,6 @@ findings:
     text: 被告人は，会長親子の支配下に入り，前記事業グループの従業員として長年会長
     message: 「は」で出した主題から述語まで 249 字あります（200 字まで）
     verdict: unjudged
-  - rule: clause-chain
-    line: 61
-    text: 本件を主導したのはAであるが，被告人は，
-    message: 一文に節が 9 つつながっています（8 つまで）
-    verdict: false-positive
-    note: noun + と異なり (unlike), a comparison like と比べて, is counted as a join; without it the sentence is at the limit
   - rule: fullwidth-alnum-consistency
     line: 63
     text: Ｂと異なり，準備段階の当初からA
