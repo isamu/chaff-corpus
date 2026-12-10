@@ -142,12 +142,6 @@ findings:
     text: ほうが良い。
     message: 「ほう」と書いています（この文書はふつう「方」と書く語です。30 箇所のうち 7 箇所が違う）
     verdict: unjudged
-  - rule: clause-chain
-    line: 145
-    text: 例えばイラストや事例を増やす、全部読まずとも必要に応じて読めるようにする、最低限
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: the compound particle に応じて is counted as a て join; without it the sentence is at the limit
   - rule: comparative-without-baseline
     line: 146
     text: より深い情報を求める人向けに出典をつけたほうが良い。

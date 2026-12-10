@@ -61,6 +61,11 @@ findings:
     message: '"misrepresenation" is not in the dictionary; did you mean "misrepresentation"?'
     verdict: correct
     note: a typo for misrepresentation
+  - rule: max-paragraph-length
+    line: 43
+    text: The Federal Trade Commission Act [sectio
+    message: This paragraph runs 23 sentences (limit 12)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 43
     text: (15 USCA § 45  introduced the expression

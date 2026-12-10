@@ -302,12 +302,6 @@ findings:
     message: 半角の片仮名「･」があります（全角は「・」）
     verdict: correct
     note: a half-width ｢ ｣ or ･ in a text that otherwise uses full-width brackets and 中黒
-  - rule: clause-chain
-    line: 54
-    text: ○　子供の体力等の現状を踏まえつつ，2020年の東京オリンピック競技大会・東京パ
-    message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: false-positive
-    note: the compound particle を踏まえつつ (taking into account) is counted as a join, as を踏まえ was; without it the sentence is at the limit
   - rule: max-sentence-length
     line: 54
     text: ○　子供の体力等の現状を踏まえつつ，2020年の東京オリンピック競技大会・東京パ
