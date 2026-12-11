@@ -1,6 +1,10 @@
 id: jp-7002119-hoso-yo-yoki
 chaff: 0.36.0
 findings:
+  - rule: max-ten
+    line: 6
+    sha256: 315e2f91d7fab8a28afbe8982acb89b8a625a432560ae35b0b0dea62cc4e564d
+    verdict: unjudged
   - rule: orthographic-variant
     line: 10
     sha256: d54e91ec8e31b47eb27b048d906fa7abefd792124ba28be4316503d5187455f9
@@ -20,6 +24,22 @@ findings:
     line: 24
     sha256: b35c6beb1c5ef3de4a10a597d24343e4aad07f12c91901dcee2b62be11916ee3
     verdict: correct
+  - rule: max-sentence-length
+    line: 24
+    sha256: b35c6beb1c5ef3de4a10a597d24343e4aad07f12c91901dcee2b62be11916ee3
+    verdict: unjudged
+  - rule: max-ten
+    line: 24
+    sha256: b35c6beb1c5ef3de4a10a597d24343e4aad07f12c91901dcee2b62be11916ee3
+    verdict: unjudged
+  - rule: max-ten
+    line: 32
+    sha256: a61725e2df004afb52916794dc844077b5240d2d391d2f507cc73b38f3ebf730
+    verdict: unjudged
+  - rule: max-ten
+    line: 42
+    sha256: 453b22f99a864c93d7d045f3190b976c1b9b15da48aaa70b283a7774b220de26
+    verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 50
     sha256: 438ac3c85857802e4559ebe842514b036c88112e82697a2b054c622d6d54155b
@@ -58,16 +78,44 @@ findings:
     line: 74
     sha256: 36de2031a28ee7f58ee4804280c57289243d8d3077fbeca017f69f05c845097a
     verdict: unjudged
+  - rule: max-ten
+    line: 83
+    sha256: a0671d2146ea202bdb4f1efd2628791a5071b9c977923572d6129c867b822de8
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 110
     sha256: 6a74209d593749f77944f61b7043cd18485b3e1c113dc1b5ae3768e50dc5e2db
     verdict: correct
     note: half-width parentheses (内箱本体６) in a gazette that otherwise writes full-width ones
+  - rule: max-sentence-length
+    line: 134
+    sha256: 8aaf7a33640219b58c712f11e63513ab9b6cdc7f0512b8f17b2f5af6722edf43
+    verdict: unjudged
+  - rule: max-ten
+    line: 134
+    sha256: 8aaf7a33640219b58c712f11e63513ab9b6cdc7f0512b8f17b2f5af6722edf43
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 134
     sha256: 8aaf7a33640219b58c712f11e63513ab9b6cdc7f0512b8f17b2f5af6722edf43
+    verdict: unjudged
+  - rule: max-ten
+    line: 142
+    sha256: ca122e1be45deddd34b40d8e81de51bc91960ef8cef25fe0f4d86238e30d3a7e
     verdict: unjudged
   - rule: clause-chain
     line: 163
     sha256: e2861d01f1c31fcbf75b32edf06e0d50841a09d5a7859b8d3e18f251978ab907
     verdict: correct
+  - rule: max-sentence-length
+    line: 163
+    sha256: e2861d01f1c31fcbf75b32edf06e0d50841a09d5a7859b8d3e18f251978ab907
+    verdict: unjudged
+  - rule: max-ten
+    line: 163
+    sha256: e2861d01f1c31fcbf75b32edf06e0d50841a09d5a7859b8d3e18f251978ab907
+    verdict: unjudged
+  - rule: max-ten
+    line: 180
+    sha256: 43ee9b6fb8ef184e7642c478d81c799dad5c87138da28627f2770a5a3755da05
+    verdict: unjudged
