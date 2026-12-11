@@ -6,6 +6,11 @@ findings:
     text: Congress may be interested in the polici
     message: This sentence runs 47 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 11
+    text: subcontracted to larger firms. This repo
+    message: This sentence is passive ("subcontracted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 11
     text: Other federal policies that foster small
@@ -20,6 +25,11 @@ findings:
     line: 17
     text: HUB Zone) small businesses.
     message: '"HUB Zone" is written "HUBZone" elsewhere in the document (case, width or punctuation)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 19
+    text: subcontracted to larger firms. This repo
+    message: This sentence is passive ("subcontracted") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 19
@@ -37,10 +47,45 @@ findings:
     message: '"APEX" is used without an expansion (10 such acronyms)'
     verdict: correct
     note: APEX is never spelled out in the report
+  - rule: agentless-passive
+    line: 49
+    text: executed through acquisition regulations
+    message: This sentence is passive ("executed") but never says who did it
+    verdict: unjudged
   - rule: wordy-phrase
     line: 51
     text: When the Small Business Act of 1953 auth
     message: '"in order to" can be said in fewer words'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 53
+    text: found under "Subcontracting Plans."
+    message: This sentence is passive ("found") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 53
+    text: known as a small business subcontracting
+    message: This sentence is passive ("known") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 61
+    text: created in 1988. Although prime contract
+    message: This sentence is passive ("created") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 63
+    text: required subcontracting goal for small b
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 75
+    text: found in a 1978 law amending the Small B
+    message: This sentence is passive ("found") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 75
+    text: included in these subcontracting plans.
+    message: This sentence is passive ("included") but never says who did it
     verdict: unjudged
   - rule: wordy-phrase
     line: 79
@@ -52,15 +97,55 @@ findings:
     text: To limit the amount of small business co
     message: This sentence runs 63 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 92
+    text: subcontracted;
+    message: This sentence is passive ("subcontracted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 93
+    text: subcontracted to small businesses, as we
+    message: This sentence is passive ("subcontracted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 97
+    text: referred to as the "Test Program for Neg
+    message: This sentence is passive ("referred") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 97
     text: There are two types of subcontracting pl
     message: This paragraph runs 7 sentences (limit 5)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 99
+    text: announced." This enables the PCRs to "in
+    message: This sentence is passive ("announced") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 99
     text: Contracting officers have a few obligati
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 107
+    text: followed, most of which have now been cl
+    message: This sentence is passive ("followed closed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 115
+    text: "required: the Individual Subcontract Rep"
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 123
+    text: impacted, Congress might look at the bur
+    message: This sentence is passive ("impacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 125
+    text: protected through certain required subco
+    message: This sentence is passive ("protected") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 127
@@ -72,10 +157,40 @@ findings:
     text: Specifically, it directs contractors to
     message: This sentence runs 64 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 133
+    text: reflected in a variety of bills introduc
+    message: This sentence is passive ("reflected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 135
+    text: introduced and referred to the House Com
+    message: This sentence is passive ("introduced") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 137
+    text: introduced and referred to the Committee
+    message: This sentence is passive ("introduced") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 138
+    text: introduced and referred to the Small Bus
+    message: This sentence is passive ("introduced") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 139
+    text: introduced, referred to the Committee on
+    message: This sentence is passive ("introduced") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 143
     text: To ensure a "fair proportion" of small b
     message: This sentence runs 48 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 145
+    text: aggregated at certain levels and cannot
+    message: This sentence is passive ("aggregated analyzed analyzed") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 147
@@ -129,20 +244,40 @@ findings:
     text: WOSB or EDWOSB contract, a subcontractor
     message: '"WOSB" is used without an expansion (10 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 215
+    text: restricted. Sole source awards are nonco
+    message: This sentence is passive ("restricted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 221
     text: Per 48 C.F.R. §19.705 2(b), contracting
     message: This sentence runs 78 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 223
+    text: expressed as a percentage of total contr
+    message: This sentence is passive ("expressed") but never says who did it
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 233
     text: ).
     message: '")" closes nothing that was opened'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 239
+    text: required and must be approved "at a leve
+    message: This sentence is passive ("required approved") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 239
     text: Per 48 C.F.R. §19.705-2(b), contracting
     message: This sentence runs 77 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 265
+    text: completed as a supplement to a contracti
+    message: This sentence is passive ("completed") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 265
@@ -154,10 +289,25 @@ findings:
     text: FY 2024 Congressional Budget Justificati
     message: '"FY" is used without an expansion (10 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 279
+    text: released to other than Government person
+    message: This sentence is passive ("released evaluated used evaluated") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 279
     text: According to acquisition regulations, "T
     message: This sentence runs 74 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 285
+    text: excluded because they are not tracked in
+    message: This sentence is passive ("excluded tracked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 285
+    text: referred to as the "small business eligi
+    message: This sentence is passive ("referred") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 285

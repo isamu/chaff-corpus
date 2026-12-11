@@ -31,6 +31,11 @@ findings:
     text: す
     message: この段落は「。」で終わっていません（この文書の段落はふつう「。」で終わります。62 段落のうち 1 段落）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 53
+    text: れました。
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 53
     text: この度、国会において「教育公務員特例法及び教育職員免許法の一部を改正する法律」が
@@ -66,10 +71,20 @@ findings:
     text: または採用までに取得見込みの方
     message: 「または」と書いています（この文書はふつう「又は」と書く語です。13 箇所のうち 3 箇所が違う）
     verdict: correct
+  - rule: agentless-passive
+    line: 112
+    text: れるには、採用時点で有効な教員免許状を所有していることが必須となります。
+    message: この文は「採用される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 124
     text: ・本業務へ従事するに当たっては、（令和8年12月25日までに施行予定の）学校設置
     message: この文は 148 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 144
+    text: られ、その執行を終わるまで又はその執行を受けることがなくなるまでの者
+    message: この文は「処せられ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 170
@@ -91,11 +106,31 @@ findings:
     text: 教諭（養護教諭）が産前産後休暇や育児休業を取得する期間に任用する産休補助臨時講師
     message: この文は 142 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 236
+    text: れます。通勤手当については、任用期間に応じて支給されます。）
+    message: この文は「支給され 支給され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 238
+    text: れます。
+    message: この文は「支給され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 240
+    text: れます。
+    message: この文は「支給され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: orthographic-variant
     line: 240
     text: ヶ月（日単位）以上の期間を勤務した場合は、一般の退職手当が支給されます。
     message: 「ヶ月」と書いています（この文書はふつう「か月」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
+  - rule: agentless-passive
+    line: 268
+    text: れます。
+    message: この文は「支給され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: date-without-year
     line: 268
     text: 12月1日）に在職し、当年度6月以上の任期があり、勤務時間が週あたり15時間30

@@ -6,6 +6,16 @@ findings:
     text: Exhibit 10.9 TURN - KEY MANUFACTURING AG
     message: This paragraph runs 13 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 1
+    text: Whereas Customer designs, manufactures a
+    message: This sentence runs 111 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: Contractor's Obligations 4.1 Contractor
+    message: This sentence runs 78 words (limit 60)
+    verdict: unjudged
   - rule: space-before-punctuation
     line: 9
     text: " . During the term of this Agreement, th"
@@ -26,6 +36,11 @@ findings:
     line: 19
     text: 6.2 Economic Order Quantity ("EOQ") for
     message: This paragraph runs 17 sentences (limit 8)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 19
+    text: 6.5 In the event of termination of this
+    message: This sentence runs 131 words (limit 60)
     verdict: unjudged
   - rule: obligation-without-deadline
     line: 19
@@ -52,6 +67,21 @@ findings:
     text: 7.5 Customer tooling, etc. All Customers
     message: This paragraph runs 15 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 39
+    text: 8.2 In the event that Customer has eithe
+    message: This sentence runs 125 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 39
+    text: 8.3 In the event that for any reason wha
+    message: This sentence runs 121 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 39
+    text: Customer Liability for Forecasts 8.1 Cus
+    message: This sentence runs 93 words (limit 60)
+    verdict: unjudged
   - rule: numeral-sentence-start
     line: 39
     text: 30 days before the lapse of the 6 month
@@ -71,6 +101,11 @@ findings:
     line: 39
     text: and/or raw materials shall be limited to
     message: '"and/or" does not say whether both are meant or either is enough'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 49
+    text: The warranty provided in this Section sh
+    message: This sentence runs 111 words (limit 60)
     verdict: unjudged
   - rule: requirement-smell
     line: 49
@@ -127,6 +162,16 @@ findings:
     message: '"P&L" is used without an expansion (36 such acronyms)'
     verdict: correct
     note: P&L is never spelled out in the agreement
+  - rule: max-sentence-length
+    line: 79
+    text: 15.3 A Party may immediately terminate t
+    message: This sentence runs 68 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 79
+    text: Effect of Termination 16.1 in the case o
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: vague-deadline
     line: 79
     text: promptly return to the other party, all.
@@ -136,6 +181,16 @@ findings:
     line: 79
     text: promptly through good faith negotiations
     message: '"promptly" sets no deadline; a number of days makes it one that can be met or missed'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: If such Claim is brought, or Customer in
+    message: This sentence runs 223 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: Limitation of Liability 18.1 Customer sh
+    message: This sentence runs 138 words (limit 60)
     verdict: unjudged
   - rule: obligation-without-deadline
     line: 89
@@ -157,6 +212,16 @@ findings:
     text: 18.3 THE FOREGOING STATES THE ENTIRE LIA
     message: This paragraph runs 14 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 99
+    text: IN ADDITION, NOTWITHSTANDING ANYTHING TO
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 99
+    text: IN NO EVENT SHALL EITHER PARTY BE LIABLE
+    message: This sentence runs 71 words (limit 60)
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 99
     text: Contractor shall keep in confidence all
@@ -167,10 +232,25 @@ findings:
     text: 20.2 During the Term, of this Agreement
     message: This paragraph runs 23 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 109
+    text: If any provision of this Agreement is he
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 109
+    text: Neither party shall be liable for any fa
+    message: This sentence runs 84 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 119
     text: The parties agree that this Agreement an
     message: This paragraph runs 11 sentences (limit 8)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 131
+    text: Exhibit A Product's Description Customer
+    message: This sentence runs 86 words (limit 60)
     verdict: unjudged
   - rule: undefined-acronym
     line: 131

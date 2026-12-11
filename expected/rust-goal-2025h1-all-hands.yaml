@@ -1,6 +1,11 @@
 id: rust-goal-2025h1-all-hands
 chaff: 0.35.0
 findings:
+  - rule: agentless-passive
+    line: 17
+    text: been too long since we've had a Rust All
+    message: This sentence is passive ("been") but never says who did it
+    verdict: unjudged
   - rule: very-adjective
     line: 21
     text: very useful and successful, but after th

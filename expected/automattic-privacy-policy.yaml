@@ -13,6 +13,10 @@ findings:
     line: 47
     sha256: f3fa2a142adfe0e8f4575e686317d7c420b3f1c385d047cc9a46cb6661728ef3
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 49
+    sha256: 28a3032cdd8482855101d7fdf0ee782c8f01ba804ceba620be6f8bbbbf8e243a
+    verdict: unjudged
   - rule: unrendered-emphasis
     line: 49
     sha256: 511c5e14fb6638ba46d0e21897d0655d1667197261ca87d9b449b22d3e6eeda8
@@ -103,6 +107,14 @@ findings:
     sha256: e35ff469ee771495adb24c2d3a5311dd64752ca7e5ace8e539aed467a414f8b4
     verdict: correct
     note: two spaces after a sentence where the policy leaves one
+  - rule: max-sentence-length
+    line: 107
+    sha256: a8478b6cf247b4c318fd8b670bd149b8ecb5b35d0cb6900ded0f1b9a639e7692
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 118
+    sha256: ccac2d90c46c485e07f9abf555c2e82ea7e4cd4c88b5d4f0132536691410ee78
+    verdict: unjudged
   - rule: undefined-acronym
     line: 119
     sha256: 641b99938b675f83464fb92c3f4b0c3c5fa65b2136e222aba84cae8c083eeac9
@@ -140,9 +152,17 @@ findings:
     line: 257
     sha256: 81fec3d9b535c100f7b5a28937192f1edd0456cf4d6a62299dfe60e9596c8a6d
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 261
+    sha256: 59e67468f1d1c0a6ea60a016a95ba8304242411ebc30ab9f46d8a92bb5cea961
+    verdict: unjudged
   - rule: name-variant
     line: 264
     sha256: dce7ca88ba0f2187862d8d9ad1885840e56d914dcbadebe3b713690db1cae669
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 274
+    sha256: 59e67468f1d1c0a6ea60a016a95ba8304242411ebc30ab9f46d8a92bb5cea961
     verdict: unjudged
   - rule: demonstrative-opener-run
     line: 298

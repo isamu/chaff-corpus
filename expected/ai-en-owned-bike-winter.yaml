@@ -31,6 +31,21 @@ findings:
     message: "4 bold spans of emphasis: 6.8 per 1000 words (limit 4)"
     verdict: correct
     note: bold in every list, here mid-sentence (studded tires); the decoration of a generated how-to
+  - rule: concrete-evidence-density
+    line: 23
+    text: ""
+    message: Section "Add fenders" has no number, code or link (3 of 6 sections)
+    verdict: unjudged
+  - rule: concrete-evidence-density
+    line: 37
+    text: ""
+    message: Section "Look after your bike" has no number, code or link (3 of 6 sections)
+    verdict: unjudged
+  - rule: concrete-evidence-density
+    line: 46
+    text: ""
+    message: Section "Book a winter tune-up" has no number, code or link (3 of 6 sections)
+    verdict: unjudged
   - rule: test:invented-detail
     line: 48
     what: "\"we'll fit fenders for free with any tune-up through the end of December\", studded tyres stocked \"from 700c down to kids' sizes\" (21) — not in the request"

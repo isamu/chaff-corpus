@@ -43,6 +43,11 @@ findings:
     text: (3)がこれまでのオープン査読の試みに最もよく出てくるとしている。
     message: 括弧を「(」と書いています（この文書はふつう「（」。138 箇所のうち 7 箇所が違う）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 47
+    text: それらの定義をレビューし、共通する要素等をまとめたロス=ヘラー（Tony Ros
+    message: この文は 170 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: missing-final-period
     line: 49
     text: る
@@ -83,6 +88,21 @@ findings:
     text: る
     message: この段落は「。」で終わっていません（この文書の段落はふつう「。」で終わります。46 段落のうち 7 段落）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 63
+    text: また、国際STM出版社協会（STM）も査読、特にオープン査読をめぐる用語を定義・
+    message: この文は 141 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 65
+    text: “All identities visible”（すべて公開）、 “Single
+    message: この文は 168 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 69
+    text: (3) レビュー情報の公開（Review information publish
+    message: この文は 376 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: max-ten
     line: 69
     text: (3) レビュー情報の公開（Review information publish
@@ -93,10 +113,35 @@ findings:
     text: なにも公開しない）、 “Review summaries”（査読内容やプロセスの
     message: 「なに」と書いています（この文書はふつう「何」と書く語です。4 箇所のうち 1 箇所が違う）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 79
+    text: オープンなやり取りや最終版へのコメント機能も、双方の定義に含まれているが、ロス=
+    message: この文は 147 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 83
+    text: 2018年時点で、オープンアクセス雑誌のディレクトリであるDOAJに収録されてい
+    message: この文は 148 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 85
+    text: ウォルフラムらの調査の段階ではそもそもオープン査読採用雑誌が限られていたが、その
+    message: この文は 205 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 115
+    text: この議論の過程で、NSFや公聴会で意見を聞かれた科学者らの多くは、助成対象を審査
+    message: この文は 163 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 115
     text: この議論の過程で、NSFや公聴会で意見を聞かれた科学者らの多くは、助成対象を審査
     message: 「は」で出した主題から述語まで 128 字あります（80 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 117
+    text: これも逆に言えば、米国での一連の動向がなければ、外部の専門家が審査する、現在のよ
+    message: この文は 160 文字あります（140 文字まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 117
@@ -118,6 +163,11 @@ findings:
     text: の省力化の別の手法として「オープンな参加」が普及する可能性もあった。というよりも
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 121
+    text: このように、アイデンティティや査読レポートが公開されないのは査読者が率直な意見を
+    message: この文は 148 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 121
     text: このように、アイデンティティや査読レポートが公開されないのは査読者が率直な意見を
@@ -127,6 +177,16 @@ findings:
     line: 124
     text: (参照 2021-04-30).
     message: 括弧を「(」と書いています（この文書はふつう「（」。138 箇所のうち 7 箇所が違う）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 149
+    text: BMJ. 2010, (341), c5729.
+    message: 「BMJ」が説明なしで使われています（説明のない略語 2 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 152
+    text: JAMA. 1998, 280(3), p. 237-240.
+    message: 「JAMA」が説明なしで使われています（説明のない略語 2 個）
     verdict: unjudged
   - rule: url-run-on
     line: 172

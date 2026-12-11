@@ -46,6 +46,21 @@ findings:
     text: However, this means that many cannot aff
     message: This sentence runs 46 words (limit 40)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 47
+    text: "'re not happy, so we give employees the"
+    message: The quote mark ' here, where the document usually writes ’‘ (3 of 25)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 47
+    text: "'t want to keep anyone working here if t"
+    message: The quote mark ' here, where the document usually writes ’‘ (3 of 25)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 49
+    text: "' value if you wait. In weighing your di"
+    message: The quote mark ' here, where the document usually writes ’‘ (3 of 25)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 55
     text: Traditionally, companies would divide th

@@ -1,6 +1,11 @@
 id: ai-en-email-intro-two-people
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 7
+    text: told me, it was messy, slow, and ended u
+    message: This sentence is passive ("told") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 7
     text: He spent the last year moving their ware

@@ -6,16 +6,46 @@ findings:
     text: recognised by many successive legislatur
     message: '"recognised" here, where the document usually spells it "recognized" (1 of 3)'
     verdict: correct
+  - rule: max-sentence-length
+    line: 9
+    text: But it is conceived that a doubtful ques
+    message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 31
+    text: But this question is not left to mere re
+    message: This sentence runs 74 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 33
+    text: Even the 10th Amendment, which was frame
+    message: This sentence runs 86 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 35
     text: Although, among the enumerated powers of
     message: This paragraph runs 13 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 37
+    text: The Government which has a right to do a
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 37
+    text: The original power of giving the law on
+    message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 39
     text: The creation of a corporation, it is sai
     message: This paragraph runs 18 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 39
+    text: Had they been formed at the same time, a
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
   - rule: doubled-word
     line: 51
     text: their rigorous sense, would convey a mea
@@ -26,6 +56,11 @@ findings:
     text: Is it true that this is the sense in whi
     message: This paragraph runs 16 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 51
+    text: It is, we think, impossible to compare t
+    message: This sentence runs 82 words (limit 60)
+    verdict: unjudged
   - rule: demonstrative-opener-run
     line: 53
     text: It must have been the intention of those
@@ -36,10 +71,70 @@ findings:
     text: it is associated. Congress shall have po
     message: '"it it" doubles a word; one of the two is left over'
     verdict: correct
+  - rule: max-sentence-length
+    line: 67
+    text: If the word "necessary" was used in that
+    message: This sentence runs 85 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: If we look to the origin of corporations
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 85
+    text: All those who have been concerned in the
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 87
+    text: Should Congress, in the execution of its
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 99
+    text: If the obligation of this prohibition mu
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
   - rule: demonstrative-opener-run
     line: 109
     text: It is of the very essence of supremacy t
     message: 3 sentences in a row open with a word that points back, such as "It" (limit 2)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 113
+    text: The people of a State, therefore, give t
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 113
+    text: Those means are not given by the people
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 121
+    text: We have a principle which leaves the pow
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 127
+    text: That the power to tax involves the power
+    message: This sentence runs 69 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 139
+    text: As the laws of the Union are to become t
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 141
+    text: Had the authors of those excellent essay
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 155
+    text: This cause came on to be heard, on the t
+    message: This sentence runs 122 words (limit 60)
     verdict: unjudged
   - rule: empty-section
     line: 157

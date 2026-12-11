@@ -34,6 +34,11 @@ findings:
     message: '"appropriately" and other vague words: 6 per 1000 words (limit 4)'
     verdict: correct
     note: "'appropriately vary' leaves the reader with nothing to check"
+  - rule: agentless-passive
+    line: 29
+    text: asked to distribute this letter to the s
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 29
     text: Reserve Banks are asked to distribute th

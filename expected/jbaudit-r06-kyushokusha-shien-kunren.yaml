@@ -33,6 +33,16 @@ findings:
     text: 求職者支援法によれば、厚生労働大臣は、職業訓練を行う者（以下「訓練実施機関」とい
     message: 「は」で出した主題から述語まで 120 字あります（80 字まで）
     verdict: correct
+  - rule: agentless-passive
+    line: 37
+    text: れていて、機構は、厚生労働省が定めた「求職者支援制度業務取扱要領」（平成23年職
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 37
+    text: れている。
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 37
     text: また、厚生労働大臣は、職業訓練の認定に関する事務を独立行政法人高齢・障害・求職者
@@ -48,6 +58,16 @@ findings:
     text: また、厚生労働大臣は、職業訓練の認定に関する事務を独立行政法人高齢・障害・求職者
     message: 「は」で出した主題から述語まで 166 字あります（80 字まで）
     verdict: correct
+  - rule: agentless-passive
+    line: 41
+    text: れている。
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: れている。そして、認定職業訓練実施奨励金支給要領（平成23年職発0930第18号
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: nominalization
     line: 41
     text: 訓練を行う訓練実施機関に対して、認定職業訓練実施奨励金（以下「奨励金」という。）
@@ -70,13 +90,13 @@ findings:
     verdict: correct
   - rule: nominalization
     line: 53
-    text: 審査を行い、令和元年度から6年度までの間に奨励金が支給された4,323認定職業訓
-    message: 「審査を行う」は「審査する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 検査を行った。
+    message: 「検査を行う」は「検査する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
   - rule: nominalization
     line: 53
-    text: 検査を行った。
-    message: 「検査を行う」は「検査する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 審査を行い、令和元年度から6年度までの間に奨励金が支給された4,323認定職業訓
+    message: 「審査を行う」は「審査する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
   - rule: topic-predicate-distance
     line: 53
@@ -88,6 +108,11 @@ findings:
     text: 検査を行い、適正でないと思われる事態があった場合には、更に機構及び厚生労働省に調
     message: 「検査を行う」は「検査する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
+  - rule: agentless-passive
+    line: 59
+    text: られた。
+    message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 61
     text: 訓練実施機関Aは、平成31年4月から令和6年9月までの間に東京都内又は大阪府内で
@@ -123,11 +148,21 @@ findings:
     text: 訓練実施機関Aは、平成31年4月から令和6年9月までの間に東京都内又は大阪府内で
     message: 「は」で出した主題から述語まで 132 字あります（80 字まで）
     verdict: correct
+  - rule: agentless-passive
+    line: 63
+    text: られる。
+    message: この文は「認められる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 63
     text: しかし、講師の実際の経歴を確認したところ、訓練実施機関Aは、上記の講師115名の
     message: 「は」で出した主題から述語まで 104 字あります（80 字まで）
     verdict: correct
+  - rule: agentless-passive
+    line: 65
+    text: られる。
+    message: この文は「認められる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: nominalization
     line: 67
     text: 認定を行っていたことなどによると認められる。

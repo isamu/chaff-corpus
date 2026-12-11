@@ -1,6 +1,31 @@
 id: cuad-arconic-trademark-license
 chaff: 0.34.0
 findings:
+  - rule: max-sentence-length
+    line: 1
+    text: WHEREAS, Licensor formerly operated as a
+    message: This sentence runs 149 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: For the avoidance of doubt, Licensor als
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: Licensor, as owner of the Licensed Mark,
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: No more frequently than once per year, a
+    message: This sentence runs 95 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: Prior to exercising such Access Rights,
+    message: This sentence runs 84 words (limit 60)
+    verdict: unjudged
   - rule: name-variant
     line: 11
     text: Affliates hereby grants to Licensee the
@@ -18,21 +43,61 @@ findings:
     message: This paragraph runs 19 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 21
+    text: Either party may terminate this Agreemen
+    message: This sentence runs 113 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 21
+    text: Licensee shall defend, indemnify and hol
+    message: This sentence runs 95 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 31
     text: 4.4 Survival of Obligations; Return of C
     message: This paragraph runs 19 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 31
+    text: 5.1 Licensor represents and warrants to
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 31
+    text: 5.2 Licensee represents and warrants to
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 31
+    text: "Each of the parties: (a) submits to the"
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 31
+    text: In particular, Licensor assumes no oblig
+    message: This sentence runs 98 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 41
     text: 6.3 Waiver. The waiver by one party of a
     message: This paragraph runs 16 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 41
+    text: The waiver by one party of a breach or a
+    message: This sentence runs 82 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 51
     text: 6.9 Severability. In the event that any
     message: This paragraph runs 12 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 51
+    text: Notwithstanding the foregoing, no such c
+    message: This sentence runs 88 words (limit 60)
+    verdict: unjudged

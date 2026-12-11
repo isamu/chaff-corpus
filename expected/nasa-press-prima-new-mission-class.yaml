@@ -6,6 +6,21 @@ findings:
     text: "### NASA Headquarters"
     message: Heading "NASA Headquarters" goes from level 1 to level 3 (expected 2)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 15
+    text: updated on Sept. 24, 2026, to reflect cu
+    message: This sentence is passive ("updated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: capped at $1.2 billion, not including la
+    message: This sentence is passive ("capped") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: targeted to launch in 2033, for a planne
+    message: This sentence is passive ("targeted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 23
     text: This includes the origins of planets out

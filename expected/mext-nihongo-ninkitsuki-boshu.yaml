@@ -26,3 +26,8 @@ findings:
     text: (2)の応募書類を提出期限までに電子メールにて送付してください。
     message: 括弧を「(」と書いています（この文書はふつう「（」。57 箇所のうち 4 箇所が違う）
     verdict: correct
+  - rule: agentless-passive
+    line: 91
+    text: れますが、返却されないことをあらかじめ御了承願います。
+    message: この文は「保持され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged

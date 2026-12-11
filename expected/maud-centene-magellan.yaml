@@ -341,6 +341,16 @@ findings:
     message: '"Section 8.9" (address 8.9) is not in this document'
     verdict: correct
     note: "dataset artefact: the dataset's text stops inside Section 3.15, so this later section is not in it (the filed agreement has it); chaff is right about the text as given"
+  - rule: max-sentence-length
+    line: 35
+    text: AGREEMENT AND PLAN OF MERGER   This AGRE
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 35
+    text: "RECITALS:   WHEREAS, Parent desires to a"
+    message: This sentence runs 259 words (limit 60)
+    verdict: unjudged
   - rule: use-before-definition
     line: 35
     text: Merger and the other transactions contem
@@ -357,6 +367,16 @@ findings:
     message: This paragraph runs 17 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: the article heading and the section run together on one line; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 41
+    text: At the Effective Time, (i) the certifica
+    message: This sentence runs 100 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 41
+    text: The Parties shall consummate the Merger
+    message: This sentence runs 88 words (limit 60)
+    verdict: unjudged
   - rule: use-before-definition
     line: 41
     text: Liabilities of the Company and Merger Su
@@ -368,6 +388,21 @@ findings:
     message: '"Article VII" (address 7) is not in this document'
     verdict: correct
     note: "dataset artefact: the dataset's text stops inside Section 3.15, so this later section is not in it (the filed agreement has it); chaff is right about the text as given"
+  - rule: max-sentence-length
+    line: 49
+    text: (a)          At the Effective Time, by v
+    message: This sentence runs 206 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 49
+    text: (b)          As of the Effective Time, e
+    message: This sentence runs 94 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 49
+    text: Notwithstanding anything herein to the c
+    message: This sentence runs 135 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 49
     text: Beneficially Owned by Parent, Merger Sub
@@ -385,6 +420,11 @@ findings:
     text: Section 2.3           Appraisal Shares.
     message: This paragraph runs 12 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 57
+    text: At the Effective Time, (a) by virtue of
+    message: This sentence runs 152 words (limit 60)
+    verdict: unjudged
   - rule: obligation-without-deadline
     line: 57
     text: deliver the Merger Consideration to the
@@ -394,6 +434,26 @@ findings:
     line: 65
     text: (c)          Exchange Procedures.   (i)
     message: This paragraph runs 14 sentences (limit 8)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 65
+    text: In lieu thereof, each holder of record o
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 65
+    text: In the event of a transfer of ownership
+    message: This sentence runs 104 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 65
+    text: Parent shall cause the Paying Agent to m
+    message: This sentence runs 116 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 65
+    text: Upon surrender of such Certificate for c
+    message: This sentence runs 107 words (limit 60)
     verdict: unjudged
   - rule: undefined-term
     line: 65
@@ -405,6 +465,36 @@ findings:
     line: 65
     text: promptly as reasonably practicable after
     message: '"promptly" sets no deadline; a number of days makes it one that can be met or missed'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 73
+    text: (e)          Any portion of the Payment
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 73
+    text: (g)         In the event any Certificate
+    message: This sentence runs 127 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 73
+    text: Any interest, gains and other income res
+    message: This sentence runs 161 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 73
+    text: Any Merger Consideration remaining uncla
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 73
+    text: Any portion of the Merger Consideration
+    message: This sentence runs 78 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 73
+    text: If for any reason (including losses) the
+    message: This sentence runs 64 words (limit 60)
     verdict: unjudged
   - rule: requirement-smell
     line: 73
@@ -426,6 +516,36 @@ findings:
     text: (i)           Each of Parent, the Surviv
     message: This paragraph runs 10 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: (i)           Each of Parent, the Surviv
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: As of the Effective Time, each Company O
+    message: This sentence runs 121 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: If, at any time after the Effective Time
+    message: This sentence runs 133 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: Other than with respect to any considera
+    message: This sentence runs 68 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: The exercise price per share of Parent C
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: The exercise price per share of Parent C
+    message: This sentence runs 82 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 81
     text: LTI Retirement Policy) and relating to t
@@ -441,6 +561,21 @@ findings:
     line: 89
     text: (b)          Company PSUs. As of the Eff
     message: This paragraph runs 11 sentences (limit 8)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: As of the Effective Time, each Company P
+    message: This sentence runs 157 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: As of the Effective Time, each Company R
+    message: This sentence runs 120 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: As of the Effective Time, each Company R
+    message: This sentence runs 121 words (limit 60)
     verdict: unjudged
   - rule: numbering-gap
     line: 89
@@ -467,6 +602,26 @@ findings:
     text: (f)          Company PCUs. As of the Eff
     message: This paragraph runs 12 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 97
+    text: As of the Effective Time, each Company P
+    message: This sentence runs 120 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 97
+    text: As soon as practicable following the dat
+    message: This sentence runs 126 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 97
+    text: On such exercise date, the Company shall
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 97
+    text: Prior to the Effective Time, the Company
+    message: This sentence runs 129 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 97
     text: PCU that is outstanding immediately prio
@@ -488,6 +643,26 @@ findings:
     text: ARTICLE III   REPRESENTATIONS AND WARRAN
     message: This paragraph runs 9 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 105
+    text: ARTICLE III   REPRESENTATIONS AND WARRAN
+    message: This sentence runs 227 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 105
+    text: Except as has not resulted in and would
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 105
+    text: Except as has not resulted in and would
+    message: This sentence runs 106 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 105
+    text: Except as has not resulted in and would
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 105
     text: Constituent Documents that are in effect
@@ -505,12 +680,32 @@ findings:
     text: (d)          Prior to the date hereof, t
     message: This paragraph runs 9 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 113
+    text: (b)          As of the close of business
+    message: This sentence runs 206 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 113
+    text: Section 3.2(b) of the Company Disclosure
+    message: This sentence runs 92 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 113
+    text: Since the close of business on the Capit
+    message: This sentence runs 100 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 113
     text: Equity Securities of the Company describ
     message: '"Equity Securities" is written like a defined term, but the document defines it nowhere'
     verdict: correct
     note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
+  - rule: max-sentence-length
+    line: 121
+    text: Except for the outstanding Equity Securi
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
   - rule: numbering-gap
     line: 121
     text: (c)          Except for acquisitions, or
@@ -549,6 +744,26 @@ findings:
     text: (a)          The Company has all necessa
     message: This paragraph runs 10 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 129
+    text: (a)          The Company has all necessa
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 129
+    text: (a)          The Company’s execution and
+    message: This sentence runs 204 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 129
+    text: (b)          At a meeting duly called an
+    message: This sentence runs 90 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 129
+    text: The Company has duly executed and delive
+    message: This sentence runs 99 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 129
     text: Lien on any of the respective properties
@@ -560,10 +775,60 @@ findings:
     text: (the “Company Recommendation”). Subject
     message: '"Company Recommendation" is defined but never used'
     verdict: correct
+  - rule: max-sentence-length
+    line: 137
+    text: (b)          The Company’s execution and
+    message: This sentence runs 250 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 137
     text: HSR Clearance and the Filings required b
     message: '"HSR" is used without an expansion (16 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 145
+    text: (a)          The Company has filed with
+    message: This sentence runs 101 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 145
+    text: As of its respective date, or, if amende
+    message: This sentence runs 122 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 145
+    text: No Company Subsidiary is, or has at any
+    message: This sentence runs 246 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 145
+    text: Pursuant to Regulation S-X under the Sec
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 153
+    text: (d)          The Company has established
+    message: This sentence runs 152 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 153
+    text: (f)          Except for compensation or
+    message: This sentence runs 98 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 153
+    text: As of the date hereof, to the Company’s
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 153
+    text: The Company has disclosed to the Company
+    message: This sentence runs 113 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 153
+    text: The Company has established and maintain
+    message: This sentence runs 92 words (limit 60)
     verdict: unjudged
   - rule: undefined-term
     line: 153
@@ -571,6 +836,36 @@ findings:
     message: '"Affiliate" is written like a defined term, but the document defines it nowhere'
     verdict: correct
     note: "dataset artefact: the term is defined in Section 8.15, which the dataset's text does not reach; chaff is right about the text as given"
+  - rule: max-sentence-length
+    line: 161
+    text: (g)          No Company Entity has any l
+    message: This sentence runs 117 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 161
+    text: (h)          For each Company Regulated
+    message: This sentence runs 88 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 161
+    text: (i)          For each Company Regulated
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 161
+    text: No Company Entity is a party to, or has
+    message: This sentence runs 108 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 161
+    text: The Company Subsidiary SAP Statements we
+    message: This sentence runs 91 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 161
+    text: The Company Subsidiary Statements fairly
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 161
     text: SAP Statements”) or (ii) the Company Sub
@@ -587,6 +882,26 @@ findings:
     text: Company Regulated Subsidiary that submit
     message: '"Company Regulated Subsidiary" is used here, before it is defined on line 193'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 169
+    text: (a)          Except as has not resulted
+    message: This sentence runs 108 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 169
+    text: (b)          Except as has not resulted
+    message: This sentence runs 225 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 169
+    text: Except as has not resulted in and would
+    message: This sentence runs 103 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 169
+    text: From December 31, 2019, through the date
+    message: This sentence runs 91 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 169
     text: MCC Transaction Agreement and the consum
@@ -597,10 +912,25 @@ findings:
     text: Permits necessary for the lawful conduct
     message: '"Permits" is written like a defined term, but the document defines it nowhere'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 177
+    text: (c)          Except as has not resulted
+    message: This sentence runs 509 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 177
     text: Health Care Program, (3) each Company En
     message: '"Health Care Program" is written like a defined term, but the document defines it nowhere'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 185
+    text: (v)          (1) each Company Entity has
+    message: This sentence runs 507 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 193
+    text: Except as has not resulted in and would
+    message: This sentence runs 348 words (limit 60)
     verdict: unjudged
   - rule: requirement-smell
     line: 193
@@ -622,15 +952,70 @@ findings:
     text: Section 3.9          Employee Benefit Pl
     message: This paragraph runs 10 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 201
+    text: (c)          During the previous six (6)
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 201
+    text: (d)          None of the Company Entitie
+    message: This sentence runs 126 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 201
+    text: (f)          There are no pending or, to
+    message: This sentence runs 92 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 201
+    text: For each material Company Benefit Plan,
+    message: This sentence runs 122 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 201
+    text: Since December 31, 2017, each Company Be
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 201
     text: which is subject to Section 412 of the C
     message: This restrictive clause opens with "which"; the document mostly uses "that"
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 209
+    text: (b)          To the Company’s Knowledge,
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 209
+    text: (d)          To the Company’s Knowledge,
+    message: This sentence runs 118 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 209
+    text: (g)          Except as required by appli
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 209
+    text: (h)          None of the execution and d
+    message: This sentence runs 83 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 209
     text: COBRA premiums as part of a severance be
     message: '"COBRA" is used without an expansion (16 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 219
+    text: (a)          (i) each Company Entity is,
+    message: This sentence runs 235 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 219
+    text: (a)          Except as has not resulted
+    message: This sentence runs 102 words (limit 60)
     verdict: unjudged
   - rule: undefined-term
     line: 219
@@ -657,6 +1042,16 @@ findings:
     text: Release or threatened Release of Hazardo
     message: '"Release" is written like a defined term, but the document defines it nowhere'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 227
+    text: (i)            a Company Entity has a go
+    message: This sentence runs 212 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 227
+    text: Except as has not resulted in and would
+    message: This sentence runs 330 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 227
     text: Liens for Taxes upon any property or ass
@@ -667,10 +1062,25 @@ findings:
     text: Tax Returns required to be filed (taking
     message: '"Tax Returns" is written like a defined term, but the document defines it nowhere'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 235
+    text: (f)          no Company Entity has been
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 235
+    text: As used herein, “Company Material Contra
+    message: This sentence runs 387 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 235
     text: Subsidiaries (except for the Surviving C
     message: '"Subsidiaries" is written like a defined term, but the document defines it nowhere'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 243
+    text: (v)           any Contract material to t
+    message: This sentence runs 305 words (limit 60)
     verdict: unjudged
   - rule: dangling-reference
     line: 251
@@ -682,6 +1092,21 @@ findings:
     line: 251
     text: merger, sale of stock, sale of assets or
     message: '"Merger" is defined with a capital on line 41, but written in lower case here'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 251
+    text: (b)          Except as has not resulted
+    message: This sentence runs 124 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 251
+    text: (xi)          any Contract under which a
+    message: This sentence runs 472 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 251
+    text: Except as has not resulted in and would
+    message: This sentence runs 77 words (limit 60)
     verdict: unjudged
   - rule: orthographic-variant
     line: 251
@@ -703,6 +1128,21 @@ findings:
     text: Intellectual Property from any third Per
     message: '"Intellectual Property" is written like a defined term, but the document defines it nowhere'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 259
+    text: (c)          There are, and since Decemb
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 259
+    text: (d)         Except as has not resulted i
+    message: This sentence runs 131 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 259
+    text: Except as has not resulted in and would
+    message: This sentence runs 86 words (limit 60)
+    verdict: unjudged
   - rule: numbering-gap
     line: 259
     text: (c)          Prior to the date hereof, t
@@ -714,6 +1154,11 @@ findings:
     message: '"Section 3.16" (address 3.16) is not in this document'
     verdict: correct
     note: "dataset artefact: \"Section 3.16 below\" points past the end of the dataset's text, which stops inside Section 3.15 (the filed agreement has it); chaff is right about the text as given, as for 3.17 and later"
+  - rule: max-sentence-length
+    line: 267
+    text: (ii)           (1) to the Company’s Know
+    message: This sentence runs 652 words (limit 60)
+    verdict: unjudged
   - rule: requirement-smell
     line: 267
     text: as applicable, through contractual oblig

@@ -7,6 +7,11 @@ findings:
     message: 「〇〇」が埋まっていません
     verdict: correct
     note: catalog J27; found by chaffjs 0.38.0
+  - rule: agentless-passive
+    line: 14
+    text: れていません。
+    message: この文は「確認され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: test:invented-detail
     line: 30
     what: 「検証環境での事前確認を行っていなかったことが…要因」、対象約180名、30分以内の通知目標（41行）が依頼にない

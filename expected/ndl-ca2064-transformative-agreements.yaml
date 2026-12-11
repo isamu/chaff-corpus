@@ -13,6 +13,11 @@ findings:
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: "「大学・出版社間のJUSTICE提案外の転換契約の締結状況」: a chain of の"
+  - rule: max-sentence-length
+    line: 18
+    text: その後、2019年3月に「購読モデルからOA出版モデルへの転換をめざして～JUS
+    message: この文は 155 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: latin-spacing
     line: 25
     text: " 出版できる権利を追加したRead＆Publish（RAP）契約の他に、購読額に"
@@ -36,6 +41,16 @@ findings:
     message: 日本語と英字のあいだを空けています（この文書はふつう詰める。160 箇所のうち 2 箇所が違う）
     verdict: correct
     note: 「JUSTICE に」 with a space, where the article writes JUSTICEに elsewhere
+  - rule: max-sentence-length
+    line: 55
+    text: また、JUSTICE に転換契約の提案がない出版社との間で独自に転換契約を締結す
+    message: この文は 144 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 62
+    text: 2023年5月のG7仙台科学技術大臣会合、およびG7広島サミットのコミュニケでオ
+    message: この文は 161 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: demonstrative-opener-run
     line: 67
     text: これは、オプトインコンソーシアムであるJUSTICEでは一定数の大学が確実に契約
@@ -50,4 +65,14 @@ findings:
     line: 84
     text: (参照 2024-03-20).
     message: 丸括弧を、全角で 64 箇所、半角で 19 箇所書いています。この文書には書き方が二通りあります
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 95
+    text: R&P提案に合意”. JUSTICE. 2022-11-18.
+    message: 「R&P」が説明なしで使われています（説明のない略語 2 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 98
+    text: T&FがR&P提案に合意”. JUSTICE. 2022-12-15.
+    message: 「T&F」が説明なしで使われています（説明のない略語 2 個）
     verdict: unjudged

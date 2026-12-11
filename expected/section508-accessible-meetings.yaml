@@ -29,11 +29,41 @@ findings:
     text: In addition, you will likely need to wor
     message: This sentence runs 42 words (limit 40)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 141
+    text: "' needs, such as real-time transcription"
+    message: The quote mark ' here, where the document usually writes ’‘ (4 of 9)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 147
+    text: "'t forget to include a means for attende"
+    message: The quote mark ' here, where the document usually writes ’‘ (4 of 9)
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 171
     text: " - only use one audio connection method"
     message: '"-" stands in for a dash'
     verdict: correct
+  - rule: quote-style-consistency
+    line: 209
+    text: "'s on the screen (this also helps people"
+    message: The quote mark ' here, where the document usually writes ’‘ (4 of 9)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 235
+    text: '" (or other interactive features).'
+    message: The quote mark " here, where the document usually writes “” (2 of 4)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 235
+    text: '"raise hand" (or other interactive featu'
+    message: The quote mark " here, where the document usually writes “” (2 of 4)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 251
+    text: "'s Section 508 Program Manager"
+    message: The quote mark ' here, where the document usually writes ’‘ (4 of 9)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 268
     text: "*Disclaimer: Reference in this site to a"

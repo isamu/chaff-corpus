@@ -1,11 +1,76 @@
 id: us-scotus-humphreys-executor-v-united-states
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 3
+    text: After some further correspondence upon t
+    message: This sentence runs 78 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 15
+    text: The first commissioners appointed shall
+    message: This sentence runs 77 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 27
+    text: "Section 7 (15 USCA § 47), provides that:"
+    message: This sentence runs 74 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 27
+    text: The commission shall proceed upon such n
+    message: This sentence runs 81 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 29
     text: First. The question first to be consider
     message: This paragraph runs 13 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 29
+    text: In this court Shurtleff relied upon the
+    message: This sentence runs 79 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 29
+    text: That opinion, after saying that no term
+    message: This sentence runs 105 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 31
+    text: "'We think it quite inadmissible,' the co"
+    message: This sentence runs 77 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 33
+    text: In the face of the unbroken precedent ag
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 35
+    text: But if the intention of Congress that no
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 35
+    text: It may be that, literally, its applicati
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 39
+    text: In the report to the Senate (No. 597, 63
+    message: This sentence runs 103 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 41
+    text: The debates in both houses demonstrate t
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 45
+    text: Thus, the language of the act, the legis
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 49
     text: Second. To support its contention that t
@@ -15,6 +80,26 @@ findings:
     line: 61
     text: that makes one master in his own house p
     message: This restrictive clause opens with "that"; the document mostly uses "which"
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 63
+    text: The power of removal here claimed for th
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 65
+    text: And it is pertinent to observe that when
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 69
+    text: The result of what we now have said is t
+    message: This sentence runs 112 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 71
+    text: To the extent that, between the decision
+    message: This sentence runs 67 words (limit 60)
     verdict: unjudged
   - rule: empty-section
     line: 81

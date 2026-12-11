@@ -17,15 +17,30 @@ findings:
     text: 国立情報学研究所情報社会相関研究系／オープンサイエンス基盤研究センター：船守美穂
     message: 「国立情報学研究所情報社会相関研究系」は漢字が 17 字続いています（8 字まで）
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 9
+    text: OA」）の方針が統合イノベーション戦略2023において打ち出された。即時OAのイ
+    message: 「OA」が説明なしで使われています（説明のない略語 10 個）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 19
     text: 即時OA政策は、欧州の研究助成機関の有志団体であるcOAlition Sが201
     message: 「は」で出した主題から述語まで 84 字あります（80 字まで）
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 21
+    text: DORA；CA2005参照）に沿い、「研究助成機関として、研究業績が出版された媒
+    message: 「DORA」が説明なしで使われています（説明のない略語 10 個）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 27
     text: 更に、フルOA誌と、ハイブリッド誌へのOA出版に分け、グリーンOAと合わせ、3通
     message: 「更に」と書いています（この文書はふつう「さらに」と書く語です。4 箇所のうち 1 箇所が違う）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 29
+    text: しかし、転換契約については、1）当初、当該出版社の学術雑誌が最終的には全てフルO
+    message: この文は 246 文字あります（140 文字まで）
     verdict: unjudged
   - rule: sentence-initial-conjunction-run
     line: 29
@@ -46,6 +61,11 @@ findings:
     line: 47
     text: の書誌情報等の入力負担の低減を図っている。フランスでは、国家リポジトリHALに研
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 47
+    text: HALに研究者ごとのウェブページを開設できるようにし、研究者の業績管理とリポジト
+    message: 「HAL」が説明なしで使われています（説明のない略語 10 個）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 51
@@ -77,6 +97,16 @@ findings:
     text: 一般的には、Annual Reviews社などの、OAでアクセス可能であっても図
     message: 「と言われている」は、誰が言ったのかを言っていません
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 67
+    text: プランSでは、中小規模の学術出版についての現状調査も行い、これらが極めて多様であ
+    message: この文は 222 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 75
+    text: このため、論文著者は、自身の著作物であるにもかかわらず、機関リポジトリや個人のウ
+    message: この文は 153 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 75
     text: 出来なくなる。
@@ -87,6 +117,26 @@ findings:
     line: 75
     text: このため、論文著者は、自身の著作物であるにもかかわらず、機関リポジトリや個人のウ
     message: 「は」で出した主題から述語まで 140 字あります（80 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 83
+    text: 被助成者である論文著者は論文投稿時に、「本研究は、（プランSに参加する研究助成機
+    message: この文は 161 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 83
+    text: CCライセンスは著作権者であっても、一度付与すると取消しできないのである。
+    message: 「CC」が説明なしで使われています（説明のない略語 10 個）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 85
+    text: また、購読誌やハイブリッド誌であっても、英国王立協会（Royal Society
+    message: この文は 153 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 104
+    text: なお、この要請に対しては9社が回答し、OA誌／購読誌に関わらず、概ね、1）各社が
+    message: この文は 192 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-ten
     line: 104
@@ -99,6 +149,11 @@ findings:
     message: 「関わらず」と書いています（この文書はふつう「かかわらず」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: the document writes にもかかわらず twice in kana; this one writes に関わらず; found by chaffjs 0.55.0
+  - rule: max-sentence-length
+    line: 119
+    text: なお、このようなポリシーは「機関による著者の権利保持ポリシー」（institut
+    message: この文は 149 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 119
     text: このような条項は、一般的には、大学のOAポリシーに盛り込まれるが、英・ケンブリッ
@@ -135,6 +190,11 @@ findings:
     text: ), Katie Steen-James (SPARC), 鈴木康平（人間文化研
     message: 括弧を「)」と書いています（この文書はふつう「）」。133 箇所のうち 17 箇所が違う）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 171
+    text: Laurent Romary (INRIA), Iryna Kuchma (EI
+    message: この文は 203 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: no-mixed-desumasu
     line: 171
     text: この原稿をまとめるのにあたり、以下の方々にお話をお伺いし、国内外の動向を把握しま
@@ -154,6 +214,11 @@ findings:
     line: 176
     text: (参照 2023-10-27).
     message: 括弧を「(」と書いています（この文書はふつう「（」。133 箇所のうち 17 箇所が違う）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 184
+    text: NIIオープンサイエンス基盤研究センター. 海外大学事情：mihoチャネル. 2
+    message: 「NII」が説明なしで使われています（説明のない略語 10 個）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 185
@@ -185,6 +250,11 @@ findings:
     text: (参照 2023-10-27).
     message: 括弧を「(」と書いています（この文書はふつう「（」。133 箇所のうち 17 箇所が違う）
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 208
+    text: ESAC.
+    message: 「ESAC」が説明なしで使われています（説明のない略語 10 個）
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 228
     text: (参照 2023-10-27).
@@ -195,15 +265,40 @@ findings:
     text: " とRCOSの軽井沢合宿―データガバナンスと即時OAの報告―, 2023, 12"
     message: 日本語と英字のあいだを空けています（この文書はふつう詰める。356 箇所のうち 1 箇所が違う）
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 232
+    text: RCOSの軽井沢合宿―データガバナンスと即時OAの報告―, 2023, 12p.
+    message: 「RCOS」が説明なしで使われています（説明のない略語 10 個）
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 233
     text: (参照 2023-10-27).
     message: 括弧を「(」と書いています（この文書はふつう「（」。133 箇所のうち 17 箇所が違う）
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 235
+    text: CRIS；E1791参照）やSymplectic社の“ Elements”、El
+    message: 「CRIS」が説明なしで使われています（説明のない略語 10 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 244
+    text: BSO）で利用されていると記されている。
+    message: 「BSO」が説明なしで使われています（説明のない略語 10 個）
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 266
     text: (参照 2023-10-27).
     message: 括弧を「(」と書いています（この文書はふつう「（」。133 箇所のうち 17 箇所が違う）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 283
+    text: IEEE Japan Councilでは以下のように規定している。
+    message: 「IEEE」が説明なしで使われています（説明のない略語 10 個）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 284
+    text: “The undersigned hereby assigns to [the
+    message: この英文は 53 語あります（50 語まで）
     verdict: unjudged
   - rule: name-variant
     line: 291
@@ -214,4 +309,9 @@ findings:
     line: 298
     text: (参照 2023-10-27).
     message: 括弧を「(」と書いています（この文書はふつう「（」。133 箇所のうち 17 箇所が違う）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 413
+    text: (77)DOAJでは、著者が自身の著作物の著作権を留保条件等なく保持し、出版社に
+    message: この文は 143 文字あります（140 文字まで）
     verdict: unjudged

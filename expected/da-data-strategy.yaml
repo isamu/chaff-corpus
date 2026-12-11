@@ -7,6 +7,11 @@ findings:
     message: 「は」で出した主題から述語まで 105 字あります（80 字まで）
     verdict: correct
     note: the topic (は) stands far from its predicate, over the limit
+  - rule: agentless-passive
+    line: 17
+    text: れつつありますが、具体的なユースケースの創出は道半ばです。
+    message: この文は「認識され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: empty-intensifier
     line: 17
     text: デジタル化が進む現代社会において、データは新たな価値創造の源泉であり、その効果的

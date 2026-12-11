@@ -1,6 +1,21 @@
 id: us-scotus-west-virginia-v-barnette
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 1
+    text: 1375, 127 A.L.R. 1493, the West Virginia
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 3
+    text: The Board of Education on January 9, 194
+    message: This sentence runs 82 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: Their religious beliefs include a litera
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: unknown-word
     line: 9
     text: superiod to that of laws enacted by temp
@@ -18,12 +33,22 @@ findings:
     message: '"reiment" is not in the dictionary; did you mean "raiment"?'
     verdict: correct
     note: a transcription typo for raiment
+  - rule: max-sentence-length
+    line: 33
+    text: It was said that the flag-salute controv
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
   - rule: unknown-word
     line: 47
     text: vigilent in calling it to account. The a
     message: '"vigilent" is not in the dictionary; did you mean "vigilant"?'
     verdict: correct
     note: a typo for vigilant
+  - rule: max-sentence-length
+    line: 49
+    text: The Gobitis opinion reasoned that this i
+    message: This sentence runs 83 words (limit 60)
+    verdict: unjudged
   - rule: empty-intensifier
     line: 53
     text: It is important to note that while it is
@@ -35,6 +60,51 @@ findings:
     message: '"ecause" is not in the dictionary; did you mean "cause"?'
     verdict: correct
     note: a stray space splits because into 'b ecause'
+  - rule: max-sentence-length
+    line: 81
+    text: "'In all public, private, parochial and d"
+    message: This sentence runs 81 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 85
+    text: "'WHEREAS, The West Virginia State Board"
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 87
+    text: "'WHEREAS, The West Virginia State Board"
+    message: This sentence runs 105 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: "'WHEREAS, The West Virginia State Board"
+    message: This sentence runs 93 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 91
+    text: "'WHEREAS, The West Virginia State Board"
+    message: This sentence runs 101 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 93
+    text: "'WHEREAS, The West Virginia State Board"
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 95
+    text: "'Therefore, be it RESOLVED, That the Wes"
+    message: This sentence runs 145 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 133
+    text: "For example: Use of 'Republic,' if rende"
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 135
+    text: For further criticism of the opinion in
+    message: This sentence runs 102 words (limit 60)
+    verdict: unjudged
   - rule: doubled-word
     line: 137
     text: the flagsalute is an allowable portion o
@@ -46,6 +116,11 @@ findings:
     text: The opinion says 'The the flagsalute is
     message: This paragraph runs 13 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 137
+    text: But for us to insist that, though the ce
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: unknown-word
     line: 137
     text: flagsalute is an allowable portion of a

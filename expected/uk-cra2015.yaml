@@ -56,10 +56,20 @@ findings:
     text: section 56 for provisions about that rig
     message: '"provisions about that" does not appear in section 56 (Right to price reduction)'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 808
+    text: (1) These definitions apply in this Part
+    message: This sentence runs 301 words (limit 130)
+    verdict: unjudged
   - rule: unused-definition
     line: 810
     text: “Consumer Rights Directive” means Direct
     message: '"Consumer Rights Directive" is defined but never used'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 860
+    text: (7) In subsection (6)—
+    message: This sentence runs 147 words (limit 130)
     verdict: unjudged
   - rule: undefined-acronym
     line: 972
@@ -71,6 +81,11 @@ findings:
     text: OFCOM of conditions under section 120) i
     message: '"OFCOM" is used without an expansion (5 such acronyms)'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 1104
+    text: (1) In this Chapter—
+    message: This sentence runs 299 words (limit 130)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 1111
     text: ’s total share (within the meaning given
@@ -80,4 +95,9 @@ findings:
     line: 1155
     text: ",..."
     message: 'Punctuation is doubled: ",..."'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 1245
+    text: (1) In this Chapter—
+    message: This sentence runs 136 words (limit 130)
     verdict: unjudged

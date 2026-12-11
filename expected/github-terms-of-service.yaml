@@ -19,21 +19,66 @@ findings:
     message: '"promptly" sets no deadline; a number of days makes it one that can be met or missed'
     verdict: correct
     note: promptly with no number of days
+  - rule: max-sentence-length
+    line: 161
+    text: By using automated means to access, coll
+    message: This sentence runs 100 words (limit 60)
+    verdict: unjudged
   - rule: defined-term-form
     line: 163
     text: affiliates).
     message: '"Affiliate" is defined with a capital on line 55, but written in lower case here'
     verdict: correct
     note: a capitalised defined term written in lower case
+  - rule: max-sentence-length
+    line: 167
+    text: Short version:** _We treat the content o
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
   - rule: bare-url-mix
     line: 211
     text: https://github.com/logos.
     message: The URL "https://github.com/logos" is written bare (60 worded links in this document)
     verdict: correct
     note: a bare URL among worded links
+  - rule: max-sentence-length
+    line: 252
+    text: You also grant GitHub and its Affiliates
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: contraction-consistency
     line: 284
     text: You promise not to disclose, publish, or
     message: "\"don't\" is written \"do not\" elsewhere in the document"
     verdict: correct
     note: a contraction inside a formal clause, where the clauses write the full form
+  - rule: max-sentence-length
+    line: 286
+    text: Confidential Information will not includ
+    message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 290
+    text: If you choose to give us any ideas, know
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 313
+    text: If User fails to pay any fees on time, G
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 369
+    text: GitHub does not warrant that the Service
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 398
+    text: You agree to indemnify us, defend us, an
+    message: This sentence runs 110 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 416
+    text: GitHub may assign or delegate these Term
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged

@@ -1,6 +1,11 @@
 id: arxiv-2603-28317-data-literacy-k12
 chaff: 0.36.0
 findings:
+  - rule: undefined-acronym
+    line: 3
+    text: CHI Conference on Human Factors in Compu
+    message: '"CHI" is used without an expansion (6 such acronyms)'
+    verdict: unjudged
   - rule: cliche
     line: 9
     text: However, understanding how data-driven s
@@ -25,12 +30,32 @@ findings:
     message: '"visualization" here, where the document usually spells it "visualisation" (5 of 16)'
     verdict: correct
     note: the paper mixes -ise and -ize spellings (visualisation elsewhere)
+  - rule: undefined-acronym
+    line: 21
+    text: ML, yet in practice this relies on stude
+    message: '"ML" is used without an expansion (6 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 41
+    text: Following the PRISMA 2020 guidelines (Pa
+    message: This sentence runs 68 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 41
+    text: PRISMA 2020 guidelines (Page et al., 202
+    message: '"PRISMA" is used without an expansion (6 such acronyms)'
+    verdict: unjudged
   - rule: spelling-consistency
     line: 55
     text: categorize, and required discussion to r
     message: '"categorize" here, where the document usually spells it "categorise" (5 of 16)'
     verdict: correct
     note: the paper mixes -ise and -ize spellings (categorises elsewhere)
+  - rule: undefined-acronym
+    line: 63
+    text: DD-T=36; DD-O=20) (Whyte et al., 2026).
+    message: '"DD" is used without an expansion (6 such acronyms)'
+    verdict: unjudged
   - rule: latin-abbreviation-form
     line: 67
     text: e.g dessert reviews), to refining featur
@@ -43,12 +68,37 @@ findings:
     message: Figure 1 is never referred to in the text
     verdict: correct
     note: "Trajectory #1 says 'see Figure 2' where Figure 1 is meant; the overview line reads 'Figures 2, 2, 4, and 4'"
+  - rule: max-sentence-length
+    line: 75
+    text: Students typically begin with explorator
+    message: This sentence runs 79 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 79
+    text: In this trajectory, learners jump from t
+    message: This sentence runs 56 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 79
+    text: CT practices (e.g., decomposition) and “
+    message: '"CT" is used without an expansion (6 such acronyms)'
+    verdict: unjudged
   - rule: figure-reference-order
     line: 81
     text: "Figure 3. Trajectory #3: Jumping"
     message: Figure 3 is never referred to in the text
     verdict: correct
     note: "Trajectory #3 says 'see Figure 4' where Figure 3 is meant; Figure 3 is never cited"
+  - rule: max-sentence-length
+    line: 87
+    text: In Broll and Grover, learners begin with
+    message: This sentence runs 55 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 87
+    text: CODAP to visualise the data and provide
+    message: '"CODAP" is used without an expansion (6 such acronyms)'
+    verdict: unjudged
   - rule: spelling-consistency
     line: 97
     text: characterizing the distinction between p
@@ -76,4 +126,9 @@ findings:
     line: 130
     text: " - Challenges for Higher Education, M. E"
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 152
+    text: J. Page, J. E. McKenzie, P. M. Bossuyt,
+    message: This sentence runs 78 words (limit 50)
     verdict: unjudged

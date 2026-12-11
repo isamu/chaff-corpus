@@ -13,11 +13,21 @@ findings:
     message: 2 spaces after this sentence, where the document usually leaves 1 (7 of 141)
     verdict: correct
     note: two spaces after a sentence where the opinion leaves one
+  - rule: max-sentence-length
+    line: 9
+    text: It further ordered "the President or any
+    message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 17
     text: " - JURISDICTION"
     message: '"-" stands in for a dash'
     verdict: correct
+  - rule: max-sentence-length
+    line: 23
+    text: consistently held that the necessity for
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 31
     text: " - JUSTICIABILITY"
@@ -39,6 +49,16 @@ findings:
     text: " - RULE 17(c)"
     message: '"-" stands in for a dash'
     verdict: correct
+  - rule: max-sentence-length
+    line: 61
+    text: The court may direct that books, papers,
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 63
+    text: Under this test, in order to require pro
+    message: This sentence runs 94 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 67
     text: "  Declarations by one defendant may also"
@@ -54,6 +74,11 @@ findings:
     text: "  Whatever the nature of the privilege o"
     message: 2 spaces after this sentence, where the document usually leaves 1 (7 of 141)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 107
+    text: The expectation of a President to the co
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 129
     text: "  The interest in preserving confidentia"
@@ -64,3 +89,8 @@ findings:
     text: ‘Executive Privilege' . . . and handl[e]
     message: The quote mark ‘ here, where the document usually writes ' (1 of 53)
     verdict: correct
+  - rule: max-sentence-length
+    line: 165
+    text: In accordance with assurances given by t
+    message: This sentence runs 97 words (limit 60)
+    verdict: unjudged

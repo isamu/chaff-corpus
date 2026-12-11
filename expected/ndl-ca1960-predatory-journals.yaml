@@ -24,6 +24,16 @@ findings:
     message: 「有名学術誌掲載論文」は漢字が 9 字続いています（8 字まで）
     verdict: correct
     note: 「有名学術誌掲載論文」 is a long kanji run an editor would split
+  - rule: undefined-acronym
+    line: 41
+    text: COPE：出版規範委員会）やOpen Access Scholarly Publ
+    message: 「COPE」が説明なしで使われています（説明のない略語 8 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 41
+    text: OASPA：OA学術出版社協会）に所属しているか否かも判断材料となる。さらに、Q
+    message: 「OASPA」が説明なしで使われています（説明のない略語 8 個）
+    verdict: unjudged
   - rule: stray-space
     line: 43
     text: " えば、Oncotarget誌は2015年7月からBeall’s Listに掲載"
@@ -34,6 +44,36 @@ findings:
     line: 43
     text: 同誌は2016年版（2017年6月更新）までJournal Impact Fac
     message: 「は」で出した主題から述語まで 121 字あります（80 字まで）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 76
+    text: HUSCAP.
+    message: 「HUSCAP」が説明なしで使われています（説明のない略語 8 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 79
+    text: OMICS Group; Imposes $50.1 Million Judgm
+    message: 「OMICS」が説明なしで使われています（説明のない略語 8 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 87
+    text: ACRL 2017, Baltimore, Maryland, 2017-03-
+    message: 「ACRL」が説明なしで使われています（説明のない略語 8 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 91
+    text: BMC Medicine. 2017, 15, 28.
+    message: 「BMC」が説明なしで使われています（説明のない略語 8 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 103
+    text: JAPAN. “＜記事紹介＞ ニセモノの「インパクトファクター」にご注意 / 怪
+    message: 「JAPAN」が説明なしで使われています（説明のない略語 8 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 172
+    text: LRG編（第9回）粗悪学術誌「ハゲタカ」は、なぜ生まれたのか？その原因と対策につ
+    message: 「LRG」が説明なしで使われています（説明のない略語 8 個）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 178

@@ -12,12 +12,42 @@ findings:
     message: This paragraph runs 14 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: the PDF text joins a whole page into one line, so chaff sees one long paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 1
+    text: 1.2 "Business Data" means all end user d
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 1
+    text: 1st 2019 ("Effective Date") by and betwe
+    message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 1
+    text: Confidential Information does not includ
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 7
     text: 2.2 Mobimagic will provide the system /
     message: This paragraph runs 10 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 7
+    text: (g) neither Mobimagic, nor any Individua
+    message: This sentence runs 92 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7
+    text: 3.2 Mobimagic represents and warrants th
+    message: This sentence runs 198 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7
+    text: 3.3 PC Financial represents and warrants
+    message: This sentence runs 90 words (limit 60)
+    verdict: unjudged
   - rule: numeral-sentence-start
     line: 7
     text: 2.3 where required, Mobimagic may assign
@@ -30,6 +60,16 @@ findings:
     message: This paragraph runs 19 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 13
+    text: 4.6 PC Financial shall not, directly or
+    message: This sentence runs 126 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 13
+    text: The Services it provides pursuant to the
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: requirement-smell
     line: 13
     text: and/or authorities as required by law to
@@ -46,6 +86,16 @@ findings:
     message: This paragraph runs 20 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 19
+    text: If law requires that taxes be withheld P
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 19
+    text: Mobimagic acknowledges that it shall acq
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: orthographic-variant
     line: 19
     text: cooperate with Mobimagic to obtain refun
@@ -62,6 +112,11 @@ findings:
     message: This paragraph runs 23 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 25
+    text: 9.2 This Agreement may be terminated by
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: name-variant
     line: 25
     text: Mobimaigc's invoice. Both Parties shall
@@ -89,3 +144,8 @@ findings:
     message: This paragraph runs 19 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 31
+    text: 9.4 Upon termination or expiration of th
+    message: This sentence runs 84 words (limit 60)
+    verdict: unjudged

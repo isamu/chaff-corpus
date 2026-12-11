@@ -1,6 +1,16 @@
 id: us-dccir-colorado-river-indian-tribes-v-nigc
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 13
+    text: There are rules prescribing the number a
+    message: This sentence runs 78 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 13
+    text: To illustrate, tribes must establish "a
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 15
     text: In January 2001, the Commission sought t
@@ -31,12 +41,22 @@ findings:
     message: This paragraph runs 17 sentences (limit 12)
     verdict: correct
     note: a 17-sentence paragraph
+  - rule: max-sentence-length
+    line: 19
+    text: A compact may contain provisions relatin
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 21
     text: ' - many can and will." Id. at 13. In add'
     message: '"-" stands in for a dash'
     verdict: correct
     note: a spaced hyphen used as a dash (inside a quoted committee report)
+  - rule: max-sentence-length
+    line: 21
+    text: 'The report gives this explanation: "the'
+    message: This sentence runs 99 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 23
     text: SEC to dictate the details of how Harrah

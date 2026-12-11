@@ -19,6 +19,21 @@ findings:
     message: "\"they're\" is written \"they are\" elsewhere in the document"
     verdict: correct
     note: they're beside 'they are' elsewhere; a minority contraction
+  - rule: max-sentence-length
+    line: 52
+    text: In fact, it requires only
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 57
+    text: This modest requirement is
+    message: This sentence runs 78 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 72
+    text: So AT has a valid copyright; and if WIRE
+    message: This sentence runs 106 words (limit 60)
+    verdict: unjudged
   - rule: contraction-consistency
     line: 77
     text: But WIREdata doesn't want the
@@ -37,15 +52,30 @@ findings:
     message: This paragraph runs 13 sentences (limit 12)
     verdict: correct
     note: a 13-sentence paragraph
+  - rule: max-sentence-length
+    line: 135
+    text: Similarly, if the only way WIREdata coul
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
   - rule: contraction-consistency
     line: 145
     text: AT argues that WIREdata doesn't need to
     message: "\"doesn't\" is written \"does not\" elsewhere in the document"
     verdict: correct
     note: doesn't beside 'does not' elsewhere; a minority contraction
+  - rule: max-sentence-length
+    line: 166
+    text: But that is neither here nor there; what
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: contraction-consistency
     line: 175
     text: But AT is not suing for breach of the te
     message: "\"can't\" is written \"cannot\" elsewhere in the document"
     verdict: correct
     note: can't beside 'cannot' elsewhere; a minority contraction
+  - rule: max-sentence-length
+    line: 176
+    text: Nor is it suing for intentional interfer
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged

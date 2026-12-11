@@ -26,10 +26,35 @@ findings:
     text: ９条及び第131条に基づき具体的な指針として定めるものである。
     message: 全角の「９」と書いています（この文書はふつう半角の「9」。2170 箇所のうち 10 箇所が違う）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 151
+    text: なお、法の規定のうち、第28条（外国にある第三者への提供の制限）、第29条（第三
+    message: この文は 648 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 151
+    text: なお、法の規定のうち、第28条（外国にある第三者への提供の制限）、第29条（第三
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: bracket-nesting
     line: 155
     text: 一方、「努めなければならない」、「望ましい」等と記述している事項については、これ
     message: 括弧が 3 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 159
+    text: なお、認定個人情報保護団体（※３）が個人情報保護指針を作成又は変更し、また、事業
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 170
+    text: この法律は、デジタル社会の進展に伴い個人情報の利用が著しく拡大していることに鑑み
+    message: この文は 320 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 170
+    text: この法律は、デジタル社会の進展に伴い個人情報の利用が著しく拡大していることに鑑み
+    message: 一文に読点が 9 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 170
@@ -65,6 +90,16 @@ findings:
     line: 219
     text: 「個人情報」（※1）とは、生存する「個人に関する情報」（※2）（※3）であって、
     message: 括弧が 3 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 233
+    text: （※1）法は、「個人情報」、「要配慮個人情報」（2-3（要配慮個人情報）参照）、
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 236
+    text: （※4）「他の情報と容易に照合することができ」るとは、事業者の実態に即して個々の
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 263
@@ -121,6 +156,11 @@ findings:
     text: ③ 「精神保健及び精神障害者福祉に関する法律（昭和25年法律第123号）にいう精
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 580
+    text: （※1）法は、「個人情報」（2-1（個人情報）参照）、「要配慮個人情報」（2-3
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: duplicate-definition
     line: 591
     text: 「個人に関する情報」とは、ある個人の身体、財産、職種、肩書等の属性に関して、事実
@@ -148,13 +188,13 @@ findings:
     verdict: unjudged
   - rule: use-before-definition
     line: 701
-    text: 利用停止等）参照）
-    message: 「利用停止等」を、3145 行目の定義より前で使っています
+    text: 訂正等）、3-8-5（保有個人データの利用停止等）参照）
+    message: 「訂正等」を、3119 行目の定義より前で使っています
     verdict: unjudged
   - rule: use-before-definition
     line: 701
-    text: 訂正等）、3-8-5（保有個人データの利用停止等）参照）
-    message: 「訂正等」を、3119 行目の定義より前で使っています
+    text: 利用停止等）参照）
+    message: 「利用停止等」を、3145 行目の定義より前で使っています
     verdict: unjudged
   - rule: unused-definition
     line: 769
@@ -165,6 +205,11 @@ findings:
     line: 786
     text: 「保有個人データ」とは、個人情報取扱事業者が、開示、内容の訂正、追加又は削除、利
     message: 「保有個人データ」は 544 行目でも定義されています
+    verdict: unjudged
+  - rule: max-ten
+    line: 875
+    text: 個人情報取扱事業者は、個人情報を取り扱うに当たっては、利用目的をできる限り具体的
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: teki-overuse
     line: 875
@@ -186,15 +231,60 @@ findings:
     text: ただし、当該同意を得るために個人情報を利用すること（メールの送信や電話をかけるこ
     message: 接続詞で始まる段落が 3 続いています（2 まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 931
+    text: なお、令和3年改正法第50条の規定の施行日（令和4年4月1日）前に別表第二法人等
+    message: この文は 326 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 933
+    text: また、令和3年改正法第51条の規定の施行日（令和5年4月1日）前に特定地方独立行
+    message: この文は 313 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 945
+    text: なお、事業の承継後に、承継前の利用目的の達成に必要な範囲を超えて、個人情報を取り
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: repeated-conjunction
     line: 945
     text: なお、事業の承継後に、承継前の利用目的の達成に必要な範囲を超えて、個人情報を取り
     message: 接続詞で始まる段落が 3 続いています（2 まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 1003
+    text: 国の機関等（地方公共団体又はその委託を受けた者を含む。）が法令の定める事務を実施
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1019
+    text: 個人情報取扱事業者が、学術研究機関等（※1）に個人データを提供し、かつ、当該学術
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: redundant-expression
     line: 1124
     text: 事例3）児童虐待のおそれのある家庭情報のうち被害を被った事実に係る情報を、児童相
     message: 「被害を被る」は同じ意味の語を重ねています
+    verdict: unjudged
+  - rule: max-ten
+    line: 1203
+    text: なお、名刺などは、一般の慣行として、自身の個人情報を、本人の自発的な意思で、任意
+    message: 一文に読点が 16 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1205
+    text: また、人（法人を含む。）の生命、身体又は財産の保護のために緊急に必要がある場合は
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1215
+    text: 事例1）利用目的を明記した契約書その他の書面を相手方である本人に手渡し、又は送付
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1251
+    text: 事例） 警察が、公開手配を行わないで、被疑者に関する個人情報を、被疑者の立ち回り
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 1290
@@ -205,6 +295,11 @@ findings:
     line: 1324
     text: 委託先の選定に当たっては、委託先の安全管理措置が、少なくとも法第23条及び本ガイ
     message: 括弧が 3 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1334
+    text: また、委託先が再委託を行おうとする場合は、委託を行う場合と同様、委託元は、委託先
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: unused-definition
     line: 1343
@@ -246,6 +341,11 @@ findings:
     text: なお、あらかじめ、個人情報を第三者に提供することを想定している場合には、利用目的
     message: 接続詞で始まる段落が 3 続いています（2 まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 1741
+    text: ２　個人情報取扱事業者は、第三者に提供される個人データについて、本人の求めに応じ
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 1756
     text: おくこと。
@@ -256,6 +356,11 @@ findings:
     line: 1762
     text: 以下「光ディスク等」という。）を提出する方法
     message: 「光ディスク等」を定義していますが、本文で使っていません
+    verdict: unjudged
+  - rule: max-ten
+    line: 1782
+    text: 個人情報取扱事業者は、個人データの第三者への提供に当たり、次の（1）から（9）ま
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: repeated-conjunction
     line: 1784
@@ -277,30 +382,70 @@ findings:
     text: い
     message: この段落は「。」で終わっていません（この文書の段落はふつう「。」で終わります。518 段落のうち 1 段落）
     verdict: unjudged
+  - rule: max-ten
+    line: 1851
+    text: 「本人が容易に知り得る状態」とは、事業所の窓口等への書面の掲示・備付けやホームペ
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: teki-overuse
     line: 1851
     text: 「本人が容易に知り得る状態」とは、事業所の窓口等への書面の掲示・備付けやホームペ
     message: 一文に「〜的」が 3 個あります（2 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1871
+    text: ３　個人情報取扱事業者は、前項第1号に掲げる事項に変更があったとき又は同項の規定
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1931
+    text: また、事業の承継のための契約を締結するより前の交渉段階で、相手会社から自社の調査
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1938
+    text: 特定の者との間で共同して利用される個人データを当該特定の者に提供する場合（※1）
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: orthographic-variant
     line: 1938
     text: 見て、当該個人データを当初提供した事業者と一体のものとして取り扱われることに合理
     message: 「見る」と書いています（この文書はふつう「みる」と書く語です。15 箇所のうち 3 箇所が違う）
     verdict: unjudged
+  - rule: max-ten
+    line: 1940
+    text: なお、法第27条第5項第3号の規定により本人に通知し、又は本人が容易に知り得る状
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: repeated-conjunction
     line: 1940
     text: なお、法第27条第5項第3号の規定により本人に通知し、又は本人が容易に知り得る状
     message: 接続詞で始まる段落が 3 続いています（2 まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1942
+    text: また、法第27条第5項第3号の規定により本人に通知し、又は本人が容易に知り得る状
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: orthographic-variant
     line: 1956
     text: 見て、当該個人データを提供する事業者と一体のものとして取り扱われることに合理性が
     message: 「見る」と書いています（この文書はふつう「みる」と書く語です。15 箇所のうち 3 箇所が違う）
     verdict: unjudged
+  - rule: max-ten
+    line: 2009
+    text: 個人情報取扱事業者は、個人データを共同利用する場合において、「個人データの管理に
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: bracket-nesting
     line: 2032
     text: １　個人情報取扱事業者は、外国（本邦の域外にある国又は地域をいう。以下この条及び
     message: 括弧が 3 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 2032
+    text: １　個人情報取扱事業者は、外国（本邦の域外にある国又は地域をいう。以下この条及び
+    message: この文は 382 文字あります（300 文字まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 2032
@@ -351,6 +496,11 @@ findings:
     line: 2387
     text: (イ) 当該第三者による相当措置の実施に支障が生じたときは、必要かつ適切な措置を
     message: 括弧を「(」と書いています（この文書はふつう「（」。3201 箇所のうち 21 箇所が違う）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2424
+    text: 複数回にわたって同一「本人」の個人関連情報を提供する場合において、同一の内容であ
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 2424
@@ -406,6 +556,11 @@ findings:
     line: 2942
     text: ）「本人に通知」については、2-14（本人に通知）を参照のこと。
     message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2962
+    text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データの開示（存在し
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 2962
@@ -467,15 +622,55 @@ findings:
     text: ）「本人に通知」については、2-14（本人に通知）を参照のこと。
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
+  - rule: max-ten
+    line: 3068
+    text: 個人情報取扱事業者は、本人から、当該本人が識別される個人データに係る第三者提供記
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 3068
     text: 個人情報取扱事業者は、本人から、当該本人が識別される個人データに係る第三者提供記
     message: 「は」で出した主題から述語まで 240 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 3119
+    text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データに誤りがあり、
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: repeated-conjunction
     line: 3121
     text: なお、個人情報取扱事業者は、法第34条第2項の規定に基づき請求に係る保有個人デー
     message: 接続詞で始まる段落が 3 続いています（2 まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3149
+    text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データが、法第18条
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3153
+    text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データが、法第27条
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3161
+    text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データを当該個人情報
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3174
+    text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データに係る法第26
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3180
+    text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データの取扱いにより
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3250
+    text: 個人情報取扱事業者は、保有個人データの利用目的の通知の求め、保有個人データの開示
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 3252
@@ -492,6 +687,11 @@ findings:
     text: 「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」とは、本
     message: 「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」は 2893 行目でも定義されています
     verdict: unjudged
+  - rule: max-ten
+    line: 3294
+    text: 「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」とは、本
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: duplicate-definition
     line: 3302
     text: 「開示等の請求等」とは、保有個人データの利用目的の通知の求め（3-8-1（保有個
@@ -507,6 +707,11 @@ findings:
     text: ）確認の方法としては、次のような事例が考えられるが、事業の性質、保有個人データの
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
+  - rule: max-ten
+    line: 3305
+    text: なお、代理人による来所や送付等の場合にあっては、確認書類として、本人及び代理人に
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 3312
     text: ）開示等の請求等を受け付ける方法を定めない場合には、自由な申請を認めることとなる
@@ -516,6 +721,11 @@ findings:
     line: 3327
     text: ）「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」につい
     message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3333
+    text: １　本人は、第33条第1項、第34条第1項又は第35条第1項、第3項若しくは第5
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 3341
@@ -583,25 +793,60 @@ findings:
     text: ２　個人情報取扱事業者は、仮名加工情報を作成したとき、又は仮名加工情報及び当該仮
     message: 「は」で出した主題から述語まで 225 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 3442
+    text: ８　仮名加工情報取扱事業者は、仮名加工情報を取り扱うに当たっては、電話をかけ、郵
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 3442
     text: ８　仮名加工情報取扱事業者は、仮名加工情報を取り扱うに当たっては、電話をかけ、郵
     message: 「は」で出した主題から述語まで 262 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 3543
+    text: １　委員会は、個人情報取扱事業者が第18条から第20条まで、第21条（第1項、第
+    message: この文は 719 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3543
+    text: １　委員会は、個人情報取扱事業者が第18条から第20条まで、第21条（第1項、第
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 3543
     text: １　委員会は、個人情報取扱事業者が第18条から第20条まで、第21条（第1項、第
     message: 「は」で出した主題から述語まで 710 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 3545
+    text: ３　委員会は、前二項の規定にかかわらず、個人情報取扱事業者が第18条から第20条
+    message: この文は 414 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 3545
     text: ３　委員会は、前二項の規定にかかわらず、個人情報取扱事業者が第18条から第20条
     message: 「は」で出した主題から述語まで 405 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 3563
+    text: すなわち、本ガイドラインの中で、「しなければならない」及び「してはならない」と記
+    message: この文は 697 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3563
+    text: すなわち、本ガイドラインの中で、「しなければならない」及び「してはならない」と記
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: repeated-conjunction
     line: 3595
     text: ただし、上記に定める各主体は、安全管理措置、苦情処理等、個人情報等の適正な取扱い
     message: 接続詞で始まる段落が 3 続いています（2 まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3601
+    text: また、「宗教活動」とは、宗教の教義を広め、儀式行事を行い、及び信者を教化育成する
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: duplicate-definition
     line: 3605
@@ -612,6 +857,11 @@ findings:
     line: 3625
     text: １　第58条第2項各号に掲げる者が行う当該各号に定める業務における個人情報、仮名
     message: 括弧が 3 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 3645
+    text: また、地方独立行政法人のうち試験研究等を主たる目的とするもの又は大学等の設置及び
+    message: この文は 377 文字あります（300 文字まで）
     verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 3665

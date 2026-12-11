@@ -1,6 +1,56 @@
 id: us-scotus-wickard-v-filburn
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 5
+    text: It has been his practice to raise a smal
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: Between the issuance of the proclamation
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: The Act provides further that whenever i
+    message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 13
+    text: On May 19, 1941 the Secretary of Agricul
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 17
+    text: Its judgment permanently enjoined appell
+    message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 17
+    text: The court below held, with one judge dis
+    message: This sentence runs 99 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 23
+    text: The sum of this is that the Federal Gove
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 27
+    text: The Government's concern lest the Act be
+    message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 27
+    text: We believe that a review of the course o
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 41
+    text: The opinion of Mr. Justice Hughes found
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 57
     text: that was sold in each state as measured
@@ -11,8 +61,28 @@ findings:
     text: that could affect the market. It can har
     message: This restrictive clause opens with "that"; the document mostly uses "which"
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 71
+    text: The farmer who produced in excess of his
+    message: This sentence runs 85 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 73
+    text: The amendment of May 26, 1941 is said to
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 129
+    text: "954, Chief Justice Hughes said: \"direct'"
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 135
     text: It is interesting to note that all of th
     message: This paragraph runs 16 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 151
+    text: 872, effective as of May 26, 1941, 7 U.S
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged

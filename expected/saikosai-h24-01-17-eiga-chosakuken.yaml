@@ -6,11 +6,21 @@ findings:
     text: ３条が適用される結果著作権が存続している場合において，次の（1），（2）など判示
     message: 全角の「３」と書いています（この文書はふつう半角の「3」。48 箇所のうち 4 箇所が違う）
     verdict: correct
+  - rule: max-ten
+    line: 20
+    text: 旧著作権法（昭和45年法律第48号による改正前のもの）の下において映画製作会社の
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 22
     text: ６条が適用され，興行の時点を基準に著作権の存続期間が定まるとの解釈を示す公的見解
     message: 全角の「６」と書いています（この文書はふつう半角の「6」。48 箇所のうち 4 箇所が違う）
     verdict: correct
+  - rule: max-ten
+    line: 43
+    text: 本件映画1の著作権は，平成15年法律第85号附則3条，昭和45年法律第48号附則
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 47
     text: ６条の適用のある団体名義の著作物に当たる。
@@ -21,6 +31,16 @@ findings:
     text: ６条が適用される。
     message: 全角の「６」と書いています（この文書はふつう半角の「6」。48 箇所のうち 4 箇所が違う）
     verdict: correct
+  - rule: max-ten
+    line: 50
+    text: そうすると，被上告人は，本件行為の時点において，本件各映画の著作権の存続期間につ
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 50
+    text: 旧法下の映画の著作者については，その全体的形成に創作的に寄与した者が誰であるかを
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
   - rule: teki-overuse
     line: 50
     text: 旧法下の映画の著作者については，その全体的形成に創作的に寄与した者が誰であるかを

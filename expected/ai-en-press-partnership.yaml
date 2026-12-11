@@ -1,8 +1,18 @@
 id: ai-en-press-partnership
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 5
+    text: provided.
+    message: This sentence is passive ("provided") but never says who did it
+    verdict: unjudged
   - rule: test:invented-detail
     line: 9
     what: the director's quote "People were coming to us because they had nowhere else to ask…" is not in the request
     verdict: missed
     note: "catalog B01 (invented detail): words put in a named person's mouth"
+  - rule: agentless-passive
+    line: 13
+    text: required.
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged

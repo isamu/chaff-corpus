@@ -16,6 +16,11 @@ findings:
     text: の保証の情報ネットワークの構築等
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 48
+    text: られている。
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: empty-intensifier
     line: 48
     text: (1)  社会・経済・文化のグローバル化が進展し，国際的な競争がますます激しくな
@@ -53,8 +58,8 @@ findings:
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 51
-    text: の保証のためのシステムが全体としていかにあるべきかという視点に立って，審議を行っ
-    message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
+    text: の育成－教育研究の質の向上－，教育研究システムの柔構造化－大学の自律性の確保－，
+    message: 「の」が読点を挟まずに 6 回続いています（2 回まで）
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 51
@@ -63,8 +68,8 @@ findings:
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 51
-    text: の育成－教育研究の質の向上－，教育研究システムの柔構造化－大学の自律性の確保－，
-    message: 「の」が読点を挟まずに 6 回続いています（2 回まで）
+    text: の保証のためのシステムが全体としていかにあるべきかという視点に立って，審議を行っ
+    message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 51
@@ -86,6 +91,11 @@ findings:
     text: (6)  本審議会は，その結果に基づき，更に総会及び大学分科会で審議を行い，この
     message: 「は」で出した主題から述語まで 124 字あります（80 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 60
+    text: れる。
+    message: この文は「予想される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: empty-intensifier
     line: 61
     text: そこで，大学が優れた人材の養成と独創的な学術研究の推進といった，言わば「知の創造
@@ -95,6 +105,16 @@ findings:
     line: 61
     text: そこで，大学が優れた人材の養成と独創的な学術研究の推進といった，言わば「知の創造
     message: 一文に「〜的」が 3 個あります（2 個まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 62
+    text: れた。また，イギリスでは1986年から大学の研究評価を実施し，1993年からは大
+    message: この文は「導入され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 62
+    text: れている。ドイツにおいても1998年の高等教育大綱法改正により，国際的通用性の確
+    message: この文は「設置され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-paragraph-length
     line: 62
@@ -131,6 +151,11 @@ findings:
     text: の国公私立大学のうち92％の大学で何らかの形で自己点検・評価を実施し，75％の大
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 73
+    text: れるが，これらは，これから行われる教育研究の前提としての枠組みについてのものであ
+    message: この文は「行われる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 73
     text: (4)  現行の設置認可は，前述のように大学の質の保証の観点で一定の役割を果たし
@@ -145,6 +170,11 @@ findings:
     line: 77
     text: (1)  大学の設置認可制度は，その教育研究の質を保証する上で一定の役割を果たし
     message: 「は」で出した主題から述語まで 110 字あります（80 字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 82
+    text: れている。
+    message: この文は「提言され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 86
@@ -186,6 +216,11 @@ findings:
     text: この場合，大学の学部等において授与している学位を文学関係，教育学関係，法学関係，
     message: この文は 181 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 114
+    text: れている。今回，大学の主体性をより重視する方向で，学部等の設置認可を弾力化するこ
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 114
     text: また，収容定員が減少する場合については国が事前規制を行う必要性に乏しいことなどか
@@ -206,6 +241,11 @@ findings:
     text: (10)  なお，以上のような整理の結果，学部等の設置が認可事項となるか届出事項
     message: この文は 154 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 129
+    text: れているが，大学が社会のニーズや学問の発展に柔軟に対応でき，また，大学間の自由な
+    message: この文は「採られ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 130
     text: このような規模や分野に関する現在の規制を残すことについては，大学の質の保証のため
@@ -221,15 +261,30 @@ findings:
     text: の質の保証のために実施するものである設置認可制度の改善の趣旨を徹底する観点からは
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 134
+    text: られ，これらの点についても高等教育のグランドデザインを別途検討する中で検討する。
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: ngram-repetition
     line: 138
     text: 今回，これらの基準が設置審査の最低基準であるとの観点に立って，それぞれの規定の必
     message: 「ことが必要である」が 8 回出てきます（5 回まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 142
+    text: られている。これらの基準は学生等の多様な活動を可能にするとともに学校法人の資産確
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 142
     text: これらの基準は学生等の多様な活動を可能にするとともに学校法人の資産確保の面で一定
     message: この文は 150 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 148
+    text: れ，現在，今後の評価の本格的実施に向けて，国立大学等を対象に，各大学が行う自己点
+    message: この文は「創設され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 148
@@ -291,6 +346,11 @@ findings:
     text: 大学は，第三者評価の推進に関する強い社会的要請にかんがみ，自己点検・評価に加えて
     message: 「は」で出した主題から述語まで 94 字あります（80 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 162
+    text: れておらず，現在，その整備充実に向けた努力が関係方面で進められているという状況に
+    message: この文は「育成され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 162
     text: なお，我が国では機関別第三者評価を実施する機関が必ずしも十分育成されておらず，現
@@ -316,6 +376,11 @@ findings:
     text: (1)  今後の国公私立大学の教育研究における質の維持向上は，新たに導入する第三
     message: 「は」で出した主題から述語まで 102 字あります（80 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 194
+    text: れていない。
+    message: この文は「整備され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 194
     text: (2)  違法状態の大学に対する国の措置としては，行政指導以外には，現行法令上，
@@ -325,6 +390,11 @@ findings:
     line: 194
     text: (2)  違法状態の大学に対する国の措置としては，行政指導以外には，現行法令上，
     message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 195
+    text: れており，国が違法状態にある私立大学に対して是正措置を行おうとすれば，閉鎖命令と
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 197

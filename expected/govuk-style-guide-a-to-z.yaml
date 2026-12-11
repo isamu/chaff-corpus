@@ -1,21 +1,51 @@
 id: govuk-style-guide-a-to-z
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 5
+    text: unpublished soon. There’s a new version
+    message: This sentence is passive ("unpublished") but never says who did it
+    verdict: unjudged
   - rule: expletive-construction
     line: 5
     text: There’s a new version of this content in
     message: '"There is ..." appears 6 times (limit 3)'
     verdict: correct
     note: "\"There's a new version of this content\" opens on an empty there in the guide's own prose"
+  - rule: agentless-passive
+    line: 32
+    text: included in the Writing for GOV.UK guida
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 49
     text: " - for example, user insights or researc"
     message: '"-" stands in for a dash'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 55
+    text: "told if your suggestion:"
+    message: This sentence is passive ("told") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 57
+    text: approved and published in the style guid
+    message: This sentence is passive ("approved") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 58
+    text: rejected - you’ll be given more informat
+    message: This sentence is passive ("rejected given rejected") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 58
     text: " - you’ll be given more information abou"
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 79
+    text: "known than the full wording:"
+    message: This sentence is passive ("known") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 106
@@ -49,6 +79,16 @@ findings:
     text: Only use upper case when referring to th
     message: '"when referring to the" appears 15 times (limit 5)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 148
+    text: changed to Activation Code on outgoing c
+    message: This sentence is passive ("changed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 148
+    text: removed from the Online Services pages,
+    message: This sentence is passive ("removed") but never says who did it
+    verdict: unjudged
   - rule: heading-echo
     line: 156
     text: Use the active rather than passive voice
@@ -69,10 +109,25 @@ findings:
     text: For example, special adviser. Not adviso
     message: The first sentence repeats the heading "adviser"
     verdict: unjudged
+  - rule: agentless-passive
+    line: 191
+    text: written as ‘15 students aged 16 took the
+    message: This sentence is passive ("written") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 193
+    text: "included: ‘aged 50 years and over’ and ‘"
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 213
     text: For example, use ‘organise’ not ‘organiz
     message: This list punctuates differently from the rest (2 in this document)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 265
+    text: known than the full name. Please note th
+    message: This sentence is passive ("known") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 271
@@ -83,6 +138,11 @@ findings:
     line: 281
     text: " - The Public Trustee"
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 319
+    text: published.
+    message: This sentence is passive ("published") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 334
@@ -109,6 +169,16 @@ findings:
     line: 407
     text: which apply to the most users and removi
     message: This restrictive clause opens with "which"; the document mostly uses "that"
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 421
+    text: capitalised.
+    message: This sentence is passive ("capitalised") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 421
+    text: known as Bank Identifier Code, Bank Inte
+    message: This sentence is passive ("known") but never says who did it
     verdict: unjudged
   - rule: all-caps-shouting
     line: 449
@@ -155,12 +225,22 @@ findings:
     text: See change notes in the content design m
     message: The first sentence repeats the heading "Change notes"
     verdict: unjudged
+  - rule: agentless-passive
+    line: 530
+    text: known than the full name.
+    message: This sentence is passive ("known") but never says who did it
+    verdict: unjudged
   - rule: contraction-consistency
     line: 586
     text: Don’t use “click” when talking about use
     message: "\"don't\" is written \"do not\" elsewhere in the document"
     verdict: correct
     note: a contracted negative in the writer's own prose; the guide otherwise writes the full form
+  - rule: agentless-passive
+    line: 756
+    text: stored on a secure server.
+    message: This sentence is passive ("stored") but never says who did it
+    verdict: unjudged
   - rule: invisible-character
     line: 821
     text: ​
@@ -180,6 +260,16 @@ findings:
     verdict: false-positive
     needs: reading
     note: "a mention: the guide tells the reader to write EHC plan, not EHCP; only reading tells a mention from a use"
+  - rule: agentless-passive
+    line: 919
+    text: avoided. Try using ‘for example’ or ‘suc
+    message: This sentence is passive ("avoided") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 921
+    text: understood. Try (re)writing sentences to
+    message: This sentence is passive ("understood") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 921
     text: " - is not always well understood. Try (r"
@@ -189,6 +279,26 @@ findings:
     line: 921
     text: " - used to clarify a sentence - is not a"
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 939
+    text: used. From then on, you can use ‘New Sty
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 941
+    text: used. From then on, you can use the abbr
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 975
+    text: understood. Say ‘the EU, Norway, Iceland
+    message: This sentence is passive ("understood") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 983
+    text: used when it’s EC directives, EC Sales L
+    message: This sentence is passive ("used") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 983
@@ -202,6 +312,11 @@ findings:
     text: " - you’ll get points on your licence, go"
     message: '"-" stands in for a dash'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 1057
+    text: "used: Salisbury NHS Foundation Trust."
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: sentence-initial-so
     line: 1111
     text: So, the south-west (compass direction),
@@ -212,12 +327,57 @@ findings:
     text: This is GOV.UK One Login’s main identity
     message: The first sentence repeats the heading "The GOV.UK One Login app"
     verdict: unjudged
+  - rule: agentless-passive
+    line: 1189
+    text: included.
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1223
+    text: recognised as an ethnic group.
+    message: This sentence is passive ("recognised") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1273
+    text: used in content for a technical audience
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1395
+    text: used. From then on, you can use ‘New Sty
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1397
+    text: used. From then on, you can use the abbr
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1431
+    text: written in plain English. It’s important
+    message: This sentence is passive ("written") but never says who did it
+    verdict: unjudged
   - rule: expletive-construction
     line: 1431
     text: It’s important that users understand con
     message: '"It is ..." appears 6 times (limit 3)'
     verdict: correct
     note: "\"It's important that users understand content\" is an anticipatory it with a that-clause"
+  - rule: agentless-passive
+    line: 1443
+    text: approved, rejected or withdrawn.
+    message: This sentence is passive ("approved") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1461
+    text: bulleted to make them easier to read. Se
+    message: This sentence is passive ("bulleted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1463
+    text: written as a paragraph with a lead-in se
+    message: This sentence is passive ("written") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 1472
     text: LA.
@@ -229,6 +389,21 @@ findings:
     line: 1552
     text: " - you do not need to spell it out."
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1556
+    text: mentioned once, do not abbreviate.
+    message: This sentence is passive ("mentioned") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1556
+    text: used with the abbreviation. From then on
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1648
+    text: "included: £75.50 but not £75.00"
+    message: This sentence is passive ("included") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 1717
@@ -242,6 +417,11 @@ findings:
     verdict: false-positive
     needs: reading
     note: "a mention: the guide tells the reader not to write NINO; only reading tells a mention from a use"
+  - rule: agentless-passive
+    line: 1819
+    text: shown 14 clips that feature everyday roa
+    message: This sentence is passive ("shown") but never says who did it
+    verdict: unjudged
   - rule: expletive-construction
     line: 1821
     text: "There will be:"
@@ -253,6 +433,11 @@ findings:
     line: 1838
     text: Use a 0 where there’s no digit before th
     message: 7 one-sentence paragraphs in a row (limit 4)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1870
+    text: judged outstanding in its latest Ofsted
+    message: This sentence is passive ("judged") but never says who did it
     verdict: unjudged
   - rule: expletive-construction
     line: 1872
@@ -270,10 +455,30 @@ findings:
     text: ‘You’ll need to come back to this page l
     message: '"‘You’ll need to come back to this page later’" opens with a noun phrase; the other items in this list open with a verb (1 of 3)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 1953
+    text: shown in a user’s web browser. For examp
+    message: This sentence is passive ("shown") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1973
+    text: dropped, for example in calculations, wh
+    message: This sentence is passive ("dropped") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1999
+    text: abbreviated to PAYE Online within the PA
+    message: This sentence is passive ("abbreviated") but never says who did it
+    verdict: unjudged
   - rule: heading-echo
     line: 2023
     text: Use per cent not percent. Percentage is
     message: The first sentence repeats the heading "Per cent"
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 2049
+    text: written in plain English. You should als
+    message: This sentence is passive ("written") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 2049
@@ -291,15 +496,40 @@ findings:
     text: " - say what it is in plain English: a te"
     message: '"-" stands in for a dash'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 2328
+    text: used with the holder’s name because ther
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: dangling-reference
     line: 2330
     text: section 2
     message: '"section 2" (address 2) is not in this document'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 2348
+    text: hyphenated, unless it’s an HMRC title.
+    message: This sentence is passive ("hyphenated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 2380
+    text: broken up into separate sentences instea
+    message: This sentence is passive ("broken") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 2386
+    text: confused with the Welsh Government.
+    message: This sentence is passive ("confused") but never says who did it
+    verdict: unjudged
   - rule: heading-echo
     line: 2410
     text: A settler of trusts.
     message: The first sentence repeats the heading "settlor"
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 2414
+    text: used with the holder’s name because ther
+    message: This sentence is passive ("used") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 2426
@@ -326,10 +556,25 @@ findings:
     text: two ways (the end of Monday 13, or end o
     message: '"two" here, where the document usually writes numbers below ten like "2" (1 of 4)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 2689
+    text: known – see the entry on abbreviations f
+    message: This sentence is passive ("known") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 2693
     text: " - so tablet not iPAD."
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 2711
+    text: recognised as an ethnic group. New age t
+    message: This sentence is passive ("recognised") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 2723
+    text: known as X.
+    message: This sentence is passive ("known") but never says who did it
     verdict: unjudged
   - rule: heading-echo
     line: 2733
@@ -370,6 +615,11 @@ findings:
     line: 2896
     text: commit/pledge, use ‘plan to x’, or ‘we’r
     message: This list punctuates differently from the rest (2 in this document)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 2898
+    text: delivered - not abstract concepts like i
+    message: This sentence is passive ("delivered") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 2898

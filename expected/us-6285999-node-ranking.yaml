@@ -26,6 +26,16 @@ findings:
     text: "WWWW: Tools for Taming the Web, First In"
     message: '"WWWW" is used without an expansion (4 such acronyms)'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 43
+    text: obtaining a plurality of documents, at l
+    message: This sentence runs 84 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 59
+    text: A linked database (i.e. any database of
+    message: This sentence runs 69 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 67
     text: where B1, . . . , Bn are the backlink pa
@@ -40,6 +50,11 @@ findings:
     line: 99
     text: Those skilled in the art will appreciate
     message: '"various different" says the same thing twice'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 121
+    text: where 1 is an N×N matrix consisting of a
+    message: This sentence runs 79 words (limit 60)
     verdict: unjudged
   - rule: max-paragraph-length
     line: 125

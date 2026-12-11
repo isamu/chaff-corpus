@@ -16,6 +16,11 @@ findings:
     text: An expression is a combination of values
     message: This list punctuates differently from the rest (1 in this document)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 100
+    text: "'t since been moved from. All other memo"
+    message: The quote mark ' here, where the document usually writes ’‘ (1 of 5)
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 186
     text: " - mostly traits - that are imported int"

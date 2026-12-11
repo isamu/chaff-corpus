@@ -1,6 +1,21 @@
 id: fr-2026-19271-public-health-data-rfi
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 17
+    text: used to support secure, scalable, standa
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: assured consideration, written or electr
+    message: This sentence is passive ("assured received") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 30
+    text: posted without change to http://regulati
+    message: This sentence is passive ("posted") but never says who did it
+    verdict: unjudged
   - rule: name-variant
     line: 36
     text: Clifton Road NE, MS H21-8, Atlanta, GA 3
@@ -37,6 +52,21 @@ findings:
     message: This sentence runs 70 words (limit 45)
     verdict: correct
     note: a 70-word sentence
+  - rule: agentless-passive
+    line: 48
+    text: used to support secure, scalable, standa
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 56
+    text: intended to solicit input from multiple
+    message: This sentence is passive ("intended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 58
+    text: posted on https://www.regulations.gov. T
+    message: This sentence is passive ("posted") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 58
     text: Please note that comments received, incl
@@ -121,3 +151,28 @@ findings:
     message: This sentence runs 62 words (limit 45)
     verdict: correct
     note: a 62-word question
+  - rule: agentless-passive
+    line: 84
+    text: assessed to determine whether they meet
+    message: This sentence is passive ("assessed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 84
+    text: used, including to assess onboarding eff
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 86
+    text: required for progression?
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 116
+    text: coordinated, and what monitoring, audit,
+    message: This sentence is passive ("coordinated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 130
+    text: considered?
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged

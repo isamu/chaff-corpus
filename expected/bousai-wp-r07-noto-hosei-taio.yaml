@@ -45,13 +45,18 @@ findings:
     note: 箇条書き一項目が 185 字の一文
   - rule: no-doubled-joshi
     line: 48
-    text: の支援船舶の入港需要等の情報の提供等による、港湾の緊急物資等の輸送拠点機能の確保
-    message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: correct
-    note: 「支援船舶の入港需要等の情報の提供」と「の」が四つ続く
-  - rule: no-doubled-joshi
-    line: 48
     text: の緊急物資等の輸送拠点機能の確保等を内容とする港湾法等の改正（令和7年4月16日
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: 「港湾の緊急物資等の輸送拠点機能の確保」と「の」が三つ続く
+  - rule: no-doubled-joshi
+    line: 48
+    text: の支援船舶の入港需要等の情報の提供等による、港湾の緊急物資等の輸送拠点機能の確保
+    message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
+    verdict: correct
+    note: 「支援船舶の入港需要等の情報の提供」と「の」が四つ続く
+  - rule: agentless-passive
+    line: 52
+    text: れた。
+    message: この文は「実施され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged

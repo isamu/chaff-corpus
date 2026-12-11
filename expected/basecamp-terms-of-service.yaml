@@ -32,6 +32,11 @@ findings:
     text: Not all reported bugs will get fixed and
     message: "\"don't\" is written \"do not\" elsewhere in the document"
     verdict: correct
+  - rule: max-sentence-length
+    line: 95
+    text: You expressly understand and agree that
+    message: This sentence runs 165 words (limit 60)
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 95
     text: You expressly understand and agree that

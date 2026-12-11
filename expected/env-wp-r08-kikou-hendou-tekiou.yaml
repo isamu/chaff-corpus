@@ -1,6 +1,16 @@
 id: env-wp-r08-kikou-hendou-tekiou
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 5
+    text: られています。この適応を適切に実施していくためには、科学的な知見に基づいて取組を
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 9
+    text: れました。同プラットフォームは、国立研究開発法人国立環境研究所が運営しており、気
+    message: この文は「構築され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 9
     text: 同プラットフォームは、国立研究開発法人国立環境研究所が運営しており、気温、降水量
@@ -19,6 +29,11 @@ findings:
     message: この文は 182 文字あります（140 文字まで）
     verdict: correct
     note: 182 字の一文
+  - rule: agentless-passive
+    line: 15
+    text: れ、同年5月には熱中症対策実行計画の策定と適応計画の一部変更（熱中症対策実行計画
+    message: この文は「改正され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: undefined-acronym
     line: 21
     text: AP-PLATのコンテンツの充実を図りました。
@@ -31,6 +46,11 @@ findings:
     message: この文は 219 文字あります（140 文字まで）
     verdict: correct
     note: 219 字の一文
+  - rule: agentless-passive
+    line: 25
+    text: れ、熱中症警戒情報及び熱中症特別警戒情報、指定暑熱避難施設（クーリングシェルター
+    message: この文は「公布され 措置され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 25
     text: また、気候変動への適応策として重要な熱中症対策については、気候変動適応法及び独立
@@ -51,16 +71,16 @@ findings:
     note: 227 字の一文
   - rule: max-sentence-length
     line: 29
-    text: 地方公共団体における科学的知見に基づく適応策の立案・実施を支援するため、A-PL
-    message: この文は 212 文字あります（140 文字まで）
-    verdict: correct
-    note: 212 字の一文
-  - rule: max-sentence-length
-    line: 29
     text: 気候変動適応法に基づく「気候変動適応広域協議会」（全国7ブロック（北海道、東北、
     message: この文は 152 文字あります（140 文字まで）
     verdict: correct
     note: 152 字の一文
+  - rule: max-sentence-length
+    line: 29
+    text: 地方公共団体における科学的知見に基づく適応策の立案・実施を支援するため、A-PL
+    message: この文は 212 文字あります（140 文字まで）
+    verdict: correct
+    note: 212 字の一文
   - rule: max-ten
     line: 29
     text: そのほか、今後の地球温暖化に伴い、強い台風や大雨の増加が予測され、災害の更なる激
@@ -79,6 +99,11 @@ findings:
     message: 起点の「より」は「から」と書けます
     verdict: correct
     note: 起点の「2020年より開始し」は「から」と書ける
+  - rule: agentless-passive
+    line: 31
+    text: れます。近年では、「気候関連財務情報開示タスクフォース」（TCFD）の提言に基づ
+    message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 31
     text: 気候変動による影響は事業者にも及ぶ可能性があります。事業者は、気候変動が事業に及

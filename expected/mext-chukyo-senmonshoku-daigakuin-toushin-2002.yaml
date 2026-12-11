@@ -1,6 +1,16 @@
 id: mext-chukyo-senmonshoku-daigakuin-toushin-2002
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 38
+    text: れ，そのような高度専門職業人の養成が，今強く求められるようになっている。
+    message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 38
+    text: れるが，複雑化・高度化したこれらの問題の解決のためには，今まで以上に多様な経験や
+    message: この文は「言われる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 38
     text: の問題の解決のためには，今まで以上に多様な経験や国際的視野を持ち，高度で専門的な
@@ -16,15 +26,30 @@ findings:
     text: それらの人材は，社会経済の各分野において指導的役割を果たすとともに，国際的にも活
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 40
+    text: れた。
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 40
     text: （2）このような高度専門職業人養成については，平成10年に大学審議会が「21世紀
     message: この文は 183 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: れ，それぞれの分野で高い評価を受けつつある。
+    message: この文は「設置され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 43
     text: （3）しかし，高度専門職業人養成を質量共に充実させることに対する社会的要請が様々
     message: この文は 145 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 45
+    text: られており，これらの議論を踏まえた新たな大学院の枠組み作りが求められている。
+    message: この文は「進められ 求められ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 47
@@ -46,6 +71,16 @@ findings:
     text: （8）本審議会は，その結果に基づき，更に総会及び大学分科会で審議を行い，高度専門
     message: 「は」で出した主題から述語まで 89 字あります（80 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 59
+    text: れる。
+    message: この文は「大別される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 61
+    text: れた。修士課程は当初，研究者養成という役割を担っており，博士課程の前段階という性
+    message: この文は「導入され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: tari-unpaired
     line: 69
     text: たり，職業資格を取得する者の養成についてのみならず，既に職業に就いている者や資格
@@ -61,6 +96,21 @@ findings:
     text: （2）我が国におけるこうした高度専門職業人養成に対する課題と期待に適切にこたえて
     message: 「極めて重要」は、中身を言わずに強調だけしています
     verdict: unjudged
+  - rule: agentless-passive
+    line: 75
+    text: れた。平成14年度現在，経営管理，会計，ファイナンス，公衆衛生，医療経営の分野に
+    message: この文は「創設され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 75
+    text: れている。これらの専門大学院においては，国際的に活躍できる高度専門職業人養成のた
+    message: この文は「設置され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 75
+    text: れており，その取組は社会的に高く評価されている。
+    message: この文は「展開され 評価され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: teki-overuse
     line: 75
     text: これらの専門大学院においては，国際的に活躍できる高度専門職業人養成のための積極的
@@ -71,6 +121,16 @@ findings:
     text: （2）しかし，今後，社会的なニーズの更なる高まりが予想される高度専門職業人養成を
     message: この文は 146 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 79
+    text: れている。
+    message: この文は「指摘され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 79
+    text: れている。また，従来の大学院修士課程における研究指導，修士論文との関係から，修了
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 79
     text: また，従来の大学院修士課程における研究指導，修士論文との関係から，修了要件として
@@ -78,12 +138,12 @@ findings:
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 79
-    text: の修士課程の中の一類型として位置付けられているため，その大学院で修得させる職業能
+    text: の研究の成果の審査に合格することを制度上課し，これについて個別の課題についての研
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 79
-    text: の研究の成果の審査に合格することを制度上課し，これについて個別の課題についての研
+    text: の修士課程の中の一類型として位置付けられているため，その大学院で修得させる職業能
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
   - rule: orthographic-variant
@@ -106,6 +166,11 @@ findings:
     text: （1）以上のことから，今後，国際的，社会的にも活躍する高度専門職業人の養成を質量
     message: 一文に「〜的」が 4 個あります（2 個まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 96
+    text: れており，高度専門職業人養成という目的・役割が必ずしも明確に位置付けられていない
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 102
     text: （4）専門職大学院は，現在の専門大学院の役割を発展させ，修業年限や教育方法，修了
@@ -120,6 +185,16 @@ findings:
     line: 111
     text: （1）工学系や薬学系などの修士課程のように，既存の大学院の課程において技術者等の
     message: この文は 148 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 117
+    text: れている。更に，将来的にはより広い分野で多様なニーズが増大していくことも想定され
+    message: この文は「構想され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 117
+    text: れる。国家資格等の職業資格と関連した専攻分野だけでなく，社会的に特定の高度な職業
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: comparative-without-baseline
     line: 117
@@ -205,4 +280,9 @@ findings:
     line: 147
     text: 専門職大学院についてもその目的にかんがみ，外部の客観性のある評価を受け，その質の
     message: この文は 143 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 149
+    text: れ，国際的通用性のある評価がなされていくことが必要である。しかしながら，現時点で
+    message: この文は「整備され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged

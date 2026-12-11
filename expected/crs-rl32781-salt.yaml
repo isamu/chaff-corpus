@@ -1,6 +1,11 @@
 id: crs-rl32781-salt
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 11
+    text: scheduled to revert to $10,000 for all t
+    message: This sentence is passive ("scheduled") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 11
     text: P.L. 119-21, the FY2025 reconciliation t
@@ -11,20 +16,60 @@ findings:
     text: Recent Congresses and Administrations ha
     message: This sentence runs 47 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 19
+    text: allowed to deduct real and personal prop
+    message: This sentence is passive ("allowed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: set to $5,000 for married taxpayers fili
+    message: This sentence is passive ("set") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 23
+    text: scheduled to revert to $10,000 for taxpa
+    message: This sentence is passive ("scheduled") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 23
+    text: set to (1) $40,000 for most filers with
+    message: This sentence is passive ("set") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 35
     text: The SALT deduction could allow state and
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 39
+    text: introduced until 1932, and a deduction f
+    message: This sentence is passive ("introduced stated") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 39
     text: The deduction from federal income for st
     message: This sentence runs 46 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: allowed for all state and local taxes pa
+    message: This sentence is passive ("allowed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: imposed at one rate on the sales of a wi
+    message: This sentence is passive ("imposed") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 41
     text: Before the 1964 act, a deduction was all
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 46
+    text: allowed for taxes paid at the wholesale
+    message: This sentence is passive ("allowed") but never says who did it
     verdict: unjudged
   - rule: max-paragraph-length
     line: 50
@@ -36,6 +81,16 @@ findings:
     text: The AJCA 2004 sales tax deductibility pr
     message: This sentence runs 97 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 52
+    text: collected. The SALT cap's effect on tax
+    message: This sentence is passive ("collected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 52
+    text: set to $5,000 for married individuals fi
+    message: This sentence is passive ("set") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 52
     text: The TCJA established a temporary limit,
@@ -46,6 +101,11 @@ findings:
     text: "CRS Report R46246, The SALT Cap: Overvie"
     message: '"CRS" is used without an expansion (5 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 58
+    text: determined to be more effective in reduc
+    message: This sentence is passive ("determined") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 58
     text: Certain state governments have adjusted
@@ -55,6 +115,26 @@ findings:
     line: 58
     text: The SALT cap does not limit SALT deducti
     message: This sentence runs 56 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 60
+    text: shifted from individual owners to the bu
+    message: This sentence is passive ("shifted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 76
+    text: conditioned on owning property, real or
+    message: This sentence is passive ("conditioned") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 76
+    text: included on 97% of all returns with a SA
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 76
+    text: reflected in the 2003 data, which also s
+    message: This sentence is passive ("reflected") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 76
@@ -71,6 +151,36 @@ findings:
     text: The estimated revenue loss attributable
     message: This sentence runs 49 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 106
+    text: eliminated, taxpayers would reduce their
+    message: This sentence is passive ("eliminated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 106
+    text: repealed.
+    message: This sentence is passive ("repealed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 110
+    text: collected and what was claimed on federa
+    message: This sentence is passive ("collected claimed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 110
+    text: deducted for federal tax purposes. The d
+    message: This sentence is passive ("deducted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 124
+    text: added to the state sales taxes paid tabl
+    message: This sentence is passive ("added") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 124
+    text: reinstated in 2004 with enactment of the
+    message: This sentence is passive ("reinstated") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 124
     text: The deduction for state and local sales
@@ -81,10 +191,25 @@ findings:
     text: The American Recovery and Reinvestment A
     message: This paragraph runs 6 sentences (limit 5)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 130
+    text: constructed income taxes. The gradual re
+    message: This sentence is passive ("constructed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 148
+    text: linked to the level of taxes imposed in
+    message: This sentence is passive ("linked") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 150
     text: While SALT deduction claims are generall
     message: This sentence runs 46 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 160
+    text: measured as a function of per capita sta
+    message: This sentence is passive ("measured") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 172
@@ -96,15 +221,35 @@ findings:
     text: The average claim amount actually increa
     message: This sentence runs 54 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 190
+    text: introduced in recent Congresses that wou
+    message: This sentence is passive ("introduced") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 193
     text: 1326 from the 118th Congress, which woul
     message: This sentence runs 60 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 199
+    text: included in the version of H.R. 5376 tha
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 203
     text: Extending the SALT cap at a raised value
     message: This sentence runs 49 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 209
+    text: set to a certain level for a married per
+    message: This sentence is passive ("set") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 211
+    text: discussed that would include modificatio
+    message: This sentence is passive ("discussed") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 222
@@ -120,6 +265,21 @@ findings:
     line: 240
     text: GPO, 1987), pp. 47-48.
     message: '"GPO" is used without an expansion (5 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 252
+    text: used for the remainder of the report.
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 254
+    text: referred to as tax brackets. There are c
+    message: This sentence is passive ("referred") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 260
+    text: practiced in six states. Partial or limi
+    message: This sentence is passive ("practiced") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 268

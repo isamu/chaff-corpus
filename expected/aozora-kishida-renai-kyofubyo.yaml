@@ -7,3 +7,43 @@ findings:
     message: 見出し「第一場」の深さが 2 から 4 へ飛んでいます（3 のはず）
     verdict: correct
     note: "青空文庫's markup gives each kind of heading a fixed level (the scene heading, 中見出し, is h4), so the page goes from the author line (h2) to h4 with no h3: a level chosen by kind, not depth, which is what the rule's why describes; the rule exempts only the first heading, and the fed-ca/fed-sr letters' h3 to h5 Notes: is judged correct the same way"
+  - rule: repeated-sentence-ending
+    line: 68
+    text: あれは向うが悪いんです。僕に手を持つて泳がせてくれつて云ふから手を持つて泳がせて
+    message: 「〜です」で終わる文が 4 文続いています（2 文まで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 112
+    text: それで、どうかして、自分も男であることを忘れ、対手も女であることを忘れて、しかも
+    message: 一文に節が 7 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 112
+    text: それで、どうかして、自分も男であることを忘れ、対手も女であることを忘れて、しかも
+    message: 一文に読点が 11 個あります（6 個まで）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 148
+    text: 独身が冒険だと云はれゝばしかたがないが、少くとも独身を利用することは慎しんでゐる
+    message: 「〜です」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 234
+    text: さういふ意味ぢやないんです。僕達二人のことについては、もうこれ以上いろんな問題に
+    message: 「〜です」で終わる文が 6 文続いています（2 文まで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 368
+    text: 僕も昨夜迄は知らずにゐたんだが、今迄、自分を愛してゐると口に出して云つた男には、
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 388
+    text: 見ると、女が一人、ハンカチを眼にあて、啜り泣きをしてゐる、轟く胸を押し鎮めて、女
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 502
+    text: 僕だつたら、もう少し、彼女の玩具になつてゐてやるよ。初めから逃げるかはりに、見事
+    message: 「〜やるよ」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged

@@ -8,6 +8,11 @@ findings:
     verdict: false-positive
     needs: reading
     note: the lead of a press notice (what happened, who is affected, an apology) before the first heading; short and conventional for an incident notice; whether the opening is a delay or the point takes reading
+  - rule: agentless-passive
+    line: 41
+    text: れていません。
+    message: この文は「確認され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: latin-spacing
     line: 72
     text: " を掲載しました"

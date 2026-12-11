@@ -1,11 +1,26 @@
 id: acas-letter-disciplinary-hearing-warning
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 3
+    text: considered. Free to use.
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 13
+    text: required to attend a disciplinary hearin
+    message: This sentence is passive ("required held") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 13
     text: I am writing to tell you that you are re
     message: This sentence runs 31 words (limit 18)
     verdict: correct
+  - rule: agentless-passive
+    line: 27
+    text: accompanied, please let me know the name
+    message: This sentence is passive ("accompanied") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 27
     text: If you would like to be accompanied, ple

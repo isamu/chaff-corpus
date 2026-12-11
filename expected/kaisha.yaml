@@ -21,6 +21,21 @@ findings:
     text: 設立時代表執行役（第四十八条第一項第三号に規定する設立時代表執行役をいう。）に通
     message: 「設立時代表執行役」を、344 行目の定義より前で使っています
     verdict: unjudged
+  - rule: max-ten
+    line: 465
+    text: 第六十八条　創立総会を招集するには、発起人は、創立総会の日の二週間（前条第一項第
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 556
+    text: 第八十四条　設立しようとする株式会社が種類株式発行会社である場合において、その設
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 997
+    text: この場合において、第一項中「第百四十条第一項第二号」とあるのは「第百四十二条第一
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: use-before-definition
     line: 1279
     text: 株式等売渡請求
@@ -36,10 +51,45 @@ findings:
     text: 登録新株予約権質権者（第二百七十条第一項に規定する登録新株予約権質権者をいう。）
     message: 「登録新株予約権質権者」を、2163 行目の定義より前で使っています
     verdict: unjudged
+  - rule: max-ten
+    line: 1751
+    text: 第二百十八条　株券発行会社は、その株式（種類株式発行会社にあっては、全部の種類の
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 1763
+    text: 第二百十九条　株券発行会社は、次の各号に掲げる行為をする場合には、当該行為の効力
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 1999
     text: 第二百四十四条の二　公開会社は、募集新株予約権の割当てを受けた申込者又は前条第一
     message: 「は」で出した主題から述語まで 211 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 2364
+    text: 第二百九十三条　株式会社が次の各号に掲げる行為をする場合において、当該各号に定め
+    message: この文は 337 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2364
+    text: 第二百九十三条　株式会社が次の各号に掲げる行為をする場合において、当該各号に定め
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2430
+    text: 第二百九十九条　株主総会を招集するには、取締役は、株主総会の日の二週間（前条第一
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2451
+    text: ２　前項の規定にかかわらず、取締役会設置会社においては、総株主の議決権の百分の一
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2621
+    text: 第三百二十三条　種類株式発行会社において、ある種類の株式の内容として、株主総会（
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: bracket-nesting
     line: 2638
@@ -61,6 +111,31 @@ findings:
     text: ２　取締役は、第三百二十五条の三第一項の規定により電子提供措置をとる場合には、第
     message: 「は」で出した主題から述語まで 215 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 2674
+    text: ４　書面交付請求をした株主がある場合において、その書面交付請求の日（当該株主が次
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 2685
+    text: この場合において、第三百二十五条の三第一項中「第二百九十九条第二項各号」とあるの
+    message: この文は 706 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2685
+    text: この場合において、第三百二十五条の三第一項中「第二百九十九条第二項各号」とあるの
+    message: 一文に読点が 12 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 2728
+    text: 三　この法律若しくは一般社団法人及び一般財団法人に関する法律（平成十八年法律第四
+    message: この文は 551 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2728
+    text: 三　この法律若しくは一般社団法人及び一般財団法人に関する法律（平成十八年法律第四
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: connective-hierarchy
     line: 2731
     text: 若しくは執行役を兼ねることができない。
@@ -76,10 +151,30 @@ findings:
     text: 第三百四十七条　第百八条第一項第九号に掲げる事項（取締役（監査等委員会設置会社に
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 2863
+    text: 第三百四十七条　第百八条第一項第九号に掲げる事項（取締役（監査等委員会設置会社に
+    message: この文は 812 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: bracket-nesting
     line: 2864
     text: ２　第百八条第一項第九号に掲げる事項（監査役に関するものに限る。）についての定め
     message: 括弧が 3 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 2864
+    text: ２　第百八条第一項第九号に掲げる事項（監査役に関するものに限る。）についての定め
+    message: この文は 664 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 3043
+    text: 第三百七十三条　第三百六十九条第一項の規定にかかわらず、取締役会設置会社（指名委
+    message: この文は 371 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3043
+    text: 第三百七十三条　第三百六十九条第一項の規定にかかわらず、取締役会設置会社（指名委
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 3043
@@ -90,6 +185,16 @@ findings:
     line: 3046
     text: この場合における第三百六十六条第一項本文及び第三百六十八条の規定の適用については
     message: 括弧が 5 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 3046
+    text: この場合における第三百六十六条第一項本文及び第三百六十八条の規定の適用については
+    message: この文は 368 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3046
+    text: この場合における第三百六十六条第一項本文及び第三百六十八条の規定の適用については
+    message: 一文に読点が 9 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 3046
@@ -112,6 +217,11 @@ findings:
     text: 若しくは支配人その他の使用人を兼ねることができない。
     message: 「若しくは」の文に、段の組になる語がありません（一段なら「又は」）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 3557
+    text: 第四百二十五条　前条の規定にかかわらず、第四百二十三条第一項の責任は、当該役員等
+    message: この文は 315 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 3557
     text: 第四百二十五条　前条の規定にかかわらず、第四百二十三条第一項の責任は、当該役員等
@@ -127,6 +237,16 @@ findings:
     text: ２　前条第三項の規定は、定款を変更して前項の規定による定款の定め（取締役（監査等
     message: 「は」で出した主題から述語まで 207 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 3581
+    text: ７　総株主（第三項の責任を負う役員等であるものを除く。）の議決権の百分の三（これ
+    message: この文は 401 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3581
+    text: ７　総株主（第三項の責任を負う役員等であるものを除く。）の議決権の百分の三（これ
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 3585
     text: 第四百二十七条　第四百二十四条の規定にかかわらず、株式会社は、取締役（業務執行取
@@ -136,6 +256,16 @@ findings:
     line: 3802
     text: ５　債権者が第二項第三号の期間内に異議を述べたときは、株式会社は、当該債権者に対
     message: 括弧が 3 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 3931
+    text: 第四百六十五条　株式会社が次の各号に掲げる行為をした場合において、当該行為をした
+    message: この文は 306 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3931
+    text: 第四百六十五条　株式会社が次の各号に掲げる行為をした場合において、当該行為をした
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 3970
@@ -152,6 +282,16 @@ findings:
     text: この場合において、第三百六十三条第二項中「前項各号」とあるのは「第四百八十九条第
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 4166
+    text: この場合において、第三百六十三条第二項中「前項各号」とあるのは「第四百八十九条第
+    message: この文は 341 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 4166
+    text: この場合において、第三百六十三条第二項中「前項各号」とあるのは「第四百八十九条第
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 4166
     text: 「「取締役会」とあるのは「「清算人会」と、同条第二項中「第三百五十六条第一項各号
@@ -167,6 +307,16 @@ findings:
     text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
     message: 括弧が 13 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 4172
+    text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
+    message: この文は 828 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 4172
+    text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
+    message: 一文に読点が 21 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 4172
     text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
@@ -177,10 +327,30 @@ findings:
     text: 三　清算株式会社の財産に対して既にされている共助対象外国租税（租税条約等の実施に
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 4320
+    text: 第五百十五条　特別清算開始の命令があったときは、破産手続開始の申立て、清算株式会
+    message: この文は 329 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 4325
+    text: 第五百十六条　裁判所は、特別清算開始の命令があった場合において、債権者の一般の利
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 4325
     text: 第五百十六条　裁判所は、特別清算開始の命令があった場合において、債権者の一般の利
     message: 「は」で出した主題から述語まで 246 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 4366
+    text: 第五百二十二条　裁判所は、特別清算開始後において、清算株式会社の財産の状況を考慮
+    message: この文は 441 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 4366
+    text: 第五百二十二条　裁判所は、特別清算開始後において、清算株式会社の財産の状況を考慮
+    message: 一文に読点が 9 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 4366
@@ -192,25 +362,95 @@ findings:
     text: 第五百五十条　招集者は、前条第一項の通知に際しては、法務省令で定めるところにより
     message: 「は」で出した主題から述語まで 205 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 4579
+    text: 第五百六十二条　特別清算開始の命令があった場合において、第四百九十二条第一項に規
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: nado-closed-list
     line: 4662
     text: 等に限る。）及びその価額又は評価の標準
     message: 「等」で一覧を開いたまま、「に限る」で限っています
+    verdict: unjudged
+  - rule: max-ten
+    line: 5172
+    text: ２　前項に規定する場合には、清算持分会社は、解散の日（前条第二項に規定する場合に
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 5471
+    text: この場合において、第七百四条中「社債の管理」とあるのは「社債の管理の補助」と、同
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 5613
+    text: ３　社債発行会社における第四百四十九条第二項、第六百二十七条第二項、第六百三十五
+    message: この文は 571 文字あります（300 文字まで）
     verdict: unjudged
   - rule: bracket-nesting
     line: 5851
     text: 二　吸収分割承継株式会社が吸収分割により吸収分割会社から承継する資産、債務、雇用
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 5871
+    text: ２　前項の規定にかかわらず、第七百八十九条第一項第二号（第七百九十三条第二項にお
+    message: この文は 368 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 5871
+    text: ２　前項の規定にかかわらず、第七百八十九条第一項第二号（第七百九十三条第二項にお
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 5906
+    text: ２　前項の規定にかかわらず、第七百八十九条第一項第二号（第七百九十三条第二項にお
+    message: この文は 368 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 5906
+    text: ２　前項の規定にかかわらず、第七百八十九条第一項第二号（第七百九十三条第二項にお
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: bracket-nesting
     line: 5935
     text: 五　新設分割設立株式会社が新設分割により新設分割をする会社（以下この編において「
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 5955
+    text: ２　前項の規定にかかわらず、第八百十条第一項第二号（第八百十三条第二項において準
+    message: この文は 369 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 5955
+    text: ２　前項の規定にかかわらず、第八百十条第一項第二号（第八百十三条第二項において準
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 5992
+    text: ２　前項の規定にかかわらず、第八百十条第一項第二号（第八百十三条第二項において準
+    message: この文は 369 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 5992
+    text: ２　前項の規定にかかわらず、第八百十条第一項第二号（第八百十三条第二項において準
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 6239
+    text: 第七百七十八条　新株予約権買取請求があった場合において、新株予約権（当該新株予約
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 6316
     text: 全ての株主（第七百八十四条第一項本文に規定する場合における当該特別支配会社を除く
     message: 「全て」と書いています（この文書はふつう「すべて」と書く語です。15 箇所のうち 5 箇所が違う）
+    verdict: unjudged
+  - rule: max-ten
+    line: 6363
+    text: 第七百八十八条　新株予約権買取請求があった場合において、新株予約権（当該新株予約
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: orthographic-variant
     line: 6464
@@ -222,19 +462,119 @@ findings:
     text: この場合において、同項中「株主及び債権者」とあるのは「株主及び債権者（株式交換完
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 6612
+    text: 第八百九条　新株予約権買取請求があった場合において、新株予約権（当該新株予約権が
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 6727
     text: 全ての株主
     message: 「全て」と書いています（この文書はふつう「すべて」と書く語です。15 箇所のうち 5 箇所が違う）
     verdict: correct
     note: 全て (later amendments) beside すべて in the same statute
+  - rule: max-sentence-length
+    line: 6894
+    text: 当該決議の取消しにより株主（当該決議が創立総会の決議である場合にあっては、設立時
+    message: この文は 340 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 6982
+    text: 第八百四十四条　株式会社の株式交換又は株式移転の無効の訴えに係る請求を認容する判
+    message: この文は 322 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7031
+    text: 第八百四十七条　六箇月（これを下回る期間を定款で定めた場合にあっては、その期間）
+    message: この文は 371 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7038
+    text: 第八百四十七条の二　次の各号に掲げる行為の効力が生じた日の六箇月（これを下回る期
+    message: この文は 366 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 7038
+    text: 第八百四十七条の二　次の各号に掲げる行為の効力が生じた日の六箇月（これを下回る期
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7050
+    text: ９　株式交換等完全子会社に係る適格旧株主（第一項本文又は第三項本文の規定によれば
+    message: この文は 335 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7053
+    text: 第八百四十七条の三　六箇月（これを下回る期間を定款で定めた場合にあっては、その期
+    message: この文は 377 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 7053
+    text: 第八百四十七条の三　六箇月（これを下回る期間を定款で定めた場合にあっては、その期
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7079
+    text: 一　株式交換等完全親会社（第八百四十七条の二第一項各号に定める場合又は同条第三項
+    message: この文は 325 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7226
+    text: 一　第三百四十六条第二項、第三百五十一条第二項若しくは第四百一条第三項（第四百三
+    message: この文は 428 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7277
+    text: 一　第八百七十条第一項第一号に規定する一時取締役、会計参与、監査役、代表取締役、
+    message: この文は 329 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 7331
     text: 第八百八十六条　利害関係人は、裁判所書記官に対し、第二編第九章第二節若しくはこの
     message: 「は」で出した主題から述語まで 233 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 7340
+    text: 第八百八十七条　次に掲げる文書等について、利害関係人がその閲覧若しくは謄写、その
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7844
+    text: 一　この節の規定若しくは農業協同組合法（昭和二十二年法律第百三十二号）第九十七条
+    message: この文は 1558 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 7920
     text: 第九百五十七条　法務大臣は、登録を受ける者がないとき、第九百五十条の規定による電
     message: 「は」で出した主題から述語まで 209 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 7964
+    text: 第九百六十三条　第九百六十条第一項第一号又は第二号に掲げる者が、第三十四条第一項
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 8002
+    text: 二　第二百十条若しくは第二百四十七条、第二百九十七条第一項若しくは第四項、第三百
+    message: この文は 320 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 8039
+    text: 第九百七十六条　発起人、設立時取締役、設立時監査役、設立時執行役、取締役、会計参
+    message: この文は 451 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 8046
+    text: 七　定款、株主名簿、株券喪失登録簿、新株予約権原簿、社債原簿、議事録、財産目録、
+    message: この文は 429 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 8047
+    text: 八　第三十一条第一項の規定、第七十四条第六項、第七十五条第三項、第七十六条第四項
+    message: この文は 549 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 8068
+    text: 二十六　第四百四十九条第二項若しくは第五項、第六百二十七条第二項若しくは第五項、
+    message: この文は 419 文字あります（300 文字まで）
     verdict: unjudged

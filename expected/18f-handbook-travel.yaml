@@ -26,6 +26,21 @@ findings:
     text: IBA".
     message: '"IBA" is used without an expansion (4 such acronyms)'
     verdict: correct
+  - rule: quote-style-consistency
+    line: 65
+    text: ’t need to provide
+    message: The quote mark ’ here, where the document usually writes ' (2 of 7)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 72
+    text: ”-- i.e. days where part of the
+    message: The quote mark ” here, where the document usually writes " (2 of 5)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 72
+    text: “travel days”-- i.e. days where part of
+    message: The quote mark “ here, where the document usually writes " (2 of 5)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 88
     text: You may use your travel card to get a
@@ -63,6 +78,11 @@ findings:
     text: On the other side, when travel expenses
     message: This sentence runs 49 words (limit 40)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 181
+    text: ’s a major drain
+    message: The quote mark ’ here, where the document usually writes ' (2 of 7)
+    verdict: unjudged
   - rule: sentence-initial-so
     line: 184
     text: So, **future travel may not be

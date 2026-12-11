@@ -7,3 +7,8 @@ findings:
     message: 14 dashes per 1000 words (limit 8)
     verdict: correct
     note: a short page that leans on em dashes
+  - rule: agentless-passive
+    line: 41
+    text: called multi-factor authentication. The
+    message: This sentence is passive ("called") but never says who did it
+    verdict: unjudged

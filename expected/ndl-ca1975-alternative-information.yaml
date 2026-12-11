@@ -18,6 +18,11 @@ findings:
     message: 「かかわる」と書いています（この文書はふつう「関わる」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 「かかわる」 where the article writes 「関わる」 twice
+  - rule: max-sentence-length
+    line: 11
+    text: しかし、2000年代前半以降、図書館機能の再構成が検討されるなかで重視されてきた
+    message: この文は 183 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 19
     text: これらは、佐藤も指摘するように、中央政府もまだまだ脆弱で、地域においては近世以来
@@ -38,10 +43,25 @@ findings:
     text: しかし、近代化の要のはずの海運の状況を直接把握するために作成される港湾統計が、1
     message: 接続詞で始まる段落が 3 続いています（2 まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 25
+    text: より詳しいものには、〇統計の表に「概数」と「誤差修正」の2つの欄を設け、「概数」
+    message: この文は 169 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: max-ten
     line: 25
     text: より詳しいものには、〇統計の表に「概数」と「誤差修正」の2つの欄を設け、「概数」
     message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 35
+    text: 「デジタルアーカイブ」という言葉を創ったとされる月尾嘉男は、おそらく今後永遠に続
+    message: この文は 171 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 35
+    text: これに対し、この月尾の講演をレポートした鷹野凌は、私見と断りながら、「仮にフェイ
+    message: この文は 259 文字あります（140 文字まで）
     verdict: unjudged
   - rule: quote-without-source
     line: 35
@@ -94,6 +114,11 @@ findings:
     line: 110
     text: ｡そのうえで、ユネスコ（UNESCO）と電子情報保存連合（DPC）が組織内でデジ
     message: 半角の片仮名「｡」があります（全角は「。」）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 114
+    text: (17) 厚生労働省自身が「国内事例については、令和2年5月8日公表分から、デー
+    message: この文は 152 文字あります（140 文字まで）
     verdict: unjudged
   - rule: stray-space
     line: 115

@@ -1,16 +1,71 @@
 id: cuad-martin-marine-transportation
 chaff: 0.34.0
 findings:
+  - rule: max-sentence-length
+    line: 5
+    text: THIS MARINE TRANSPORTATION AGREEMENT (th
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: This Agreement will automatically renew
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 47
+    text: In the event the Consumer Price Index sh
+    message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 47
+    text: The fee stated above, unless otherwise a
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 91
+    text: The Master of an applicable vessel, alth
+    message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 93
+    text: Owner will, in the case of an escape or
+    message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 95
+    text: Owner covenants and agrees to fully defe
+    message: This sentence runs 94 words (limit 60)
+    verdict: unjudged
   - rule: redundant-expression
     line: 95
     text: Owner covenants and agrees to fully defe
     message: '"each and every" says the same thing twice'
     verdict: correct
+  - rule: max-sentence-length
+    line: 97
+    text: Charterer covenants and agrees to fully
+    message: This sentence runs 94 words (limit 60)
+    verdict: unjudged
   - rule: redundant-expression
     line: 97
     text: Charterer covenants and agrees to fully
     message: '"each and every" says the same thing twice'
     verdict: correct
+  - rule: max-sentence-length
+    line: 115
+    text: "CONDITION OF EQUIPMENT: Owner shall, bef"
+    message: This sentence runs 93 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 119
+    text: And neither the vessels, their captains
+    message: This sentence runs 99 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 119
+    text: "FORCE MAJEURE: The vessels, their captai"
+    message: This sentence runs 187 words (limit 60)
+    verdict: unjudged
   - rule: vague-deadline
     line: 119
     text: promptly furnished to release such vesse

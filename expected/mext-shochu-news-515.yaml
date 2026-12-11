@@ -12,6 +12,11 @@ findings:
     text: －ルマガジン）第515号（令和8年2月27日）
     message: 「－」（U+FF0D）はダッシュの字です。カタカナの長音は「ー」と書きます
     verdict: correct
+  - rule: agentless-passive
+    line: 22
+    text: れます！
+    message: この文は「免除され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-kanji-continuous
     line: 32
     text: 今月号は、2月号に引き続き 学習指導要領実施状況調査結果を踏まえた学習指導の改善

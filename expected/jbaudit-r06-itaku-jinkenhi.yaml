@@ -21,6 +21,11 @@ findings:
     text: 一般会計　（組織）経済産業本省　（項）クールジャパン推進費　等
     message: 「東日本大震災復興特別会計」は漢字が 12 字続いています（10 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 73
+    text: れている。
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 75
     text: 16部局等は、委託事業の終了後、委託契約書に基づき会社から提出された委託事業の実
@@ -35,6 +40,11 @@ findings:
     line: 81
     text: (注)　経済産業省からの支出委任分を含む。
     message: 括弧を「(」と書いています（この文書はふつう「（」。134 箇所のうち 8 箇所が違う）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 85
+    text: れている。
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 87
@@ -95,6 +105,11 @@ findings:
     line: 111
     text: 本院は、合規性等の観点から、委託事業等に係る人件費の算定が社員の実際の従事状況に
     message: 「は」で出した主題から述語まで 177 字あります（80 字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 119
+    text: られた。
+    message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 121

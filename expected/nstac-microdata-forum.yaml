@@ -1,6 +1,11 @@
 id: nstac-microdata-forum
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 51
+    text: れます。詳細は後日にお知らせいたします。
+    message: この文は「開催され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 288
     text: の書類の作成の仕方や記入上の注意点について

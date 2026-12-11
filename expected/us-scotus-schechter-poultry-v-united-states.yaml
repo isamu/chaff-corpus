@@ -1,10 +1,25 @@
 id: us-scotus-schechter-poultry-v-united-states
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 1
+    text: By demurrer to the indictment and approp
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 1
     text: "  By demurrer to the indictment and appr"
     message: 2 spaces after this sentence, where the document usually leaves 1 (5 of 220)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: As a condition of his approval, the Pres
+    message: This sentence runs 68 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: SUCH A CODE may be approved for a trade
+    message: This sentence runs 91 words (limit 60)
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 17
@@ -12,6 +27,16 @@ findings:
     message: '"(" is never closed'
     verdict: correct
     note: the citation's closing parenthesis is missing in the text
+  - rule: max-sentence-length
+    line: 23
+    text: The President approved the code by an ex
+    message: This sentence runs 137 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 23
+    text: The Secretary of Agriculture reported th
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: name-variant
     line: 23
     text: National Industrial Recover Act; that th
@@ -29,6 +54,11 @@ findings:
     text: "  The charges in the ten counts, respect"
     message: 2 spaces after this sentence, where the document usually leaves 1 (5 of 220)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 27
+    text: Of the other six counts, one charged the
+    message: This sentence runs 97 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 29
     text: "  The Constitution established a nationa"
@@ -39,12 +69,22 @@ findings:
     text: Second. The Question of the Delegation o
     message: This paragraph runs 18 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 33
+    text: We pointed out in the Panama Refining Co
+    message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
   - rule: space-before-punctuation
     line: 33
     text: " . 446. The Constitution provides that '"
     message: A space before "."
     verdict: correct
     note: a stray space before the period in 'L.Ed . 446'
+  - rule: max-sentence-length
+    line: 39
+    text: Or is it used as a convenient designatio
+    message: This sentence runs 77 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 41
     text: The act does not define 'fair competitio
@@ -61,6 +101,11 @@ findings:
     message: '"misrepresenation" is not in the dictionary; did you mean "misrepresentation"?'
     verdict: correct
     note: a typo for misrepresentation
+  - rule: max-sentence-length
+    line: 43
+    text: The Federal Trade Commission Act [sectio
+    message: This sentence runs 299 words (limit 60)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 43
     text: (15 USCA § 45  introduced the expression
@@ -73,6 +118,26 @@ findings:
     message: '"[" is never closed'
     verdict: correct
     note: the citation's closing parenthesis is missing in the text
+  - rule: max-sentence-length
+    line: 45
+    text: The Recovery Act provides that it shall
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 47
+    text: It is there declared to be 'the policy o
+    message: This sentence runs 129 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 49
+    text: Rather, the purpose is clearly disclosed
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 53
+    text: "'That said code will tend to effectuate"
+    message: This sentence runs 138 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 53
     text: "  But would it be seriously contended th"
@@ -88,12 +153,27 @@ findings:
     text: In Hampton, Jr. & Company v. United Stat
     message: This paragraph runs 16 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 65
+    text: We held that Congress had described its
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 67
+    text: To summarize and conclude upon this poin
+    message: This sentence runs 156 words (limit 60)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 67
     text: (15 USCA § 703 is without precedent. It
     message: '"(" is never closed'
     verdict: correct
     note: the citation's closing parenthesis is missing in the text
+  - rule: max-sentence-length
+    line: 69
+    text: But under section 3(f) of the act (15 US
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 69
     text: (15 USCA § 703(a) is not in terms limite
@@ -121,6 +201,11 @@ findings:
     text: Did the defendants' transactions directl
     message: This paragraph runs 25 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 77
+    text: We have held that, in dealing with commo
+    message: This sentence runs 71 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 79
     text: We recently had occasion, in Local 167 V
@@ -131,16 +216,31 @@ findings:
     text: In determining how far the federal gover
     message: This paragraph runs 18 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 83
+    text: Direct effects are illustrated by the ra
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 85
     text: The distinction between direct and indir
     message: This paragraph runs 17 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 85
+    text: In the case last cited we quoted with ap
+    message: This sentence runs 108 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 89
     text: The question of chief importance relates
     message: This paragraph runs 13 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 89
+    text: If the federal government may determine
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 113
     text: I have said that there is no standard, d

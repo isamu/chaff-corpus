@@ -43,12 +43,22 @@ findings:
     message: This sentence runs 19 words (limit 18)
     verdict: correct
     note: a long list item (a clause of the statute's list of special measures)
+  - rule: agentless-passive
+    line: 33
+    text: routed through, payable-through accounts
+    message: This sentence is passive ("routed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 33
     text: identify and obtain information comparab
     message: This sentence runs 29 words (limit 18)
     verdict: correct
     note: a long list item (a clause of the statute's list of special measures)
+  - rule: agentless-passive
+    line: 35
+    text: routed through, correspondent accounts o
+    message: This sentence is passive ("routed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 35
     text: identify and obtain information comparab
@@ -61,6 +71,16 @@ findings:
     message: This sentence runs 24 words (limit 18)
     verdict: correct
     note: a long list item (a clause of the statute's list of special measures)
+  - rule: agentless-passive
+    line: 39
+    text: intended to address, and can only be inv
+    message: This sentence is passive ("intended invoked implemented") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 39
+    text: modeled on the Combating Russian Money L
+    message: This sentence is passive ("modeled") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 39
     text: Congress passed the Combating Russian Mo
@@ -103,12 +123,27 @@ findings:
     message: This sentence runs 39 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's body
+  - rule: agentless-passive
+    line: 45
+    text: updated periodically whenever a new spec
+    message: This sentence is passive ("updated imposed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 45
     text: FinCEN maintains a list of the entities
     message: This sentence runs 29 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's body
+  - rule: agentless-passive
+    line: 47
+    text: asked to distribute this SR letter to su
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 47
+    text: sent via the Board's public website.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 47
     text: Reserve Banks are asked to distribute th
@@ -127,6 +162,11 @@ findings:
     message: This sentence runs 30 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's notes
+  - rule: agentless-passive
+    line: 63
+    text: registered, with the Securities and Exch
+    message: This sentence is passive ("registered registered registered required") but never says who did it
+    verdict: unjudged
   - rule: bracket-nesting
     line: 63
     text: FinCEN's special measures rules (e.g. 31

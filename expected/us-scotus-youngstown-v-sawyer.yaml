@@ -1,6 +1,11 @@
 id: us-scotus-youngstown-v-sawyer
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 1
+    text: The Government's position is that the or
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 3
     text: In the latter part of 1951, a dispute ar
@@ -39,6 +44,11 @@ findings:
     text: tninks wise and the vetoing of laws he t
     message: '"tninks" is not in the dictionary; did you mean "thinks"?'
     verdict: correct
+  - rule: max-sentence-length
+    line: 21
+    text: The preamble of the order itself, like t
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: orthographic-variant
     line: 21
     text: law-making power of Congress to presiden
@@ -49,6 +59,31 @@ findings:
     text: It would do no good to recall the histor
     message: This list punctuates differently from the rest (1 in this document)
     verdict: correct
+  - rule: max-sentence-length
+    line: 39
+    text: Whereas on December 16, 1950, I proclaim
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 59
+    text: The Secretary of Commerce is hereby auth
+    message: This sentence runs 77 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 65
+    text: Except so far as the Secretary of Commer
+    message: This sentence runs 69 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 67
+    text: Except so far as the Secretary of Commer
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 69
+    text: Whenever in the judgment of the Secretar
+    message: This sentence runs 78 words (limit 60)
+    verdict: unjudged
   - rule: empty-section
     line: 77
     text: "## Notes"

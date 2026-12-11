@@ -1,6 +1,16 @@
 id: jpo-oi-model-poc-shinsozai-v2-2
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 64
+    text: 第8条（秘密情報の取扱い）
+    message: この文は 283 文字あります（200 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 64
+    text: 第8条（秘密情報の取扱い）
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 64
     text: 第8条（秘密情報の取扱い）

@@ -1,6 +1,11 @@
 id: omb-m-16-21-federal-source-code-policy
 chaff: 0.35.0
 findings:
+  - rule: agentless-passive
+    line: 17
+    text: produced in the performance of a Federal
+    message: This sentence is passive ("produced") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 17
     text: When Federal agencies are unable to iden
@@ -49,6 +54,16 @@ findings:
     text: This policy also establishes a pilot pro
     message: This sentence runs 51 words (limit 18)
     verdict: correct
+  - rule: agentless-passive
+    line: 22
+    text: made available to the public as OSS. Mak
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 22
+    text: made broadly available to the public for
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 22
     text: 7</a></sup> Furthermore, vendors partici

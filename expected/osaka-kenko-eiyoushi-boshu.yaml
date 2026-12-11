@@ -26,6 +26,11 @@ findings:
     text: (日曜日)
     message: 括弧を「(」と書いています（この文書はふつう「（」。78 箇所のうち 9 箇所が違う）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 83
+    text: られ、その執行を終わるまで又はその執行を受けることがなくなるまでの者
+    message: この文は「処せられ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: dangling-reference
     line: 85
     text: 第60条から第63条までに規定する罪を犯し、刑に処せられた者
@@ -66,15 +71,30 @@ findings:
     text: (火曜日)
     message: 括弧を「(」と書いています（この文書はふつう「（」。78 箇所のうち 9 箇所が違う）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 180
+    text: れます。
+    message: この文は「登載され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 182
     text: 「採用候補者名簿」の登載は令和9年4月1日までとなり、採用決定者の採用辞退や退職
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 188
+    text: れます。
+    message: この文は「行われ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 195
     text: 学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に
     message: この文は 143 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 211
+    text: られませんので、採用期日までに退職等の手続きを完了する必要があります。
+    message: この文は「認められ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: no-mixed-desumasu
     line: 224

@@ -32,6 +32,11 @@ findings:
     text: CMS OSPO created the archival-identifier
     message: '"CMS" is used without an expansion (4 such acronyms)'
     verdict: correct
+  - rule: quote-style-consistency
+    line: 114
+    text: ’s software inventory, visit the [archiv
+    message: The quote mark ’ here, where the document usually writes ' (1 of 7)
+    verdict: unjudged
   - rule: vague-link-text
     line: 120
     text: "[here](https://github.com/DSACMS/repo-su"
@@ -42,6 +47,16 @@ findings:
     text: "[ ] If distributed via package managers"
     message: '"[ ] If distributed via package managers (e.g., npm, PyPI, RubyGems): update with a deprecation warning that clearly states that the project is no longer being maintained or updated." is a sentence; the other items in this list are phrases (1 of 3)'
     verdict: correct
+  - rule: quote-style-consistency
+    line: 178
+    text: '" label to all columns or cards as neces'
+    message: The quote mark " here, where the document usually writes “” (2 of 4)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 178
+    text: '"archived" label to all columns or cards'
+    message: The quote mark " here, where the document usually writes “” (2 of 4)
+    verdict: unjudged
   - rule: heading-level-skip
     line: 221
     text: "#### CMSgov"

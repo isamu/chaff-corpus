@@ -6,6 +6,10 @@ findings:
     sha256: 30ac03ff33731529441be8fbe52a3bd0d4c5ec830e806d54692168ebb7f98ada
     verdict: correct
     note: re-judged by the maintainer's policy, the section is empty in the text chaff reads; the wikitext converter dropped its template content
+  - rule: agentless-passive
+    line: 6
+    sha256: 95c9c59e80cc7398e03174cb82d492e682c0b62dec4aa83bd2839c9e256bd27f
+    verdict: unjudged
   - rule: undefined-acronym
     line: 6
     sha256: 513c07dec1f61fd9cc11f3071216eda53fbd2ca1ba21e12162de6611ef54970a
@@ -21,3 +25,11 @@ findings:
     sha256: 1fc759690dac307ae42a724aaaf67ecf2e3f7cf4e44733ef55b5f512c537fc39
     verdict: correct
     note: SWE is never expanded in the report
+  - rule: agentless-passive
+    line: 11
+    sha256: 3dd95105ac8cf3f61a5166203819808ffe5d7bab0cf2533a193938158eb9572b
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 13
+    sha256: ec143fe9c96c520f278bf4eb19306cd5f3ff172a3c377fd7330623439abf6ea7
+    verdict: unjudged

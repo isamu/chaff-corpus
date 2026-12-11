@@ -1,6 +1,11 @@
 id: 18f-handbook-overtime
 chaff: 0.34.0
 findings:
+  - rule: quote-style-consistency
+    line: 12
+    text: ’re working on a high-profile project.
+    message: Quote marks are written two ways in this document (5 curly, 7 straight)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 25
     text: FLSA exemption status]({% page "/tools/h
@@ -17,3 +22,23 @@ findings:
     message: '"OPM" is used without an expansion (5 such acronyms)'
     verdict: correct
     note: OPM (Office of Personnel Management) is never expanded
+  - rule: quote-style-consistency
+    line: 57
+    text: '" on your Self-service page. Your superv'
+    message: The quote mark " here, where the document usually writes “” (4 of 13)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 57
+    text: '" on your timecard or "Additional Time R'
+    message: The quote mark " here, where the document usually writes “” (4 of 13)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 57
+    text: '"Additional Time Requests" on your Self-'
+    message: The quote mark " here, where the document usually writes “” (4 of 13)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 57
+    text: '"Request Additional Time" on your timeca'
+    message: The quote mark " here, where the document usually writes “” (4 of 13)
+    verdict: unjudged

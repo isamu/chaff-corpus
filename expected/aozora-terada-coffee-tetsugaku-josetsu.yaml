@@ -1,3 +1,23 @@
 id: aozora-terada-coffee-tetsugaku-josetsu
 chaff: 0.36.0
-findings: []
+findings:
+  - rule: repeated-sentence-ending
+    line: 7
+    text: そうして牛乳に入れるための砂糖の壺から随時に歯みがきブラシの柄などでしゃくい出し
+    message: 「〜である」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged
+  - rule: topic-predicate-distance
+    line: 11
+    text: そのころの給仕人は和服に角帯姿であったが、震災後向かい側に引っ越してからそれがタ
+    message: 「は」で出した主題から述語まで 117 字あります（80 字まで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 13
+    text: やはり人造でもマーブルか、乳色ガラスのテーブルの上に銀器が光っていて、一輪のカー
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 19
+    text: これによって自分の本然の仕事がいくぶんでも能率を上げることができれば、少なくも自
+    message: 「〜である」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged

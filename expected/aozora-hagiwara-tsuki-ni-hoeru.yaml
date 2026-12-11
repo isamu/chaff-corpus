@@ -1,8 +1,28 @@
 id: aozora-hagiwara-tsuki-ni-hoeru
 chaff: 0.36.0
 findings:
+  - rule: clause-chain
+    line: 17
+    text: 君は寂しい、君は正直で、清楚で、透明で、もつと細かにぴちぴち動く。少くとも彼等の
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
   - rule: teki-overuse
     line: 111
     text: 先には反時代的な詩風であり、珍奇な異端的なものであつた私等の詩のスタイルは、今日
     message: 一文に「〜的」が 3 個あります（2 個まで）
     verdict: correct
+  - rule: topic-predicate-distance
+    line: 1369
+    text: （この詩集に入した金泥の口絵と、赤地に赤いインキで薄く画いた線画がその形見である
+    message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 1370
+    text: 世にも稀有な鬼才をもちながら、不幸にして現代に認められることが出来ないで、あまつ
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: topic-predicate-distance
+    line: 1383
+    text: ただ私の限りなく氏を愛敬してその夭折を傷む所以は、勿論、氏の態度や思想や趣味性に
+    message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
+    verdict: unjudged

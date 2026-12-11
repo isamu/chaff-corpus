@@ -67,6 +67,11 @@ findings:
     message: This paragraph runs 19 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: headings and numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 61
+    text: Where a Member is in breach of this Agre
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 67
     text: Liquidation 37. On dissolution, the Vent
@@ -97,6 +102,11 @@ findings:
     message: This paragraph runs 29 sentences (limit 8)
     verdict: correct
     note: "extraction artefact: headings and numbered clauses run together on one line, read as one paragraph; chaff is right about the text as extracted"
+  - rule: max-sentence-length
+    line: 91
+    text: If any term, covenant, condition or prov
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 91
     text: which may have been made by any Member i

@@ -1,6 +1,11 @@
 id: kimino-oishi-kogen-traffic
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 7
+    text: れます。
+    message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: stray-space
     line: 25
     text: " 予定よりも大幅に時間がかかる場合がありますので、スケジュールには十分なゆとりを"

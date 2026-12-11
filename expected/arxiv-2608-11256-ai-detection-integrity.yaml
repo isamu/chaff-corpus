@@ -1,6 +1,21 @@
 id: arxiv-2608-11256-ai-detection-integrity
 chaff: 0.36.0
 findings:
+  - rule: undefined-acronym
+    line: 11
+    text: FNR >96%). Honest AI-editing results in
+    message: '"FNR" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 11
+    text: LLM drafts and may treat both as miscond
+    message: '"LLM" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 25
+    text: FPR at τ=0.50 (Table 2). On 2023–2025 or
+    message: '"FPR" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
   - rule: figure-reference-order
     line: 53
     text: Table 1 lists retained abstracts per dom
@@ -10,6 +25,11 @@ findings:
     line: 61
     text: Table 3). This assisted-writing flag rat
     message: Table 3 is first referred to after Table 6
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 63
+    text: FDR within each collection and domain-ce
+    message: '"FDR" is used without an expansion (9 such acronyms)'
     verdict: unjudged
   - rule: number-style-consistency
     line: 69
@@ -53,6 +73,11 @@ findings:
     text: 2.7 percent for Pangram and 14.9–15.7 pe
     message: The percentage "2.7 percent" here, where the document usually writes "80%" (6 of 94)
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 81
+    text: AUC-ROC 0.98 versus GPTZero 0.92; at τ=0
+    message: '"AUC-ROC" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 103
     text: "'s kappa compare Pangram with GPTZero be"
@@ -70,6 +95,16 @@ findings:
     message: 'Punctuation is doubled: ".."'
     verdict: correct
     note: "'n.d..': the abbreviation's period and the sentence's period both print"
+  - rule: undefined-acronym
+    line: 115
+    text: FERPA/GDPR guidelines must be followed b
+    message: '"FERPA" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 115
+    text: GDPR guidelines must be followed before
+    message: '"GDPR" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
   - rule: heading-end-punctuation-mix
     line: 117
     text: "#### Limitations"
@@ -121,12 +156,32 @@ findings:
     text: Zhang, S. Li, B. Hauer, N. Shi, and G. K
     message: "\"don't\" is written \"do not\" elsewhere in the document"
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 167
+    text: An open question is whether prose shaped
+    message: This sentence runs 63 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 353
+    text: IQR fences (same rule as boxplot fliers)
+    message: '"IQR" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 389
     text: " - the pattern behind proxy false-positi"
     message: '"-" stands in for a dash'
     verdict: correct
     note: a spaced hyphen stands in for a dash
+  - rule: undefined-acronym
+    line: 403
+    text: AUC-PR ≈0.96 because new (article only)
+    message: '"AUC-PR" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 451
+    text: In the 2023 to 2025 case, long-token rat
+    message: This sentence runs 58 words (limit 50)
+    verdict: unjudged
   - rule: number-style-consistency
     line: 479
     text: 3 detectors (Pangram, GPTZero, LLM-assis

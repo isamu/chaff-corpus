@@ -31,6 +31,11 @@ findings:
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up (a figure caption with four の)
+  - rule: agentless-passive
+    line: 34
+    text: れました。
+    message: この文は「覆われ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 38
     text: 9号や台風第12号および日本のはるか南東海上で活発だった対流活動からの上層の気流

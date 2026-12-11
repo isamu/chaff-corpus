@@ -8,6 +8,21 @@ findings:
     verdict: false-positive
     needs: reading
     note: a safety information page that opens with its definition and the risks; the opening is the point, not a delay before it; whether the opening is a delay or the point takes reading
+  - rule: agentless-passive
+    line: 11
+    text: damaged, reducing production which leads
+    message: This sentence is passive ("damaged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 11
+    text: reduced during high temperatures, furthe
+    message: This sentence is passive ("reduced") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 11
+    text: strained as conventional power plants re
+    message: This sentence is passive ("strained") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 11
     text: " - from transportation to utilities to c"
@@ -56,3 +71,8 @@ findings:
     message: '"studies have shown" does not say who'
     verdict: correct
     note: studies have shown, with no study named
+  - rule: agentless-passive
+    line: 69
+    text: prepared.
+    message: This sentence is passive ("prepared") but never says who did it
+    verdict: unjudged

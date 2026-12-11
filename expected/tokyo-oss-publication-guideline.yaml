@@ -123,6 +123,11 @@ findings:
     text: (「第５　公開時のライセンス」参照）
     message: 括弧を「(」と書いています（この文書はふつう「（」。72 箇所のうち 6 箇所が違う）
     verdict: correct
+  - rule: max-ten
+    line: 72
+    text: なお、都が公開するOSSは、多くの人々にその利益を享受してもらうことのできる、広
+    message: 一文に読点が 13 個あります（6 個まで）
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 72
     text: ）
@@ -241,6 +246,11 @@ findings:
     text: 下記の表となる。
     message: 「下記の表」ではなく、番号で指してください（この文書は表に番号を付けています）
     verdict: correct
+  - rule: max-ten
+    line: 269
+    text: このように、OSSは、営利、非営利に関わらず、再利用を可能とするものであるが、O
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
   - rule: pseudo-heading
     line: 275
     text: "**(1) ライセンスの選定**"
@@ -268,6 +278,11 @@ findings:
     text: "![](https://i.imgur.com/GNZKtiZ.jpg)"
     message: 画像「![](https://i.imgur.com/GNZKtiZ.jpg)」に代替テキストがありません
     verdict: correct
+  - rule: max-ten
+    line: 306
+    text: 都としては、上記のフローで単一のライセンスを決定し、ライセンスを付与することを基
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 312
     text: 上では、セキュリティやコンプライアンス、事業内容やサービス内容に対して留意する必

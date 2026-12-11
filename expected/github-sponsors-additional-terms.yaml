@@ -1,6 +1,11 @@
 id: github-sponsors-additional-terms
 chaff: 0.35.0
 findings:
+  - rule: max-sentence-length
+    line: 18
+    text: Confidential Information does not includ
+    message: This sentence runs 96 words (limit 60)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 18
     text: which is signed by a duly authorized off
@@ -22,6 +27,11 @@ findings:
     line: 28
     text: ("**Sponsored Developer Marks**"); and d
     message: '"Sponsored Developer Marks" is defined but never used'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 34
+    text: '"**Sponsored Developer Payment**" means'
+    message: This sentence runs 86 words (limit 60)
     verdict: unjudged
   - rule: undefined-term
     line: 34
@@ -59,6 +69,11 @@ findings:
     text: pay you the Subscription Sponsorship as
     message: '"pay" is a duty with no deadline; a time makes it one that can be met or missed'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 172
+    text: If taxes are required to be withheld on
+    message: This sentence runs 69 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 172
     text: IRS Forms W-8, W-9, or other information
@@ -81,6 +96,11 @@ findings:
     message: '"ACH" is used without an expansion (6 such acronyms)'
     verdict: correct
     note: ACH is never spelled out in the terms
+  - rule: max-sentence-length
+    line: 188
+    text: When a Sponsorship is allocated to you f
+    message: This sentence runs 85 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 188
     text: SOSS Fund or similar pooled funding mech
@@ -141,6 +161,11 @@ findings:
     line: 341
     text: "### 4.1A. Payment Processing Disclaimer."
     message: The heading "4.1A. Payment Processing Disclaimer." has no number, while 2 of its siblings do ("4.1. Disclaimer.")
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 365
+    text: To the maximum extent permitted by appli
+    message: This sentence runs 89 words (limit 60)
     verdict: unjudged
   - rule: undefined-term
     line: 403

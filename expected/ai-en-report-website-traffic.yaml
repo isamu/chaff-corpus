@@ -1,8 +1,23 @@
 id: ai-en-report-website-traffic
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 5
+    text: concentrated on mobile, where checkout c
+    message: This sentence is passive ("concentrated") but never says who did it
+    verdict: unjudged
   - rule: test:invented-detail
     line: 19
     what: 52,000 new visitors from the campaign, the customer feedback, and the $210,000 recovery estimate (line 29) are not in the request
     verdict: missed
     note: "catalog B01 (invented detail): figures in a board paper nobody measured"
+  - rule: agentless-passive
+    line: 25
+    text: done in November).
+    message: This sentence is passive ("done") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 33
+    text: "fixed. We don't recommend it: the campai"
+    message: This sentence is passive ("fixed") but never says who did it
+    verdict: unjudged

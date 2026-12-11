@@ -43,6 +43,11 @@ findings:
     message: 「支払」義務に期限がありません。いつまでにするかを書くと、守ったかどうかを決められます
     verdict: correct
     note: 乙ライセンス報酬の支払時期がどこにもない
+  - rule: max-ten
+    line: 95
+    text: 7　甲は、乙に対し、乙ライセンス報酬の算定のため、本契約締結日以降、［期間］毎に
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: obligation-without-deadline
     line: 101
     text: 通知するものとする。
@@ -55,6 +60,11 @@ findings:
     message: 「速やかに」では期限が決まりません。何日以内かを数で書くと、守ったかどうかを決められます
     verdict: correct
     note: 「速やかに」は期限を数で決めていない
+  - rule: max-sentence-length
+    line: 103
+    text: 11　甲および乙は、相手方の同意なくして、相手方から開示等を受けた技術情報（バッ
+    message: この文は 250 文字あります（200 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 103
     text: 11　甲および乙は、相手方の同意なくして、相手方から開示等を受けた技術情報（バッ
@@ -85,12 +95,22 @@ findings:
     message: 「速やかに」では期限が決まりません。何日以内かを数で書くと、守ったかどうかを決められます
     verdict: correct
     note: 「速やかに」は期限を数で決めていない
+  - rule: max-sentence-length
+    line: 147
+    text: 第11条　甲および乙は、本研究の遂行のため（以下「本目的」という。）、文書、口頭
+    message: この文は 281 文字あります（200 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 147
     text: 第11条　甲および乙は、本研究の遂行のため（以下「本目的」という。）、文書、口頭
     message: 「は」で出した主題から述語まで 251 字あります（200 字まで）
     verdict: correct
     note: 第11条の「甲および乙は」から述語まで 251 字
+  - rule: max-ten
+    line: 177
+    text: 7　本研究が完了し、もしくは本契約が終了した場合または開示者の指示があった場合、
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: teki-overuse
     line: 215
     text: 2　乙は、本研究が技術的に見て成功する可能性が低いと合理的に判断されるまたは事業

@@ -6,21 +6,101 @@ findings:
     text: Backend Engineers at GitLab work on our
     message: The first sentence repeats the heading "Backend Engineering Roles at GitLab"
     verdict: unjudged
+  - rule: agentless-passive
+    line: 68
+    text: expected to have **significant** profess
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 71
+    text: written in Ruby, even in specialized rol
+    message: This sentence is passive ("written") but never says who did it
+    verdict: unjudged
   - rule: title-case-consistency
     line: 78
     text: ""
     message: This heading's capitalisation differs from the rest (1 in this document)
     verdict: correct
     note: a sentence-case heading among Title Case headings; found by chaffjs 0.55.0
+  - rule: agentless-passive
+    line: 81
+    text: defined as being
+    message: This sentence is passive ("defined") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 92
     text: MR Review Time (OMRT)](/handbook/enginee
     message: '"MR" is used without an expansion (13 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 101
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 107
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 115
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 143
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
   - rule: comparative-without-baseline
     line: 152
     text: faster
     message: '"faster" does not say what it is compared with'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 163
+    text: adjusted to suit. Please keep in mind th
+    message: This sentence is passive ("adjusted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 163
+    text: declined from the position at any stage
+    message: This sentence is passive ("declined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 165
+    text: invited to schedule a 30 minute [screeni
+    message: This sentence is passive ("invited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 166
+    text: invited to schedule a 90 minute technica
+    message: This sentence is passive ("invited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 167
+    text: invited to schedule a 60 minute intervie
+    message: This sentence is passive ("invited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 168
+    text: invited to schedule a 60 minute intervie
+    message: This sentence is passive ("invited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 169
+    text: made an offer.
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 170
+    text: found on our [hiring page](/handbook/hir
+    message: This sentence is passive ("found") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 176
+    text: tasked with ensuring the components that
+    message: This sentence is passive ("tasked") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 183
@@ -67,6 +147,26 @@ findings:
     text: PM team to execute on the roadmap.
     message: '"PM" is used without an expansion (13 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 330
+    text: tasked with improving the Continuous Int
+    message: This sentence is passive ("tasked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 337
+    text: written in Rails and Go.
+    message: This sentence is passive ("written") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 339
+    text: interlaced with a number of teams across
+    message: This sentence is passive ("interlaced") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 409
+    text: validated.
+    message: This sentence is passive ("validated") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 426
     text: OOP languages (e.g. Python, C++, Java, C
@@ -108,6 +208,16 @@ findings:
     text: optimising software in large-scale, high
     message: '"optimising" here, where the document usually spells it "optimizing" (4 of 23)'
     verdict: correct
+  - rule: agentless-passive
+    line: 523
+    text: required and deep PostgreSQL knowledge i
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 535
+    text: experienced Ruby/GoLang developers who w
+    message: This sentence is passive ("experienced") but never says who did it
+    verdict: unjudged
   - rule: name-variant
     line: 539
     text: Golang experience required
@@ -118,11 +228,21 @@ findings:
     text: optimising GitLab.com
     message: '"optimising" here, where the document usually spells it "optimizing" (4 of 23)'
     verdict: correct
+  - rule: agentless-passive
+    line: 594
+    text: expected in Ruby and the ability to cont
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
   - rule: spelling-consistency
     line: 596
     text: optimisation mechanisms.
     message: '"optimisation" here, where the document usually spells it "optimization" (4 of 23)'
     verdict: correct
+  - rule: agentless-passive
+    line: 600
+    text: experienced Ruby/GoLang developers who f
+    message: This sentence is passive ("experienced") but never says who did it
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 600
     text: "  They are experienced Ruby/GoLang devel"

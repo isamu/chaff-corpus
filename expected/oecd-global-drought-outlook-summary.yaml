@@ -7,12 +7,22 @@ findings:
     message: Heading "More info" goes from level 1 to level 4 (expected 2)
     verdict: correct
     note: the page jumps from the h1 title to an h4 More info block
+  - rule: agentless-passive
+    line: 47
+    text: needed to fully understand the effects o
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 47
     text: New OECD analysis highlights a sharp ris
     message: This paragraph runs 7 sentences (limit 5)
     verdict: correct
     note: a seven-sentence paragraph
+  - rule: agentless-passive
+    line: 55
+    text: needed to integrate climate change consi
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 57
     text: Beyond water policy, effective drought m

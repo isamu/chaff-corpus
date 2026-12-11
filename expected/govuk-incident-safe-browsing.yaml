@@ -1,6 +1,16 @@
 id: govuk-incident-safe-browsing
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 9
+    text: prevented from accessing files hosted on
+    message: This sentence is passive ("prevented") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: downloaded using the right-click workaro
+    message: This sentence is passive ("downloaded") but never says who did it
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 21
     text: '". This is an internal domain that GOV.U'
@@ -13,12 +23,82 @@ findings:
     message: The quote mark " here, where the document usually writes “” (2 of 16)
     verdict: correct
     note: straight quotes around the domain where the page writes curly quotes around govuk.digital
+  - rule: agentless-passive
+    line: 27
+    text: added to a list of unsafe sites that web
+    message: This sentence is passive ("added") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 28
+    text: used in the process to deliver file down
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 36
+    text: added to the list. The site was hosted o
+    message: This sentence is passive ("added") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 36
+    text: hosted on a subdomain of “govuk.digital”
+    message: This sentence is passive ("hosted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 36
+    text: tested, but any of our other internal to
+    message: This sentence is passive ("tested") but never says who did it
+    verdict: unjudged
   - rule: title-case-consistency
     line: 38
     text: ""
     message: This heading's capitalisation differs from the rest (2 in this document)
     verdict: correct
     note: the only Title Case heading among sentence-case headings
+  - rule: agentless-passive
+    line: 40
+    text: served to users.
+    message: This sentence is passive ("served") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 42
+    text: marked as deceptive.
+    message: This sentence is passive ("marked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 44
+    text: redirected to an internal domain name, “
+    message: This sentence is passive ("redirected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 44
+    text: served a small icon called a favicon, wh
+    message: This sentence is passive ("served") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 44
+    text: served on the public internet, which mea
+    message: This sentence is passive ("served") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 48
+    text: marked as deceptive, this modest problem
+    message: This sentence is passive ("marked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 48
+    text: served the PDF or image they requested.
+    message: This sentence is passive ("served") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 56
+    text: removed from the Safe Browsing block lis
+    message: This sentence is passive ("removed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 60
+    text: trusted. As people working on GOV.UK, we
+    message: This sentence is passive ("trusted") but never says who did it
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 64
     text: "'ve also reviewed our policy and guideli"

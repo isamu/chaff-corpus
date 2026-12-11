@@ -1,6 +1,16 @@
 id: arxiv-2608-02660-ai-fiduciary
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 20
+    text: For example, Gabriel and Keeling (2025)
+    message: This sentence runs 53 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 24
+    text: RLHF-trained commercial assistants can s
+    message: '"RLHF" is used without an expansion (3 such acronyms)'
+    verdict: unjudged
   - rule: citation-reference-mismatch
     line: 60
     text: (Smith 2002; Frankel 2011; Sitkoff 2011;
@@ -17,6 +27,11 @@ findings:
     message: This paragraph runs 12 sentences (limit 9)
     verdict: correct
     note: a twelve-sentence paragraph
+  - rule: max-sentence-length
+    line: 72
+    text: I do not claim that such measures fully
+    message: This sentence runs 69 words (limit 50)
+    verdict: unjudged
   - rule: citation-reference-mismatch
     line: 76
     text: (Weinrib 1975; Smith 2014; Gold and Mill
@@ -28,6 +43,26 @@ findings:
     message: This restrictive clause opens with "which"; the document mostly uses "that"
     verdict: correct
     note: "'an investigative component which requires ...' is restrictive; the paper mostly uses 'that'"
+  - rule: max-sentence-length
+    line: 98
+    text: Second, the scope restrictions position
+    message: This sentence runs 51 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 112
+    text: (1) Aggregate monitoring on user populat
+    message: This sentence runs 56 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 124
+    text: (1) Internal review of material revision
+    message: This sentence runs 58 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 138
+    text: For example, where a developer’s revenue
+    message: This sentence runs 63 words (limit 50)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 150
     text: Moreover, fiduciary conflict-resolution
@@ -39,10 +74,20 @@ findings:
     message: '"enrollment" here, where the document usually spells it "enrolment" (8 of 26)'
     verdict: correct
     note: the paper spells British (authorise) but writes the US enroll/enrollment; British is enrol/enrolment
+  - rule: max-sentence-length
+    line: 162
+    text: The developer’s own assessment of what m
+    message: This sentence runs 62 words (limit 50)
+    verdict: unjudged
   - rule: sentence-initial-so
     line: 172
     text: So, the user invests on the basis of wha
     message: 3 sentences open with "So," (1 needed)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 174
+    text: Identity discontinuity of the kind docum
+    message: This sentence runs 59 words (limit 50)
     verdict: unjudged
   - rule: spelling-consistency
     line: 184
@@ -56,6 +101,16 @@ findings:
     message: '"enrollment" here, where the document usually spells it "enrolment" (8 of 26)'
     verdict: correct
     note: the paper spells British (authorise) but writes the US enroll/enrollment; British is enrol/enrolment
+  - rule: max-sentence-length
+    line: 186
+    text: Model cards and algorithmic auditing fra
+    message: This sentence runs 51 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 192
+    text: A user who returns to the same AI assist
+    message: This sentence runs 52 words (limit 50)
+    verdict: unjudged
   - rule: spelling-consistency
     line: 192
     text: enroll in.
@@ -91,8 +146,48 @@ findings:
     text: So, where the protection of vulnerable u
     message: 3 sentences open with "So," (1 needed)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 206
+    text: This contrast gives the user a basis on
+    message: This sentence runs 63 words (limit 50)
+    verdict: unjudged
   - rule: sentence-initial-so
     line: 220
     text: So, the duties demarcate the conditions
     message: 3 sentences open with "So," (1 needed)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 226
+    text: IRB review. The framework draws on busin
+    message: '"IRB" is used without an expansion (3 such acronyms)'
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 234
+    text: LMU Munich for helpful feedback as well
+    message: '"LMU" is used without an expansion (3 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 248
+    text: Casper, X. Davies, C. Shi, T. K. Gilbert
+    message: This sentence runs 77 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 252
+    text: D. Earp, S. Porsdam Mann, M. Aboy, E. Aw
+    message: This sentence runs 145 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 255
+    text: El-Sayed, C. Akbulut, A. McCroskery, G.
+    message: This sentence runs 51 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 259
+    text: Gabriel, A. Manzini, G. Keeling, L. A. H
+    message: This sentence runs 128 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 285
+    text: Perez, S. Ringer, K. Lukošiūtė, K. Nguye
+    message: This sentence runs 135 words (limit 50)
     verdict: unjudged

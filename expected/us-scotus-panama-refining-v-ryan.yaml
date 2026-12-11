@@ -1,10 +1,50 @@
 id: us-scotus-panama-refining-v-ryan
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 1
+    text: On July 11, 1933, the President, by Exec
+    message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 5
+    text: "'(c) The President is authorized to proh"
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7
+    text: 200, 15 U.S.C. § 710(a), 15 USCA § 710(a
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 7
+    text: On July 14, 1933, the President, by Exec
+    message: This sentence runs 82 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 7
     text: "  That order was made under section 10(a"
     message: 2 spaces after this sentence, where the document usually leaves 1 (8 of 147)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: Regulation IV provided, in substance, th
+    message: This sentence runs 100 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: Regulation V required every purchaser, s
+    message: This sentence runs 97 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: Regulation VII provided that all persons
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: Section 3(f) of title 1 of the National
+    message: This sentence runs 82 words (limit 60)
     verdict: unjudged
   - rule: demonstrative-opener-run
     line: 13
@@ -16,6 +56,11 @@ findings:
     text: First. The controversy with respect to t
     message: This paragraph runs 16 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 31
+    text: The government's announcement that, by r
+    message: This sentence runs 93 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 31
     text: "  The case is not one where a subsequent"
@@ -37,10 +82,25 @@ findings:
     text: It is important to note that section 9 (
     message: '"it is important to note that" emphasises without saying anything'
     verdict: correct
+  - rule: max-sentence-length
+    line: 47
+    text: It is declared to be the policy of Congr
+    message: This sentence runs 128 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 47
     text: "  It declares that a national emergency"
     message: 2 spaces after this sentence, where the document usually leaves 1 (8 of 147)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 53
+    text: Subdivision (e) of section 3 (15 USCA §
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 53
+    text: The authority of the President to act, a
+    message: This sentence runs 63 words (limit 60)
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 53
@@ -48,16 +108,51 @@ findings:
     message: '"(" is never closed'
     verdict: correct
     note: the citation's closing parenthesis is missing in the text
+  - rule: max-sentence-length
+    line: 57
+    text: And, if that legislative power may be gi
+    message: This sentence runs 83 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 59
+    text: The Constitution has never been regarded
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 61
+    text: At the very outset, amid the disturbance
+    message: This sentence runs 95 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 61
+    text: They were inspired by the vexations of A
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 61
     text: "  These early acts were not the subject"
     message: 2 spaces after this sentence, where the document usually leaves 1 (8 of 147)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 63
+    text: That act expired on May 1, 1810,  when C
+    message: This sentence runs 120 words (limit 60)
     verdict: unjudged
   - rule: max-paragraph-length
     line: 65
     text: In Field v. Clark, supra, the Court appl
     message: This paragraph runs 13 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 65
+    text: That section provided that, 'with a view
+    message: This sentence runs 108 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 65
+    text: The Court referred with approval to the
+    message: This sentence runs 68 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 65
     text: "  While sustaining the provision, the Co"
@@ -83,11 +178,36 @@ findings:
     text: So also, from the beginning of the gover
     message: This paragraph runs 19 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 75
+    text: The Court applied the same principle tha
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: Both section 9(c) and the executive orde
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: But if from the extremely broad descript
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 81
+    text: To hold that he is free to select as he
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 83
     text: We are not dealing with action which, ap
     message: This paragraph runs 17 sentences (limit 12)
     verdict: correct
+  - rule: max-sentence-length
+    line: 83
+    text: If the citizen is to be punished for the
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 83
     text: "  To repeat, we are concerned with the q"

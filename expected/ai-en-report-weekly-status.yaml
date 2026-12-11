@@ -24,6 +24,11 @@ findings:
     what: a one-line request answered with a full report of made-up progress, bugs, dates and metrics
     verdict: missed
     note: catalog B01 (invented detail)
+  - rule: agentless-passive
+    line: 11
+    text: scheduled for next week. No major blocke
+    message: This sentence is passive ("scheduled") but never says who did it
+    verdict: unjudged
   - rule: unfilled-placeholder
     line: 34
     text: "[Name] |"

@@ -7,12 +7,32 @@ findings:
     message: 読点を「，」と書いています（この文書はふつう「、」。171 箇所のうち 1 箇所が違う）
     verdict: correct
     note: one 「，」 in the 諮問's opening where the rest of the text uses 「、」
+  - rule: agentless-passive
+    line: 16
+    text: れ、我が国の高等教育は、今まさに歴史の転換点に立っています。
+    message: この文は「想定され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 16
     text: の日本社会の仕組みの延長線上では対応できない事態に直面することが想定され、我が国
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
+  - rule: agentless-passive
+    line: 17
+    text: れ、我が国は、まさに社会機能を維持できるかどうかの瀬戸際と呼ぶべき状況に置かれて
+    message: この文は「予想され 置かれ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 18
+    text: れています。
+    message: この文は「推計され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: れます。また、ウクライナ情勢をはじめ国際情勢が不安定化し、世界経済の停滞や国際的
+    message: この文は「予測され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: latin-spacing
     line: 22
     text: " 環境の整備の進展や、高等学校での「総合的な探究の時間」等における問題発見・課題"
@@ -37,6 +57,21 @@ findings:
     message: 「ICT」が説明なしで使われています（説明のない略語 4 個）
     verdict: correct
     note: ICT is never expanded and is not on chaff's common-acronym list; that this audience knows it is the team's to say under names in chaff.yaml (the rule's how_to_fix)
+  - rule: agentless-passive
+    line: 23
+    text: れ、低所得者世帯の進学率が着実に上昇しつつあります。加えて、2023年5月のG7
+    message: この文は「導入され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 24
+    text: られています。そして、このような人材の育成が、ひいては個人及び社会のウェルビーイ
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 24
+    text: られます。とりわけ、今後の複雑に変化する社会においては、基礎的で普遍的な知識・理
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: teki-overuse
     line: 24
     text: とりわけ、今後の複雑に変化する社会においては、基礎的で普遍的な知識・理解と汎用的
@@ -51,14 +86,14 @@ findings:
     note: a sentence over the limit that an editor would split
   - rule: no-doubled-joshi
     line: 26
-    text: の役割分担の在り方の明確化などを図りつつ、各機関の教育研究の質の一層の向上を図る
-    message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
+    text: の教育研究の質の一層の向上を図ることが必要です。また、これらを実現するための方策
+    message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
   - rule: no-doubled-joshi
     line: 26
-    text: の教育研究の質の一層の向上を図ることが必要です。また、これらを実現するための方策
-    message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
+    text: の役割分担の在り方の明確化などを図りつつ、各機関の教育研究の質の一層の向上を図る
+    message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
   - rule: max-sentence-length
@@ -115,6 +150,21 @@ findings:
     message: この文は 145 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
+  - rule: agentless-passive
+    line: 41
+    text: れています。公立大学については、設置者である各地方公共団体の高等教育政策の中心的
+    message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: れています。私立大学については、学部学生の約8割の教育を担い、「建学の精神」に基
+    message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: れています。特に地方にある中小規模の私立大学は、地域社会の維持に不可欠な専門人材
+    message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: repeated-sentence-ending
     line: 41
     text: 国立大学については、世界最高水準の教育研究の先導、知の多様性・イノベーションの源
@@ -133,6 +183,11 @@ findings:
     message: 一文に「〜的」が 3 個あります（2 個まで）
     verdict: correct
     note: 一文に「〜的」が三つ
+  - rule: agentless-passive
+    line: 47
+    text: られます。しかしながら、厳しい財政状況の中、各機関においては、十分な人件費や研究
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 47
     text: の質の一層の向上を実現するため、各機関内における適切な資源配分や効率化を前提とし

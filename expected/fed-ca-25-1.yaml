@@ -7,6 +7,11 @@ findings:
     message: The subject has 83 characters (up to 70)
     verdict: correct
     note: "the subject on the line after the SUBJECT: label runs 83 characters"
+  - rule: agentless-passive
+    line: 21
+    text: committed to assessing the efficiency an
+    message: This sentence is passive ("committed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 21
     text: Consistent with past practice, DCCA will
@@ -17,6 +22,26 @@ findings:
     text: The Federal Reserve Board’s Division of
     message: This sentence runs 32 words (limit 18)
     verdict: correct
+  - rule: agentless-passive
+    line: 23
+    text: asked to distribute this letter to the F
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 23
+    text: encouraged to contact the responsible Re
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 23
+    text: provided to all Federal Reserve CA super
+    message: This sentence is passive ("provided") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 23
+    text: sent via the Board’s public website.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 23
     text: If supervised financial institutions hav

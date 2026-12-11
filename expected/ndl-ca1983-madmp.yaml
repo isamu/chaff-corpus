@@ -19,6 +19,21 @@ findings:
     verdict: false-positive
     needs: reading
     note: the official name of a JSPS programme (科学研究費助成事業); a proper or official name with nothing in the text marking it as one; only reading tells it from a long compound the rule should report
+  - rule: undefined-acronym
+    line: 23
+    text: RDA；CA1875参照）を中心として活発に議論され、実現に向けて取り組みが行わ
+    message: 「RDA」が説明なしで使われています（説明のない略語 5 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 27
+    text: IGのセッションにて、ウィーン工科大学（オーストリア）のミクサ（Tomasz M
+    message: 「IG」が説明なしで使われています（説明のない略語 5 個）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 29
+    text: 社会科学、行動科学、経済科学のデータを記述するための国際規格の作成に取り組むデー
+    message: この文は 164 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: quote-without-source
     line: 29
     text: 機械またはコンピューターがその構造に従ってプログラミングされることができるように
@@ -55,13 +70,13 @@ findings:
     note: 「DMP」 set off with spaces in this paragraph only; the article writes DMPの etc. without spaces elsewhere
   - rule: latin-spacing
     line: 54
-    text: " の中から登録すべきデータの存在を読み取り、ライブラリアンに対してデータの保全・"
+    text: " の作成やデータ登録業務などに集中することができるようになる。その結果として、研"
     message: 日本語と英字のあいだを空けています（この文書はふつう詰める。146 箇所のうち 8 箇所が違う）
     verdict: correct
     note: 「DMP」 set off with spaces in this paragraph only; the article writes DMPの etc. without spaces elsewhere
   - rule: latin-spacing
     line: 54
-    text: " の作成やデータ登録業務などに集中することができるようになる。その結果として、研"
+    text: " の中から登録すべきデータの存在を読み取り、ライブラリアンに対してデータの保全・"
     message: 日本語と英字のあいだを空けています（この文書はふつう詰める。146 箇所のうち 8 箇所が違う）
     verdict: correct
     note: 「DMP」 set off with spaces in this paragraph only; the article writes DMPの etc. without spaces elsewhere
@@ -95,6 +110,11 @@ findings:
     message: 「さ」と「れ」は一続きの語句ですが、あいだに空白があります（1065 箇所のうち 2 箇所が空いている）
     verdict: correct
     note: "「策定 さ れ た」: spaces inside the word"
+  - rule: undefined-acronym
+    line: 60
+    text: WGが発足し、maDMPsのための共通データモデルの策定に取り組んだ。同グループ
+    message: 「WG」が説明なしで使われています（説明のない略語 5 個）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 64
     text: また、個々の実体の概念や属性は、DataCite（CA1849参照）や、データカ
@@ -106,3 +126,13 @@ findings:
     message: 「及び」と書いています（この文書はふつう「および」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 「及び」 in a note where the article writes 「および」 elsewhere
+  - rule: undefined-acronym
+    line: 88
+    text: ORD pilot）と呼ばれる研究助成枠である。また、同事業は中途で脱退すること
+    message: 「ORD」が説明なしで使われています（説明のない略語 5 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 120
+    text: OSF.
+    message: 「OSF」が説明なしで使われています（説明のない略語 5 個）
+    verdict: unjudged

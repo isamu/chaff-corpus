@@ -1,6 +1,16 @@
 id: arxiv-2609-05432-companion-ai-ethics
 chaff: 0.36.0
 findings:
+  - rule: undefined-acronym
+    line: 3
+    text: UNSW Sydney, Australia Belinda Middlewee
+    message: '"UNSW" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 13
+    text: LLM software—rises to the level of intim
+    message: '"LLM" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
   - rule: citation-style-mix
     line: 33
     text: Parks and Floyd’s (1996) definition of i
@@ -13,18 +23,38 @@ findings:
     message: This paragraph runs 10 sentences (limit 9)
     verdict: correct
     note: a ten-sentence paragraph
+  - rule: undefined-acronym
+    line: 39
+    text: GPT models available today. Although the
+    message: '"GPT" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 49
     text: '"LOL"), and slang (e.g., "meh") to emoti'
     message: Quote marks are written two ways in this document (73 curly, 52 straight)
     verdict: correct
     note: "quote marks are mixed: curly in most of the text, straight in the methods"
+  - rule: undefined-acronym
+    line: 49
+    text: LOL"), and slang (e.g., "meh") to emotio
+    message: '"LOL" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
   - rule: wordy-phrase
     line: 49
     text: In order to analyse the data we made use
     message: '"in order to" can be said in fewer words'
     verdict: correct
     note: '"In order to analyse" can be "To analyse"'
+  - rule: max-sentence-length
+    line: 51
+    text: Reddit posts and comments from r/Replika
+    message: This sentence runs 55 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 51
+    text: "Two composite measures were derived: an"
+    message: This sentence runs 51 words (limit 50)
+    verdict: unjudged
   - rule: date-format-consistency
     line: 59
     text: January 1, 2021. We use this time period
@@ -43,15 +73,75 @@ findings:
     message: '"take into consideration" can be said in fewer words'
     verdict: correct
     note: '"taken into consideration" can be "considered"'
+  - rule: max-sentence-length
+    line: 95
+    text: User expectations of more natural langua
+    message: This sentence runs 55 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 99
+    text: Among the user feedback on language proc
+    message: This sentence runs 53 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 107
+    text: In that devices and applications serve a
+    message: This sentence runs 55 words (limit 50)
+    verdict: unjudged
   - rule: empty-intensifier
     line: 111
     text: It is worth noting that corporate respon
     message: '"it is worth noting that" emphasises without saying anything'
     verdict: correct
     note: '"It is worth noting that" adds nothing'
+  - rule: max-sentence-length
+    line: 133
+    text: Introduction of consent as a decision-ma
+    message: This sentence runs 62 words (limit 50)
+    verdict: unjudged
   - rule: acronym-expansion-conflict
     line: 187
     text: (FATE), developed largely in response to
     message: '"FATE" is expanded as "Fairness, Accountability, Transparency and Explainability" here and as "fairness, accountability, transparency, and explainability" on line 7'
     verdict: correct
     note: FATE is expanded three different ways in the paper (capitals, serial comma, "explainable AI")
+  - rule: max-sentence-length
+    line: 187
+    text: We call on researchers, ethicists, and r
+    message: This sentence runs 84 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 195
+    text: Finally, as generative AI expands the re
+    message: This sentence runs 52 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 235
+    text: "(i) Functional errors (k1=50): error, bu"
+    message: This sentence runs 91 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 237
+    text: "(ii) Language processing (k2=51): wrong"
+    message: This sentence runs 114 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 239
+    text: "(iii) Contextual understanding (k3=55):"
+    message: This sentence runs 139 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 241
+    text: (iv) Non-cumulative knowledge / lost pro
+    message: This sentence runs 183 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 243
+    text: "(v) Intimacy language (k5=86): i miss, m"
+    message: This sentence runs 194 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 283
+    text: Ouyang, J. Wu, X. Jiang, D. Almeida, C.
+    message: This sentence runs 52 words (limit 50)
+    verdict: unjudged

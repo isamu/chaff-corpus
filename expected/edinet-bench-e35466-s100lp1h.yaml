@@ -130,14 +130,14 @@ findings:
     verdict: correct
   - rule: repeated-sentence-ending
     line: 9
-    text: 当社グループは、顧客の経営に直結するシステム課題を解決するITシステムソリューシ
-    message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: correct
-  - rule: repeated-sentence-ending
-    line: 9
     text: 金融業（銀行・保険・証券）、産業・流通業、公共分野、医療分野、教育分野等の幅広い
     message: 「〜おります」で終わる文が 7 文続いています（2 文まで）
     verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 9
+    text: 当社グループは、顧客の経営に直結するシステム課題を解決するITシステムソリューシ
+    message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
+    verdict: correct
   - rule: topic-predicate-distance
     line: 9
     text: ERPソリューションサービスは、SAPジャパン株式会社（注)からパッケージの提供
@@ -209,15 +209,15 @@ findings:
     text: の一部委託経営管理運営管理管理業務の一部受託役員の兼任 ３名（注）「主要な事業の
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 17
+    text: れておりませんが、労使関係は安定しております。
+    message: この文は「結成され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: repeated-sentence-ending
     line: 17
     text: (2）提出会社の状況   令和３年３月31日現在従業員数（人）平均年齢（歳）平均
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 17
-    text: ）労働組合の状況当社グループの労働組合は結成されておりませんが、労使関係は安定し
-    message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 17
@@ -227,6 +227,11 @@ findings:
   - rule: unbalanced-bracket
     line: 17
     text: ）連結会社の状況 令和３年３月31日現在事業部門の名称従業員数（人）開発部門59
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 17
+    text: ）労働組合の状況当社グループの労働組合は結成されておりませんが、労使関係は安定し
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: max-sentence-length
@@ -297,7 +302,7 @@ findings:
     note: the topic (は) stands far from its predicate, over the limit; the heading run into the line does not change the topic
   - rule: unbalanced-bracket
     line: 21
-    text: ）優先的に対処すべき事業上及び財務上の課題当社は、「人間性の追求」の社是の下、更
+    text: ）経営環境当社グループが属する情報サービス産業は、新型コロナウイルス感染症の拡大
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
@@ -317,7 +322,7 @@ findings:
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 21
-    text: ）経営環境当社グループが属する情報サービス産業は、新型コロナウイルス感染症の拡大
+    text: ）優先的に対処すべき事業上及び財務上の課題当社は、「人間性の追求」の社是の下、更
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: max-sentence-length
@@ -347,6 +352,11 @@ findings:
     verdict: correct
   - rule: repeated-sentence-ending
     line: 25
+    text: 当社グループは、自然災害等に備え、事業継続のためのインフラ・人員計画や対応策の優
+    message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 25
     text: 当社グループは、従業員の定着率を向上させることが第一であると考えており、従業員満
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
     verdict: unjudged
@@ -355,11 +365,6 @@ findings:
     text: 当社グループは、知的財産管理規程に基づき、サービス等の提供前に管理部が事前に開発
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
     verdict: unjudged
-  - rule: repeated-sentence-ending
-    line: 25
-    text: 当社グループは、自然災害等に備え、事業継続のためのインフラ・人員計画や対応策の優
-    message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
   - rule: tari-unpaired
     line: 25
     text: たり、損害賠償請求を受ける等、当社グループの業績や財政状態に影響を及ぼす可能性が
@@ -367,10 +372,10 @@ findings:
     verdict: correct
   - rule: topic-predicate-distance
     line: 25
-    text: 当社グループは、独立系であるためメーカーの系列、機種・OS等に限定されることなく
-    message: 「は」で出した主題から述語まで 115 字あります（80 字まで）
+    text: 当社グループは、請負契約（成果物あり）で受注金額１百万円以上又は１人月以上の案件
+    message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
     verdict: correct
-    note: "「当社グループは」 is also the subject of the final 「安定性を保っております」, with no new subject after 「可能であり、」, so the reader waits for its main predicate. reading applied to every 〜であり、 finding of this rule: the topic gets its own predicate at 〜であり、, and when a new subject takes the rest of the sentence the reader is not kept waiting (false-positive); when the same topic carries on to the final predicate, the count to the sentence end stands (correct)"
+    note: the topic (は) stands far from its predicate, over the limit
   - rule: topic-predicate-distance
     line: 25
     text: 当社グループは、知的財産管理規程に基づき、サービス等の提供前に管理部が事前に開発
@@ -379,18 +384,13 @@ findings:
     note: the topic (は) stands far from its predicate, over the limit
   - rule: topic-predicate-distance
     line: 25
-    text: 当社グループは、請負契約（成果物あり）で受注金額１百万円以上又は１人月以上の案件
-    message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
+    text: 当社グループは、独立系であるためメーカーの系列、機種・OS等に限定されることなく
+    message: 「は」で出した主題から述語まで 115 字あります（80 字まで）
     verdict: correct
-    note: the topic (は) stands far from its predicate, over the limit
+    note: "「当社グループは」 is also the subject of the final 「安定性を保っております」, with no new subject after 「可能であり、」, so the reader waits for its main predicate. reading applied to every 〜であり、 finding of this rule: the topic gets its own predicate at 〜であり、, and when a new subject takes the rest of the sentence the reader is not kept waiting (false-positive); when the same topic carries on to the final predicate, the count to the sentence end stands (correct)"
   - rule: unbalanced-bracket
     line: 25
     text: ）システム開発における品質や納期遅延の問題に関するリスクシステム開発においては、
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 25
-    text: ）人材の確保及び育成に関するリスク当社グループの成長と利益は、人材に大きく依存し
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
@@ -405,22 +405,7 @@ findings:
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 25
-    text: ）新型コロナウイルス感染症の拡大によるリスク当社グループは、複数の事業拠点を有し
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 25
     text: ）景気変動によるリスク当社グループが提供するシステムソリューションサービスは、景
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 25
-    text: ）知的財産権について当社グループが行うシステム開発等において、当社グループの認識
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 25
-    text: ）自然災害等によるリスク台風、地震、集中豪雨等の自然災害や異常気象によるリスクは
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
@@ -433,12 +418,42 @@ findings:
     text: ）顧客情報等漏洩のリスク当社グループ又はBPより情報の漏洩が発生した場合は、顧客
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 25
+    text: ）自然災害等によるリスク台風、地震、集中豪雨等の自然災害や異常気象によるリスクは
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 25
+    text: ）新型コロナウイルス感染症の拡大によるリスク当社グループは、複数の事業拠点を有し
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 25
+    text: ）人材の確保及び育成に関するリスク当社グループの成長と利益は、人材に大きく依存し
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 25
+    text: ）知的財産権について当社グループが行うシステム開発等において、当社グループの認識
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
   - rule: undefined-acronym
     line: 25
     text: QMS認証部所の部所長又は担当者から技術統括部へ毎月20日にプロジェクトの進捗状
     message: 「QMS」が説明なしで使われています（説明のない略語 9 個）
     verdict: correct
     note: QMS は報告書の中で説明されていない
+  - rule: bracket-width-consistency
+    line: 37
+    text: (所在地)設備の内容帳簿価額（千円）従業員数（人）建物工具、器具及び備品ソフトウ
+    message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
+    verdict: unjudged
+  - rule: bracket-width-consistency
+    line: 37
+    text: (所在地)設備の内容帳簿価額（千円）従業員数（人）建物工具、器具及び備品ソフトウ
+    message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 37
     text: (仙台市青葉区)事務所設備4104665593231（注）１．上記の金額には消費
@@ -452,16 +467,6 @@ findings:
   - rule: bracket-width-consistency
     line: 37
     text: (大阪市福島区)事務所設備322031964217（注）１．上記の金額には消費税
-    message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
-    verdict: unjudged
-  - rule: bracket-width-consistency
-    line: 37
-    text: (所在地)設備の内容帳簿価額（千円）従業員数（人）建物工具、器具及び備品ソフトウ
-    message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
-    verdict: unjudged
-  - rule: bracket-width-consistency
-    line: 37
-    text: (所在地)設備の内容帳簿価額（千円）従業員数（人）建物工具、器具及び備品ソフトウ
     message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
@@ -576,12 +581,12 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 105
-    text: (自　令和２年４月１日　至　令和３年３月31日)売上高6,146,9596,23
+    text: (自　平成31年４月１日　至　令和２年３月31日) 当連結会計年度(自　令和２年
     message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 105
-    text: (自　平成31年４月１日　至　令和２年３月31日) 当連結会計年度(自　令和２年
+    text: (自　令和２年４月１日　至　令和３年３月31日)売上高6,146,9596,23
     message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
     verdict: unjudged
   - rule: fullwidth-alnum-consistency
@@ -591,12 +596,12 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 109
-    text: (自　令和２年４月１日　至　令和３年３月31日)当期純利益217,213285,
+    text: (自　平成31年４月１日　至　令和２年３月31日) 当連結会計年度(自　令和２年
     message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 109
-    text: (自　平成31年４月１日　至　令和２年３月31日) 当連結会計年度(自　令和２年
+    text: (自　令和２年４月１日　至　令和３年３月31日)当期純利益217,213285,
     message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
     verdict: unjudged
   - rule: max-kanji-continuous
@@ -606,12 +611,12 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 117
-    text: (自　令和２年４月１日　至　令和３年３月31日)営業活動によるキャッシュ・フロー
+    text: (自　平成31年４月１日　至　令和２年３月31日) 当連結会計年度(自　令和２年
     message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 117
-    text: (自　平成31年４月１日　至　令和２年３月31日) 当連結会計年度(自　令和２年
+    text: (自　令和２年４月１日　至　令和３年３月31日)営業活動によるキャッシュ・フロー
     message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
     verdict: unjudged
   - rule: max-sentence-length
@@ -702,16 +707,6 @@ findings:
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 121
-    text: ）退職給付に係る会計処理の方法退職給付に係る負債は、従業員の退職給付に備えるため
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 121
-    text: ）連結キャッシュ・フロー計算書における資金の範囲連結キャッシュ・フロー計算書にお
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 121
     text: ）重要な引当金の計上基準イ　貸倒引当金債権の貸倒損失に備えるため、一般債権につい
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
@@ -723,6 +718,16 @@ findings:
   - rule: unbalanced-bracket
     line: 121
     text: ）重要な資産の評価基準及び評価方法イ　有価証券その他有価証券時価のあるもの期末日
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 121
+    text: ）退職給付に係る会計処理の方法退職給付に係る負債は、従業員の退職給付に備えるため
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 121
+    text: ）連結キャッシュ・フロー計算書における資金の範囲連結キャッシュ・フロー計算書にお
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: fullwidth-alnum-consistency

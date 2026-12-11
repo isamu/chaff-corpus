@@ -13,6 +13,11 @@ findings:
     message: '"USPS" is used without an expansion (9 such acronyms)'
     verdict: correct
     note: an organisation's name never spelled out; the maintainer's decision of 2026-10-27 keeps such names reported (the common-acronym list holds only words any reader knows), and a team lists them under names in chaff.yaml
+  - rule: max-sentence-length
+    line: 33
+    text: In the event the Parties fail to agree o
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
   - rule: requirement-smell
     line: 33
     text: and/or term adjustments despite their be
@@ -24,6 +29,16 @@ findings:
     message: '"ASN" is defined but never used'
     verdict: correct
     note: defined and never used
+  - rule: max-sentence-length
+    line: 53
+    text: 2.1 For the purposes set forth in Sectio
+    message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 53
+    text: This guarantee specifically includes Pro
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
   - rule: requirement-smell
     line: 53
     text: as applicable.
@@ -76,6 +91,11 @@ findings:
     message: This paragraph runs 10 sentences (limit 8)
     verdict: correct
     note: a long run-on paragraph
+  - rule: max-sentence-length
+    line: 71
+    text: For routine visits and audits, PNC will
+    message: This sentence runs 68 words (limit 60)
+    verdict: unjudged
   - rule: requirement-smell
     line: 71
     text: as soon as possible. If correction of th
@@ -93,6 +113,36 @@ findings:
     message: '"and/or" does not say whether both are meant or either is enough'
     verdict: correct
     note: and/or in a duty
+  - rule: max-sentence-length
+    line: 85
+    text: processes, formulae (including formula a
+    message: This sentence runs 68 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: When a Party no longer has need thereof
+    message: This sentence runs 90 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 93
+    text: 5.3.1 that such information entered the
+    message: This sentence runs 99 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 103
+    text: In any such event, the Party (i) shall t
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 105
+    text: Notwithstanding anything in this agreeme
+    message: This sentence runs 110 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 107
+    text: Supplier acknowledges that it is aware,
+    message: This sentence runs 96 words (limit 60)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 107
     text: which are the subject of this Agreement,
@@ -105,21 +155,66 @@ findings:
     message: '"future plans" says the same thing twice'
     verdict: correct
     note: future plans
+  - rule: max-sentence-length
+    line: 115
+    text: 6.1 This Agreement will commence on the
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 127
+    text: 6.3 This Agreement will automatically te
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 131
+    text: 7.1 Each Party will defend and hold harm
+    message: This sentence runs 154 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 145
     text: Facility is located or work is to be per
     message: '"Facility" is written like a defined term, but the document defines it nowhere'
     verdict: correct
     note: a capitalised place term never defined
+  - rule: max-sentence-length
+    line: 147
+    text: Supplier shall furnish Buyer with a cert
+    message: This sentence runs 84 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 151
+    text: If Ingredients provided by Supplier unde
+    message: This sentence runs 100 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 165
+    text: 9.2 For the purpose of this Section, "li
+    message: This sentence runs 68 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 169
+    text: 10.1 Neither Party will be liable for an
+    message: This sentence runs 74 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 173
     text: Minimum Purchase Commitment. PNC will no
     message: '"Minimum Purchase Commitment" is written like a defined term, but the document defines it nowhere'
     verdict: correct
     note: a capitalised term used once and never defined, close to but not the same as the commitment named elsewhere
+  - rule: max-sentence-length
+    line: 189
+    text: Neither Party may transfer or assign any
+    message: This sentence runs 69 words (limit 60)
+    verdict: unjudged
   - rule: defined-term-form
     line: 195
     text: purchase order issued hereunder, the Sup
     message: '"Purchase Order" is defined with a capital on line 19, but written in lower case here'
     verdict: correct
     note: the defined term written in lower case
+  - rule: max-sentence-length
+    line: 195
+    text: During the performance of this contract
+    message: This sentence runs 83 words (limit 60)
+    verdict: unjudged

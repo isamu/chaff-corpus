@@ -6,20 +6,55 @@ findings:
     text: Information & Technology (OIT) End User
     message: '"Information & Technology" is written "Information Technology" elsewhere in the document (case, width or punctuation)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 13
+    text: located within the Department of Veteran
+    message: This sentence is passive ("located") but never says who did it
+    verdict: unjudged
   - rule: duplicate-heading
     line: 15
     text: "## Summary"
     message: The heading "Summary" repeats the one on line 11 under the same parent
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 17
+    text: located within the Department of Veteran
+    message: This sentence is passive ("located") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 49
+    text: adjusted to include the location of the
+    message: This sentence is passive ("adjusted") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 53
     text: GS 11 - 12
     message: '"GS" is used without an expansion (18 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 69
+    text: expected to travel for this position.
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 69
     text: " - You may be expected to travel for thi"
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 129
+    text: eliminated and are eligible for priority
+    message: This sentence is passive ("eliminated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 137
+    text: filled using Direct-Hire Authority (5 CF
+    message: This sentence is passive ("filled") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 147
+    text: established to perform developmental ass
+    message: This sentence is passive ("established obtained") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 147
@@ -36,15 +71,50 @@ findings:
     text: The incumbent is responsible for resolvi
     message: '"The incumbent is responsible for resolving user trouble tickets, and for providing consulting services to the network administrator, database analyst, for specifically difficult problems." opens with a noun phrase; the other items in this list open with a verb (1 of 6)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 158
+    text: completed according to ESD policies and
+    message: This sentence is passive ("completed") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 158
     text: ESD policies and procedures. The trouble
     message: '"ESD" is used without an expansion (18 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 165
+    text: aligned to the following NICE Cybersecur
+    message: This sentence is passive ("aligned") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 169
     text: "PD#: IT Specialist (System Analyst/Custo"
     message: '"PD" is used without an expansion (18 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 174
+    text: required as needed for this position.
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 182
+    text: exposed to uncomfortable conditions in s
+    message: This sentence is passive ("exposed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 182
+    text: performed in a typical computer operatio
+    message: This sentence is passive ("performed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 191
+    text: required for males born after 12/31/1959
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 193
+    text: required to complete an online onboardin
+    message: This sentence is passive ("required") but never says who did it
     verdict: unjudged
   - rule: list-item-form-mix
     line: 195
@@ -52,15 +122,65 @@ findings:
     message: '"Complete the initial online assessment and USAHire Assessment, if required." opens with a verb; the other items in this list open with a noun phrase (1 of 4)'
     verdict: correct
     note: one imperative among declarative items; the reverse (one statement among imperatives) is judged correct elsewhere
+  - rule: agentless-passive
+    line: 196
+    text: considered for this position, applicants
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 197
+    text: required to complete an online onboardin
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 197
+    text: required to complete pre-employment requ
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 197
+    text: utilized as an acceptable form of identi
+    message: This sentence is passive ("utilized") but never says who did it
+    verdict: unjudged
   - rule: ngram-repetition
     line: 197
     text: Selected applicants will be required to
     message: '"applicants will be" appears 7 times (limit 5)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 198
+    text: required to serve a 1-year probationary
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 205
+    text: terminated unless you receive certificat
+    message: This sentence is passive ("terminated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 207
+    text: used to fill additional vacancies.
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 217
+    text: filled.
+    message: This sentence is passive ("filled") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 219
+    text: "described in your resume:"
+    message: This sentence is passive ("described") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 221
     text: " - Is thorough when performing work and"
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 222
+    text: committed to providing quality products
+    message: This sentence is passive ("committed") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 222
@@ -87,6 +207,96 @@ findings:
     text: " - Identifies problems; determines accur"
     message: '"-" stands in for a dash'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 228
+    text: filled. Such experience is typically gai
+    message: This sentence is passive ("filled") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 228
+    text: gained in the IT field or through the pe
+    message: This sentence is passive ("gained") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 230
+    text: "defined as: Demonstrated experience admi"
+    message: This sentence is passive ("defined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 234
+    text: considered to be 35-40 hours of work per
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 234
+    text: credited on the basis of time actually s
+    message: This sentence is passive ("credited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 244
+    text: used to fill additional vacancies.
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 248
+    text: assessed on the following competencies (
+    message: This sentence is passive ("assessed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 248
+    text: evaluated based on how well you meet the
+    message: This sentence is passive ("evaluated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 248
+    text: evaluated based on your application mate
+    message: This sentence is passive ("evaluated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 250
+    text: construed as granting an entitlement to
+    message: This sentence is passive ("construed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 252
+    text: assigned to any federal government work
+    message: This sentence is passive ("assigned") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 252
+    text: used for changing duty locations.
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 256
+    text: required to report to one of the followi
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 295
+    text: granted. If/when workspace is identified
+    message: This sentence is passive ("granted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 295
+    text: identified, the employee is expected to
+    message: This sentence is passive ("identified expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 297
+    text: construed as granting an entitlement to
+    message: This sentence is passive ("construed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 299
+    text: requested and approved prior to the appo
+    message: This sentence is passive ("requested guaranteed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 299
+    text: used in determining the rate at which th
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 301
     text: HRA/OSP) at The Fair Chance Act.
@@ -97,12 +307,47 @@ findings:
     text: OSP) at The Fair Chance Act.
     message: '"OSP" is used without an expansion (18 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 303
+    text: committed to improving the efficiency of
+    message: This sentence is passive ("committed") but never says who did it
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 309
     text: "  Learn more about federal benefits."
     message: 2 spaces after this sentence, where the document usually leaves 1 (2 of 126)
     verdict: correct
     note: two spaces after a sentence where the announcement leaves one
+  - rule: agentless-passive
+    line: 317
+    text: evaluated for this job based on how well
+    message: This sentence is passive ("evaluated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 319
+    text: assessed on the following competencies (
+    message: This sentence is passive ("assessed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 319
+    text: evaluated based on how well you meet the
+    message: This sentence is passive ("evaluated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 319
+    text: evaluated based on your application mate
+    message: This sentence is passive ("evaluated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 321
+    text: considered for the position if you score
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 321
+    text: considered. You will not be considered f
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
   - rule: name-variant
     line: 321
     text: USA Hire Assessment includes a cut score
@@ -117,6 +362,16 @@ findings:
     line: 323
     text: WE WILL NOT MAKE ASSUMPTIONS REGARDING Y
     message: '"WE WILL NOT MAKE ASSUMPTIONS REGARDING YOUR EXPERIENCE" is written in capitals'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 327
+    text: considered for this position, you must c
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 329
+    text: reviewed for eligibility, minimum qualif
+    message: This sentence is passive ("reviewed") but never says who did it
     verdict: unjudged
   - rule: max-paragraph-length
     line: 329
@@ -153,6 +408,16 @@ findings:
     text: TXT, PDF, ODT or Word (DOC or DOCX). We
     message: '"TXT" is used without an expansion (18 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 335
+    text: given full consideration for this positi
+    message: This sentence is passive ("given") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 335
+    text: used, traditional Veterans' Preference r
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: duplicate-heading
     line: 337
     text: "# Benefits"
@@ -164,6 +429,26 @@ findings:
     message: 2 spaces after this sentence, where the document usually leaves 1 (2 of 126)
     verdict: correct
     note: two spaces after a sentence where the announcement leaves one
+  - rule: agentless-passive
+    line: 370
+    text: contacted for additional information.
+    message: This sentence is passive ("contacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 370
+    text: deemed ineligible if supporting document
+    message: This sentence is passive ("deemed submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 376
+    text: "found at:"
+    message: This sentence is passive ("found") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 383
+    text: qualified you must submit appropriate do
+    message: This sentence is passive ("qualified found") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 383
     text: To be qualified you must submit appropri
@@ -175,10 +460,85 @@ findings:
     message: '"OPM" is used without an expansion (18 such acronyms)'
     verdict: correct
     note: OPM is never expanded; the document writes Office of Personnel Management elsewhere but never ties the two, and the rule asks for the expansion in brackets at first use
+  - rule: agentless-passive
+    line: 385
+    text: submitted.
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 385
+    text: uploaded at the time you submit your app
+    message: This sentence is passive ("uploaded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 387
+    text: considered. Applicants are responsible f
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 387
+    text: included prior to submission.
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 389
+    text: contacted for missing information. It is
+    message: This sentence is passive ("contacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 400
+    text: submitted prior to the closing date.
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 401
+    text: provided in your application submission
+    message: This sentence is passive ("provided") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 401
+    text: required to complete any USA Hire Assess
+    message: This sentence is passive ("required notified") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 402
+    text: granted through your USAJOBS login crede
+    message: This sentence is passive ("granted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 404
+    text: reused for one year (in most cases) from
+    message: This sentence is passive ("reused") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 404
+    text: reused.
+    message: This sentence is passive ("reused") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 405
+    text: reused for one year (in most cases) from
+    message: This sentence is passive ("reused") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 405
+    text: reused.
+    message: This sentence is passive ("reused") but never says who did it
+    verdict: unjudged
   - rule: list-item-form-mix
     line: 405
     text: Your responses to the USA Hire Assessmen
     message: '"Your responses to the USA Hire Assessments will be reused for one year (in most cases) from the date you complete an assessment." opens with a noun phrase; the other items in this list open with a verb (1 of 3)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 407
+    text: advised that once your application is su
+    message: This sentence is passive ("advised submitted revised") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 409
+    text: submitted prior to the closing date.
+    message: This sentence is passive ("submitted") but never says who did it
     verdict: unjudged
   - rule: heading-level-skip
     line: 421
@@ -195,30 +555,180 @@ findings:
     text: NW
     message: '"NW" is used without an expansion (18 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 438
+    text: made.
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 438
+    text: met. After the review is complete, a ref
+    message: This sentence is passive ("met") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 440
+    text: referred for consideration, you may be a
+    message: This sentence is passive ("referred asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 440
+    text: verified. Please follow all instructions
+    message: This sentence is passive ("verified") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 442
     text: The Department of Veterans Affairs perfo
     message: This sentence runs 54 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 448
+    text: set up to be fair and transparent. Pleas
+    message: This sentence is passive ("set") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 473
+    text: contacted for additional information.
+    message: This sentence is passive ("contacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 473
+    text: deemed ineligible if supporting document
+    message: This sentence is passive ("deemed submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 479
+    text: "found at:"
+    message: This sentence is passive ("found") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 486
+    text: qualified you must submit appropriate do
+    message: This sentence is passive ("qualified found") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 486
     text: To be qualified you must submit appropri
     message: This sentence runs 47 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 488
+    text: submitted.
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 488
+    text: uploaded at the time you submit your app
+    message: This sentence is passive ("uploaded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 490
+    text: considered. Applicants are responsible f
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 490
+    text: included prior to submission.
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 492
+    text: contacted for missing information. It is
+    message: This sentence is passive ("contacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 503
+    text: submitted prior to the closing date.
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 504
+    text: provided in your application submission
+    message: This sentence is passive ("provided") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 504
+    text: required to complete any USA Hire Assess
+    message: This sentence is passive ("required notified") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 505
+    text: granted through your USAJOBS login crede
+    message: This sentence is passive ("granted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 507
+    text: reused for one year (in most cases) from
+    message: This sentence is passive ("reused") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 507
+    text: reused.
+    message: This sentence is passive ("reused") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 508
+    text: reused for one year (in most cases) from
+    message: This sentence is passive ("reused") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 508
+    text: reused.
+    message: This sentence is passive ("reused") but never says who did it
+    verdict: unjudged
   - rule: list-item-form-mix
     line: 508
     text: Your responses to the USA Hire Assessmen
     message: '"Your responses to the USA Hire Assessments will be reused for one year (in most cases) from the date you complete an assessment." opens with a noun phrase; the other items in this list open with a verb (1 of 3)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 510
+    text: advised that once your application is su
+    message: This sentence is passive ("advised submitted revised") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 512
+    text: submitted prior to the closing date.
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 541
+    text: made.
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 541
+    text: met. After the review is complete, a ref
+    message: This sentence is passive ("met") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 543
+    text: referred for consideration, you may be a
+    message: This sentence is passive ("referred asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 543
+    text: verified. Please follow all instructions
+    message: This sentence is passive ("verified") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 545
     text: The Department of Veterans Affairs perfo
     message: This sentence runs 54 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 551
+    text: set up to be fair and transparent. Pleas
+    message: This sentence is passive ("set") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 559
     text: " - we have built a team whose primary mo"
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 565
+    text: filled using Direct-Hire Authority (5 CF
+    message: This sentence is passive ("filled") but never says who did it
     verdict: unjudged
   - rule: contraction-consistency
     line: 584

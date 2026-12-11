@@ -1,16 +1,66 @@
 id: arxiv-2610-12701-annotator-lived-experience
 chaff: 0.36.0
 findings:
+  - rule: undefined-acronym
+    line: 7
+    text: NLP has established that annotator posit
+    message: '"NLP" is used without an expansion (3 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: This observation grounds the perspectivi
+    message: This sentence runs 63 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 13
+    text: Fleisig et al. (2024) note that demograp
+    message: This sentence runs 55 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 17
+    text: Annotators read a scenario vignette (Ski
+    message: This sentence runs 67 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 63
+    text: Annotators label short social-media-styl
+    message: This sentence runs 51 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: Participants read an 80–150 word vignett
+    message: This sentence runs 52 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 109
+    text: SD=0.32), nearly all running to the five
+    message: '"SD" is used without an expansion (3 such acronyms)'
+    verdict: unjudged
   - rule: numeral-sentence-start
     line: 113
     text: 104 annotators were recruited via Prolif
     message: The sentence opens with the numeral "104"
     verdict: correct
     note: the sentence opens with '104'
+  - rule: undefined-acronym
+    line: 113
+    text: CAD 15–20/hour prorated by condition. Ta
+    message: '"CAD" is used without an expansion (3 such acronyms)'
+    verdict: unjudged
   - rule: contraction-consistency
     line: 175
     text: Annotators are not converging on uncerta
     message: "\"are not\" is written \"aren't\" elsewhere in the document"
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 191
+    text: Screening for lived experience raised re
+    message: This sentence runs 57 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 207
+    text: The design compares 60 against 44 partic
+    message: This sentence runs 56 words (limit 50)
     verdict: unjudged
   - rule: max-paragraph-length
     line: 211
@@ -51,6 +101,11 @@ findings:
     text: prioritize local safety and resources fi
     message: '"prioritize" here, where the document usually spells it "prioritise" (1 of 8)'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 285
+    text: Do NOT name them or list them — use them
+    message: This sentence runs 100 words (limit 50)
+    verdict: unjudged
   - rule: spelling-consistency
     line: 315
     text: labor market, wages go down. Economics d
@@ -76,4 +131,9 @@ findings:
     line: 505
     text: "Figure 7: Projected session time by item"
     message: Figure 7 is never referred to in the text
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 531
+    text: Coding dimensions in the scheme used for
+    message: This sentence runs 89 words (limit 50)
     verdict: unjudged

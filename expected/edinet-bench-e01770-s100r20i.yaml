@@ -138,13 +138,13 @@ findings:
     verdict: unjudged
   - rule: max-sentence-length
     line: 21
-    text: 中期経営計画の２年目となる第159期（2024年３月期）は、初年度で取り組んでき
-    message: この文は 143 文字あります（140 文字まで）
+    text: 今後も当社グループは、企業ビジョン《KYOSAN VISION》の理念を象徴する
+    message: この文は 157 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 21
-    text: 今後も当社グループは、企業ビジョン《KYOSAN VISION》の理念を象徴する
-    message: この文は 157 文字あります（140 文字まで）
+    text: 中期経営計画の２年目となる第159期（2024年３月期）は、初年度で取り組んでき
+    message: この文は 143 文字あります（140 文字まで）
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 21
@@ -208,13 +208,13 @@ findings:
     verdict: unjudged
   - rule: max-sentence-length
     line: 25
-    text: 本社については免震構造、工場については耐震構造の建屋としており、大型の地震発生に
-    message: この文は 141 文字あります（140 文字まで）
+    text: 特に、鉄道信号・道路交通システム等の製品につきましては、交通インフラを支える公共
+    message: この文は 142 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 25
-    text: 特に、鉄道信号・道路交通システム等の製品につきましては、交通インフラを支える公共
-    message: この文は 142 文字あります（140 文字まで）
+    text: 本社については免震構造、工場については耐震構造の建屋としており、大型の地震発生に
+    message: この文は 141 文字あります（140 文字まで）
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 25
@@ -254,16 +254,16 @@ findings:
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 25
-    text: 当社グループは主力の鉄道信号システムや道路交通システムについて、国内事業の製品納
-    message: 「は」で出した主題から述語まで 97 字あります（80 字まで）
-    verdict: correct
-    note: the topic (は) frames a long comment whose predicate belongs to a later subject; the reader waits past the limit
-  - rule: topic-predicate-distance
-    line: 25
     text: 当社グループは公共性、公益性、安全性に深くかかわる企業として、情報セキュリティ基
     message: 「は」で出した主題から述語まで 126 字あります（80 字まで）
     verdict: correct
     note: the topic (は) carries to the final predicate of the sentence, past the limit
+  - rule: topic-predicate-distance
+    line: 25
+    text: 当社グループは主力の鉄道信号システムや道路交通システムについて、国内事業の製品納
+    message: 「は」で出した主題から述語まで 97 字あります（80 字まで）
+    verdict: correct
+    note: the topic (は) frames a long comment whose predicate belongs to a later subject; the reader waits past the limit
   - rule: unbalanced-bracket
     line: 25
     text: )のフレームワークをもとに、様々なリスクと機会の把握に努めると共に、「脱炭素社会
@@ -296,12 +296,12 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 37
-    text: "]全社(共通)管理業務1,03518143(31,996)761371,4111"
+    text: "]座間工場(神奈川県座間市)信号システム事業製造業務58026405( 7,93"
     message: 括弧を「]」と書いています（この文書はふつう「］」。10 箇所のうち 4 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 37
-    text: "]座間工場(神奈川県座間市)信号システム事業製造業務58026405( 7,93"
+    text: "]全社(共通)管理業務1,03518143(31,996)761371,4111"
     message: 括弧を「]」と書いています（この文書はふつう「］」。10 箇所のうち 4 箇所が違う）
     verdict: unjudged
   - rule: max-sentence-length
@@ -389,6 +389,11 @@ findings:
     text: ④【連結キャッシュ・フロー計算書】           (単位：百万円)
     message: この文は 967 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 117
+    text: れ、かつ当該損失額を合理的に見積もることが可能なものについて損失見込額を引当計上
+    message: この文は「見込まれ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-kanji-continuous
     line: 117
     text: (ハ)受注損失引当金受注契約に係る損失に備えるため、当連結会計年度末において将来
@@ -462,11 +467,11 @@ findings:
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 117
-    text: 当社グループは、信号システム事業においては鉄道信号システム、道路交通管制システム
-    message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
+    text: 持分法適用会社である安徽三聯京三智能科技有限公司は、2021年10月27日開催の
+    message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 117
-    text: 持分法適用会社である安徽三聯京三智能科技有限公司は、2021年10月27日開催の
-    message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
+    text: 当社グループは、信号システム事業においては鉄道信号システム、道路交通管制システム
+    message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
     verdict: unjudged

@@ -1,10 +1,20 @@
 id: bls-glossary
 chaff: 0.33.0
 findings:
+  - rule: quote-style-consistency
+    line: 55
+    text: '"unemployed."'
+    message: Quote marks are written two ways in this document (113 curly, 74 straight)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 57
     text: "Note: The Bureau of Labor Statistics (BL"
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 95
+    text: "'s degree"
+    message: Quote marks are written two ways in this document (59 curly, 46 straight)
     verdict: unjudged
   - rule: max-sentence-length
     line: 109

@@ -25,6 +25,16 @@ findings:
     message: この文は 200 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
+  - rule: agentless-passive
+    line: 24
+    text: れている。このように，望ましい食習慣の形成は，今や国民的課題となっているともいえ
+    message: この文は「指摘され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 25
+    text: れている。
+    message: この文は「指摘され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: empty-intensifier
     line: 25
     text: 特に，成長期にある児童生徒にとって，健全な食生活は健康な心身を育（はぐく）むため
@@ -91,6 +101,16 @@ findings:
     message: 「〜である」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
     note: 三つの文が続けて「である」で終わる; an editor would vary one
+  - rule: agentless-passive
+    line: 35
+    text: れている。
+    message: この文は「行われ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 35
+    text: れている。具体的には，例えば家庭科，技術・家庭科においてはバランスのとれた食事の
+    message: この文は「行われ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: tari-unpaired
     line: 35
     text: たり，地域の伝統的な料理を提供することを通じ，地域の文化や伝統に対する理解と関心
@@ -103,18 +123,38 @@ findings:
     message: 「は」で出した主題から述語まで 86 字あります（80 字まで）
     verdict: correct
     note: the same topic carries to the final predicate; the count to the sentence end stands
+  - rule: agentless-passive
+    line: 36
+    text: られている。
+    message: この文は「進められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 36
+    text: れ，各学校において学校栄養職員を活用した取組も進められているところであり，ティー
+    message: この文は「提言され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 36
     text: さらに，保健体育審議会答申「生涯にわたる心身の健康の保持増進のための今後の健康に
     message: この文は 191 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
+  - rule: agentless-passive
+    line: 41
+    text: れているが，近年の子どもの食を取り巻く環境の変化は，これまでにないほど急速かつ激
+    message: この文は「なされ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: repeated-sentence-ending
     line: 41
     text: 以上のように，これまでも学校栄養職員の活用を含め，学校における食に関する指導を進
     message: 「〜である」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
     note: 三つの文が続けて「である」で終わる; an editor would vary one
+  - rule: agentless-passive
+    line: 42
+    text: れているだけでなく，平成14年答申においては，「学校栄養職員については，食に関す
+    message: この文は「指摘され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 42
     text: 食に関する指導体制の整備については，これまでも，平成9年9月22日の保健体育審議
@@ -127,12 +167,22 @@ findings:
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
+  - rule: agentless-passive
+    line: 43
+    text: れているとはいえない。食に関する専門性を指導面で十分に生かし，自ら責任を持って指
+    message: この文は「担保され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 43
     text: 食に関する専門性を指導面で十分に生かし，自ら責任を持って指導に当たっていくことが
     message: この文は 143 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
+  - rule: agentless-passive
+    line: 49
+    text: れる。このため，（1）食に関する指導と，（2）学校給食の管理を一体のものとしてそ
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: ngram-repetition
     line: 49
     text: 栄養教諭は，教育に関する資質と栄養に関する専門性を併せ持つ職員として，学校給食を
@@ -145,12 +195,32 @@ findings:
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
+  - rule: agentless-passive
+    line: 64
+    text: られる。
+    message: この文は「求められる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 65
+    text: れる。なお，食に関する相談指導に当たっては，教育相談室や余裕教室を利用するなど，
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 69
+    text: れる。
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 71
     text: 特に給食の時間は，生きた教材である学校給食を最大限に活用した指導を行うことができ
     message: 「は」で出した主題から述語まで 107 字あります（80 字まで）
     verdict: correct
     note: the same topic carries to the final predicate; the count to the sentence end stands
+  - rule: agentless-passive
+    line: 72
+    text: れる。さらに，各教科指導において取り上げられた食品を学校給食に使うなど，学校給食
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 72
     text: 特に，食に関する問題は，児童生徒にとっても身近な問題であると同時に，他の様々な問
@@ -163,6 +233,11 @@ findings:
     message: 一文に読点が 10 個あります（6 個まで）
     verdict: correct
     note: ten commas in one sentence; an editor would split it
+  - rule: agentless-passive
+    line: 77
+    text: れる。特に，学校給食と連携した授業を実施する場合などは，学校給食の管理を担う栄養
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: teki-overuse
     line: 77
     text: その中で，栄養教諭は，栄養に関する専門的な教員として，例えば，食に関する指導に係
@@ -175,21 +250,36 @@ findings:
     message: 「は」で出した主題から述語まで 83 字あります（80 字まで）
     verdict: correct
     note: the same topic carries to the final predicate; the count to the sentence end stands
+  - rule: agentless-passive
+    line: 78
+    text: れる。
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 79
+    text: れる。
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 83
     text: の主要な職務の柱の一つとして位置付けられるべきである。具体的な職務内容としては，
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
+  - rule: agentless-passive
+    line: 92
+    text: れる。
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 93
-    text: の管理業務の一層の効率化を図り，食に関する指導のために必要な時間を十分に確保でき
+    text: の衛生管理等の知識の向上を図ることなどにより，学校給食の管理業務の一層の効率化を
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
   - rule: no-doubled-joshi
     line: 93
-    text: の衛生管理等の知識の向上を図ることなどにより，学校給食の管理業務の一層の効率化を
+    text: の管理業務の一層の効率化を図り，食に関する指導のために必要な時間を十分に確保でき
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
@@ -265,6 +355,11 @@ findings:
     message: この文は 143 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
+  - rule: agentless-passive
+    line: 142
+    text: れる。
+    message: この文は「望まれる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 148
     text: 現在，学校栄養職員である者が栄養教諭の免許状を取得する場合には，職務を行いながら
@@ -277,6 +372,11 @@ findings:
     message: この文は 171 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
+  - rule: agentless-passive
+    line: 162
+    text: れるべきである。
+    message: この文は「ねられる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 162
     text: ただし，学校給食の実施そのものが義務的なものではないこと，現在の学校栄養職員も学
@@ -301,6 +401,11 @@ findings:
     message: 一文に読点が 7 個あります（6 個まで）
     verdict: correct
     note: seven commas in one sentence; just over the limit
+  - rule: agentless-passive
+    line: 168
+    text: られる。
+    message: この文は「求められる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 175
     text: 当審議会としては，「今後の地方教育行政の在り方について」（平成10年9月21日答
@@ -313,12 +418,32 @@ findings:
     message: 「であるといえる」は、もっと短く言えます
     verdict: correct
     note: 「であるといえる」 hedges a plain statement
+  - rule: agentless-passive
+    line: 180
+    text: れる。
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 181
+    text: られる。同時に，栄養教諭がその資質を十分に発揮するためには，校長をはじめとする学
+    message: この文は「求められる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: empty-intensifier
     line: 186
     text: このような現状を踏まえると，子どもに望ましい食習慣を身に付けさせるには，家庭への
     message: 「非常に重要」は、中身を言わずに強調だけしています
     verdict: correct
     note: an intensifier (極めて重要, 非常に重要) standing in for a reason
+  - rule: agentless-passive
+    line: 187
+    text: れる。
+    message: この文は「望まれる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 188
+    text: れる。
+    message: この文は「望まれる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 188
     text: の改善のための様々な施策を実施している。食に関する指導の実効性を高めるためには，

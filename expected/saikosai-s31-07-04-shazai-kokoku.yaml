@@ -28,7 +28,7 @@ findings:
     verdict: unjudged
   - rule: bracket-nesting
     line: 55
-    text: 先づアイルランド国憲法を見ると、同憲法四四条は「宗教」と題して「フリーダム・オブ
+    text: 英語のフリーダム・オブ・コンシヤンスは仏語のリベルテ・ド・コンシアンスであつて、
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
   - rule: bracket-nesting
@@ -38,7 +38,7 @@ findings:
     verdict: unjudged
   - rule: bracket-nesting
     line: 55
-    text: 英語のフリーダム・オブ・コンシヤンスは仏語のリベルテ・ド・コンシアンスであつて、
+    text: 先づアイルランド国憲法を見ると、同憲法四四条は「宗教」と題して「フリーダム・オブ
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
   - rule: connective-hierarchy
@@ -51,6 +51,21 @@ findings:
     text: それ故、上告人が、本件判決に従つて任意にこのような意思を表示するのであれば問題は
     message: 一文に節が 10 つつながっています（8 つまで）
     verdict: correct
+  - rule: max-ten
+    line: 66
+    text: そして、若しこのような上告人名義の謝罪広告が新聞紙に掲載されたならば、それは、上
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 66
+    text: それ故、上告人が、本件判決に従つて任意にこのような意思を表示するのであれば問題は
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 66
+    text: 二、多数説は、原判決の是認した被上告人の本訴請求は、上告人をして、上告人がさきに
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 66
     text: 居るにも拘らず、強制執行の方法により上告人をしてその良心の内容と異なる事柄を、恰
@@ -66,12 +81,32 @@ findings:
     text: 二、多数説は、原判決の是認した被上告人の本訴請求は、上告人をして、上告人がさきに
     message: 「は」で出した主題から述語まで 218 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 68
+    text: そして、たとえ国家が、個人が自己の良心であると信じているところが仮に誤つていると
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 68
     text: ために必要已むを得ないと認めるに足る充分の根拠が存在する場合には、これに或程度の
     message: 「ため」と書いています（この文書はふつう「為」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: "入江 opinion (59-78), compared on its own: ため here against 為 twice on line 70 (名誉回復の為の, 秩序維持の為の)"
+  - rule: max-ten
+    line: 70
+    text: （以上述べたところは、私見によれば、取消文の掲載又は国会、地方議会における懲罰の
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 70
+    text: しかし、本件のような判決は、若し強制執行が許されるものであるとすれば、それはまさ
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 70
+    text: わが民法七二三条の適用としても、本件のような謝罪広告を求める判決のほかに、（一）
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 70
     text: または個人の人格を無視したことにはならず違憲の問題は生じないと思われる。しかし、
@@ -81,6 +116,21 @@ findings:
     line: 70
     text: しかし、本件のような判決は、若し強制執行が許されるものであるとすれば、それはまさ
     message: 「は」で出した主題から述語まで 219 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 76
+    text: そして、本件のごとき判決を強制執行することは、既に述べたように、不当に良心の自由
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 76
+    text: ところで、給付判決の中で強制執行に適さないと解せられる場合としては、（一）債務の
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 76
+    text: 思うに、給付判決の請求と、強制執行の請求とは一応別個の事柄であり、従つて給付判決
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: orthographic-variant
     line: 78
@@ -92,6 +142,11 @@ findings:
     text: 並びにこれを容認した原判決の趣意は、上告人に対し、上告人がさきにした原判示の所為
     message: 「並びに」の文に、段の組になる語がありません（一段なら「及び」）
     verdict: unjudged
+  - rule: max-ten
+    line: 83
+    text: しかして、本件において、上告人は、そのさきにした本件行為をもつて、被上告人の名誉
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: connective-hierarchy
     line: 85
     text: 並びに表現せざるの自由をも包含するものと解すべきであり、このことは、憲法二〇条の
@@ -102,6 +157,21 @@ findings:
     text: をもつて、その履行―すなわち婚姻―を命ずることが、婚姻の本質上許されないと同様、
     message: 「をを」で語が重なっています。どちらかが余分です
     verdict: correct
+  - rule: max-ten
+    line: 85
+    text: （そして、このことは、かかる判決が訴訟法上強制執行を許すか否かにはかかわらない。
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 85
+    text: けだし、憲法一九条にいう「良心の自由」とは単に事物に関する是非弁別の内心的自由の
+    message: 一文に読点が 12 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 85
+    text: 従前、わが国において、民法七二三条所定の名誉回復の方法として、訴訟の当事者に対し
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 94
     text: 持つているかは知ることもできないし、調査すべき事柄でもない。本件謝罪広告を命ずる
@@ -112,6 +182,11 @@ findings:
     text: しれない「迷信や余りに普遍的妥当性のない考は思想でも信仰でもなく憲法の保障のほか
     message: 「しれる」と書いています（この文書はふつう「知れる」と書く語です。5 箇所のうち 1 箇所が違う）
     verdict: correct
+  - rule: max-ten
+    line: 98
+    text: 思うに一般に、「あやまる」、「許して下さい」、「陳謝」又は「遺憾」の意思表明とは
+    message: 一文に読点が 12 個あります（6 個まで）
+    verdict: unjudged
   - rule: tari-unpaired
     line: 104
     text: たり行為のかような道徳に由来する法律的意味を探究する場合にも、法はあくまで外部行

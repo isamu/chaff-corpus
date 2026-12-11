@@ -45,3 +45,8 @@ findings:
     message: 半角の「8916」と書いています（この文書はふつう全角の「８９１６」。11 箇所のうち 3 箇所が違う）
     verdict: correct
     note: half-width digits where the notice mostly writes full-width ones
+  - rule: agentless-passive
+    line: 43
+    text: れていますので、左記のアイコンをクリックしてダウンロードしてください。
+    message: この文は「配布され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged

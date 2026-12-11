@@ -6,6 +6,11 @@ findings:
     text: The statement on the reporting entity’s
     message: Brackets nested 3 deep (limit 2)
     verdict: unjudged
+  - rule: quote-style-consistency
+    line: 37
+    text: '"Developing a Website Accessibility Stat'
+    message: Quote marks are written two ways in this document (44 curly, 38 straight)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 37
     text: “ (M-24-08), including contact informati
@@ -64,6 +69,16 @@ findings:
     text: DOJ Civil Rights Division iii. Administr
     message: '"DOJ" is used without an expansion (11 such acronyms)'
     verdict: correct
+  - rule: quote-style-consistency
+    line: 414
+    text: "' means an Executive department, a Gover"
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 25)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 414
+    text: "'Executive agency' means an Executive de"
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 25)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 585
     text: Information and Communication Technology
@@ -94,6 +109,11 @@ findings:
     text: A quantifiable metric used to measure th
     message: This sentence runs 53 words (limit 50)
     verdict: unjudged
+  - rule: quote-style-consistency
+    line: 649
+    text: "'s a critical measure that indicates how"
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 25)
+    verdict: unjudged
   - rule: number-style-consistency
     line: 699
     text: 9 dimensions, including various aspects
@@ -104,6 +124,11 @@ findings:
     text: They make videos accessible for people w
     message: "\"can't\" is written \"cannot\" elsewhere in the document"
     verdict: correct
+  - rule: quote-style-consistency
+    line: 791
+    text: "'t be played. See closed captions."
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 25)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 821
     text: These include the Department of Agricult
@@ -129,6 +154,11 @@ findings:
     line: 847
     text: which support macros or scripting.
     message: This restrictive clause opens with "which"; the document mostly uses "that"
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 993
+    text: "'s Section 508 program on behalf of the"
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 25)
     verdict: unjudged
   - rule: undefined-acronym
     line: 993

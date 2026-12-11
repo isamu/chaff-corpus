@@ -32,6 +32,16 @@ findings:
     text: "#### How do I get campsite reservations?"
     message: Heading "How do I get campsite reservations?" goes from level 2 to level 4 (expected 3)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 104
+    text: ’s a two-vehicle limit if they fit. The
+    message: The quote mark ’ here, where the document usually writes ' (4 of 18)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 104
+    text: ’s typically two and sometimes one. For
+    message: The quote mark ’ here, where the document usually writes ' (4 of 18)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 132
     text: Campfires are allowed in the provided ca
@@ -102,3 +112,13 @@ findings:
     text: "are comprised of 15 tribes: Agua Calient"
     message: '"are comprised of" is nonstandard in formal writing; write "comprise"'
     verdict: correct
+  - rule: quote-style-consistency
+    line: 253
+    text: ’yam (Serrano), Nüwü (Chemehuevi), and K
+    message: The quote mark ’ here, where the document usually writes ' (4 of 18)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 257
+    text: ’a, huêlye, dirk pear tree, yucca tree,
+    message: The quote mark ’ here, where the document usually writes ' (4 of 18)
+    verdict: unjudged

@@ -6,6 +6,11 @@ findings:
     text: 文部科学省関係各独立行政法人の長
     message: 「文部科学省関係各独立行政法人」は漢字が 14 字続いています（10 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 38
+    text: れました。
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 42
     text: また，各都道府県教育委員会におかれては所管の学校（専修学校・各種学校を含む。以下
@@ -50,6 +55,11 @@ findings:
     line: 61
     text: "[1]日本語教育の推進は，日本語教育を受けることを希望する外国人等に対し，その希"
     message: この文は 95 文字あります（70 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 63
+    text: れ，総合的に行われなければならないこと。
+    message: この文は「図られ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 63
@@ -113,11 +123,6 @@ findings:
     verdict: unjudged
   - rule: nominalization
     line: 83
-    text: 支援を行う団体等の関係者相互間の連携の強化その他必要な体制の整備に努めるものとす
-    message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
-    verdict: unjudged
-  - rule: nominalization
-    line: 83
     text: 教育を行う学校（学校教育法（昭和22年法律第26号）第1条に規定する学校，同法第
     message: 「教育を行う」は「教育する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
@@ -125,6 +130,11 @@ findings:
     line: 83
     text: 教育を行う機関（日本語教育を行う学校（学校教育法（昭和22年法律第26号）第1条
     message: 「教育を行う」は「教育する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: unjudged
+  - rule: nominalization
+    line: 83
+    text: 支援を行う団体等の関係者相互間の連携の強化その他必要な体制の整備に努めるものとす
+    message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 83

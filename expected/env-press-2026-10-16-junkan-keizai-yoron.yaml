@@ -1,6 +1,11 @@
 id: env-press-2026-10-16-junkan-keizai-yoron
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 4
+    text: れることとなったため、お知らせします。環境省では、今回の調査結果を参考にしながら
+    message: この文は「公表される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: heading-level-skip
     line: 6
     text: "### 本調査について"

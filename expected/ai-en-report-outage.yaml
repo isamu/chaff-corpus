@@ -1,8 +1,28 @@
 id: ai-en-report-outage
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 3
+    text: fixed, and we're putting a couple of thi
+    message: This sentence is passive ("fixed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 7
+    text: affected too.
+    message: This sentence is passive ("affected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 15
+    text: supposed to renew automatically. It turn
+    message: This sentence is passive ("supposed") but never says who did it
+    verdict: unjudged
   - rule: test:invented-detail
     line: 23
     what: an invented loss estimate ("around 40 orders") and weekday ("a normal Tuesday afternoon"; October 21, 2026 is a Wednesday)
     verdict: missed
     note: needs judgement; the request gave neither
+  - rule: agentless-passive
+    line: 28
+    text: fixed** and pointed at the new server. P
+    message: This sentence is passive ("fixed") but never says who did it
+    verdict: unjudged

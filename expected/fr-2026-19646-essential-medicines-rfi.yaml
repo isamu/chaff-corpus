@@ -1,18 +1,53 @@
 id: fr-2026-19646-essential-medicines-rfi
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 11
+    text: shared with federal agencies that have r
+    message: This sentence is passive ("shared") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 11
     text: The Office of Management and Budget (OMB
     message: This sentence runs 53 words (limit 45)
     verdict: correct
     note: a 53-word sentence
+  - rule: agentless-passive
+    line: 15
+    text: accepted for consideration until October
+    message: This sentence is passive ("accepted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: accepted, and electronic submissions rec
+    message: This sentence is passive ("accepted considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: submitted electronically through regulat
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 23
+    text: shared with other Federal agencies and e
+    message: This sentence is passive ("shared") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 23
+    text: submitted and maintain proper handling.
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
   - rule: invisible-character
     line: 23
     text: ​faq). Should you choose to include prop
     message: "1 zero-width character (U+200B): search and copy break the word here"
     verdict: correct
     note: the source puts zero-width spaces inside the URL; copying it gives a broken address
+  - rule: agentless-passive
+    line: 25
+    text: maintained under the OMB Public Input Sy
+    message: This sentence is passive ("maintained") but never says who did it
+    verdict: unjudged
   - rule: invisible-character
     line: 25
     text: ​04/​07/​2023-07452/​privacy-act-of-1974
@@ -49,6 +84,11 @@ findings:
     message: "1 zero-width character (U+200B): search and copy break the word here"
     verdict: correct
     note: the source puts zero-width spaces inside the URL; copying it gives a broken address
+  - rule: agentless-passive
+    line: 27
+    text: viewed as a binding commitment to develo
+    message: This sentence is passive ("viewed") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 27
     text: "Disclaimer: Participation in this RFI is"
@@ -61,12 +101,52 @@ findings:
     message: This sentence runs 51 words (limit 45)
     verdict: correct
     note: a 51-word sentence
+  - rule: agentless-passive
+    line: 39
+    text: provided as an attachment to this RFI. O
+    message: This sentence is passive ("provided") but never says who did it
+    verdict: unjudged
   - rule: which-that-consistency
     line: 39
     text: "which are not on the ASPR 86 list: Amoxi"
     message: This restrictive clause opens with "which"; the document mostly uses "that"
     verdict: correct
     note: "'the following antibiotics which are not on the list' is restrictive; the notice uses 'that' elsewhere"
+  - rule: agentless-passive
+    line: 41
+    text: requested from qualified manufacturers w
+    message: This sentence is passive ("requested") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: shared with federal agencies that have r
+    message: This sentence is passive ("shared") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: used to help inform near-term federal ac
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 47
+    text: made domestically, leaving the country v
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 47
+    text: manufactured in the United States.
+    message: This sentence is passive ("manufactured") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 53
+    text: used to shape federal policies, programs
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 57
+    text: distributed to interested parties upon r
+    message: This sentence is passive ("distributed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 57
     text: To facilitate a comprehensive assessment
@@ -91,3 +171,8 @@ findings:
     message: '"4.3" sits inside "5" (its number should start with "5.")'
     verdict: correct
     note: the subsections of section 5 run "a.", "b.", then "4.3." where "c." is meant; found by chaffjs 0.53.0
+  - rule: agentless-passive
+    line: 101
+    text: secured for construction and/or renovati
+    message: This sentence is passive ("secured") but never says who did it
+    verdict: unjudged

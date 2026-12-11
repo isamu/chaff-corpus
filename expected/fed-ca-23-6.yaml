@@ -18,6 +18,11 @@ findings:
     message: This sentence runs 27 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's body
+  - rule: agentless-passive
+    line: 23
+    text: designated as major disaster areas due t
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 23
     text: The Board of Governors of the Federal Re
@@ -35,6 +40,16 @@ findings:
     message: This sentence runs 23 words (limit 18)
     verdict: correct
     note: the sentence is long either way (chaffjs 0.36.0 ends it at the U.S. inside the quoted title; lab main reads it whole)
+  - rule: agentless-passive
+    line: 27
+    text: encouraged to contact the responsible Fe
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 27
+    text: sent via the Board’s public website.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 27
     text: If supervised financial institutions hav

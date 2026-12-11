@@ -21,21 +21,71 @@ findings:
     text: ACTION REQUIRED:** In order to merge cod
     message: '"in order to" can be said in fewer words'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 34
+    text: completed.
+    message: This sentence is passive ("completed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 36
+    text: completed for the Release Team to track.
+    message: This sentence is passive ("completed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 36
+    text: updated for the enhancement to be releas
+    message: This sentence is passive ("updated released") but never says who did it
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 36
     text: " These checklist items _must_ be updated"
     message: Sentences are spaced two ways in this document (23 with two spaces, 6 with one)
     verdict: correct
     note: the KEP spaces sentences both ways; this gap has one space where most have two
+  - rule: agentless-passive
+    line: 40
+    text: documented
+    message: This sentence is passive ("documented") but never says who did it
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 43
     text: '"Implementation History" section is up-t'
     message: Quote marks are written two ways in this document (21 curly, 6 straight)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 44
+    text: created in [kubernetes/website], for pub
+    message: This sentence is passive ("created") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 49
+    text: reviewed and updated every time this enh
+    message: This sentence is passive ("reviewed considered") but never says who did it
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 59
     text: The primary motivation is to address an
     message: This list punctuates differently from the rest (2 in this document)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 64
+    text: made available, in specific versioned pa
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 68
+    text: outlined below, the most major of which
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 70
+    text: derived from the number of supported ver
+    message: This sentence is passive ("derived") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 71
+    text: derived from the number of supported ver
+    message: This sentence is passive ("derived") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 84
@@ -47,6 +97,16 @@ findings:
     line: 84
     text: WG LTS showed that a significant subset
     message: '"WG" is used without an expansion (5 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 90
+    text: extended to 12-14 months.
+    message: This sentence is passive ("extended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 96
+    text: believed viable from an implementation p
+    message: This sentence is passive ("believed") but never says who did it
     verdict: unjudged
   - rule: expletive-construction
     line: 98
@@ -64,20 +124,80 @@ findings:
     text: There are many unknowns about changing t
     message: This list punctuates differently from the rest (2 in this document)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 106
+    text: defined based on time (e.g. 1 year) and
+    message: This sentence is passive ("defined") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 120
     text: CI for 6-7 weeks beyond the 9 months int
     message: '"CI" is used without an expansion (5 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 133
+    text: chosen to allow the oldest kubelet to wo
+    message: This sentence is passive ("chosen") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 134
+    text: treated as a project need orthogonal to
+    message: This sentence is passive ("treated") but never says who did it
     verdict: unjudged
   - rule: article-sound
     line: 136
     text: an n-1 kubectl to work against all suppo
     message: '"an n" takes "a" before that sound'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 143
+    text: added to testgrid.  These are all copies
+    message: This sentence is passive ("added") but never says who did it
+    verdict: unjudged
   - rule: wordy-phrase
     line: 143
     text: In order to support the additional versi
     message: '"in order to" can be said in fewer words'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 145
+    text: adjusted so that they are dropped after
+    message: This sentence is passive ("adjusted dropped") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 146
+    text: added.
+    message: This sentence is passive ("added") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 147
+    text: needed here.
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 156
+    text: deprecated on a slower schedule or backw
+    message: This sentence is passive ("deprecated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 156
+    text: maintained for all branches already, but
+    message: This sentence is passive ("maintained") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 158
+    text: encountered and resolution is able to be
+    message: This sentence is passive ("encountered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 158
+    text: required.
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 158
+    text: specified that oldest release branch CI
+    message: This sentence is passive ("specified turned created") but never says who did it
     verdict: unjudged
   - rule: expletive-construction
     line: 158
@@ -91,10 +211,20 @@ findings:
     message: '"CVE" is used without an expansion (5 such acronyms)'
     verdict: correct
     note: CVE is never spelled out in the proposal
+  - rule: agentless-passive
+    line: 168
+    text: needed as two of our annual releases tod
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
   - rule: unknown-word
     line: 170
     text: bazel fixes.
     message: '"bazel" is not in the dictionary; did you mean "bezel"?'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 176
+    text: supported.  Also update internal documen
+    message: This sentence is passive ("supported") but never says who did it
     verdict: unjudged
   - rule: bare-url-mix
     line: 180
@@ -106,12 +236,27 @@ findings:
     text: "'s lifecycle)"
     message: The quote mark ' here, where the document usually writes ’‘ (2 of 13)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 195
+    text: implemented as of the 1.19.0 release.
+    message: This sentence is passive ("implemented") but never says who did it
+    verdict: unjudged
   - rule: expletive-construction
     line: 197
     text: There is discussion beyond this KEP for
     message: '"There is ..." appears 8 times (limit 3)'
     verdict: correct
     note: '"There is discussion beyond this KEP" opens on an empty there'
+  - rule: agentless-passive
+    line: 199
+    text: considered implemented and stable gradua
+    message: This sentence is passive ("considered documented") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 205
+    text: recognized that this is currently a pain
+    message: This sentence is passive ("recognized") but never says who did it
+    verdict: unjudged
   - rule: expletive-construction
     line: 205
     text: It is recognized that this is currently
@@ -122,6 +267,11 @@ findings:
     line: 213
     text: Unchanged from existing Kubernetes proje
     message: The first sentence repeats the heading "Deprecation policy"
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 224
+    text: planned to be the first release to offic
+    message: This sentence is passive ("planned") but never says who did it
     verdict: unjudged
   - rule: quote-style-consistency
     line: 235
@@ -146,10 +296,20 @@ findings:
     message: '"There is ..." appears 8 times (limit 3)'
     verdict: correct
     note: '"There is already active community resistance" opens on an empty there'
+  - rule: agentless-passive
+    line: 253
+    text: recognized and sub-projects have been se
+    message: This sentence is passive ("recognized set") but never says who did it
+    verdict: unjudged
   - rule: bare-url-mix
     line: 260
     text: https://kubernetes.io/docs/concepts/over
     message: The URL "https://kubernetes.io/docs/concepts/overview/kubernetes-api/#api-versioning" is written bare (37 worded links in this document)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 269
+    text: viewed as orthogonal to this KEP.
+    message: This sentence is passive ("viewed") but never says who did it
     verdict: unjudged
   - rule: bare-url-mix
     line: 278
@@ -160,6 +320,16 @@ findings:
     line: 279
     text: https://kubernetes.io/docs/reference/usi
     message: The URL "https://kubernetes.io/docs/reference/using-api/deprecation-policy/#deprecating-p…" is written bare (37 worded links in this document)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 280
+    text: deprecated away in a time shorter than o
+    message: This sentence is passive ("deprecated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 282
+    text: accomplished in not less than 4 releases
+    message: This sentence is passive ("accomplished") but never says who did it
     verdict: unjudged
   - rule: doubled-word
     line: 282
@@ -176,10 +346,35 @@ findings:
     text: https://github.com/kubernetes/community/
     message: The URL "https://github.com/kubernetes/community/issues/4000" is written bare (37 worded links in this document)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 293
+    text: required anyway before this option could
+    message: This sentence is passive ("required implemented") but never says who did it
+    verdict: unjudged
   - rule: bare-url-mix
     line: 296
     text: https://docs.google.com/document/d/1R31U
     message: The URL "https://docs.google.com/document/d/1R31UmXJGsmb4fT3xZc5qQNf5LVOMOiNaQ0Sou7W6U50/…" is written bare (37 worded links in this document)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 297
+    text: supported for two years (that is, there
+    message: This sentence is passive ("supported") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 301
+    text: extended, which we’ve tried to achieve w
+    message: This sentence is passive ("extended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 307
+    text: required to be added compared to today.
+    message: This sentence is passive ("required added") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 313
+    text: "slowed (e.g.: 4 months), leaving no net"
+    message: This sentence is passive ("slowed") but never says who did it
     verdict: unjudged
   - rule: expletive-construction
     line: 313
@@ -187,3 +382,8 @@ findings:
     message: '"It is ..." appears 8 times (limit 3)'
     verdict: correct
     note: '"It is possible that the cadence is slowed" is an anticipatory it with a that-clause'
+  - rule: agentless-passive
+    line: 314
+    text: "reevaluated (e.g.: Tim St. Clair’s propo"
+    message: This sentence is passive ("reevaluated") but never says who did it
+    verdict: unjudged

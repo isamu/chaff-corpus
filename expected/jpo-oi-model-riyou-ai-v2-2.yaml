@@ -49,18 +49,33 @@ findings:
     message: 「為」と書いています（この文書はふつう「ため」と書く語です。11 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 「おそれのある為」は「行為」の「行」が抜けた原文の誤り（指摘の理由は表記揺れだが、直すべき箇所は同じ）
+  - rule: max-ten
+    line: 231
+    text: 3　本契約に基づく本サービスの利用に関し、乙が第三者から前項に定める権利侵害を理
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 233
     text: 責に帰すことができない事由（ただしこれらに限られない）であり、甲は当該事由に起因
     message: 「責」と書いています（この文書はふつう「責め」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 「甲の責に帰す」、ほかは「責めに帰すべき」
+  - rule: max-sentence-length
+    line: 249
+    text: 第13条（秘密情報の取扱い）
+    message: この文は 227 文字あります（200 文字まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 250
     text: 関わらず、甲または乙が相手方（以下「受領者」という。）に開示等した一切の情報（た
     message: 「関わる」と書いています（この文書はふつう「かかわる」と書く語です。7 箇所のうち 2 箇所が違う）
     verdict: correct
     note: 「締結前後に関わらず」は「にかかわらず」
+  - rule: max-ten
+    line: 276
+    text: 6　本契約が終了した場合、または開示者の指示があった場合は、受領者は、開示者の指
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: missing-final-period
     line: 305
     text: い

@@ -7,6 +7,21 @@ findings:
     message: '"TTS" is used without an expansion (6 such acronyms)'
     verdict: correct
     note: TTS is never expanded on the page
+  - rule: agentless-passive
+    line: 51
+    text: tailored to the partner, their needs, an
+    message: This sentence is passive ("tailored") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 88
+    text: documented in the Staffing repo README](
+    message: This sentence is passive ("documented") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 106
+    text: "needed when:"
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 117
     text: BD
@@ -19,6 +34,16 @@ findings:
     message: This paragraph runs 8 sentences (limit 5)
     verdict: correct
     note: an eight-sentence paragraph
+  - rule: agentless-passive
+    line: 157
+    text: "paused include:"
+    message: This sentence is passive ("paused") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 164
+    text: reversed.
+    message: This sentence is passive ("reversed") but never says who did it
+    verdict: unjudged
   - rule: contraction-consistency
     line: 180
     text: "NB:"
@@ -31,24 +56,74 @@ findings:
     message: "\"can't\" is written \"cannot\" elsewhere in the document"
     verdict: correct
     note: can't beside cannot and are unable in the same item; the page mixes both
+  - rule: agentless-passive
+    line: 184
+    text: needed.
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 190
+    text: committed to unblocking them in a
+    message: This sentence is passive ("committed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 201
+    text: staffed to other projects in the meantim
+    message: This sentence is passive ("staffed") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 208
     text: " - what must change before a future 18F"
     message: '"-" stands in for a dash'
     verdict: correct
     note: a spaced hyphen standing in for a dash
+  - rule: agentless-passive
+    line: 211
+    text: kicked off.
+    message: This sentence is passive ("kicked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 215
+    text: staffed to the work when it restarts. Ad
+    message: This sentence is passive ("staffed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 216
+    text: factored into the timeline and budget af
+    message: This sentence is passive ("factored") but never says who did it
+    verdict: unjudged
   - rule: orthographic-variant
     line: 222
     text: re-start time.
     message: '"re-start" here, where the document usually writes "restart" (1 of 5)'
     verdict: correct
     note: re-start once where the page writes restart
+  - rule: agentless-passive
+    line: 240
+    text: benched while awaiting reassignment) - e
+    message: This sentence is passive ("benched") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 240
     text: " - each team member’s opportunity cost t"
     message: '"-" stands in for a dash'
     verdict: correct
     note: a spaced hyphen standing in for a dash
+  - rule: agentless-passive
+    line: 261
+    text: given feedback and
+    message: This sentence is passive ("given") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 265
+    text: driven to hold to deadlines or productiv
+    message: This sentence is passive ("driven") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 267
+    text: asked to engage in unethical or illegal
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 272
     text: COTS software), etc.
@@ -61,3 +136,8 @@ findings:
     message: "\"do not\" is written \"don't\" elsewhere in the document"
     verdict: correct
     note: do not where the page mostly writes don't
+  - rule: agentless-passive
+    line: 304
+    text: used for other agency
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
