@@ -5,7 +5,8 @@ findings:
     line: 5
     text: ""
     message: 「POINT」の節に数値もコードもリンクもありません（そういう節が 5/14）
-    verdict: unjudged
+    verdict: false-positive
+    note: 記事の要約（POINT）の節で、数値やリンクは本文の節にある
   - rule: repeated-sentence-ending
     line: 7
     text: ニュースなどでも報じられているとおり、近頃、手口が巧妙かつ凶悪化した侵入犯罪が相
@@ -16,17 +17,20 @@ findings:
     line: 44
     text: ""
     message: 「ガラス破り」の節に数値もコードもリンクもありません（そういう節が 5/14）
-    verdict: unjudged
+    verdict: false-positive
+    note: 手口の説明の節で、読み手が持ち帰るのは手口の知識そのもの
   - rule: concrete-evidence-density
     line: 74
     text: ""
     message: 「【在宅・帰宅時の行動】」の節に数値もコードもリンクもありません（そういう節が 5/14）
-    verdict: unjudged
+    verdict: false-positive
+    note: 取るべき行動を並べた節で、数値やリンクが要る内容ではない
   - rule: concrete-evidence-density
     line: 83
     text: ""
     message: 「【住宅の防犯対策】」の節に数値もコードもリンクもありません（そういう節が 5/14）
-    verdict: unjudged
+    verdict: false-positive
+    note: 取るべき対策を並べた節で、数値やリンクが要る内容ではない
   - rule: tari-unpaired
     line: 88
     text: たり、郵便物・新聞などの配達を止めるなどの対応も必要。
@@ -43,7 +47,8 @@ findings:
     line: 97
     text: ""
     message: 「侵入犯罪は個人の不注意を無くして地域力で防止」の節に数値もコードもリンクもありません（そういう節が 5/14）
-    verdict: unjudged
+    verdict: false-positive
+    note: 地域での防犯の考え方を説明する節で、数値やリンクが要る内容ではない
   - rule: weasel-word
     line: 99
     text: 空き巣や強盗などの侵入者は、目星をつけた地域や家の下見を行うことが多いといわれて

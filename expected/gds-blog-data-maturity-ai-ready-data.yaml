@@ -11,7 +11,8 @@ findings:
     line: 11
     text: ""
     message: Section "What is data maturity, and why does it matter?" has no number, code or link (3 of 6 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: a section defining a term; a number or link is not expected
   - rule: max-sentence-length
     line: 19
     text: The purpose of the discovery phase was t
@@ -39,7 +40,8 @@ findings:
     line: 29
     text: ""
     message: Section "Technology moves faster than data projects" has no number, code or link (3 of 6 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: a section explaining the approach taken; it names the standard used (MCP)
   - rule: max-sentence-length
     line: 31
     text: Had the GDS and The National Archives pa

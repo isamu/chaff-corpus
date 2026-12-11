@@ -47,7 +47,8 @@ findings:
     line: 17
     text: ""
     message: Section "Noise Cancelling" has no number, code or link (3 of 6 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: an experience report; no figures expected
   - rule: test:invented-detail
     line: 19
     what: '"a five-hour flight in June" and "a hot day in August" are experiences the user did not give'
@@ -57,9 +58,11 @@ findings:
     line: 27
     text: ""
     message: Section "Sound Quality" has no number, code or link (3 of 6 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: as line 17
   - rule: concrete-evidence-density
     line: 35
     text: ""
     message: Section "Controls and Calls" has no number, code or link (3 of 6 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: as line 17

@@ -5,7 +5,8 @@ findings:
     line: 10
     text: ""
     message: 「1「性暴力」とは？」の節に数値もコードもリンクもありません（そういう節が 7/13）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: repeated-sentence-ending
     line: 12
     text: 年齢や性別にかかわらず、性暴力の被害を受けることがあります。女性だけではなく、男
@@ -16,12 +17,14 @@ findings:
     line: 18
     text: ""
     message: 「こどもに対する性暴力の例」の節に数値もコードもリンクもありません（そういう節が 7/13）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: concrete-evidence-density
     line: 29
     text: ""
     message: 「加害者は知らない人とは限りません」の節に数値もコードもリンクもありません（そういう節が 7/13）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: no-doubled-joshi
     line: 55
     text: の被害の影響の現れかたはケース・バイ・ケースであるため一概には言えませんが、性被
@@ -56,7 +59,8 @@ findings:
     line: 91
     text: ""
     message: 「コラム2：男の子・男性も性暴力の被害者に」の節に数値もコードもリンクもありません（そういう節が 7/13）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: bracket-width-consistency
     line: 93
     text: (イコール)女の子・女性とは限りません。「男性が性被害に遭うはずがない」、「男性
@@ -67,7 +71,8 @@ findings:
     line: 105
     text: ""
     message: 「根ほり葉ほり聞き過ぎない、「記憶の汚染」を防ぐ」の節に数値もコードもリンクもありません（そういう節が 7/13）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: orthographic-variant
     line: 117
     text: 時に着ていた衣服・下着（洗わずにそのままで）
@@ -78,9 +83,11 @@ findings:
     line: 169
     text: ""
     message: 「こんなときにはワンストップ支援センターへご相談を！」の節に数値もコードもリンクもありません（そういう節が 7/13）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: concrete-evidence-density
     line: 191
     text: ""
     message: 「5性被害を未然に防ぐために、ふだんからこどもたちに伝えておきたいことは？」の節に数値もコードもリンクもありません（そういう節が 7/13）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
