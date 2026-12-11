@@ -101,10 +101,10 @@ findings:
     message: '"misrepresenation" is not in the dictionary; did you mean "misrepresentation"?'
     verdict: correct
     note: a typo for misrepresentation
-  - rule: max-sentence-length
+  - rule: max-paragraph-length
     line: 43
     text: The Federal Trade Commission Act [sectio
-    message: This sentence runs 299 words (limit 60)
+    message: This paragraph runs 23 sentences (limit 12)
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 43
@@ -157,11 +157,6 @@ findings:
     line: 65
     text: We held that Congress had described its
     message: This sentence runs 65 words (limit 60)
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 67
-    text: To summarize and conclude upon this poin
-    message: This sentence runs 156 words (limit 60)
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 67

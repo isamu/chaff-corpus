@@ -18,11 +18,6 @@ findings:
     verdict: correct
   - rule: max-kanji-continuous
     line: 5
-    text: 1997年３月日商岩井㈱（現双日㈱）、澄江燐業化工鳳麓有限責任公司（中国）、澄江
-    message: 「澄江燐業化工鳳麓有限責任公司」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 5
     text: 2002年12月名古屋証券取引所、札幌証券取引所上場廃止。2003年４月大阪証券
     message: 「札幌証券取引所上場廃止」は漢字が 11 字続いています（10 字まで）
     verdict: unjudged
@@ -60,6 +55,11 @@ findings:
     note: the topic (は) carries to the final predicate of the sentence, past the limit
   - rule: unbalanced-bracket
     line: 17
+    text: ）労働組合の状況　当社の労働組合は日本化学工業労働組合と称し、本社及び工場ごとに
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: correct
+  - rule: unbalanced-bracket
+    line: 17
     text: ）提出会社の状況   2021年３月31日現在従業員数（人）平均年齢（歳）平均勤
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
@@ -68,20 +68,15 @@ findings:
     text: ）連結会社の状況 2021年３月31日現在セグメントの名称従業員数（人）化学品事
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 17
-    text: ）労働組合の状況　当社の労働組合は日本化学工業労働組合と称し、本社及び工場ごとに
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: correct
-  - rule: agentless-passive
-    line: 21
-    text: れ、関東珪曹硝子株式会社での製品の生産を終了させ、会社を解散することにいたしまし
-    message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
   - rule: agentless-passive
     line: 21
     text: れ、第１四半期連結会計期間は大幅に景気が悪化しました。第２四半期以降は経済活動の
     message: この文は「制限され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: れ、関東珪曹硝子株式会社での製品の生産を終了させ、会社を解散することにいたしまし
+    message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 21
@@ -159,7 +154,7 @@ findings:
     note: the topic (は) stands far from its predicate, over the limit
   - rule: unbalanced-bracket
     line: 21
-    text: ）経営環境並びに優先的に対処すべき事業上及び財務上の課題当社グループを取り巻く事
+    text: ）中期経営計画前中期経営計画は2020年３月期が最終年度で、通常では当連結会計年
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
@@ -174,7 +169,7 @@ findings:
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 21
-    text: ）中期経営計画前中期経営計画は2020年３月期が最終年度で、通常では当連結会計年
+    text: ）経営環境並びに優先的に対処すべき事業上及び財務上の課題当社グループを取り巻く事
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: agentless-passive
@@ -200,12 +195,12 @@ findings:
     verdict: unjudged
   - rule: orthographic-variant
     line: 25
-    text: および原料を購入している国又は地域で新型コロナウイルス等の感染症の拡大が長期化し
+    text: および信用の低下等により、当社グループの財政状態及び経営成績等に影響を及ぼす可能
     message: 「および」と書いています（この文書はふつう「及び」と書く語です。115 箇所のうち 3 箇所が違う）
     verdict: unjudged
   - rule: orthographic-variant
     line: 25
-    text: および信用の低下等により、当社グループの財政状態及び経営成績等に影響を及ぼす可能
+    text: および原料を購入している国又は地域で新型コロナウイルス等の感染症の拡大が長期化し
     message: 「および」と書いています（この文書はふつう「及び」と書く語です。115 箇所のうち 3 箇所が違う）
     verdict: unjudged
   - rule: orthographic-variant
@@ -233,14 +228,14 @@ findings:
     verdict: unjudged
   - rule: repeated-sentence-ending
     line: 29
-    text: 当連結会計年度における研究開発活動は、電子・電池材料、高機能性無機・有機化学品な
-    message: 「〜おります」で終わる文が 11 文続いています（2 文まで）
-    verdict: correct
-  - rule: repeated-sentence-ending
-    line: 29
     text: 半導体製造設備向けの高性能ケミカルフィルターの開発を継続して行っております。その
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
     verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 29
+    text: 当連結会計年度における研究開発活動は、電子・電池材料、高機能性無機・有機化学品な
+    message: 「〜おります」で終わる文が 11 文続いています（2 文まで）
+    verdict: correct
   - rule: topic-predicate-distance
     line: 29
     text: 当連結会計年度における研究開発活動は、電子・電池材料、高機能性無機・有機化学品な
@@ -395,17 +390,27 @@ findings:
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 121
+    text: ）退職給付に係る会計処理の方法①退職給付見込額の期間帰属方法　退職給付債務の算定
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 121
+    text: ）連結キャッシュ・フロー計算書における資金の範囲　手許現金、随時引き出し可能な預
+    message: 「(」を「）」で閉じています（全角と半角が違います）
+    verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 121
     text: ）重要なヘッジ会計の方法①ヘッジ会計の方法　繰延ヘッジ処理を採用しております。な
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 121
-    text: ）重要な引当金の計上基準①貸倒引当金　債権の貸倒れによる損失に備えるため、一般債
+    text: ）重要な外貨建の資産又は負債の本邦通貨への換算の基準  外貨建金銭債権債務は、連
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 121
-    text: ）重要な外貨建の資産又は負債の本邦通貨への換算の基準  外貨建金銭債権債務は、連
+    text: ）重要な引当金の計上基準①貸倒引当金　債権の貸倒れによる損失に備えるため、一般債
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
@@ -416,15 +421,5 @@ findings:
   - rule: unbalanced-bracket
     line: 121
     text: ）重要な資産の評価基準及び評価方法①有価証券その他有価証券時価のあるもの　連結決
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 121
-    text: ）退職給付に係る会計処理の方法①退職給付見込額の期間帰属方法　退職給付債務の算定
-    message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
-  - rule: unbalanced-bracket
-    line: 121
-    text: ）連結キャッシュ・フロー計算書における資金の範囲　手許現金、随時引き出し可能な預
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged

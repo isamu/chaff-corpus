@@ -94,12 +94,6 @@ findings:
     text: could possibly go between
     message: This sentence stacks 2 hedges ("could, possibly")
     verdict: unjudged
-  - rule: max-sentence-length
-    line: 83
-    text: (In fact, if you’re really getting into
-    message: This sentence runs 47 words (limit 45)
-    verdict: false-positive
-    note: two sentences inside one parenthesis are counted as one; each sentence alone is under the limit
   - rule: hyphen-as-dash
     line: 99
     text: " -- and, more importantly, it’s not a"
