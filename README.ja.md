@@ -210,6 +210,8 @@ yarn run-corpus --only q3-report,rouki --jobs 2 --offline
 
 固定版の chaffjs は `package.json` に書いた版そのものです。chaff は利用者と同じくコマンドラインで、文書のジャンル
 （`--genre`）を指定し、実験的なルールも有効にし、言語は `chaff.yaml` で指定して実行します。
+`CHAFF_IGNORE_MEASURED_OFFS=1` を付けるので、lab がこの判定から測ってジャンルごとに止めたルールも動きます。止めたままだと、
+止めた根拠の指摘が出なくなり、`--resolve` がその判定を「出なくなった」として消してしまうからです。
 
 ## chaff のリリースへの追従
 

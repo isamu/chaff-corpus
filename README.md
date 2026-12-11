@@ -213,7 +213,9 @@ yarn run-corpus --only q3-report,rouki --jobs 2 --offline
 ```
 
 The pinned chaffjs is the exact version in `package.json`. chaff runs each document as a user would: the command line,
-with the document's genre (`--genre`), the experimental rules on, and its language given in a `chaff.yaml`.
+with the document's genre (`--genre`), the experimental rules on, and its language given in a `chaff.yaml`. It sets
+`CHAFF_IGNORE_MEASURED_OFFS=1`, so a rule lab measured off for a genre from these verdicts still runs: otherwise the off
+would hide the findings it was measured from, and `--resolve` would remove their verdicts as gone.
 
 ## Following chaff releases
 

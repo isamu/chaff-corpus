@@ -14,6 +14,9 @@ const run = promisify(execFile);
 const CHAFF_TIMEOUT_MS = 10 * 60 * 1000;
 const OUTPUT_LIMIT_BYTES = 64 * 1024 * 1024;
 
+/** Set to 1, chaff ignores the offs lab's `yarn rules:measure --apply` measured from this corpus's verdicts. */
+export const IGNORE_MEASURED_OFFS_ENV = "CHAFF_IGNORE_MEASURED_OFFS";
+
 /** The chaffjs package a run uses: its folder and version. */
 export type ChaffPackage = { readonly dir: string; readonly version: string; readonly bin: string };
 
@@ -48,7 +51,11 @@ export const prepareWorkDir = (workDir: string, languages: readonly string[]): v
     writeFileSync(join(dir, "chaff.yaml"), `language: ${language}\n`);
   });
 
-/** chaff's findings on one document, every rule of its genre on, experimental ones included. workDir is prepareWorkDir's. */
+/**
+ * chaff's findings on one document, every rule of its genre on, experimental ones included, and the offs lab measured
+ * from these verdicts ignored: an off would hide the findings it was measured from, and --resolve would drop their verdicts
+ * as gone. workDir is prepareWorkDir's.
+ */
 export const runChaff = async (chaff: ChaffPackage, workDir: string, meta: Meta, text: string): Promise<Finding[]> => {
   const dir = join(workDir, meta.language);
   const file = `${meta.id}${EXTENSION[meta.format]}`;
@@ -56,7 +63,7 @@ export const runChaff = async (chaff: ChaffPackage, workDir: string, meta: Meta,
   writeFileSync(join(dir, file), text);
   const args = [chaff.bin, "--genre", meta.genre, "--experimental", "--no-guide", "--sarif", sarifPath, file];
   try {
-    await run(process.execPath, args, { cwd: dir, timeout: CHAFF_TIMEOUT_MS, maxBuffer: OUTPUT_LIMIT_BYTES, env: { ...process.env, NO_COLOR: "1" } });
+    await run(process.execPath, args, { cwd: dir, timeout: CHAFF_TIMEOUT_MS, maxBuffer: OUTPUT_LIMIT_BYTES, env: { ...process.env, NO_COLOR: "1", [IGNORE_MEASURED_OFFS_ENV]: "1" } });
   } catch (error) {
     if (!existsSync(sarifPath)) throw new Error(`chaff failed on ${meta.id}: ${error instanceof Error ? error.message : String(error)}`);
   }
