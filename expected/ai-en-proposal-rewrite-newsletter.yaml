@@ -25,6 +25,11 @@ findings:
     message: '"More timely" and other bold labels open 3 list items (3 needed)'
     verdict: correct
     note: catalog E18 (bold labels, en); the draft had none; found by chaffjs 0.47.0
+  - rule: agentless-passive
+    line: 26
+    text: opened and read in full.
+    message: This sentence is passive ("opened") but never says who did it
+    verdict: unjudged
   - rule: closing-cliche
     line: 33
     text: We would welcome any feedback on this pr

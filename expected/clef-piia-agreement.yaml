@@ -6,6 +6,21 @@ findings:
     text: “Company”), and the undersigned individu
     message: Quote marks are written two ways in this document (8 curly, 12 straight)
     verdict: correct
+  - rule: max-sentence-length
+    line: 9
+    text: Employee agrees that, during the term of
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: Employee understands that "Proprietary I
+    message: This sentence runs 95 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 9
+    text: The term “Proprietary Information” shall
+    message: This sentence runs 262 words (limit 60)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 11
     text: "'s Proprietary Information, other than i"
@@ -16,6 +31,46 @@ findings:
     text: "'s agreement with such third party)."
     message: The quote mark ' here, where the document usually writes ’‘ (4 of 53)
     verdict: correct
+  - rule: max-sentence-length
+    line: 17
+    text: All Inventions created or prepared by Em
+    message: This sentence runs 99 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 17
+    text: Employee understands that “Inventions” m
+    message: This sentence runs 106 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 19
+    text: If, in the course of Employee’s employme
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 21
+    text: Should the Company be unable to secure E
+    message: This sentence runs 97 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 33
+    text: Employee agrees to return promptly to th
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 41
+    text: Employee agrees that during the term of
+    message: This sentence runs 82 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 43
+    text: Employee agrees that during the term of
+    message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 53
+    text: Without limiting the generality of the f
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: pseudo-heading
     line: 78
     text: "**EMPLOYEE'S DISCLOSURE**"
@@ -27,6 +82,11 @@ findings:
     text: "'S DISCLOSURE**"
     message: The quote mark ' here, where the document usually writes ’‘ (4 of 53)
     verdict: correct
+  - rule: max-sentence-length
+    line: 82
+    text: Except as set forth below, Employee ackn
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
   - rule: pseudo-heading
     line: 126
     text: "**TERMINATION CERTIFICATE CONCERNING**"
@@ -39,6 +99,16 @@ findings:
     message: The bold line "COMPANY PROPRIETARY INFORMATION" stands in for a heading
     verdict: correct
     note: the second line of the same Schedule B title; a heading split over two bold lines
+  - rule: max-sentence-length
+    line: 130
+    text: This is to certify that I, the undersign
+    message: This sentence runs 74 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 134
+    text: I further certify that I have reviewed t
+    message: This sentence runs 90 words (limit 60)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 134
     text: "'s rights under the Agreement."

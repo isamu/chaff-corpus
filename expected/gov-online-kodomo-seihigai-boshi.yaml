@@ -1,12 +1,27 @@
 id: gov-online-kodomo-seihigai-boshi
 chaff: 0.36.0
 findings:
+  - rule: concrete-evidence-density
+    line: 10
+    text: ""
+    message: 「1「性暴力」とは？」の節に数値もコードもリンクもありません（そういう節が 7/13）
+    verdict: unjudged
   - rule: repeated-sentence-ending
     line: 12
     text: 年齢や性別にかかわらず、性暴力の被害を受けることがあります。女性だけではなく、男
     message: 「〜あります」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
     note: 「〜あります」で終わる文が三つ続く
+  - rule: concrete-evidence-density
+    line: 18
+    text: ""
+    message: 「こどもに対する性暴力の例」の節に数値もコードもリンクもありません（そういう節が 7/13）
+    verdict: unjudged
+  - rule: concrete-evidence-density
+    line: 29
+    text: ""
+    message: 「加害者は知らない人とは限りません」の節に数値もコードもリンクもありません（そういう節が 7/13）
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 55
     text: の被害の影響の現れかたはケース・バイ・ケースであるため一概には言えませんが、性被
@@ -37,15 +52,35 @@ findings:
     message: この文は 216 文字あります（160 文字まで）
     verdict: correct
     note: 216 字の一文
+  - rule: concrete-evidence-density
+    line: 91
+    text: ""
+    message: 「コラム2：男の子・男性も性暴力の被害者に」の節に数値もコードもリンクもありません（そういう節が 7/13）
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 93
     text: (イコール)女の子・女性とは限りません。「男性が性被害に遭うはずがない」、「男性
     message: 括弧を「(」と書いています（この文書はふつう「（」。62 箇所のうち 2 箇所が違う）
     verdict: correct
     note: 「(イコール)」だけ半角の括弧
+  - rule: concrete-evidence-density
+    line: 105
+    text: ""
+    message: 「根ほり葉ほり聞き過ぎない、「記憶の汚染」を防ぐ」の節に数値もコードもリンクもありません（そういう節が 7/13）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 117
     text: 時に着ていた衣服・下着（洗わずにそのままで）
     message: 「時」と書いています（この文書はふつう「とき」と書く語です。8 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 「遭った時」と、ほかの「とき」が混ざる
+  - rule: concrete-evidence-density
+    line: 169
+    text: ""
+    message: 「こんなときにはワンストップ支援センターへご相談を！」の節に数値もコードもリンクもありません（そういう節が 7/13）
+    verdict: unjudged
+  - rule: concrete-evidence-density
+    line: 191
+    text: ""
+    message: 「5性被害を未然に防ぐために、ふだんからこどもたちに伝えておきたいことは？」の節に数値もコードもリンクもありません（そういう節が 7/13）
+    verdict: unjudged

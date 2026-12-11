@@ -79,6 +79,11 @@ findings:
     message: The quote mark ' here, where the document usually writes ’‘ (2 of 8)
     verdict: correct
     note: straight apostrophe in "doesn't" where the post mostly uses curly ones
+  - rule: concrete-evidence-density
+    line: 112
+    text: ""
+    message: Section "Enforce a rigid schedule" has no number, code or link (3 of 7 sections)
+    verdict: unjudged
   - rule: doubled-word
     line: 121
     text: make sure that stories are written down
@@ -145,6 +150,11 @@ findings:
     message: This sentence runs 45 words (limit 40)
     verdict: correct
     note: 45-word sentence
+  - rule: concrete-evidence-density
+    line: 165
+    text: ""
+    message: Section "The surprise pivot" has no number, code or link (3 of 7 sections)
+    verdict: unjudged
   - rule: wordy-phrase
     line: 167
     text: In order to demonstrate the value of agi
@@ -157,3 +167,8 @@ findings:
     message: '"It is ..." appears 4 times (limit 3)'
     verdict: correct
     note: '"It is important that you coach"'
+  - rule: concrete-evidence-density
+    line: 180
+    text: ""
+    message: Section "Things that can go wrong" has no number, code or link (3 of 7 sections)
+    verdict: unjudged

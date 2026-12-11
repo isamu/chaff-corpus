@@ -26,6 +26,11 @@ findings:
     text: このたび，第177回国会（常会）において成立した「海外の美術品等の我が国における
     message: 一文だけの段落が 5 個続いています（4 個まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 28
+    text: れました。
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: bracket-nesting
     line: 28
     text: また，法の施行に伴い，「海外の美術品等の我が国における公開の促進に関する法律施行

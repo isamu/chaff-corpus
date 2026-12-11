@@ -17,6 +17,11 @@ findings:
     text: STEAM教育支援補助教材を公開
     message: 「STEAM」が説明なしで使われています（説明のない略語 3 個）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 17
+    text: れます
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 32
     text: 4月号では「国語科」と「社会科」におけるワーキンググループの検討事項を分かりやす
@@ -47,6 +52,11 @@ findings:
     text: このたび、掲載中の動画シリーズ「ともにキヅク社会」をより活用いただくため、小学校
     message: この文は 82 文字あります（70 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 129
+    text: れます。法務省HP上のQ＆A形式の解説資料には、学校教育に関してはどのようなもの
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 129
     text: 法務省HP上のQ＆A形式の解説資料には、学校教育に関してはどのようなものが「監護
@@ -74,13 +84,18 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 172
-    text: (日)に科学技術週間を実施します！
+    text: (月)～4月19日(日)に科学技術週間を実施します！
     message: 括弧を「(」と書いています（この文書はふつう「（」。63 箇所のうち 5 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 172
-    text: (月)～4月19日(日)に科学技術週間を実施します！
+    text: (日)に科学技術週間を実施します！
     message: 括弧を「(」と書いています（この文書はふつう「（」。63 箇所のうち 5 箇所が違う）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 173
+    text: れますので、ぜひ足を運んでみてください。
+    message: この文は「実施され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: orthographic-variant
     line: 174

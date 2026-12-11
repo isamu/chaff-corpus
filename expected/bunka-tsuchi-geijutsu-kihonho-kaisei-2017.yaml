@@ -1,6 +1,11 @@
 id: bunka-tsuchi-geijutsu-kihonho-kaisei-2017
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 43
+    text: れました。
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 43
     text: 第193回国会（常会）において成立した「文化芸術振興基本法の一部を改正する法律」

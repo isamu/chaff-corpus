@@ -8,6 +8,11 @@ findings:
     verdict: false-positive
     needs: reading
     note: a standing instruction in a caution checklist (whenever such a mail arrives); a deadline does not apply; a standing instruction for whenever such a mail arrives is told from a one-off request only by meaning
+  - rule: agentless-passive
+    line: 30
+    text: れていますか
+    message: この文は「管理され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 46
     text: (代表)

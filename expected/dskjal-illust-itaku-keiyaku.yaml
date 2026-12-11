@@ -23,6 +23,11 @@ findings:
     message: 「予め」は ひらがなで書くのが読みやすいです
     verdict: correct
     note: the same document writes あらかじめ in 第１１条
+  - rule: max-ten
+    line: 83
+    text: 前条の許諾は、独占的なものとし、甲は、乙以外の第三者に対し、（１）印刷物における
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: requirement-smell
     line: 105
     text: 等を乙に申し出て、乙の指示を受けなければならない。

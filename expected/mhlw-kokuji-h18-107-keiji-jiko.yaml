@@ -11,6 +11,11 @@ findings:
     text: 療担基準に基づき厚生労働大臣が定める掲示事項等
     message: 「療担基準」を、21 行目の定義より前で使っています
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 17
+    text: 保険医療機関及び保険医療養担当規則(昭和三十二年厚生省令第十五号)第二条の六、第
+    message: この文は 450 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: dangling-reference
     line: 23
     text: 第1章第2部第1節に規定する入院基本料に関する事項
@@ -23,13 +28,13 @@ findings:
     verdict: unjudged
   - rule: dangling-reference
     line: 45
-    text: 第二条第四号及び第五号に掲げるもの
-    message: 「第二条第四号」（番地 2.1.4）はこの文書にありません
+    text: 第五号に掲げるもの
+    message: 「第五号」（番地 2.1.5）はこの文書にありません
     verdict: unjudged
   - rule: dangling-reference
     line: 45
-    text: 第五号に掲げるもの
-    message: 「第五号」（番地 2.1.5）はこの文書にありません
+    text: 第二条第四号及び第五号に掲げるもの
+    message: 「第二条第四号」（番地 2.1.4）はこの文書にありません
     verdict: unjudged
   - rule: dangling-reference
     line: 49
@@ -53,11 +58,6 @@ findings:
     verdict: unjudged
   - rule: dangling-reference
     line: 69
-    text: 第三条の二の規定に基づき光ディスク等を用いた請求を行っている保険医療機関(同令附
-    message: 「第三条の二」（番地 3-2）はこの文書にありません
-    verdict: unjudged
-  - rule: dangling-reference
-    line: 69
     text: 第三条の五第一項又は第四条第一項若しくは第二項の規定に基づき書面による請求を行う
     message: 「第三条の五第一項」（番地 3-5.1）はこの文書にありません
     verdict: unjudged
@@ -65,6 +65,11 @@ findings:
     line: 69
     text: 第三条の四第一項、第三条の五第一項又は第四条第一項若しくは第二項の規定に基づき書
     message: 「第三条の四第一項」（番地 3-4.1）はこの文書にありません
+    verdict: unjudged
+  - rule: dangling-reference
+    line: 69
+    text: 第三条の二の規定に基づき光ディスク等を用いた請求を行っている保険医療機関(同令附
+    message: 「第三条の二」（番地 3-2）はこの文書にありません
     verdict: unjudged
   - rule: dangling-reference
     line: 123
@@ -116,6 +121,16 @@ findings:
     text: インスリン製剤、ヒト成長ホルモン剤、遺伝子組換え活性型血液凝固第Ⅶ因子製剤、乾燥
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 279
+    text: インスリン製剤、ヒト成長ホルモン剤、遺伝子組換え活性型血液凝固第Ⅶ因子製剤、乾燥
+    message: この文は 2081 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 291
+    text: エブリスディドライシロップ六〇mg、シアリス錠五mg、シアリス錠一〇mg、シアリ
+    message: この文は 424 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: undefined-acronym
     line: 291
     text: HD、グラアルファ配合点眼液、ゾキンヴィカプセル五〇mg、ゾキンヴィカプセル七五
@@ -131,6 +146,11 @@ findings:
     text: ODフィルム二五mg、バイアグラODフィルム五〇mg、ガニレスト皮下注〇・二五m
     message: 「OD」が説明なしで使われています（説明のない略語 7 個）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 297
+    text: アルプラゾラム、エスタゾラム、エチゾラム、オキシコドン塩酸塩、オキシコドン塩酸塩
+    message: この文は 350 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: dangling-reference
     line: 317
     text: 第2章第13部区分番号N000に掲げる歯科矯正診断料の規定により別に厚生労働大臣
@@ -140,6 +160,11 @@ findings:
     line: 319
     text: 第2章第13部区分番号N000に掲げる歯科矯正診断料の規定により別に厚生労働大臣
     message: 「第2章」（番地 ch2）はこの文書にありません
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 319
+    text: 二　歯科点数表の第2章第13部区分番号N000に掲げる歯科矯正診断料の規定により
+    message: この文は 966 文字あります（300 文字まで）
     verdict: unjudged
   - rule: no-nakaguro-parallel
     line: 319
@@ -158,11 +183,6 @@ findings:
     verdict: unjudged
   - rule: dangling-reference
     line: 367
-    text: 第三条の二の規定に基づき光ディスク等を用いた請求を行っている保険薬局(同令附則第
-    message: 「第三条の二」（番地 3-2）はこの文書にありません
-    verdict: unjudged
-  - rule: dangling-reference
-    line: 367
     text: 第三条の五第一項又は第四条第一項若しくは第二項の規定に基づき書面による請求を行う
     message: 「第三条の五第一項」（番地 3-5.1）はこの文書にありません
     verdict: unjudged
@@ -170,6 +190,16 @@ findings:
     line: 367
     text: 第三条の四第一項、第三条の五第一項又は第四条第一項若しくは第二項の規定に基づき書
     message: 「第三条の四第一項」（番地 3-4.1）はこの文書にありません
+    verdict: unjudged
+  - rule: dangling-reference
+    line: 367
+    text: 第三条の二の規定に基づき光ディスク等を用いた請求を行っている保険薬局(同令附則第
+    message: 「第三条の二」（番地 3-2）はこの文書にありません
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 381
+    text: (平一八厚労告五〇一・平一八厚労告六四七・平一九厚労告三八・平一九厚労告四四・平
+    message: この文は 1314 文字あります（300 文字まで）
     verdict: unjudged
   - rule: no-nakaguro-parallel
     line: 381

@@ -1,6 +1,11 @@
 id: da-priority-policy-program
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 7
+    text: れました。
+    message: この文は「決定され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: undefined-acronym
     line: 27
     text: DX基盤強化

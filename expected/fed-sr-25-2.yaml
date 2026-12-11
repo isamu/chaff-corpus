@@ -43,6 +43,16 @@ findings:
     message: This sentence runs 22 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's body
+  - rule: agentless-passive
+    line: 29
+    text: adopted in 2003, particularly in light o
+    message: This sentence is passive ("adopted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 29
+    text: enacted into law.  The importance of col
+    message: This sentence is passive ("enacted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 29
     text: Generally, to fulfill the CIP Rule’s ide
@@ -67,6 +77,11 @@ findings:
     message: This sentence runs 62 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's body
+  - rule: agentless-passive
+    line: 31
+    text: delegated to FinCEN.  Based on FinCEN’s
+    message: This sentence is passive ("delegated") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 31
     text: Based on FinCEN’s analysis of Bank Secre
@@ -85,6 +100,11 @@ findings:
     message: This sentence runs 36 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's body
+  - rule: agentless-passive
+    line: 33
+    text: sent via the Federal Reserve Board’s pub
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 33
     text: Questions concerning this SR letter or t
@@ -139,6 +159,11 @@ findings:
     message: This sentence runs 42 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's notes
+  - rule: agentless-passive
+    line: 57
+    text: defined at 31 CFR 1020.100(a) and (b), r
+    message: This sentence is passive ("defined") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 63
     text: Regarding credit card accounts, the CIP

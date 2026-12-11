@@ -126,18 +126,33 @@ findings:
     message: The bold line "Business result" stands in for a heading
     verdict: correct
     note: a bold line alone naming one part of the example result, heading its list
+  - rule: quote-style-consistency
+    line: 186
+    text: ’s creation.
+    message: The quote mark ’ here, where the document usually writes ' (4 of 82)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 188
     text: OKR? a key investment theme? etc.).
     message: '"OKR" is used without an expansion (27 such acronyms)'
     verdict: correct
     note: OKR is never spelled out and is not on chaff's common-acronym list
+  - rule: quote-style-consistency
+    line: 190
+    text: ’s velocity in delivering results if we
+    message: The quote mark ’ here, where the document usually writes ' (4 of 82)
+    verdict: unjudged
   - rule: pseudo-heading
     line: 192
     text: "**Team member’s direct contribution**"
     message: The bold line "Team member’s direct contribution" stands in for a heading
     verdict: correct
     note: a bold line alone naming one part of the example result, heading its list
+  - rule: quote-style-consistency
+    line: 192
+    text: ’s direct contribution**
+    message: The quote mark ’ here, where the document usually writes ' (4 of 82)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 194
     text: DRI for the global cross functional team
@@ -176,6 +191,11 @@ findings:
     line: 223
     text: Please be sure that the promotion docume
     message: "\"Please be sure that the promotion document has \"comment\" access enabled to 'GitLab' to ensure the review and approval process is not delayed.\" opens with a verb; the other items in this list open with a noun phrase (1 of 3)"
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 262
+    text: ’s manager, skip level, etc.)
+    message: The quote mark ’ here, where the document usually writes ' (4 of 82)
     verdict: unjudged
   - rule: max-sentence-length
     line: 264
@@ -405,6 +425,26 @@ findings:
     line: 645
     text: "[This job aid](https://docs.google.com/d"
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 645
+    text: ” a supervisory organization is needed i
+    message: The quote mark ” here, where the document usually writes " (4 of 42)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 645
+    text: ” created.  Even if their management lev
+    message: The quote mark ” here, where the document usually writes " (4 of 42)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 645
+    text: “Manager” a supervisory organization is
+    message: The quote mark “ here, where the document usually writes " (4 of 42)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 645
+    text: “supervisory organization” created.  Eve
+    message: The quote mark “ here, where the document usually writes " (4 of 42)
     verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 645

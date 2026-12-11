@@ -7,3 +7,38 @@ findings:
     message: 見出し「一」の深さが 2 から 4 へ飛んでいます（3 のはず）
     verdict: correct
     note: "青空文庫's markup gives each kind of heading a fixed level (the scene heading, 中見出し, is h4), so the page goes from the author line (h2) to h4 with no h3: a level chosen by kind, not depth, which is what the rule's why describes; the rule exempts only the first heading, and the fed-ca/fed-sr letters' h3 to h5 Notes: is judged correct the same way"
+  - rule: repeated-sentence-ending
+    line: 299
+    text: そこで、おれは、東京へ帰つたらなんて云はずに、今、これから、あなたの部屋へ行つて
+    message: 「〜みた」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 365
+    text: 一体、お前に限らないが、お前の家の人達は、お母さんにしろ、姉さんにしろ、お孝ちや
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 573
+    text: せめて、枕もとで、例へば女学生の歌ふやうな歌でもいい、さういふ歌の声で、何時とは
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 577
+    text: 何でもいい、早く夜が明けてくれ、空はなるだけ明るく、夢はなるだけ深く、かう心に祈
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 585
+    text: と思つたのは瞬間で、だんだん耳がはつきりして来るにつれて、つまり、お前がおれの枕
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 589
+    text: 蓄音機がもう一度「スーヴニール」を繰り返してゐる間、おれは、おれたちの幸福につい
+    message: 「〜考へた」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 597
+    text: それは、大きな罪を犯した後の、自責にも似た心の動揺だ。恐ろしい悔恨だ。みじめな自
+    message: 「〜だ」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged

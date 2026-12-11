@@ -21,6 +21,11 @@ findings:
     text: 吸収合併法人、新設合併法人及び吸収分割承継法人における簡易課税制度の適用について
     message: 「吸収合併法人」を、150 行目の定義より前で使っています
     verdict: correct
+  - rule: agentless-passive
+    line: 78
+    text: れ、その税相当額が順次価格に織り込まれて転嫁され、最終的には消費者が負担すること
+    message: この文は「課税され 転嫁され 予定され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 78
     text: 消費税は、消費税法（昭和63年法律第108号）に基づき、製造、卸売、小売等の各取
@@ -30,6 +35,11 @@ findings:
     line: 80
     text: 消費税の納税義務者は、国内において課税資産の譲渡等を行った事業者（注1）等とされ
     message: この文は 147 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 82
+    text: られている。事業者は、(4)で後述する一部の場合等を除いて、基準期間（注2）にお
+    message: この文は「設けられ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 82
@@ -50,6 +60,11 @@ findings:
     line: 118
     text: の事業の課税売上高の割合が全体の課税売上高の90％超となっている事業者を対象とし
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 122
+    text: れた。また、消費税率は、26年4月に4％（消費税及び地方消費税（注4）の税率5％
+    message: この文は「行われ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 122
@@ -86,6 +101,11 @@ findings:
     text: また、新設合併とは、2以上の法人がする合併であって、被合併法人の事業の全部を合併
     message: 接続詞で始まる段落が 3 続いています（2 まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 164
+    text: れていない。
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 164
     text: このように、新設分割があった場合には、分割法人の基準期間に対応する期間における課
@@ -120,6 +140,11 @@ findings:
     line: 174
     text: 24年報告の後、みなし仕入率の見直しは行われているが、簡易課税制度の適用の可否の
     message: 「は」で出した主題から述語まで 150 字あります（80 字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 176
+    text: られている。
+    message: この文は「用いられ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 176
@@ -170,6 +195,11 @@ findings:
     line: 210
     text: そして、延べ141法人のうち、推計消費税差額を算出可能（注8）な延べ116法人に
     message: この文は 218 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 214
+    text: れているなどしており、推計消費税差額を算出できるものである。
+    message: この文は「添付され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 238
@@ -231,6 +261,11 @@ findings:
     text: 簡易課税制度の適用については、原則として、基準期間における課税売上高により適用の
     message: この文は 141 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 272
+    text: れることとなっている。
+    message: この文は「免除される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 280
     text: の日の2年前の日の前日から同日以後1年を経過する日までに終了した判定対象者の事業
@@ -245,6 +280,11 @@ findings:
     line: 292
     text: "#### ア　基準期間がない法人について、判定対象者の基準期間に相当する期間にお"
     message: 見出し「ア　基準期間がない法人について、判定対象者の基準期間に相当する期間における課税売上高を用いた場合の簡易課税制度の適用」は 57 文字あります（50 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 294
+    text: られた。
+    message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 294
@@ -281,6 +321,11 @@ findings:
     text: 延べ48法人　　特定期間における課税売上高が5000万円を超えているかどうかにつ
     message: この文は 169 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 328
+    text: られており、原則として、基準期間における課税売上高が5000万円以下である課税期
+    message: この文は「設けられ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 328
     text: 簡易課税制度で用いるみなし仕入率については、個々の事業者においては、みなし仕入率
@@ -311,6 +356,11 @@ findings:
     text: 24年報告の後、みなし仕入率の見直しは行われているが、簡易課税制度の適用の可否の
     message: 「は」で出した主題から述語まで 150 字あります（80 字まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 332
+    text: られており、消費税の納税義務の判定においても同様の指標が用いられている。
+    message: この文は「用いられ 用いられ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 332
     text: の適用の可否の判定においては、基準期間における課税売上高以外の指標が用いられてお
@@ -330,6 +380,16 @@ findings:
     line: 334
     text: そこで、本院は、消費税に関する国民の関心が高い中で、簡易課税制度を適用している法
     message: 「は」で出した主題から述語まで 179 字あります（80 字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 336
+    text: られ、中には設立の日の翌日から41日で事業を承継しているものも見受けられた。
+    message: この文は「見受けられ 見受けられ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 338
+    text: られた。そして、判定対象者の基準期間に相当する期間における課税売上高があることを
+    message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 338

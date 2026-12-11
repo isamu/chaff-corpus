@@ -1,21 +1,56 @@
 id: us-4683202-nucleic-acid-amplification
 chaff: 0.33.0
 findings:
+  - rule: max-sentence-length
+    line: 3
+    text: The present invention provides a process
+    message: This sentence runs 220 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 13
     text: RNA in amounts which are large compared
     message: '"RNA" is used without an expansion (18 such acronyms)'
     verdict: correct
     note: RNA is never spelled out and is not on the common-acronym list
+  - rule: max-sentence-length
+    line: 39
+    text: (a) treating the strands with two primer
+    message: This sentence runs 89 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 57
+    text: FIG. 3 illustrates an autoradiograph of
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 85
+    text: The term "primer" as used herein refers
+    message: This sentence runs 94 words (limit 60)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 93
     text: that are randomly distributed throughout
     message: This restrictive clause opens with "that"; the document mostly uses "which"
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 97
+    text: In general, the present process involves
+    message: This sentence runs 69 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 99
+    text: It is not necessary that the sequence to
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 99
     text: DNA-RNA hybrid which contains one strand
     message: '"DNA-RNA" is used without an expansion (18 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 103
+    text: It is only necessary that a sufficient n
+    message: This sentence runs 81 words (limit 60)
     verdict: unjudged
   - rule: max-paragraph-length
     line: 107
@@ -33,6 +68,11 @@ findings:
     message: '"TTP" is used without an expansion (18 such acronyms)'
     verdict: correct
     note: TTP is never spelled out in the patent
+  - rule: max-sentence-length
+    line: 117
+    text: Suitable enzymes for this purpose includ
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 127
     text: The present invention can be performed i
@@ -53,10 +93,20 @@ findings:
     text: a RFLP-like analysis following amplifica
     message: '"a RFLP" takes "an" before that sound'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 265
+    text: In another embodiment a small sample of
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 269
     text: A practical application of this techniqu
     message: This paragraph runs 14 sentences (limit 8)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 269
+    text: FIG. 6 illustrates the sequences of norm
+    message: This sentence runs 61 words (limit 60)
     verdict: unjudged
   - rule: undefined-acronym
     line: 273
@@ -64,6 +114,11 @@ findings:
     message: '"EP" is used without an expansion (18 such acronyms)'
     verdict: false-positive
     note: EP 63,879 is a European patent cited by its number
+  - rule: max-sentence-length
+    line: 283
+    text: The following ingredients were added to
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: numeral-sentence-start
     line: 287
     text: 12.5 pmoles of α-P32 -deoxycytidine trip
@@ -96,6 +151,11 @@ findings:
     text: The two primers were prepared by the tec
     message: This paragraph runs 13 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 481
+    text: The total volume was then adjusted to 10
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 481
     text: BIS, Bio-Rad) in Tris-boric acid-EDTA (T
@@ -127,6 +187,16 @@ findings:
     line: 533
     text: cylces was easily visualized on gels sta
     message: '"cylces" is not in the dictionary; did you mean "cycles"?'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 539
+    text: A total of 1 μl containing 4.5 units Kle
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 539
+    text: A. A total of 100 fmoles pBR328 containi
+    message: This sentence runs 63 words (limit 60)
     verdict: unjudged
   - rule: unknown-word
     line: 539
@@ -180,6 +250,11 @@ findings:
     text: Detection of a 58-bp fragment representa
     message: This paragraph runs 12 sentences (limit 8)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 669
+    text: This procedure of using primers amplifyi
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: orthographic-variant
     line: 669
     text: betaglobin locus without resorting to ei
@@ -190,10 +265,20 @@ findings:
     text: singlecopy gene from one microgram of hu
     message: '"singlecopy" is not in the dictionary; did you mean "single copy"?'
     verdict: correct
+  - rule: max-sentence-length
+    line: 673
+    text: The biotinylated hybridization probe may
+    message: This sentence runs 149 words (limit 60)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 673
     text: CHO group, R" is --H, x is a number from
     message: '"CHO" is used without an expansion (18 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 677
+    text: The contract with ATCC provides for perm
+    message: This sentence runs 98 words (limit 60)
     verdict: unjudged
   - rule: undefined-acronym
     line: 677
@@ -210,8 +295,23 @@ findings:
     text: OG 638). The assignee of the present app
     message: '"OG" is used without an expansion (18 such acronyms)'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 689
+    text: (a) treating the strands with two oligon
+    message: This sentence runs 93 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 705
+    text: The process of claim 6, wherein said enz
+    message: This sentence runs 74 words (limit 60)
+    verdict: unjudged
   - rule: orthographic-variant
     line: 727
     text: noncomplementary nucleotides.
     message: '"noncomplementary" here, where the document usually writes "non-complementary" (1 of 6)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 733
+    text: (b) treating the single strands with two
+    message: This sentence runs 101 words (limit 60)
     verdict: unjudged

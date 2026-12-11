@@ -6,6 +6,16 @@ findings:
     text: "# Transforming for a digital future: 202"
     message: 'The title "Transforming for a digital future: 2022 to 2025 roadmap for digital and data - updated September 2023" runs 16 words (limit 14)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 9
+    text: licensed under the terms of the Open Gov
+    message: This sentence is passive ("licensed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 17
+    text: used as productively and efficiently as
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 19
     text: HMG’s collaborative next steps in digita
@@ -33,10 +43,35 @@ findings:
     text: ""
     message: Section "Message from Paul Willmott, Executive Chair, Central Digital and Data Office" has no number, code or link (3 of 32 sections)
     verdict: correct
+  - rule: agentless-passive
+    line: 47
+    text: designed to be different. The creation o
+    message: This sentence is passive ("designed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 47
+    text: developed with government’s most senior
+    message: This sentence is passive ("developed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 53
+    text: delivered more quickly and more effectiv
+    message: This sentence is passive ("delivered") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 69
     text: However, in many areas, the UK governmen
     message: This paragraph runs 7 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 73
+    text: committed to addressing these problems.
+    message: This sentence is passive ("committed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 73
+    text: replaced, delivering better services and
+    message: This sentence is passive ("replaced") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 82
@@ -47,6 +82,16 @@ findings:
     line: 82
     text: MOT test results.
     message: '"MOT" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 86
+    text: downloaded more than 3 million times.
+    message: This sentence is passive ("downloaded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 89
+    text: implemented. The latter will further imp
+    message: This sentence is passive ("implemented") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 89
@@ -69,10 +114,20 @@ findings:
     message: '"roll-out" here, where the document usually writes "rollout" (1 of 3)'
     verdict: correct
     note: roll-out beside rollout
+  - rule: agentless-passive
+    line: 117
+    text: developed and is being piloted, helping
+    message: This sentence is passive ("developed piloted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 118
     text: For example, the Home Office’s Product L
     message: This sentence runs 47 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 122
+    text: listed below under ‘What will it take?’.
+    message: This sentence is passive ("listed") but never says who did it
     verdict: unjudged
   - rule: comparative-without-baseline
     line: 130
@@ -84,15 +139,35 @@ findings:
     text: ""
     message: Section "What does this mean for the public?" has no number, code or link (3 of 32 sections)
     verdict: correct
+  - rule: agentless-passive
+    line: 138
+    text: designed, run and tested, making them qu
+    message: This sentence is passive ("designed") but never says who did it
+    verdict: unjudged
   - rule: concrete-evidence-density
     line: 140
     text: ""
     message: Section "What does this mean for the government?" has no number, code or link (3 of 32 sections)
     verdict: correct
+  - rule: agentless-passive
+    line: 142
+    text: delivered with greater precision and imp
+    message: This sentence is passive ("delivered") but never says who did it
+    verdict: unjudged
   - rule: comparative-without-baseline
     line: 144
     text: better, data-driven decisions. It will f
     message: '"better" does not say what it is compared with'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 148
+    text: recognised in the private sector as the
+    message: This sentence is passive ("recognised") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 157
+    text: detailed in the specific missions that a
+    message: This sentence is passive ("detailed") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 163
@@ -119,6 +194,11 @@ findings:
     text: " - A system that unlocks digital transfo"
     message: '"-" stands in for a dash'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 170
+    text: updated (September 2023). For the previo
+    message: This sentence is passive ("updated") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 190
     text: GDX and IDS.
@@ -130,10 +210,25 @@ findings:
     text: IDS.
     message: '"IDS" is used without an expansion (9 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 204
+    text: identified and will conform to an agreed
+    message: This sentence is passive ("identified") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 212
     text: GDS, and departments will provide a join
     message: '"GDS" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 226
+    text: introduced via apprenticeships and early
+    message: This sentence is passive ("introduced") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 236
+    text: required to submit a business case to th
+    message: This sentence is passive ("required") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 242
@@ -141,6 +236,21 @@ findings:
     message: '"HMT" is used without an expansion (9 such acronyms)'
     verdict: correct
     note: HMT is never spelled out in the roadmap
+  - rule: agentless-passive
+    line: 254
+    text: translated into quantifiable, department
+    message: This sentence is passive ("translated measured") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 270
+    text: chosen based on importance, frequency of
+    message: This sentence is passive ("chosen") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 270
+    text: refined and more data is available.
+    message: This sentence is passive ("refined") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 400
     text: PAYE repayment from HMRC

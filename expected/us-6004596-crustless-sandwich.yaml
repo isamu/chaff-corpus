@@ -1,8 +1,18 @@
 id: us-6004596-crustless-sandwich
 chaff: 0.33.0
 findings:
+  - rule: max-sentence-length
+    line: 21
+    text: In these respects, the sealed crustless
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: unknown-word
     line: 87
     text: fillng
     message: '"fillng" is not in the dictionary; did you mean "filing"?'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 467
+    text: With respect to the above description th
+    message: This sentence runs 75 words (limit 60)
     verdict: unjudged

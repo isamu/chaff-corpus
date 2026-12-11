@@ -14,6 +14,21 @@ findings:
     verdict: missed
     needs: reading
     note: CFPB, the publisher's name, is never expanded on the page; organisation names stay reported by the maintainer's decision (names in chaff.yaml, the rule's how_to_fix); lost when the ET false positive went and CFPB was left alone below the rule's minimum count; below the genre's minimum count a single instance stays quiet by the rule's design, so only reading catches it
+  - rule: agentless-passive
+    line: 23
+    text: told you won a sweepstakes or lottery th
+    message: This sentence is passive ("told owed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 24
+    text: asked to pay upfront taxes or fees – eit
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 25
+    text: pressured to act now and, in this most r
+    message: This sentence is passive ("pressured") but never says who did it
+    verdict: unjudged
   - rule: space-before-punctuation
     line: 34
     text: " ."

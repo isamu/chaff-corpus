@@ -1,3 +1,48 @@
 id: aozora-miyazawa-cello-hiki-no-goshu
 chaff: 0.36.0
-findings: []
+findings:
+  - rule: repeated-sentence-ending
+    line: 5
+    text: ゴーシュは町の活動写真館でセロを弾く係りでした。けれどもあんまり上手でないという
+    message: 「〜でした」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 21
+    text: ゴーシュはその粗末な箱みたいなセロをかかえて壁の方へ向いて口をまげてぼろぼろ泪を
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: topic-predicate-distance
+    line: 21
+    text: ゴーシュはその粗末な箱みたいなセロをかかえて壁の方へ向いて口をまげてぼろぼろ泪を
+    message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 22
+    text: 家といってもそれは町はずれの川ばたにあるこわれた水車小屋で、ゴーシュはそこにたっ
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 57
+    text: さあ猫は愕いたの何の舌を風車のようにふりまわしながら入り口の扉へ行って頭でどんと
+    message: 一文に節が 8 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: topic-predicate-distance
+    line: 57
+    text: さあ猫は愕いたの何の舌を風車のようにふりまわしながら入り口の扉へ行って頭でどんと
+    message: 「は」で出した主題から述語まで 105 字あります（80 字まで）
+    verdict: unjudged
+  - rule: clause-chain
+    line: 118
+    text: 今夜は何が来てもゆうべのかっこうのようにはじめからおどかして追い払ってやろうと思
+    message: 一文に節が 7 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: topic-predicate-distance
+    line: 118
+    text: 今夜は何が来てもゆうべのかっこうのようにはじめからおどかして追い払ってやろうと思
+    message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 119
+    text: すると狸の子はぼんやりした顔をしてきちんと床へ座ったままどうもわからないというよ
+    message: 「〜云いました」で終わる文が 3 文続いています（2 文まで）
+    verdict: unjudged

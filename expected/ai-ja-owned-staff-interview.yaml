@@ -1,6 +1,11 @@
 id: ai-ja-owned-staff-interview
 chaff: 0.36.0
 findings:
+  - rule: concrete-evidence-density
+    line: 5
+    text: ""
+    message: 「「自分に営業なんてできるのか」」の節に数値もコードもリンクもありません（そういう節が 3/5）
+    verdict: unjudged
   - rule: honesty-marker
     line: 9
     text: 正直、最初は断ろうかと思ったんです。人と話すのが得意なほうではないし、スーツを着
@@ -12,6 +17,11 @@ findings:
     what: 上司の言葉、客の言葉（19行）、工場の言葉（27行）をメモにないまま本人の発言として作っている
     verdict: missed
     note: "catalog B01 (invented detail): quotes put in a real employee's mouth on a recruiting site"
+  - rule: concrete-evidence-density
+    line: 13
+    text: ""
+    message: 「現場の言葉で話せる」の節に数値もコードもリンクもありません（そういう節が 3/5）
+    verdict: unjudged
   - rule: ai-generated-composite
     line: 21
     text: 工場との橋渡しも
@@ -24,3 +34,8 @@ findings:
     message: 「橋渡し」が揃っています（点 5、4 まで）
     verdict: correct
     note: catalog J22 (橋渡し); found by chaffjs 0.44.0
+  - rule: concrete-evidence-density
+    line: 21
+    text: ""
+    message: 「工場との橋渡しも」の節に数値もコードもリンクもありません（そういう節が 3/5）
+    verdict: unjudged

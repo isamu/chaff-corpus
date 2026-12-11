@@ -1,6 +1,11 @@
 id: ai-en-email-office-closed
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 5
+    text: closed this Friday, November 7, while th
+    message: This sentence is passive ("closed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 13
     text: If you've got something on Friday that r

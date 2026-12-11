@@ -13,6 +13,11 @@ findings:
     message: This sentence runs 19 words (limit 18)
     verdict: correct
     note: a long sentence in the offer letter
+  - rule: agentless-passive
+    line: 5
+    text: recommended for an option to purchase **
+    message: This sentence is passive ("recommended") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 5
     text: In our conversation, you said you wanted
@@ -23,6 +28,11 @@ findings:
     text: There are **OUTSTANDING SHARES** shares
     message: This sentence runs 23 words (limit 18)
     verdict: correct
+  - rule: agentless-passive
+    line: 7
+    text: complicated, so we’ve created a [Guide t
+    message: This sentence is passive ("complicated issued") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 7
     text: Equity at startups is complicated, so we
@@ -64,6 +74,11 @@ findings:
     text: And before this takes legal effect, you’
     message: This sentence runs 28 words (limit 18)
     verdict: correct
+  - rule: agentless-passive
+    line: 37
+    text: convinced that you’re the right person f
+    message: This sentence is passive ("convinced") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 37
     text: The whole Clef team is convinced that yo

@@ -1,6 +1,21 @@
 id: gitlab-jd-support-engineer
 chaff: 0.34.0
 findings:
+  - rule: agentless-passive
+    line: 17
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 30
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 43
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
   - rule: name-variant
     line: 88
     text: ZenDesk and Salesforce.
@@ -67,6 +82,11 @@ findings:
     message: '"-" stands in for a dash'
     verdict: correct
     note: a spaced hyphen standing in for a dash
+  - rule: agentless-passive
+    line: 132
+    text: handled via CEOC/CMOC rotation who will
+    message: This sentence is passive ("handled") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 132
     text: CEOC/CMOC rotation who will engage ASE d
@@ -104,8 +124,63 @@ findings:
     text: PTO policy](/handbook/people-group/time-
     message: '"PTO" is used without an expansion (11 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 183
+    text: found in our [hiring process](#hiring-pr
+    message: This sentence is passive ("found") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 187
+    text: documented in [Engineer Career Developme
+    message: This sentence is passive ("documented") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 187
     text: " - Support Department](/handbook/enginee"
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 195
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 211
+    text: outlined in the [Job Levels](https://doc
+    message: This sentence is passive ("outlined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 213
+    text: promoted to Staff Support Engineer when
+    message: This sentence is passive ("promoted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 218
+    text: known for their ability to develop simpl
+    message: This sentence is passive ("known") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 243
+    text: declined from the position at any stage
+    message: This sentence is passive ("declined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 248
+    text: passed, the Behavioral Interview will be
+    message: This sentence is passive ("passed canceled") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 249
+    text: meant to help _you_ clarify whatever you
+    message: This sentence is passive ("meant") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 254
+    text: made an offer.
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 256
+    text: found on our [hiring page](/handbook/hir
+    message: This sentence is passive ("found") but never says who did it
     verdict: unjudged

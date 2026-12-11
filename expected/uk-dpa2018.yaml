@@ -111,6 +111,11 @@ findings:
     text: ’s functions under the data protection l
     message: The quote mark ’ here, where the document usually writes ' (32 of 172)
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 2015
+    text: (7) In this section—
+    message: This sentence runs 176 words (limit 130)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 2072
     text: ’s selection.
@@ -230,4 +235,14 @@ findings:
     line: 3544
     text: ",... an enactment comprised in, or in an"
     message: 'Punctuation is doubled: ",..."'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 3544
+    text: an enactment comprised in, or in an inst
+    message: This sentence runs 164 words (limit 130)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 3549
+    text: an obligation that arises under an inter
+    message: This sentence runs 160 words (limit 130)
     verdict: unjudged

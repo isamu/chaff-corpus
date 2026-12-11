@@ -1,6 +1,11 @@
 id: yuho-e27761-mda
 chaff: 0.34.0
 findings:
+  - rule: agentless-passive
+    line: 1
+    text: れております。この財務諸表の作成において使用する仮定や見積りは、当社の過去の実績
+    message: この文は「作成され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 1
     text: (営業活動によるキャッシュ・フロー)営業活動の結果得られた資金は、35億14百万
@@ -8,12 +13,12 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 1
-    text: (投資活動によるキャッシュ・フロー)投資活動の結果使用した資金は、11億76百万
+    text: (財務活動によるキャッシュ・フロー)財務活動の結果使用した資金は、12億95百万
     message: 括弧を「(」と書いています（この文書はふつう「（」。81 箇所のうち 9 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 1
-    text: (財務活動によるキャッシュ・フロー)財務活動の結果使用した資金は、12億95百万
+    text: (投資活動によるキャッシュ・フロー)投資活動の結果使用した資金は、11億76百万
     message: 括弧を「(」と書いています（この文書はふつう「（」。81 箇所のうち 9 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
@@ -39,13 +44,13 @@ findings:
     note: 「ものであります。」が 10 回
   - rule: topic-predicate-distance
     line: 1
-    text: これは、主に短期借入金の純減額１億20百万円（前事業年度は20億円）、長期借入金
-    message: 「は」で出した主題から述語まで 109 字あります（80 字まで）
+    text: これは、主に税引前当期純利益36億53百万円（前事業年度は27億43百万円）、減
+    message: 「は」で出した主題から述語まで 111 字あります（80 字まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 1
-    text: これは、主に税引前当期純利益36億53百万円（前事業年度は27億43百万円）、減
-    message: 「は」で出した主題から述語まで 111 字あります（80 字まで）
+    text: これは、主に短期借入金の純減額１億20百万円（前事業年度は20億円）、長期借入金
+    message: 「は」で出した主題から述語まで 109 字あります（80 字まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 1

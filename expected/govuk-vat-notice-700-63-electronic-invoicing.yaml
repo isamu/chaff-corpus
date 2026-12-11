@@ -1,6 +1,31 @@
 id: govuk-vat-notice-700-63-electronic-invoicing
 chaff: 0.34.0
 findings:
+  - rule: quote-style-consistency
+    line: 5
+    text: "'re sending, receiving and storing VAT i"
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 50)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 23
+    text: "' as it is no longer relevant."
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 50)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 23
+    text: "' on 'The total amount of VAT chargeable"
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 50)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 23
+    text: "'Further information' on 'The total amou"
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 50)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 23
+    text: "'The total amount of VAT chargeable, exp"
+    message: The quote mark ' here, where the document usually writes ’‘ (5 of 50)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 154
     text: that are common to the individual invoic

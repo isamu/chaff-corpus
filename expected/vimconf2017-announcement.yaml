@@ -7,11 +7,31 @@ findings:
     message: 「3行要約」と予告していますが、すぐ下の箇条書きは4項目です
     verdict: correct
     note: 3行要約 (a three-line summary) is followed by a list of four items
+  - rule: agentless-passive
+    line: 17
+    text: れた、VimConf。
+    message: この文は「開催され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 19
+    text: れてきました。
+    message: この文は「開催され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 20
+    text: れます。が、今年はこれまでと大きく異なるものとなっています。
+    message: この文は「開催され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: list-item-form-mix
     line: 31
     text: 年度ごとに国際化度のブレあり。完全英語の2013とベストエフォートのそれ以降
     message: 「年度ごとに国際化度のブレあり。」は文で終わっています。この箇条書きのほかの項目は名詞で終わります（3 項目のうち 1 項目）
     verdict: correct
+  - rule: agentless-passive
+    line: 51
+    text: れます。いまのうちに、どんな内容でどのくらいの時間で発表したいかを心の中で準備し
+    message: この文は「公開され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 59
     text: の全てのVim使いの皆様が、

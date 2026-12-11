@@ -63,6 +63,11 @@ findings:
     text: Underwriting standards typically conside
     message: This sentence runs 27 words (limit 18)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 47
+    text: derived from employment that is not lega
+    message: This sentence is passive ("derived") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 47
     text: When a borrower's income is derived from
@@ -74,6 +79,11 @@ findings:
     message: 2 spaces after this sentence, where the document usually leaves 1 (4 of 9)
     verdict: correct
     note: two spaces after a sentence where the letter mostly leaves one
+  - rule: agentless-passive
+    line: 51
+    text: expired;
+    message: This sentence is passive ("expired") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 57
     text: Banking organizations may consider wheth
@@ -114,6 +124,16 @@ findings:
     line: 69
     text: Banking organizations may face elevated
     message: This sentence runs 41 words (limit 18)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 71
+    text: asked to distribute this letter to the F
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 71
+    text: sent via the Board's public website.
+    message: This sentence is passive ("sent") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 71

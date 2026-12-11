@@ -19,6 +19,21 @@ findings:
     message: '"these flagged post" mixes singular and plural'
     verdict: correct
     note: neither the pinned chaff nor lab main reports it; the adjective between determiner and noun may hide it; found by chaffjs 0.44.0
+  - rule: max-sentence-length
+    line: 31
+    text: Grok, X/Twitter’s interactive AI bot, re
+    message: This sentence runs 51 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 33
+    text: LLM judgments with professional fact-che
+    message: '"LLM" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 37
+    text: Displayed notes appear beneath the targe
+    message: This sentence runs 76 words (limit 50)
+    verdict: unjudged
   - rule: date-format-consistency
     line: 43
     text: 28 February 2026.33 3 The population fro
@@ -31,12 +46,22 @@ findings:
     message: This paragraph runs 10 sentences (limit 9)
     verdict: correct
     note: a ten-sentence paragraph
+  - rule: max-sentence-length
+    line: 43
+    text: To assemble our dataset, we collected a
+    message: This sentence runs 69 words (limit 50)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 43
     text: ”. These replies come from a Sprinklr ex
     message: '"”" closes nothing that was opened'
     verdict: correct
     note: "a stray closing quote after the parenthesised query string: it closes nothing"
+  - rule: undefined-acronym
+    line: 43
+    text: OR “fact-check this” OR “is it true” OR
+    message: '"OR" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
   - rule: orthographic-variant
     line: 49
     text: crowd-sourced queries and corrections.
@@ -55,24 +80,59 @@ findings:
     message: This paragraph runs 10 sentences (limit 9)
     verdict: correct
     note: a ten-sentence paragraph
+  - rule: max-sentence-length
+    line: 61
+    text: Claude coded 24.4% of all queries as rhe
+    message: This sentence runs 51 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 61
+    text: This coding process was structured to id
+    message: This sentence runs 61 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 69
+    text: To see whether doubt, verification, and/
+    message: This sentence runs 54 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 73
+    text: APSA omnibus survey, which was assigned
+    message: '"APSA" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 91
     text: Every post in the final sample was quest
     message: This paragraph runs 10 sentences (limit 9)
     verdict: correct
     note: a ten-sentence paragraph
+  - rule: undefined-acronym
+    line: 91
+    text: CN contributors and regular users were r
+    message: '"CN" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 109
     text: Grok judged 51.4% of the queried posts t
     message: This paragraph runs 11 sentences (limit 9)
     verdict: correct
     note: an eleven-sentence paragraph
+  - rule: max-sentence-length
+    line: 194
+    text: The query wording is almost always a bar
+    message: This sentence runs 54 words (limit 50)
+    verdict: unjudged
   - rule: spelling-consistency
     line: 204
     text: characterise what the displayed note is
     message: '"characterise" here, where the document usually spells it "characterize" (1 of 13)'
     verdict: correct
     note: the authors' prompt writes "characterise" where the paper writes "characterize"
+  - rule: max-sentence-length
+    line: 224
+    text: The categories include notes that assert
+    message: This sentence runs 60 words (limit 50)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 254
     text: Table 12 repeats the main coverage measu

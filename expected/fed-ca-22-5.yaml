@@ -51,6 +51,11 @@ findings:
     text: appropriately tailor information request
     message: '"appropriately" and other vague words: 11 per 1000 words (limit 4)'
     verdict: correct
+  - rule: agentless-passive
+    line: 35
+    text: used. Federal Reserve staff will provide
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 35
     text: Additional requests, if necessary, shoul
@@ -75,6 +80,11 @@ findings:
     line: 35
     text: Federal Reserve staff will provide bank
     message: '"adequate" and other vague words: 11 per 1000 words (limit 4)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 37
+    text: used to develop or update the institutio
+    message: This sentence is passive ("used") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 37
@@ -106,6 +116,11 @@ findings:
     text: The SIR Process enhances communication a
     message: This sentence runs 19 words (limit 18)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: sent via the Board’s public website.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 41
     text: Reserve Banks should distribute this let
@@ -121,6 +136,11 @@ findings:
     text: "##### Notes:"
     message: Heading "Notes:" goes from level 3 to level 5 (expected 4)
     verdict: correct
+  - rule: agentless-passive
+    line: 55
+    text: conducted on-site and off-site. Return t
+    message: This sentence is passive ("conducted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 55
     text: In coordination with bank management, an
@@ -131,10 +151,20 @@ findings:
     text: Depending on the circumstances, or as ot
     message: This sentence runs 34 words (limit 18)
     verdict: correct
+  - rule: agentless-passive
+    line: 57
+    text: provided to the Federal Reserve. Return
+    message: This sentence is passive ("provided") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 57
     text: “Available information” may include info
     message: This sentence runs 19 words (limit 18)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 58
+    text: provided a reasonable period of time to
+    message: This sentence is passive ("provided") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 58

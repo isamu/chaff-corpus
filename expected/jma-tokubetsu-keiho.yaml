@@ -1,6 +1,11 @@
 id: jma-tokubetsu-keiho
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 5
+    text: れ、重大な災害の起こるおそれが著しく高まっている場合に発表し、最大級の警戒を呼び
+    message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 6
     text: 特別警報が対象とする現象は、18,000人以上の死者・行方不明者を出した東日本大

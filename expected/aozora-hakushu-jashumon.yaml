@@ -1,3 +1,18 @@
 id: aozora-hakushu-jashumon
 chaff: 0.36.0
-findings: []
+findings:
+  - rule: clause-chain
+    line: 27
+    text: 故に、凡て予が拠る所は僅かなれども生れて享け得たる自己の感覚と刺戟苦き神経の悦楽
+    message: 一文に節が 7 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: topic-predicate-distance
+    line: 27
+    text: 故に、凡て予が拠る所は僅かなれども生れて享け得たる自己の感覚と刺戟苦き神経の悦楽
+    message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2467
+    text: 黴くさき穴倉の隅、曇りたる色硝子のより洩れきたる外光の不可思議におぼめきながら煤
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged

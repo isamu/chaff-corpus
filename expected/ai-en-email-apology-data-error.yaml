@@ -7,6 +7,16 @@ findings:
     message: This sentence runs 31 words (limit 18)
     verdict: correct
     note: 31 words of stock opening (we are writing to inform you … apologize for any confusion it may have caused); an editor would cut it to the fact
+  - rule: agentless-passive
+    line: 7
+    text: paid. Your account balance in our system
+    message: This sentence is passive ("paid") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 7
+    text: taken from your account as a result of t
+    message: This sentence is passive ("taken") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 7
     text: Due to a processing error on our part, t

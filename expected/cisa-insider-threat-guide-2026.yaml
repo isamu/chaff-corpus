@@ -1,6 +1,11 @@
 id: cisa-insider-threat-guide-2026
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 15
+    text: updated to acknowledge the growing impac
+    message: This sentence is passive ("updated") but never says who did it
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 15
     text: First published in 2020, the Insider Thr

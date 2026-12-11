@@ -13,6 +13,11 @@ findings:
     message: この文は 85 文字あります（70 文字まで）
     verdict: correct
     note: an 85-character sentence over the email limit
+  - rule: agentless-passive
+    line: 7
+    text: られています。
+    message: この文は「寄せられ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: clause-chain
     line: 11
     text: 複数人に対して講師が1名つき、映像を見ながら行うマシンピラティスの教室で、映像を
@@ -25,6 +30,11 @@ findings:
     message: この文は 99 文字あります（70 文字まで）
     verdict: correct
     note: a 99-character sentence over the email limit
+  - rule: agentless-passive
+    line: 12
+    text: れた。(70歳代)(※2)
+    message: この文は「指導され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 27
     text: ウォーキングマシン等のようにモーターで動くタイプの機器には、転倒しそうになったと

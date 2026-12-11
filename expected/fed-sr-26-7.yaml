@@ -30,6 +30,16 @@ findings:
     message: This sentence runs 23 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's body
+  - rule: agentless-passive
+    line: 27
+    text: asked to distribute this SR letter to Fe
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 27
+    text: sent via the Board's public website.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 27
     text: Reserve Banks are asked to distribute th

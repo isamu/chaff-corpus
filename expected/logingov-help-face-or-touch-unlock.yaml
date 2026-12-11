@@ -11,3 +11,23 @@ findings:
     text: This could be face or touch, such as wit
     message: '"PIN number" says the same thing twice'
     verdict: correct
+  - rule: quote-style-consistency
+    line: 37
+    text: '", or "Use a phone or tablet".'
+    message: The quote mark " here, where the document usually writes “” (4 of 16)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 37
+    text: '".'
+    message: The quote mark " here, where the document usually writes “” (4 of 16)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 37
+    text: '"This device", or "Use a phone or tablet'
+    message: The quote mark " here, where the document usually writes “” (4 of 16)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 37
+    text: '"Use a phone or tablet".'
+    message: The quote mark " here, where the document usually writes “” (4 of 16)
+    verdict: unjudged

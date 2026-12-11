@@ -6,6 +6,11 @@ findings:
     text: CPM Medical Consultants, LLC of 1565N. C
     message: '"CPM Medical Consultants, LLC" is written "CPM Medical Consultants LLC" elsewhere in the document (case, width or punctuation)'
     verdict: correct
+  - rule: max-sentence-length
+    line: 79
+    text: 1.9 A reference to a statute, statutory
+    message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
   - rule: number-word-figure-mismatch
     line: 197
     text: thirty (45) days of the date of invoice.
@@ -18,6 +23,11 @@ findings:
     message: This list punctuates differently from the rest (2 in this document)
     verdict: correct
     note: one of the few lists with a serial comma in a document that mostly omits it
+  - rule: max-sentence-length
+    line: 205
+    text: 6.2 Where, under this agreement, any par
+    message: This sentence runs 77 words (limit 60)
+    verdict: unjudged
   - rule: space-before-punctuation
     line: 261
     text: " ."
@@ -28,12 +38,57 @@ findings:
     text: promptly give notice in writing to the o
     message: '"promptly" sets no deadline; a number of days makes it one that can be met or missed'
     verdict: correct
+  - rule: max-sentence-length
+    line: 303
+    text: 9.12 Each party shall, at the request an
+    message: This sentence runs 81 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 307
+    text: 10.1 Subject to the Distributor fulfilli
+    message: This sentence runs 92 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 345
+    text: (d) the other party suspends, or threate
+    message: This sentence runs 100 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 347
+    text: (e) the other party commences negotiatio
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 357
+    text: (f) a petition is filed, a notice is giv
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 357
     text: (f) a petition is filed, a notice is giv
     message: This list punctuates differently from the rest (2 in this document)
     verdict: correct
     note: one of the few lists with a serial comma in a document that mostly omits it
+  - rule: max-sentence-length
+    line: 373
+    text: (n) Without affecting any other rights t
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 433
+    text: 16.1 The Distributor shall not assign, t
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 461
+    text: 19.1 If any provision of this agreement
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 467
+    text: 20.1 Any notice required to be given und
+    message: This sentence runs 71 words (limit 60)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 605
     text: )

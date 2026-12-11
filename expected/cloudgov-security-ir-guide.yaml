@@ -6,6 +6,11 @@ findings:
     text: ’s Technology Transformation Service por
     message: The quote mark ’ here, where the document usually writes ' (2 of 33)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 22
+    text: handled via
+    message: This sentence is passive ("handled") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 23
     text: TTS Incident Response Process](https://h
@@ -45,6 +50,16 @@ findings:
     message: '"NIST" is used without an expansion (10 such acronyms)'
     verdict: correct
     note: an organisation's name never spelled out; organisation names stay reported by the maintainer's decision
+  - rule: agentless-passive
+    line: 96
+    text: recommended to keep notes, update the in
+    message: This sentence is passive ("recommended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 98
+    text: followed, including supporting the repor
+    message: This sentence is passive ("followed") but never says who did it
+    verdict: unjudged
   - rule: sentence-initial-so
     line: 102
     text: So, we should actually refer to this as
@@ -68,10 +83,40 @@ findings:
     message: '"TR" is used without an expansion (10 such acronyms)'
     verdict: correct
     note: TR is not tied to the Technical Reviewers written later
+  - rule: agentless-passive
+    line: 132
+    text: used for most asynchronous communication
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 145
     text: DM'ing people in Slack. The response tea
     message: '"DM" is used without an expansion (10 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 151
+    text: done, the IC should update the Google Do
+    message: This sentence is passive ("done") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 190
+    text: tracked as checklists in the Google Doc.
+    message: This sentence is passive ("tracked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 192
+    text: assigned and followed-up, and verifying
+    message: This sentence is passive ("assigned completed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 192
+    text: considered resolved and long-term improv
+    message: This sentence is passive ("considered deferred") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 192
+    text: tracked in the central Google Doc as wel
+    message: This sentence is passive ("tracked") but never says who did it
     verdict: unjudged
   - rule: which-that-consistency
     line: 192
@@ -83,20 +128,80 @@ findings:
     text: If the incident involved exposure of inf
     message: This sentence runs 62 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 195
+    text: compromised, they should avoid destroyin
+    message: This sentence is passive ("compromised") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 195
+    text: performed.
+    message: This sentence is passive ("performed") but never says who did it
+    verdict: unjudged
   - rule: contraction-consistency
     line: 197
     text: For example, if there's a
     message: '"they are" is written differently from the rest of the document'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 199
+    text: rotated, and scrubbed from the record.
+    message: This sentence is passive ("rotated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 203
+    text: sent out as soon as possible, but the te
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 205
+    text: contacted using the phone numbers, found
+    message: This sentence is passive ("contacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 205
+    text: reached within 1 hour, the team may take
+    message: This sentence is passive ("reached") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 207
+    text: determined.
+    message: This sentence is passive ("determined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 209
+    text: resolved, the IC should plan for a long
+    message: This sentence is passive ("resolved") but never says who did it
     verdict: unjudged
   - rule: sentence-initial-so
     line: 215
     text: So, the IC should likely hand off duties
     message: 2 sentences open with "So," (1 needed)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 217
+    text: contained, the issue has been fixed, etc
+    message: This sentence is passive ("contained fixed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 228
+    text: sent to Slack, to GSA-IT, US-CERT, and [
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 228
     text: GSA-IT, US-CERT, and [FedRAMP ISSO (JAB
     message: '"GSA-IT" is used without an expansion (10 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 236
+    text: prevented, how responses could be better
+    message: This sentence is passive ("prevented") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 242
+    text: contained?)
+    message: This sentence is passive ("contained") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 243
@@ -117,6 +222,56 @@ findings:
     line: 257
     text: ie. CryptoLocker) targeting TTS staff
     message: '"ie." has some of its periods but not all'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 263
+    text: contained).
+    message: This sentence is passive ("contained") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 264
+    text: empowered to take any step needed to con
+    message: This sentence is passive ("empowered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 265
+    text: sent every hour, or more.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 279
+    text: contacted in a reasonable time-frame.
+    message: This sentence is passive ("contacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 280
+    text: sent approximately twice a day.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 294
+    text: sent approximately daily.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 303
+    text: sent out, send a final sitrep to all pre
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 320
+    text: terminated or captured
+    message: This sentence is passive ("terminated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 321
+    text: "terminated: from the Amazon AWS console"
+    message: This sentence is passive ("terminated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 322
+    text: "captured:"
+    message: This sentence is passive ("captured") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 323

@@ -123,7 +123,7 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 21
-    text: )優先的に対処すべき事業上及び財務上の課題ア　事業上の対処すべき課題① 　ＥＶ等
+    text: )経営環境　世界経済は、新型コロナウイルス感染症からの回復が一巡する一方で、ロシ
     message: 括弧を「)」と書いています（この文書はふつう「）」。445 箇所のうち 42 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
@@ -133,7 +133,7 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 21
-    text: )経営環境　世界経済は、新型コロナウイルス感染症からの回復が一巡する一方で、ロシ
+    text: )優先的に対処すべき事業上及び財務上の課題ア　事業上の対処すべき課題① 　ＥＶ等
     message: 括弧を「)」と書いています（この文書はふつう「）」。445 箇所のうち 42 箇所が違う）
     verdict: unjudged
   - rule: fullwidth-alnum-consistency
@@ -153,12 +153,12 @@ findings:
     verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 21
-    text: ＥＶ等電動化製品の欧州・中国・米国での拡販の展開 ②　 電子情報通信関連成長事業
+    text: ＥＶ等電動化関連成長事業（グローバルに売上拡大・次世代主力事業へ）　ＥＶおよびＨ
     message: 全角の「ＥＶ」と書いています（この文書はふつう半角の「EV」。197 箇所のうち 23 箇所が違う）
     verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 21
-    text: ＥＶ等電動化関連成長事業（グローバルに売上拡大・次世代主力事業へ）　ＥＶおよびＨ
+    text: ＥＶ等電動化製品の欧州・中国・米国での拡販の展開 ②　 電子情報通信関連成長事業
     message: 全角の「ＥＶ」と書いています（この文書はふつう半角の「EV」。197 箇所のうち 23 箇所が違う）
     verdict: unjudged
   - rule: fullwidth-alnum-consistency
@@ -173,6 +173,11 @@ findings:
     verdict: unjudged
   - rule: max-sentence-length
     line: 21
+    text: ・顧客需要への対応に向けた設備投資継続と生産効率向上・大容量ハードディスクドライ
+    message: この文は 203 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 21
     text: ・製品別に市場成長性と収益性を検証・徹底的な製品別採算管理により、既存案件の収益
     message: この文は 159 文字あります（140 文字まで）
     verdict: unjudged
@@ -180,11 +185,6 @@ findings:
     line: 21
     text: ・電動車ニーズに応えるべく「バスバー」、「シャントバスバー」の量産拡大・ＥＶ等電
     message: この文は 165 文字あります（140 文字まで）
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 21
-    text: ・顧客需要への対応に向けた設備投資継続と生産効率向上・大容量ハードディスクドライ
-    message: この文は 203 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-sentence-length
     line: 21
@@ -215,6 +215,11 @@ findings:
     line: 21
     text: (3)経営環境　世界経済は、新型コロナウイルス感染症からの回復が一巡する一方で、
     message: 「は」で出した主題から述語まで 87 字あります（80 字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 25
+    text: れます。　対応策として、当社グループは、非常時の初期対応他災害発生の際に適切な対
+    message: この文は「想定され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: clause-chain
     line: 25
@@ -298,8 +303,8 @@ findings:
     verdict: unjudged
   - rule: orthographic-variant
     line: 25
-    text: 出来なくなる可能性があります。・顧客の生産動向に関するリスク　当社グループが販売
-    message: 「出来る」と書いています（この文書はふつう「できる」と書く語です。9 箇所のうち 1 箇所が違う）
+    text: 為の適切な人材確保と育成が重要な課題であると認識しております。しかし、少子高齢化
+    message: 「為」と書いています（この文書はふつう「ため」と書く語です。23 箇所のうち 4 箇所が違う）
     verdict: unjudged
   - rule: orthographic-variant
     line: 25
@@ -309,8 +314,13 @@ findings:
     note: 取組んで beside 取り組む
   - rule: orthographic-variant
     line: 25
-    text: 為の適切な人材確保と育成が重要な課題であると認識しております。しかし、少子高齢化
-    message: 「為」と書いています（この文書はふつう「ため」と書く語です。23 箇所のうち 4 箇所が違う）
+    text: 出来なくなる可能性があります。・顧客の生産動向に関するリスク　当社グループが販売
+    message: 「出来る」と書いています（この文書はふつう「できる」と書く語です。9 箇所のうち 1 箇所が違う）
+    verdict: unjudged
+  - rule: repeated-sentence-ending
+    line: 25
+    text: 新型コロナウイルス感染から回復が一巡する一方で、今後世界各地、又は当社グル－プが
+    message: 「〜あります」で終わる文が 3 文続いています（2 文まで）
     verdict: unjudged
   - rule: repeated-sentence-ending
     line: 25
@@ -327,11 +337,6 @@ findings:
     text: 当社グループの事業活動を行う上で、各国の法令・規制・基準や社会通念が関係しており
     message: 「〜あります」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
-  - rule: repeated-sentence-ending
-    line: 25
-    text: 新型コロナウイルス感染から回復が一巡する一方で、今後世界各地、又は当社グル－プが
-    message: 「〜あります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
   - rule: stray-space
     line: 25
     text: " 競合会社による競争力のある新製品の発売、価格競争の激化、低価格品などへの需要シ"
@@ -339,14 +344,14 @@ findings:
     verdict: unjudged
   - rule: tari-unpaired
     line: 25
-    text: たり、損害賠償やセキュリティシステム改修のために多額の費用負担が発生する可能性が
-    message: 「たり」が一つだけで、対になる「〜たり」がありません
-    verdict: correct
-  - rule: tari-unpaired
-    line: 25
     text: たり、材料等調達先や物流面の問題により生産継続が出来なくなる可能性があります。・
     message: 「たり」が一つだけで、対になる「〜たり」がありません
     verdict: unjudged
+  - rule: tari-unpaired
+    line: 25
+    text: たり、損害賠償やセキュリティシステム改修のために多額の費用負担が発生する可能性が
+    message: 「たり」が一つだけで、対になる「〜たり」がありません
+    verdict: correct
   - rule: topic-predicate-distance
     line: 25
     text: 対応策として、当社グループはすべての役員、従業員等に対し、情報の取扱いに関する管
@@ -389,16 +394,6 @@ findings:
     verdict: unjudged
   - rule: orthographic-variant
     line: 29
-    text: 参ります。　また、携帯端末機器との情報通信の高周波化に伴うEMI対策を施した製品
-    message: 「参る」と書いています（この文書はふつう「まいる」と書く語です。22 箇所のうち 3 箇所が違う）
-    verdict: unjudged
-  - rule: orthographic-variant
-    line: 29
-    text: 参ります。今後はロボットリハビリテーションの普及に向け、更なる新機能を追加し多様
-    message: 「参る」と書いています（この文書はふつう「まいる」と書く語です。22 箇所のうち 3 箇所が違う）
-    verdict: unjudged
-  - rule: orthographic-variant
-    line: 29
     text: 為、また、高速通信においても光データを支障なく送受信する為に、高密度化と高密度実
     message: 「為」と書いています（この文書はふつう「ため」と書く語です。23 箇所のうち 4 箇所が違う）
     verdict: unjudged
@@ -406,6 +401,16 @@ findings:
     line: 29
     text: 為に、高密度化と高密度実装環境での利便性の高い製品、及び防塵性・耐環境性の優れた
     message: 「為」と書いています（この文書はふつう「ため」と書く語です。23 箇所のうち 4 箇所が違う）
+    verdict: unjudged
+  - rule: orthographic-variant
+    line: 29
+    text: 参ります。　また、携帯端末機器との情報通信の高周波化に伴うEMI対策を施した製品
+    message: 「参る」と書いています（この文書はふつう「まいる」と書く語です。22 箇所のうち 3 箇所が違う）
+    verdict: unjudged
+  - rule: orthographic-variant
+    line: 29
+    text: 参ります。今後はロボットリハビリテーションの普及に向け、更なる新機能を追加し多様
+    message: 「参る」と書いています（この文書はふつう「まいる」と書く語です。22 箇所のうち 3 箇所が違う）
     verdict: unjudged
   - rule: orthographic-variant
     line: 29
@@ -464,7 +469,7 @@ findings:
     verdict: unjudged
   - rule: latin-spacing
     line: 33
-    text: " 新規製品開発用の製造設備の新設等　北米材料関連製品68 材料関連製品の製造設備"
+    text: " 材料関連製品の製造設備の新設及び増強自動車関連製品641 自動車関連製品の製造"
     message: 日本語と前の数字のあいだを空けています（この文書はふつう詰める。239 箇所のうち 10 箇所が違う）
     verdict: unjudged
   - rule: latin-spacing
@@ -474,7 +479,7 @@ findings:
     verdict: unjudged
   - rule: latin-spacing
     line: 33
-    text: " 材料関連製品の製造設備の新設及び増強自動車関連製品641 自動車関連製品の製造"
+    text: " 自動車関連製品の製造設備の新設及び増強ＨＤＤ用サスペンション2,210 ＨＤＤ"
     message: 日本語と前の数字のあいだを空けています（この文書はふつう詰める。239 箇所のうち 10 箇所が違う）
     verdict: unjudged
   - rule: latin-spacing
@@ -489,7 +494,7 @@ findings:
     verdict: unjudged
   - rule: latin-spacing
     line: 33
-    text: " 自動車関連製品の製造設備の新設及び増強ＨＤＤ用サスペンション2,210 ＨＤＤ"
+    text: " 新規製品開発用の製造設備の新設等　北米材料関連製品68 材料関連製品の製造設備"
     message: 日本語と前の数字のあいだを空けています（この文書はふつう詰める。239 箇所のうち 10 箇所が違う）
     verdict: unjudged
   - rule: latin-spacing
@@ -574,12 +579,12 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 61
-    text: (株)他人名義所有株式数(株)所有株式数の合計(株)発行済株式総数に対する所有株
+    text: (株)所有株式数の合計(株)発行済株式総数に対する所有株式数の割合（％）サンコー
     message: 括弧を「(」と書いています（この文書はふつう「（」。445 箇所のうち 42 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 61
-    text: (株)所有株式数の合計(株)発行済株式総数に対する所有株式数の割合（％）サンコー
+    text: (株)他人名義所有株式数(株)所有株式数の合計(株)発行済株式総数に対する所有株
     message: 括弧を「(」と書いています（この文書はふつう「（」。445 箇所のうち 42 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
@@ -624,15 +629,15 @@ findings:
     verdict: unjudged
   - rule: orthographic-variant
     line: 77
+    text: 行なうことを基本方針としております。これらの剰余金の配当の決定機関は、期末配当に
+    message: 「行なう」と書いています（この文書はふつう「行う」と書く語です。34 箇所のうち 1 箇所が違う）
+    verdict: unjudged
+  - rule: orthographic-variant
+    line: 77
     text: 参ります。当社は、中間配当と期末配当の年２回の剰余金の配当を行なうことを基本方針
     message: 「参る」と書いています（この文書はふつう「まいる」と書く語です。22 箇所のうち 3 箇所が違う）
     verdict: correct
     note: 行なう beside 行う
-  - rule: orthographic-variant
-    line: 77
-    text: 行なうことを基本方針としております。これらの剰余金の配当の決定機関は、期末配当に
-    message: 「行なう」と書いています（この文書はふつう「行う」と書く語です。34 箇所のうち 1 箇所が違う）
-    verdict: unjudged
   - rule: topic-predicate-distance
     line: 77
     text: また、当社は2022～2024年度の「中期経営計画GLOBAL GROWTH P
@@ -650,22 +655,22 @@ findings:
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 101
-    text: (2022年３月31日)当連結会計年度(2023年３月31日)負債の部  流動負
-    message: 括弧を「(」と書いています（この文書はふつう「（」。445 箇所のうち 42 箇所が違う）
-    verdict: unjudged
-  - rule: bracket-width-consistency
-    line: 101
     text: (2022年３月31日)当連結会計年度(2023年３月31日)資産の部  流動資
     message: 括弧を「(」と書いています（この文書はふつう「（」。445 箇所のうち 42 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 101
-    text: (2023年３月31日)負債の部  流動負債  支払手形及び買掛金7,2787,
+    text: (2022年３月31日)当連結会計年度(2023年３月31日)負債の部  流動負
     message: 括弧を「(」と書いています（この文書はふつう「（」。445 箇所のうち 42 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 101
     text: (2023年３月31日)資産の部  流動資産  現金及び預金7,5107,707
+    message: 括弧を「(」と書いています（この文書はふつう「（」。445 箇所のうち 42 箇所が違う）
+    verdict: unjudged
+  - rule: bracket-width-consistency
+    line: 101
+    text: (2023年３月31日)負債の部  流動負債  支払手形及び買掛金7,2787,
     message: 括弧を「(」と書いています（この文書はふつう「（」。445 箇所のうち 42 箇所が違う）
     verdict: unjudged
   - rule: bracket-width-consistency
@@ -800,12 +805,12 @@ findings:
     verdict: unjudged
   - rule: repeated-sentence-ending
     line: 121
-    text: 当社グループは、主として自動車分野、電子情報通信分野における製品等の製造及び販売
+    text: 退職給付債務の算定に当たり、退職給付見込額を当連結会計年度末までの期間に帰属させ
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
   - rule: repeated-sentence-ending
     line: 121
-    text: 退職給付債務の算定に当たり、退職給付見込額を当連結会計年度末までの期間に帰属させ
+    text: 当社グループは、主として自動車分野、電子情報通信分野における製品等の製造及び販売
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
   - rule: topic-predicate-distance

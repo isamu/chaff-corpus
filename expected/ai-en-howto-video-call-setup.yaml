@@ -1,9 +1,24 @@
 id: ai-en-howto-video-call-setup
 chaff: 0.36.0
 findings:
+  - rule: concrete-evidence-density
+    line: 5
+    text: ""
+    message: Section "Sound first" has no number, code or link (3 of 5 sections)
+    verdict: unjudged
   - rule: bold-label-list
     line: 11
     text: "**Pick the quietest room you can.** Room"
     message: '"Pick the quietest room you can" and other bold statements open 4 paragraphs (3 needed)'
     verdict: correct
     note: catalog E18 (bold labels, en), here as bold lead sentences; found by chaffjs 0.46.0
+  - rule: concrete-evidence-density
+    line: 15
+    text: ""
+    message: Section "Light" has no number, code or link (3 of 5 sections)
+    verdict: unjudged
+  - rule: concrete-evidence-density
+    line: 31
+    text: ""
+    message: Section "Background" has no number, code or link (3 of 5 sections)
+    verdict: unjudged

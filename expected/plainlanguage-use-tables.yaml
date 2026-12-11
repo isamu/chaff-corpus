@@ -1,3 +1,13 @@
 id: plainlanguage-use-tables
 chaff: 0.33.0
-findings: []
+findings:
+  - rule: agentless-passive
+    line: 53
+    text: decreased to not less than one percent (
+    message: This sentence is passive ("decreased waived") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 82
+    text: made with each proposal for the purchase
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged

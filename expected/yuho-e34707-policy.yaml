@@ -1,6 +1,16 @@
 id: yuho-e34707-policy
 chaff: 0.34.0
 findings:
+  - rule: agentless-passive
+    line: 1
+    text: られ、社会課題解決の取り組みにおいて企業が果たす役割がますます重要となっておりま
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1
+    text: れます。ただし、世界的な金融引締めや不透明な国際情勢等を背景とした海外景気の下振
+    message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 1
     text: (1）経営方針当社グループは、これまで中古マンションを取り巻くお客様のニーズにい
@@ -79,7 +89,7 @@ findings:
     note: the topic (は) stands far from its predicate, over the limit
   - rule: unbalanced-bracket
     line: 1
-    text: ）優先的に対処すべき事業上及び財務上の課題上記の経営方針・経営戦略等を実現するた
+    text: ）経営環境当連結会計年度における我が国経済は、雇用・所得環境が改善する下で、景気
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged
   - rule: unbalanced-bracket
@@ -89,6 +99,6 @@ findings:
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 1
-    text: ）経営環境当連結会計年度における我が国経済は、雇用・所得環境が改善する下で、景気
+    text: ）優先的に対処すべき事業上及び財務上の課題上記の経営方針・経営戦略等を実現するた
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: unjudged

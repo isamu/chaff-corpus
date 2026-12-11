@@ -7,6 +7,36 @@ findings:
     message: Heading "Recalled Product" goes from level 1 to level 3 (expected 2)
     verdict: correct
     note: the title is level 1 and the section headings jump to level 3
+  - rule: agentless-passive
+    line: 11
+    text: included in this recall.
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 13
+    text: sold at major retailers nationwide and o
+    message: This sentence is passive ("sold") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 17
+    text: reported.
+    message: This sentence is passive ("reported") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: used with any other USB-C cable and powe
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 28
+    text: asked for the date code on the cable and
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 32
+    text: conducted in cooperation with the U.S. C
+    message: This sentence is passive ("conducted") but never says who did it
+    verdict: unjudged
   - rule: test:invented-detail
     line: 32
     what: cooperation with the CPSC and Health Canada, two reports of port damage (21), the $129 price (17), the President's quote (30), the helpline hours (26) — not in the request

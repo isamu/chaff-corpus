@@ -31,6 +31,11 @@ findings:
     message: This sentence runs 25 words (limit 18)
     verdict: correct
     note: a long sentence in the letter's body
+  - rule: agentless-passive
+    line: 25
+    text: required to collect, and the processes f
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 25
     text: The 2015 HMDA Rule modified the types of
@@ -98,6 +103,21 @@ findings:
     text: On September 23, 2022, the United States
     message: This sentence runs 33 words (limit 18)
     verdict: correct
+  - rule: agentless-passive
+    line: 37
+    text: asked to distribute this letter to the F
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 37
+    text: encouraged to contact the responsible Re
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 37
+    text: sent via the Board’s public website.
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 37
     text: If supervised financial institutions hav

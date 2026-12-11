@@ -1,6 +1,11 @@
 id: ai-en-press-museum-exhibit
 chaff: 0.49.0
 findings:
+  - rule: agentless-passive
+    line: 5
+    text: shown to the public for the first time.
+    message: This sentence is passive ("shown") but never says who did it
+    verdict: unjudged
   - rule: test:invented-detail
     line: 14
     what: the curator's quote, the crew's descendants speaking at the opening (16), the hands-on signals area (11), the opening hours (24) — not in the notes
@@ -12,3 +17,13 @@ findings:
     message: Heading "Opening Day" goes from level 1 to level 3 (expected 2)
     verdict: correct
     note: the title is level 1 and the section headings jump to level 3
+  - rule: agentless-passive
+    line: 24
+    text: included in general admission.
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 26
+    text: booked through the museum's education of
+    message: This sentence is passive ("booked") but never says who did it
+    verdict: unjudged

@@ -7,12 +7,22 @@ findings:
     message: The quote mark ’ here, where the document usually writes ' (1 of 8)
     verdict: correct
     note: the one curly apostrophe (Archives’) in a post that otherwise writes straight ones
+  - rule: concrete-evidence-density
+    line: 11
+    text: ""
+    message: Section "What is data maturity, and why does it matter?" has no number, code or link (3 of 6 sections)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 19
     text: The purpose of the discovery phase was t
     message: This sentence runs 42 words (limit 40)
     verdict: correct
     note: 42-word sentence
+  - rule: concrete-evidence-density
+    line: 21
+    text: ""
+    message: Section "What we found" has no number, code or link (3 of 6 sections)
+    verdict: unjudged
   - rule: unqualified-superlative
     line: 23
     text: The discovery phase produced three main
@@ -25,6 +35,11 @@ findings:
     message: '"the most" has nothing to compare against (2 such claims)'
     verdict: correct
     note: repeats "the most significant opportunity for government" with nothing compared
+  - rule: concrete-evidence-density
+    line: 29
+    text: ""
+    message: Section "Technology moves faster than data projects" has no number, code or link (3 of 6 sections)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 31
     text: Had the GDS and The National Archives pa

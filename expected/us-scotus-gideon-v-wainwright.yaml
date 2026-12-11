@@ -7,12 +7,22 @@ findings:
     message: 2 spaces after this sentence, where the document usually leaves 1 (4 of 47)
     verdict: correct
     note: two spaces after a sentence where the opinion leaves one
+  - rule: max-sentence-length
+    line: 17
+    text: Treating due process as "a concept less
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 21
     text: "  Betts argued that this right is extend"
     message: 2 spaces after this sentence, where the document usually leaves 1 (4 of 47)
     verdict: correct
     note: two spaces after a sentence where the opinion leaves one
+  - rule: max-sentence-length
+    line: 31
+    text: This same principle was recognized, expl
+    message: This sentence runs 84 words (limit 60)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 31
     text: ‘fundamental principles of liberty and j
@@ -34,6 +44,11 @@ findings:
     line: 49
     text: Johnson v. Zerbst, 304 U.S. 458, 462 (19
     message: This paragraph runs 15 sentences (limit 12)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 49
+    text: In light of these and many other prior d
+    message: This sentence runs 64 words (limit 60)
     verdict: unjudged
   - rule: empty-section
     line: 59

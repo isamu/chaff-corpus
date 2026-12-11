@@ -6,6 +6,11 @@ findings:
     text: "##### 上告代理人浜辺陽一郎，同上妻英一郎の上告受理申立て理由 (ただし，排"
     message: 見出し「上告代理人浜辺陽一郎，同上妻英一郎の上告受理申立て理由 (ただし，排除されたものを除く。) について」の深さが 3 から 5 へ飛んでいます（4 のはず）
     verdict: unjudged
+  - rule: max-ten
+    line: 11
+    text: 1　本件は，第二東京弁護士会所属の弁護士である被上告人が，同弁護士会から業務停止
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 11
     text: 1　本件は，第二東京弁護士会所属の弁護士である被上告人が，同弁護士会から業務停止
@@ -16,15 +21,85 @@ findings:
     text: 被上告人は，Eから交渉の方針等の連絡を受け，同人に交渉経緯を報告して意思決定を求
     message: 「は」で出した主題から述語まで 204 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 29
+    text: そこで，被上告人はG弁護士に対し，本件建物の売却についての疑問等を指摘し，造作買
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 29
     text: そこで，被上告人はG弁護士に対し，本件建物の売却についての疑問等を指摘し，造作買
     message: 「は」で出した主題から述語まで 208 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 37
+    text: オ　被上告人は，同月28日，ファクシミリで，G弁護士に対し，本件建物の使用者がF
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 39
+    text: カ　被上告人は，Dから，同6年12月28日午前，あて先不明のため本件建物に返送さ
+    message: 一文に読点が 12 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 53
+    text: 被上告人は，同月9日，Hに対し，積増保証金は不要となったとして，300万円の返還
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 63
+    text: 本件懲戒処分の懲戒事由は，依頼者であるA及びB (懲戒請求者ら) に対し，①解決
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 69
+    text: 被上告人は，Eにも，Dにも，その主張に係る前記2 (2) コ記載の意図を説明する
+    message: 一文に読点が 14 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 74
+    text: 被上告人がHから300万円の支払を受け，これについて依頼者に報告せず，依頼者に引
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 78
+    text: したがって，ある事実関係が「品位を失うべき非行」といった弁護士に対する懲戒事由に
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 80
+    text: (2) 弁護士倫理規定 (平成2年3月2日日本弁護士連合会臨時総会決議。弁護士職
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: doubled-word
     line: 82
     text: かがわれない。
     message: 「かか」で語が重なっています。どちらかが余分です
+    verdict: unjudged
+  - rule: max-ten
+    line: 82
+    text: (3) 前記事実関係によれば，被上告人は，第2回分割金300万円を平成6年11月
+    message: 一文に読点が 9 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 84
+    text: 追加金300万円が，原審の説示するとおり，依頼の趣旨に反しない要求をして受領した
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 88
+    text: また，被上告人は，第二東京弁護士会綱紀委員会において変更後の事由 (すなわち本件
+    message: この文は 409 文字あります（350 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 88
+    text: 5　なお，被上告人は，本件懲戒請求が，報酬の支払を免れるための濫用的申立てであり
+    message: 一文に読点が 12 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 88
+    text: また，被上告人は，第二東京弁護士会綱紀委員会において変更後の事由 (すなわち本件
+    message: 一文に読点が 16 個あります（6 個まで）
     verdict: unjudged
   - rule: teki-overuse
     line: 88

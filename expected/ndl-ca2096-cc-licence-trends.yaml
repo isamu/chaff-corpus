@@ -7,6 +7,21 @@ findings:
     message: 見出し「CCライセンスを付与する際の主な留意事項と最近の動向：「PD BY」と「CCシグナル」」の深さが 1 から 3 へ飛んでいます（2 のはず）
     verdict: correct
     note: the page's h1 is its own title for the article (number, title, author) and the next heading, the article title again, is h3, so the committed text goes from h1 to h3; the rule exempts only the first heading, not one after a page or site title, the same shape as bousai-wp-r07-* (h1 then h4) and kantei-214/221
+  - rule: max-sentence-length
+    line: 9
+    text: 本稿では、クリエイティブ・コモンズ・ライセンス（以下「CCライセンス」）を付与す
+    message: この文は 142 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 9
+    text: CCライセンス」）を付与する際の留意事項と、CCライセンスを巡る最近の動向として
+    message: 「CC」が説明なしで使われています（説明のない略語 3 個）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 13
+    text: CCライセンスは、クリエイティブ・コモンズが提供している著作権者の意思表示ツール
+    message: この文は 171 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 13
     text: CCライセンスは、クリエイティブ・コモンズが提供している著作権者の意思表示ツール
@@ -17,16 +32,36 @@ findings:
     text: CCライセンスは、誰にでも分かるように書かれた「コモンズ証」、法律の専門家向けに
     message: 「は」で出した主題から述語まで 84 字あります（80 字まで）
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 53
+    text: RDF構文に基づいた「メタデータ」という3つの要素によってその効果を保証しており
+    message: 「RDF」が説明なしで使われています（説明のない略語 3 個）
+    verdict: unjudged
   - rule: ngram-repetition
     line: 67
     text: 複数のCCライセンスが付与されている場合、利用者はいずれのCCライセンスが適用さ
     message: 「することができる」が 6 回出てきます（5 回まで）
     verdict: correct
     note: 「することができる」 six times in an article; 「できる」 would do
+  - rule: max-sentence-length
+    line: 87
+    text: 「PD BY」とは、非常に多くの文化遺産資料の所蔵機関が、パブリックドメイン（P
+    message: この文は 164 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 87
+    text: こうしたCCライセンスの使われ方について、クリエイティブ・コモンズは、「功績を認
+    message: この文は 236 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: max-ten
     line: 87
     text: こうしたCCライセンスの使われ方について、クリエイティブ・コモンズは、「功績を認
     message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: CC BYが付与されていることで、そのデータに著作権があるとの誤解を招くおそれが
+    message: この文は 181 文字あります（140 文字まで）
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 91
@@ -39,12 +74,27 @@ findings:
     text: CCシグナルは、基本的には「お願い」にとどまるものと考えられるが、国際的に統一さ
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 95
+    text: CCシグナルは、「コンテンツの大規模なコレクションの保有者に対し、機械（およびそ
+    message: この文は 227 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 97
+    text: CCシグナルの具体的な設計として、①Credit：適切なクレジット表示、②Dir
+    message: この文は 212 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: wordy-phrase
     line: 99
     text: CCシグナルは、著作権をベースとするCCライセンスとは異なり、基本的には法的拘束
     message: 「であると言える」は、もっと短く言えます
     verdict: correct
     note: 「であると言える」 hedges a plain statement
+  - rule: max-sentence-length
+    line: 101
+    text: CCシグナルが応用された初の事例として、クリエイタや出版社がAI企業から公正な報
+    message: この文は 176 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: wordy-phrase
     line: 101
     text: RSL1.0では、「Compensation Terms」として、クレジット表記
@@ -74,9 +124,19 @@ findings:
     message: 「ライセンス」と「の」は一続きの語句ですが、あいだに空白があります（1139 箇所のうち 1 箇所が空いている）
     verdict: correct
     note: a stray space in 「CCライセンス の」
+  - rule: max-sentence-length
+    line: 137
+    text: 「CCライセンスについて」の「8．もしも、著作権の保有者が、その人の作品を二つの
+    message: この文は 151 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: kutoten-consistency
     line: 155
     text: ．「メタデータ」のパースペクティブ. 池内有為, 木村麻衣子責任編集. 勉誠社,
     message: 句点を「．」と書いています（この文書はふつう「。」。95 箇所のうち 1 箇所が違う）
     verdict: correct
     note: a full-width 「．」 in one citation where the others use 「.」
+  - rule: undefined-acronym
+    line: 185
+    text: CCJP年次報告2025. クリエイティブ・コモンズ・ジャパン, 2025.
+    message: 「CCJP」が説明なしで使われています（説明のない略語 3 個）
+    verdict: unjudged

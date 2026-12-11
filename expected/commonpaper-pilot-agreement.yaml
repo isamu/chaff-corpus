@@ -11,9 +11,29 @@ findings:
     text: promptly notify <span class="orderform_l
     message: '"promptly" sets no deadline; a number of days makes it one that can be met or missed'
     verdict: correct
+  - rule: max-sentence-length
+    line: 9
+    text: Except as expressly permitted by this Ag
+    message: This sentence runs 188 words (limit 60)
+    verdict: unjudged
   - rule: obligation-without-deadline
     line: 20
     text: return or destroy Discloser’s Confidenti
     message: '"return" is a duty with no deadline; a time makes it one that can be met or missed'
     verdict: correct
     note: return or destroy on termination has no time, while its sibling item gives 60 days
+  - rule: max-sentence-length
+    line: 22
+    text: The following sections will survive expi
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 34
+    text: Confidential Information does not includ
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 36
+    text: Recipient may disclose Discloser’s Confi
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged

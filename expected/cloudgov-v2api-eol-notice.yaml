@@ -7,3 +7,23 @@ findings:
     message: '"our the" doubles a word; one of the two is left over'
     verdict: correct
     note: "a leftover word: our the platform"
+  - rule: agentless-passive
+    line: 28
+    text: updated to v3-compatible
+    message: This sentence is passive ("updated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 35
+    text: discontinued.
+    message: This sentence is passive ("discontinued") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 37
+    text: detailed in the table below.
+    message: This sentence is passive ("detailed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 83
+    text: "listed below:"
+    message: This sentence is passive ("listed") but never says who did it
+    verdict: unjudged

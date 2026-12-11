@@ -1,6 +1,11 @@
 id: yuho-e04654-mda
 chaff: 0.34.0
 findings:
+  - rule: agentless-passive
+    line: 1
+    text: れております。この財務諸表の作成にあたって、当社が採用している重要な会計方針は、
+    message: この文は「作成され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 1
     text: (2）キャッシュ・フローの状況当期末における現金及び現金同等物（以下「資金」とい
@@ -81,12 +86,12 @@ findings:
     verdict: correct
   - rule: unbalanced-bracket
     line: 1
-    text: ）財務諸表注記事項（重要な会計方針）」に記載のとおりであります。なお、財務諸表の
+    text: ）財政状態及び経営成績の状況当期における我が国経済は、新型コロナウイルス感染症の
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: correct
   - rule: unbalanced-bracket
     line: 1
-    text: ）財政状態及び経営成績の状況当期における我が国経済は、新型コロナウイルス感染症の
+    text: ）財務諸表注記事項（重要な会計方針）」に記載のとおりであります。なお、財務諸表の
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: correct
   - rule: unbalanced-bracket

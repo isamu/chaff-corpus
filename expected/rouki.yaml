@@ -28,15 +28,40 @@ findings:
     text: 但し、第一号に該当する者が一箇月を超えて引き続き使用されるに至つた場合、第二号若
     message: 「但し」と書いています（この文書はふつう「ただし」と書く語です。28 箇所のうち 5 箇所が違う）
     verdict: unjudged
+  - rule: max-ten
+    line: 136
+    text: 第三十二条の二　使用者は、当該事業場に、労働者の過半数で組織する労働組合がある場
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 136
     text: 第三十二条の二　使用者は、当該事業場に、労働者の過半数で組織する労働組合がある場
     message: 「は」で出した主題から述語まで 237 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 139
+    text: 第三十二条の三　使用者は、就業規則その他これに準ずるものにより、その労働者に係る
+    message: この文は 307 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 139
+    text: 第三十二条の三　使用者は、就業規則その他これに準ずるものにより、その労働者に係る
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 139
     text: 第三十二条の三　使用者は、就業規則その他これに準ずるものにより、その労働者に係る
     message: 「は」で出した主題から述語まで 292 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 145
+    text: 一週間の所定労働日数が五日の労働者について第一項の規定により労働させる場合におけ
+    message: この文は 338 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 150
+    text: 第三十二条の四　使用者は、当該事業場に、労働者の過半数で組織する労働組合がある場
+    message: 一文に読点が 9 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 150
@@ -54,6 +79,11 @@ findings:
     message: 「は」で出した主題から述語まで 266 字あります（200 字まで）
     verdict: correct
     note: the topic (は) stands far from its predicate, over the limit
+  - rule: max-ten
+    line: 162
+    text: 第三十二条の五　使用者は、日ごとの業務に著しい繁閑の差が生ずることが多く、かつ、
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 162
     text: 第三十二条の五　使用者は、日ごとの業務に著しい繁閑の差が生ずることが多く、かつ、
@@ -63,6 +93,16 @@ findings:
     line: 181
     text: 第三十六条　使用者は、当該事業場に、労働者の過半数で組織する労働組合がある場合に
     message: 「は」で出した主題から述語まで 248 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 204
+    text: 使用者が、当該事業場に、労働者の過半数で組織する労働組合があるときはその労働組合
+    message: この文は 323 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 204
+    text: 使用者が、当該事業場に、労働者の過半数で組織する労働組合があるときはその労働組合
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 204
@@ -74,10 +114,25 @@ findings:
     text: 但し、この場合においては、第三十四条第二項及び第三項の休憩に関する規定は適用しな
     message: 「但し」と書いています（この文書はふつう「ただし」と書く語です。28 箇所のうち 5 箇所が違う）
     verdict: unjudged
+  - rule: max-ten
+    line: 216
+    text: 第三十八条の三　使用者が、当該事業場に、労働者の過半数で組織する労働組合があると
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 217
     text: ゆだねる必要があるため、当該業務の遂行の手段及び時間配分の決定等に関し使用者が具
     message: 「ゆだねる」と書いています（この文書はふつう「委ねる」と書く語です。3 箇所のうち 1 箇所が違う）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 225
+    text: 第三十八条の四　賃金、労働時間その他の当該事業場における労働条件に関する事項を調
+    message: この文は 305 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 225
+    text: 第三十八条の四　賃金、労働時間その他の当該事業場における労働条件に関する事項を調
+    message: 一文に読点が 9 個あります（6 個まで）
     verdict: unjudged
   - rule: use-before-definition
     line: 225
@@ -88,6 +143,16 @@ findings:
     line: 239
     text: 第一項の委員会においてその委員の五分の四以上の多数による議決により第三十二条の二
     message: 括弧が 3 重になっています（2 重まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 239
+    text: 第一項の委員会においてその委員の五分の四以上の多数による議決により第三十二条の二
+    message: この文は 786 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 239
+    text: 第一項の委員会においてその委員の五分の四以上の多数による議決により第三十二条の二
+    message: 一文に読点が 11 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 239
@@ -100,6 +165,11 @@ findings:
     message: 「少ない」と書いています（この文書はふつう「少い」と書く語です。5 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 少ない beside 少い
+  - rule: max-ten
+    line: 247
+    text: 使用者は、当該事業場に、労働者の過半数で組織する労働組合があるときはその労働組合
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 247
     text: 使用者は、当該事業場に、労働者の過半数で組織する労働組合があるときはその労働組合
@@ -111,10 +181,35 @@ findings:
     text: 使用者は、第一項から第三項までの規定による有給休暇（これらの規定により使用者が与
     message: 「は」で出した主題から述語まで 220 字あります（200 字まで）
     verdict: unjudged
+  - rule: max-ten
+    line: 255
+    text: ただし、当該事業場に、労働者の過半数で組織する労働組合がある場合においてはその労
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 268
+    text: 第四十一条の二　賃金、労働時間その他の当該事業場における労働条件に関する事項を調
+    message: この文は 367 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 268
+    text: 第四十一条の二　賃金、労働時間その他の当該事業場における労働条件に関する事項を調
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 335
     text: 責めに帰すべき事由に基づいて解雇され、使用者がその事由について行政官庁の認定を受
     message: 「責め」と書いています（この文書はふつう「責」と書く語です。6 箇所のうち 2 箇所が違う）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 390
+    text: 使用者は、前項の規定により休業補償を行つている労働者と同一の事業場における同種の
+    message: この文は 454 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 390
+    text: 使用者は、前項の規定により休業補償を行つている労働者と同一の事業場における同種の
+    message: 一文に読点が 13 個あります（6 個まで）
     verdict: unjudged
   - rule: orthographic-variant
     line: 390
@@ -137,8 +232,18 @@ findings:
     text: 但し、二以上の下請負人に、同一の事業について重複して補償を引き受けさせてはならな
     message: 「但し」と書いています（この文書はふつう「ただし」と書く語です。28 箇所のうち 5 箇所が違う）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 543
+    text: 第百六条　使用者は、この法律及びこれに基づく命令の要旨、就業規則、第十八条第二項
+    message: この文は 323 文字あります（300 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 543
     text: 第百六条　使用者は、この法律及びこれに基づく命令の要旨、就業規則、第十八条第二項
     message: 「は」で出した主題から述語まで 312 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 594
+    text: 一　第十四条、第十五条第一項若しくは第三項、第十八条第七項、第二十二条第一項から
+    message: この文は 313 文字あります（300 文字まで）
     verdict: unjudged

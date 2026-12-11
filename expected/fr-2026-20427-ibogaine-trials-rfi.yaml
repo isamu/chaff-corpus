@@ -1,24 +1,79 @@
 id: fr-2026-20427-ibogaine-trials-rfi
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 15
+    text: considered in its review of Investigatio
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 15
+    text: expected to study ibogaine in adults wit
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 15
     text: FDA is building on the guidance for indu
     message: This sentence runs 58 words (limit 45)
     verdict: correct
     note: a 58-word sentence
+  - rule: agentless-passive
+    line: 23
+    text: considered. The https://www.regulations.
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
   - rule: heading-level-skip
     line: 27
     text: "### Electronic Submissions"
     message: Heading "Electronic Submissions" goes from level 1 to level 3 (expected 2)
     verdict: correct
     note: the page really goes from the h1 ADDRESSES to an h3
+  - rule: agentless-passive
+    line: 31
+    text: made public, you are solely responsible
+    message: This sentence is passive ("made posted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 31
+    text: posted on https://www.regulations.gov.
+    message: This sentence is passive ("posted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 31
+    text: posted to the docket unchanged. Because
+    message: This sentence is passive ("posted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 31
     text: Because your comment will be made public
     message: This sentence runs 54 words (limit 45)
     verdict: correct
     note: a 54-word sentence
+  - rule: agentless-passive
+    line: 32
+    text: made available to the public, submit the
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 43
+    text: placed in the docket and, except for tho
+    message: This sentence is passive ("placed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 45
+    text: disclosed except in accordance with 21 C
+    message: This sentence is passive ("disclosed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 45
+    text: made publicly available, submit your com
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 45
+    text: made publicly available, you can provide
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
   - rule: invisible-character
     line: 45
     text: ​2015-23389.pdf.
@@ -61,18 +116,63 @@ findings:
     message: This sentence runs 52 words (limit 45)
     verdict: correct
     note: a 52-word sentence
+  - rule: agentless-passive
+    line: 71
+    text: intended to address these risks to the e
+    message: This sentence is passive ("intended") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 71
     text: FDA has identified serious safety risks
     message: This sentence runs 61 words (limit 45)
     verdict: correct
     note: a 61-word sentence
+  - rule: agentless-passive
+    line: 85
+    text: identified after the Advisory Committee
+    message: This sentence is passive ("identified") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 85
     text: Through its current research funding, an
     message: This sentence runs 60 words (limit 45)
     verdict: correct
     note: a 60-word sentence
+  - rule: agentless-passive
+    line: 89
+    text: administered as a single dosage regimen
+    message: This sentence is passive ("administered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 89
+    text: initiated in the hospital setting and di
+    message: This sentence is passive ("initiated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 89
+    text: intended to prevent further drug exposur
+    message: This sentence is passive ("intended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 89
+    text: studied.
+    message: This sentence is passive ("studied") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 89
+    text: terminated (drug infusions, direct curre
+    message: This sentence is passive ("terminated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 89
+    text: used as a stopping criterion in drug dev
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 89
+    text: withdrawn from the market because of TdP
+    message: This sentence is passive ("withdrawn developed") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 89
     text: Some drugs delay cardiac repolarization,
@@ -91,6 +191,26 @@ findings:
     message: This sentence runs 48 words (limit 45)
     verdict: correct
     note: a 48-word sentence
+  - rule: agentless-passive
+    line: 93
+    text: approved for marketing in the United Sta
+    message: This sentence is passive ("approved") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 93
+    text: managed or outweighs the benefit, especi
+    message: This sentence is passive ("managed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 93
+    text: managed through labeling or other mechan
+    message: This sentence is passive ("managed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 93
+    text: represented to have (see section 505(d)
+    message: This sentence is passive ("represented") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 93
     text: Under section 505(d) of the FD&C Act (21
@@ -115,18 +235,58 @@ findings:
     message: '"take into consideration" can be said in fewer words'
     verdict: correct
     note: "'take into consideration' for 'consider'"
+  - rule: agentless-passive
+    line: 101
+    text: predicted to occur in humans based upon
+    message: This sentence is passive ("predicted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 101
+    text: reported in several animal species, it i
+    message: This sentence is passive ("reported") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 103
+    text: studied, and the available reports gener
+    message: This sentence is passive ("studied") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 107
     text: However, based on a thorough review of a
     message: This sentence runs 46 words (limit 45)
     verdict: correct
     note: a 46-word sentence
+  - rule: agentless-passive
+    line: 109
+    text: derived from existing guidance and are d
+    message: This sentence is passive ("derived described") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 109
     text: Several of the elements described below
     message: This sentence runs 80 words (limit 45)
     verdict: correct
     note: an 80-word sentence
+  - rule: agentless-passive
+    line: 115
+    text: given safely under close monitoring and
+    message: This sentence is passive ("given") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 117
+    text: dosed one at a time. A potential increas
+    message: This sentence is passive ("dosed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 119
+    text: characterized, with a certificate of ana
+    message: This sentence is passive ("characterized") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 119
+    text: genotyped for it, with only fast and int
+    message: This sentence is passive ("genotyped") but never says who did it
+    verdict: unjudged
   - rule: orthographic-variant
     line: 119
     text: pretreatment, such as with intravenous m
@@ -139,48 +299,123 @@ findings:
     message: This sentence runs 52 words (limit 45)
     verdict: correct
     note: a 52-word sentence
+  - rule: agentless-passive
+    line: 127
+    text: considered to establish each participant
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 129
+    text: assessed for potential adverse events, w
+    message: This sentence is passive ("assessed") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 151
     text: ECG without QTc prolongation. Upon physi
     message: '"ECG" is used without an expansion (7 such acronyms)'
     verdict: correct
     note: ECG is never expanded (the notice writes 'electrocardiogram' elsewhere but never ties the two)
+  - rule: agentless-passive
+    line: 165
+    text: corrected before dosing.
+    message: This sentence is passive ("corrected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 175
+    text: applied in the context of ibogaine trial
+    message: This sentence is passive ("applied") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 177
+    text: given adequate information regarding the
+    message: This sentence is passive ("given") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 183
+    text: modified, or if FDA should change its th
+    message: This sentence is passive ("modified") but never says who did it
+    verdict: unjudged
   - rule: heading-level-skip
     line: 185
     text: "#### (1) General Study Design Considerat"
     message: Heading "(1) General Study Design Considerations" goes from level 2 to level 4 (expected 3)
     verdict: correct
     note: the page goes from an h2 to an h4 for the numbered question groups
+  - rule: agentless-passive
+    line: 193
+    text: described in published clinical reports;
+    message: This sentence is passive ("described") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 193
+    text: "encouraged to consider the following:"
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 193
     text: MTD? Doses ranging from 5 to 20 mg/kg ha
     message: '"MTD" is used without an expansion (7 such acronyms)'
     verdict: correct
     note: MTD (maximum tolerated dose) is never expanded
+  - rule: agentless-passive
+    line: 195
+    text: produced to correlate with no observed a
+    message: This sentence is passive ("produced") but never says who did it
+    verdict: unjudged
   - rule: wordy-phrase
     line: 195
     text: What animal pharmacokinetic data, if any
     message: '"in order to" can be said in fewer words'
     verdict: correct
     note: "'in order to' for 'to'"
+  - rule: agentless-passive
+    line: 197
+    text: identified from animal studies across mu
+    message: This sentence is passive ("identified") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 199
+    text: used in conjunction with animal study fi
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 199
     text: Given the significant limitations of pub
     message: This sentence runs 63 words (limit 45)
     verdict: correct
     note: a 63-word question
+  - rule: agentless-passive
+    line: 203
+    text: anticipated that a multi-day cardiac saf
+    message: This sentence is passive ("anticipated required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 203
+    text: cleared slowly; and (iv) managing QTc pr
+    message: This sentence is passive ("cleared given") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 203
     text: Potential safety monitoring requirements
     message: This sentence runs 50 words (limit 45)
     verdict: correct
     note: a 50-word sentence
+  - rule: agentless-passive
+    line: 205
+    text: needed to conduct an early phase trial o
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 205
     text: Given cardiac safety requirements ( e.g.
     message: This sentence runs 51 words (limit 45)
     verdict: correct
     note: a 51-word question
+  - rule: agentless-passive
+    line: 207
+    text: managed for a drug given as a single dos
+    message: This sentence is passive ("managed") but never says who did it
+    verdict: unjudged
   - rule: unknown-word
     line: 213
     text: arrythmia risks?
@@ -199,6 +434,26 @@ findings:
     message: This sentence runs 46 words (limit 45)
     verdict: correct
     note: a 46-word sentence
+  - rule: agentless-passive
+    line: 219
+    text: needed to inform acute neurologic and co
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 221
+    text: needed to characterize long-term neurolo
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 231
+    text: addressed through separate statutory pro
+    message: This sentence is passive ("addressed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 231
+    text: considered.
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 231
     text: FDA is not seeking comments on the follo

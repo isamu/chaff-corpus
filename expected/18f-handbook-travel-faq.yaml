@@ -1,6 +1,11 @@
 id: 18f-handbook-travel-faq
 chaff: 0.33.0
 findings:
+  - rule: quote-style-consistency
+    line: 41
+    text: ‘TDY Per Diem Location’.
+    message: Quote marks are written two ways in this document (10 curly, 36 straight)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 41
     text: TDY Per Diem Location’.
@@ -112,6 +117,11 @@ findings:
     text: (a list of options for the division/orga
     message: '"(" is never closed'
     verdict: unjudged
+  - rule: quote-style-consistency
+    line: 302
+    text: “Mission (Operational)” in most
+    message: Quote marks are written two ways in this document (13 curly, 46 straight)
+    verdict: unjudged
   - rule: contraction-consistency
     line: 320
     text: \*Note:** If you did not book a hotel fr
@@ -155,7 +165,7 @@ findings:
     text: IRL" or large team gathering, in which
     message: '"IRL" is used without an expansion (16 such acronyms)'
     verdict: correct
-    note: "IRL (in real life) is never spelled out and is not an everyday word"
+    note: IRL (in real life) is never spelled out and is not an everyday word
   - rule: max-sentence-length
     line: 475
     text: If more than one authorizing official

@@ -7,6 +7,11 @@ findings:
     message: This list punctuates differently from the rest (2 in this document)
     verdict: correct
     note: a list without the serial comma where the page mostly uses one
+  - rule: agentless-passive
+    line: 28
+    text: viewed as a weakness, not a strength.
+    message: This sentence is passive ("viewed") but never says who did it
+    verdict: unjudged
   - rule: contraction-consistency
     line: 42
     text: Health and wellbeing** come first – We e
@@ -18,11 +23,31 @@ findings:
     text: ’s important to them.
     message: Quote marks are written two ways in this document (7 curly, 15 straight)
     verdict: correct
+  - rule: agentless-passive
+    line: 44
+    text: encouraged – we recommend taking time of
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 45
+    text: valued – whether [volunteering](/handboo
+    message: This sentence is passive ("valued") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 69
+    text: expected that you provide your manager a
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 69
     text: PTO, Public Holidays, Volunteer time), *
     message: '"PTO" is used without an expansion (7 such acronyms)'
     verdict: correct
+  - rule: agentless-passive
+    line: 73
+    text: deemed **job abandonment**.
+    message: This sentence is passive ("deemed") but never says who did it
+    verdict: unjudged
   - rule: contraction-consistency
     line: 83
     text: Schedule reminder messages](https://slac
@@ -67,11 +92,26 @@ findings:
     text: PEO and independent contractors) must lo
     message: '"PEO" is used without an expansion (7 such acronyms)'
     verdict: correct
+  - rule: agentless-passive
+    line: 191
+    text: expected that you provide your manager a
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 203
+    text: sent to managers to track team absences
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: vague-link-text
     line: 240
     text: "[here](https://docs.google.com/document/"
     message: The link text "here" does not say where it goes
     verdict: correct
+  - rule: agentless-passive
+    line: 250
+    text: approved; team members are responsible f
+    message: This sentence is passive ("approved") but never says who did it
+    verdict: unjudged
   - rule: title-case-consistency
     line: 256
     text: ""

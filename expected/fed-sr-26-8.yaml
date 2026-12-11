@@ -27,6 +27,11 @@ findings:
     text: Section 903 of the 21st Century ROAD to
     message: This sentence runs 39 words (limit 18)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 33
+    text: made effective September 14, 2026, and w
+    message: This sentence is passive ("made published") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 33
     text: On September 14, 2026, the Board publish
@@ -47,6 +52,16 @@ findings:
     text: a SMB may be eligible for an 18‑month ex
     message: '"a SMB" takes "an" before that sound'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 38
+    text: capitalized;
+    message: This sentence is passive ("capitalized") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 39
+    text: assigned,
+    message: This sentence is passive ("assigned") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 41
     text: A management component rating of "1" or
@@ -61,6 +76,11 @@ findings:
     line: 44
     text: The SMB is currently not subject to a fo
     message: This sentence runs 21 words (limit 18)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 45
+    text: required but for the 18-month examinatio
+    message: This sentence is passive ("required") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 45
@@ -82,10 +102,20 @@ findings:
     text: The branch or agency is not subject to a
     message: This sentence runs 21 words (limit 18)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 51
+    text: required but for the 18-month examinatio
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 51
     text: The branch or agency has not experienced
     message: This sentence runs 34 words (limit 18)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 53
+    text: rated "3" or worse; (2) the results of a
+    message: This sentence is passive ("rated") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 53
@@ -97,10 +127,25 @@ findings:
     text: The Federal Reserve maintains the author
     message: This sentence runs 33 words (limit 18)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 59
+    text: made effective September 14, 2026, the d
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 59
     text: The expanded 18-month examination cycle
     message: This sentence runs 54 words (limit 18)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 61
+    text: examined on the extended 18-month examin
+    message: This sentence is passive ("examined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 61
+    text: required to complete a Bank Secrecy Act
+    message: This sentence is passive ("required") but never says who did it
     verdict: unjudged
   - rule: article-sound
     line: 61
@@ -126,6 +171,16 @@ findings:
     line: 63
     text: As noted above, the Board is permitted t
     message: This sentence runs 47 words (limit 18)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 65
+    text: asked to distribute this letter to SMBs
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 65
+    text: sent via the Board's public website.
+    message: This sentence is passive ("sent") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 65

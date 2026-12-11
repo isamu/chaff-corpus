@@ -1,21 +1,111 @@
 id: fr-2026-19252-emf-rf-exposure-rfi
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 11
+    text: referred to as “RF/EMF.” Responses will
+    message: This sentence is passive ("referred") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 11
     text: Responses will help identify and assess
     message: This sentence runs 52 words (limit 45)
     verdict: correct
     note: a 52-word sentence
+  - rule: agentless-passive
+    line: 15
+    text: received no later than October 21, 2026.
+    message: This sentence is passive ("received") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 35
+    text: encouraged to include supporting facts,
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 39
+    text: submitted on behalf of an organization,
+    message: This sentence is passive ("submitted provided") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: submitted anonymously. Please do not sub
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 43
+    text: advised that the government is not oblig
+    message: This sentence is passive ("advised obligated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 43
+    text: analyzed and may appear in anonymized re
+    message: This sentence is passive ("analyzed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 43
+    text: construed as a policy, solicitation for
+    message: This sentence is passive ("construed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 43
+    text: reflected in future solicitation(s) or p
+    message: This sentence is passive ("reflected") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 43
     text: This RFI should not be construed as a po
     message: This paragraph runs 7 sentences (limit 5)
     verdict: correct
     note: a seven-sentence disclaimer paragraph
+  - rule: agentless-passive
+    line: 51
+    text: encouraged to provide as much detail as
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 61
+    text: sought, including any diagnoses received
+    message: This sentence is passive ("sought") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 63
+    text: taken and, if so, whether any subsequent
+    message: This sentence is passive ("taken observed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 77
+    text: used to assess exposure or potential adv
+    message: This sentence is passive ("used used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 87
+    text: needed to appropriately evaluate current
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 89
     text: How, if at all, should a classification
     message: This sentence runs 53 words (limit 45)
     verdict: correct
     note: a 53-word question
+  - rule: agentless-passive
+    line: 97
+    text: needed to better evaluate real-world exp
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 99
+    text: disclosed to consumers, residents, worke
+    message: This sentence is passive ("disclosed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 101
+    text: developed? Please discuss the benefits a
+    message: This sentence is passive ("developed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 165
+    text: considered when evaluating RF exposure a
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged

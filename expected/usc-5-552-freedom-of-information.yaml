@@ -1,6 +1,11 @@
 id: usc-5-552-freedom-of-information
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 248
+    text: (7) records or information compiled for
+    message: This sentence runs 186 words (limit 130)
+    verdict: unjudged
   - rule: nonstandard-word
     line: 444
     text: "be comprised of the following members:"
@@ -12,6 +17,11 @@ findings:
     message: 'Punctuation is doubled: ".."'
     verdict: correct
     note: the doubled period is in the enacted text, marked [sic] by the Code editors
+  - rule: max-sentence-length
+    line: 1059
+    text: '"(A) In general.—In applying the exempti'
+    message: This sentence runs 146 words (limit 130)
+    verdict: unjudged
   - rule: bracket-nesting
     line: 1069
     text: '"(c) Inapplicability of National Securit'

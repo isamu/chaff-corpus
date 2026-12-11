@@ -30,6 +30,11 @@ findings:
     message: This sentence runs 24 words (limit 18)
     verdict: correct
     note: 24 words, an instruction with two payment methods (the placeholder adds two of them; without it the sentence is still over); over the limit of 18 that business/email sets, and split as one whole prose sentence, so correct by the rule's text (how easy it reads is not a reason the rule gives)
+  - rule: agentless-passive
+    line: 13
+    text: sent, please disregard this message, and
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: email-stock-courtesy
     line: 13
     text: If there's an issue with the invoice or

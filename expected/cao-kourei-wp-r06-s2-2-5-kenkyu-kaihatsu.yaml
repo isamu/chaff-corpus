@@ -57,12 +57,6 @@ findings:
     note: 150 字の一文
   - rule: nominalization
     line: 19
-    text: 促進を実施したほか、自動運転の社会実装に向けた取組を行う地方自治体に対して支援を
-    message: 「促進を実施する」は「促進する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
-    verdict: correct
-    note: 「促進を実施する」は「促進する」で足りる
-  - rule: nominalization
-    line: 19
     text: 支援を行うとともに、自動運転サービスの実証実験における技術的支援を行った。
     message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
@@ -73,6 +67,12 @@ findings:
     message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「支援を行う」は「支援する」で足りる
+  - rule: nominalization
+    line: 19
+    text: 促進を実施したほか、自動運転の社会実装に向けた取組を行う地方自治体に対して支援を
+    message: 「促進を実施する」は「促進する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: correct
+    note: 「促進を実施する」は「促進する」で足りる
   - rule: max-sentence-length
     line: 21
     text: また、介護ロボットについては、開発・普及の加速化を図るため、①ニーズ側・シーズ側
@@ -148,16 +148,16 @@ findings:
     note: SBIR は何の略かが書かれていない
   - rule: nominalization
     line: 45
-    text: 助成を行った。
-    message: 「助成を行う」は「助成する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
-    verdict: correct
-    note: 「助成を行う」は「助成する」で足りる
-  - rule: nominalization
-    line: 45
     text: 開発を行う者に対する助成を行った。
     message: 「開発を行う」は「開発する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「開発を行う」は「開発する」で足りる
+  - rule: nominalization
+    line: 45
+    text: 助成を行った。
+    message: 「助成を行う」は「助成する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: correct
+    note: 「助成を行う」は「助成する」で足りる
   - rule: nominalization
     line: 55
     text: 調査を実施した。

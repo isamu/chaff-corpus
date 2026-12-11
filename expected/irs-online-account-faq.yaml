@@ -1,6 +1,11 @@
 id: irs-online-account-faq
 chaff: 0.33.0
 findings:
+  - rule: quote-style-consistency
+    line: 11
+    text: "'t access your online account. They also"
+    message: Quote marks are written two ways in this document (31 curly, 9 straight)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 11
     text: IRS customer service representatives can
@@ -28,6 +33,11 @@ findings:
     text: You can make a payment toward an amount
     message: This sentence runs 62 words (limit 40)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 128
+    text: '"Pay by Card" (on an external website) y'
+    message: Quote marks are written two ways in this document (13 curly, 5 straight)
+    verdict: unjudged
   - rule: undefined-acronym
     line: 128
     text: ACH debit from your checking or savings

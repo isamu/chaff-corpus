@@ -7,6 +7,18 @@ findings:
     verdict: false-positive
     needs: reading
     note: ordinary adverbs in an encyclopaedia article, with the count raised by the syntax table repeating its sample sentence in every column; ordinary adverbs counted up by a converted table that repeats cells
+  - rule: agentless-passive
+    line: 1
+    sha256: 3c947c10c3a929f68bf3715bbe5c2ea321ad7f711330b21b715fd134de101f92
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 3
+    sha256: a0b4449c3133c2188304018475471ff806ac5fe1accf83f5c4bae162d87c2930
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 10
+    sha256: e2bbb0fd57ba308f3aa91ac3746b944eb2706d0063025b399c0b6c491df0a425
+    verdict: unjudged
   - rule: max-sentence-length
     line: 10
     sha256: fa0f7bac0f3cb92f7d21b18478c2ae04ef8231addfe470e02b62575644d95c4c
@@ -17,6 +29,10 @@ findings:
     sha256: 10cf7ebb2163dd28ff8cd6060a8bb4f8a72c99290ad02cc23af22d249cb6500a
     verdict: correct
     note: in-line where the article writes inline elsewhere
+  - rule: agentless-passive
+    line: 12
+    sha256: b78723c177561b0c771a63d349bea43b5a2016e67045fe882462f4ee01ab46b6
+    verdict: unjudged
   - rule: spelling-consistency
     line: 17
     sha256: f4c595c11e028829fe139519880d823cc216ce5d7d87aa61f84f06bb5d1dbca7
@@ -27,12 +43,36 @@ findings:
     sha256: cb0c6788bcdd2fde4d3ee99b3f6cc5690400b5334396491d15abe1aa58334ed3
     verdict: correct
     note: British -ised spelling beside American -ize and -or spellings
+  - rule: agentless-passive
+    line: 31
+    sha256: 2de3727c7a8cbfb9914cf450dcf9b30a8534bfb57404cad362e002f960ba97b4
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 36
+    sha256: c4462e66b3d5e708d48400df939a6e02f2eaef1ff29e92df672d1b12aa4d36ed
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    sha256: bd819d73c2e6bc445ddbc4f5288a37e6bd1fc36a175efa5714dcc0a73f4f61b4
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 52
+    sha256: 48109ae28840855cbb5c0f2c2b47cb9befd7b5a2f6ea58f1caae4d3408a93472
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 65
+    sha256: 86604b66a3a6d98c55d20f179c5871e5972edfa05b93933e0f37ed5e4d4e6e75
+    verdict: unjudged
   - rule: vague-link-text
     line: 74
     sha256: 0bc01f00db6e9975d1fa6f67232435352dce05bbe3ff404d79887a70db5b4814
     verdict: false-positive
     needs: reading
     note: the link is a sample inside a table showing Markdown syntax, not a link for the reader; a sample link inside a flattened syntax table
+  - rule: agentless-passive
+    line: 79
+    sha256: f826f9fb5057be3362ecfb444ffcf7bf08e64c0cee14ef4044aa5e4b646a2a09
+    verdict: unjudged
   - rule: empty-section
     line: 90
     sha256: 8d6017a4bf1ba2c4deeea6bff31d64adfbc3d205dadd8e1d62b8f60ac30de4e5

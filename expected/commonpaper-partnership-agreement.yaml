@@ -1,6 +1,11 @@
 id: commonpaper-partnership-agreement
 chaff: 0.34.0
 findings:
+  - rule: max-sentence-length
+    line: 14
+    text: Licensee will not (and will not allow an
+    message: This sentence runs 99 words (limit 60)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 14
     text: "'s prior written permission: (a) alter o"
@@ -17,6 +22,16 @@ findings:
     text: "'s Brand Elements."
     message: The quote mark ' here, where the document usually writes ’‘ (4 of 39)
     verdict: correct
+  - rule: max-sentence-length
+    line: 31
+    text: The following sections will survive expi
+    message: This sentence runs 82 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 33
+    text: Each party represents and warrants to th
+    message: This sentence runs 126 words (limit 60)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 41
     text: "'s liability to the extent prohibited by"
@@ -28,6 +43,11 @@ findings:
     message: '"promptly" sets no deadline; a number of days makes it one that can be met or missed'
     verdict: correct
     note: promptly with no number of days
+  - rule: max-sentence-length
+    line: 49
+    text: Confidential Information does not includ
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 76
     text: "'s products, services, or related offeri"

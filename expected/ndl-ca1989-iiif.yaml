@@ -13,10 +13,30 @@ findings:
     message: 日本語と英字のあいだを空けています（この文書はふつう詰める。223 箇所のうち 2 箇所が違う）
     verdict: correct
     note: 「のが IIIF」 with a space, where the article writes IIIF without spaces elsewhere
+  - rule: max-sentence-length
+    line: 11
+    text: このような状況を解決するために、無料で自由に共用できる規格の開発を目指して米英仏
+    message: この文は 141 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 11
+    text: 日本国内でも2016年にはSAT大正蔵図像DBがIIIFを全面採用し、東京大学人
+    message: この文は 166 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 11
     text: 日本国内でも2016年にはSAT大正蔵図像DBがIIIFを全面採用し、東京大学人
     message: 「は」で出した主題から述語まで 88 字あります（80 字まで）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 11
+    text: DBがIIIFを全面採用し、東京大学人文情報学拠点が日本から初めてIIIFコンソ
+    message: 「DB」が説明なしで使われています（説明のない略語 9 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 11
+    text: SAT大正蔵図像DBがIIIFを全面採用し、東京大学人文情報学拠点が日本から初め
+    message: 「SAT」が説明なしで使われています（説明のない略語 9 個）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 17
@@ -27,6 +47,11 @@ findings:
     line: 19
     text: これらはいずれも、筆者がIIIFコミュニティに参加し始めた2016年5月頃にはす
     message: 「は」で出した主題から述語まで 121 字あります（80 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 23
+    text: これに準拠することにより、サーバ・クライアント（ウェブブラウザに表示されたIII
+    message: この文は 141 文字あります（140 文字まで）
     verdict: unjudged
   - rule: orthographic-variant
     line: 23
@@ -39,15 +64,40 @@ findings:
     text: IIIF Image APIは、ウェブサイトに対して画像を取得するリクエストを送
     message: 「は」で出した主題から述語まで 111 字あります（80 字まで）
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 25
+    text: 要求フォーマットは、JPEGやPNG、Pyramid TIFFやJPEG2000
+    message: この文は 167 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 25
     text: 要求フォーマットは、JPEGやPNG、Pyramid TIFFやJPEG2000
     message: 「は」で出した主題から述語まで 155 字あります（80 字まで）
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 25
+    text: JEPG画像をタイルに分割するタイプの画像サーバソフトに比べるとサーバの負荷は小
+    message: 「JEPG」が説明なしで使われています（説明のない略語 9 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 25
+    text: TIFFやJPEG2000など、ソフトウェアによって様々だが、Pyramid T
+    message: 「TIFF」が説明なしで使われています（説明のない略語 9 個）
+    verdict: unjudged
   - rule: clause-chain
     line: 29
     text: 「デジタルアーカイブ」を構築する際にはメタデータをどのようにしてきちんと付与する
     message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 29
+    text: それゆえに、固有のメタデータを有する様々な種類の文化機関が採用しやすく、また、メ
+    message: この文は 173 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 29
+    text: 一方、IIIF Presentation APIは、たとえば、1冊の写本に含まれ
+    message: この文は 175 文字あります（140 文字まで）
     verdict: unjudged
   - rule: max-ten
     line: 29
@@ -65,16 +115,41 @@ findings:
     text: 一方、IIIF Presentation APIは、たとえば、1冊の写本に含まれ
     message: 「は」で出した主題から述語まで 132 字あります（80 字まで）
     verdict: unjudged
+  - rule: undefined-acronym
+    line: 31
+    text: JSON-LD形式で記述して、そのファイルをウェブサーバに置いておくだけでよく、
+    message: 「JSON-LD」が説明なしで使われています（説明のない略語 9 個）
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 31
+    text: OCRをかけたりと、様々な利活用が可能となる。
+    message: 「OCR」が説明なしで使われています（説明のない略語 9 個）
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 35
     text: のIIIF対応画像の任意の箇所を切り出して並べたりメタデータを付与したりと、横断
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: "「世界各地のIIIF対応画像の任意の箇所」: a chain of の"
+  - rule: undefined-acronym
+    line: 35
+    text: TIFY等といった、いわゆるIIIF対応ビューワである。それぞれ、簡単にIIIF
+    message: 「TIFY」が説明なしで使われています（説明のない略語 9 個）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 37
+    text: そういった大がかりな活用システムが続々と開発される一方で、IIIF対応コンテンツ
+    message: この文は 164 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: repeated-conjunction
     line: 47
     text: また、非互換の大きな変更もあった。ユーザ側からみて大きなものは、音声や動画を扱う
     message: 接続詞で始まる段落が 3 続いています（2 まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 59
+    text: ビューワだけでなく、バージョン2を前提とした様々な応用システムが世界中で稼働して
+    message: この文は 155 文字あります（140 文字まで）
     verdict: unjudged
   - rule: latin-spacing
     line: 61
@@ -82,9 +157,19 @@ findings:
     message: 日本語と英字のあいだを空けています（この文書はふつう詰める。223 箇所のうち 2 箇所が違う）
     verdict: correct
     note: 「IIIF コンソーシアム」 with a space, where the article writes IIIFコンソーシアム elsewhere
+  - rule: undefined-acronym
+    line: 88
+    text: TEI. 情報の科学と技術, 2017, 67(2), p. 61-66.
+    message: 「TEI」が説明なしで使われています（説明のない略語 9 個）
+    verdict: unjudged
   - rule: kutoten-consistency
     line: 94
     text: ．
     message: 句点を「．」と書いています（この文書はふつう「。」。94 箇所のうち 1 箇所が違う）
     verdict: correct
     note: a full-width period 「．」 ends one note where every other note uses 「.」
+  - rule: undefined-acronym
+    line: 119
+    text: CNI Fall 2015 Membership Meeting. Washin
+    message: 「CNI」が説明なしで使われています（説明のない略語 9 個）
+    verdict: unjudged

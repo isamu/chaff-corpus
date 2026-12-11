@@ -1,12 +1,32 @@
 id: gov-online-sumai-bohan-taisaku
 chaff: 0.36.0
 findings:
+  - rule: concrete-evidence-density
+    line: 5
+    text: ""
+    message: 「POINT」の節に数値もコードもリンクもありません（そういう節が 5/14）
+    verdict: unjudged
   - rule: repeated-sentence-ending
     line: 7
     text: ニュースなどでも報じられているとおり、近頃、手口が巧妙かつ凶悪化した侵入犯罪が相
     message: 「〜います」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
     note: 「〜ています」で終わる文が三つ続く
+  - rule: concrete-evidence-density
+    line: 44
+    text: ""
+    message: 「ガラス破り」の節に数値もコードもリンクもありません（そういう節が 5/14）
+    verdict: unjudged
+  - rule: concrete-evidence-density
+    line: 74
+    text: ""
+    message: 「【在宅・帰宅時の行動】」の節に数値もコードもリンクもありません（そういう節が 5/14）
+    verdict: unjudged
+  - rule: concrete-evidence-density
+    line: 83
+    text: ""
+    message: 「【住宅の防犯対策】」の節に数値もコードもリンクもありません（そういう節が 5/14）
+    verdict: unjudged
   - rule: tari-unpaired
     line: 88
     text: たり、郵便物・新聞などの配達を止めるなどの対応も必要。
@@ -19,6 +39,11 @@ findings:
     message: 「合鍵」と書いています（この文書はふつう「合い鍵」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 「合鍵」と「合い鍵」が一つの記事に混ざる
+  - rule: concrete-evidence-density
+    line: 97
+    text: ""
+    message: 「侵入犯罪は個人の不注意を無くして地域力で防止」の節に数値もコードもリンクもありません（そういう節が 5/14）
+    verdict: unjudged
   - rule: weasel-word
     line: 99
     text: 空き巣や強盗などの侵入者は、目星をつけた地域や家の下見を行うことが多いといわれて

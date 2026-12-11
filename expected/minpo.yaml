@@ -6,10 +6,35 @@ findings:
     text: 申込みを拒絶し、遺贈を放棄し、負担付贈与の申込みを承諾し、又は負担付遺贈を承認す
     message: 「申込み」を、2453 行目の定義より前で使っています
     verdict: unjudged
+  - rule: max-ten
+    line: 531
+    text: ２　十年間、所有の意思をもって、平穏に、かつ、公然と他人の物を占有した者は、その
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 634
+    text: 第百九十二条　取引行為によって、平穏に、かつ、公然と動産の占有を始めた者は、善意
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 639
+    text: 第百九十四条　占有者が、盗品又は遺失物を、競売若しくは公の市場において、又はその
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 958
+    text: 第二百六十四条の二　裁判所は、所有者を知ることができず、又はその所在を知ることが
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 958
     text: 第二百六十四条の二　裁判所は、所有者を知ることができず、又はその所在を知ることが
     message: 「は」で出した主題から述語まで 208 字あります（200 字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 985
+    text: 第二百六十四条の八　裁判所は、所有者を知ることができず、又はその所在を知ることが
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 985
@@ -26,10 +51,45 @@ findings:
     text: 引受けがあったときは、根抵当権者は、引受人の債務について、その根抵当権を行使する
     message: 「引受け」と書いています（この文書はふつう「引受」と書く語です。24 箇所のうち 2 箇所が違う）
     verdict: unjudged
+  - rule: max-ten
+    line: 1799
+    text: ２　前項に規定する行為が、債務者の義務に属せず、又はその時期が債務者の義務に属し
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2056
+    text: イ　保証契約（ロに掲げるものを除く。）　主たる債務の債権者及び債務者、主たる債務
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 2057
+    text: ロ　根保証契約　主たる債務の債権者及び債務者、主たる債務の範囲、根保証契約におけ
+    message: この文は 359 文字あります（300 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 2107
+    text: ２　前項の規定にかかわらず、譲受人その他の第三者が譲渡制限の意思表示がされたこと
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 2133
     text: 引受け
     message: 「引受け」と書いています（この文書はふつう「引受」と書く語です。24 箇所のうち 2 箇所が違う）
+    verdict: unjudged
+  - rule: max-ten
+    line: 3739
+    text: ３　養子が、成年に達せず、又は行為能力を回復しない間に、管理の計算が終わった場合
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 4636
+    text: この場合においては、その口授を受けた者が、これを筆記して、遺言者及び他の証人に読
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 4651
+    text: ３　前二項の規定に従ってした遺言は、証人が、その趣旨を筆記して、これに署名し、印
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 4877

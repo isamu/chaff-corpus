@@ -39,6 +39,11 @@ findings:
     message: 「更に」と書いています（この文書はふつう「さらに」と書く語です。12 箇所のうち 4 箇所が違う）
     verdict: correct
     note: 「更に」 where the text mostly writes 「さらに」
+  - rule: agentless-passive
+    line: 38
+    text: れた，課題探求能力，問題解決能力に富む有為な人材が求められている。さらに，高齢社
+    message: この文は「裏打ちされ 求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: nominalization
     line: 38
     text: 学習を行い，高度で多様な職業能力を身に付けることにより，生涯にわたるキャリア形成
@@ -54,36 +59,56 @@ findings:
     text: 社会全体にとっても，その活力を維持向上させていくためには，時代の変化や困難な状況
     message: 「柔軟に」など、あいまいな語が 1000 字あたり 3 個あります（2 個まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 39
+    text: られてきており，それらに資する開かれた教育の在り方が必要となっている。
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 40
     text: 例えば，高度で専門的な職業能力の向上を目指して大学院での高度な再学習を求める者，
     message: この文は 141 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
-  - rule: no-doubled-joshi
+  - rule: agentless-passive
     line: 41
-    text: の促進のための当面の具体的な改革方策について成案を得たので，以下のとおり提言を行
-    message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
+    text: れ，これらの人々に多様で柔軟な学習機会を提供していくことが求められている。このた
+    message: この文は「開かれ 求められ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 41
     text: の受入れ促進のための各般の施策を踏まえ調査検討を行い，その一層の促進のための当面
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
     verdict: unjudged
-  - rule: nominalization
+  - rule: no-doubled-joshi
     line: 41
-    text: 提言を行うものである。
-    message: 「提言を行う」は「提言する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: の促進のための当面の具体的な改革方策について成案を得たので，以下のとおり提言を行
+    message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
     verdict: unjudged
   - rule: nominalization
     line: 41
     text: 検討を行い，その一層の促進のための当面の具体的な改革方策について成案を得たので，
     message: 「検討を行う」は「検討する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
+  - rule: nominalization
+    line: 41
+    text: 提言を行うものである。
+    message: 「提言を行う」は「提言する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: unjudged
   - rule: title-length
     line: 45
     text: "#### 1  学生が個人の事情に応じて柔軟に修業年限を超えて履修し学位等を取得"
     message: 見出し「1  学生が個人の事情に応じて柔軟に修業年限を超えて履修し学位等を取得する仕組み（長期履修学生）の導入」は 48 文字あります（40 文字まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 47
+    text: られている。科目等履修生は非正規の学生であり，科目等履修生としての単位修得のみを
+    message: この文は「設けられ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 47
+    text: れている。
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 47
@@ -106,6 +131,11 @@ findings:
     text: また，大学等が提供する授業科目等を学生が自らの希望に応じて適宜選択し単位を修得す
     message: 「適宜」など、あいまいな語が 1000 字あたり 3 個あります（2 個まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 48
+    text: れているものの，正規の学生として卒業・修了要件を満たし学位等を取得するためには，
+    message: この文は「行われ 取り扱われ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 48
     text: このように様々な履修形態上の工夫が行われているものの，正規の学生として卒業・修了
@@ -118,6 +148,11 @@ findings:
     message: 「履修を行う」は「履修する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「履修を行う」 where 「履修する」 says the same; the text itself writes 履修する elsewhere
+  - rule: agentless-passive
+    line: 49
+    text: られている。
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 49
     text: 一方，諸外国においては，個人の事情に応じて修業年限を超えて履修を行い，学位を取得
@@ -167,6 +202,11 @@ findings:
     text: 人々の多様な学習需要に対応し，高等教育機関における学習機会をできるだけ拡大する観
     message: 「できるだけ」など、あいまいな語が 1000 字あたり 3 個あります（2 個まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 64
+    text: れる。
+    message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 65
     text: また，大学院においては，職業上必要な高度専門的知識・能力を修得することを目的とし
@@ -177,6 +217,11 @@ findings:
     line: 65
     text: また，大学院においては，職業上必要な高度専門的知識・能力を修得することを目的とし
     message: 「適切に」など、あいまいな語が 1000 字あたり 3 個あります（2 個まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 66
+    text: れる。例えば，社会人を含めた地域の学習需要にこたえるために，多様なコースを設定し
+    message: この文は「望まれる」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: repeated-conjunction
     line: 67
@@ -293,6 +338,11 @@ findings:
     text: 今後，社会，経済の各分野において，世界的規模での競争が激化するとともに，国際的な
     message: 一文に「〜的」が 5 個あります（2 個まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 85
+    text: れている。
+    message: この文は「設置され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 85
     text: 高度専門職業人の養成に特化した大学院修士課程（以下「専門大学院」という。）は，こ
@@ -314,6 +364,11 @@ findings:
     text: 更に進め，特定の職業等に従事するのに必要な高度の専門的知識・能力の育成に特化した
     message: 「更に」と書いています（この文書はふつう「さらに」と書く語です。12 箇所のうち 4 箇所が違う）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 86
+    text: れている。
+    message: この文は「設置され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 86
     text: 一方，大学院修士課程における1年以上2年未満の修業年限でも修了することが可能なコ
@@ -331,6 +386,16 @@ findings:
     message: この文は 195 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
+  - rule: agentless-passive
+    line: 88
+    text: られており，職業を有する社会人が高度かつ専門的な知識・能力を一層高めるためのリカ
+    message: この文は「占められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 88
+    text: れている。
+    message: この文は「展開され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: vague-word-density
     line: 88
     text: そこで，現在設置されている専門大学院4専攻における在学者の状況を見ると，約8割が
@@ -360,11 +425,6 @@ findings:
     note: a sentence over the limit that an editor would split
   - rule: nominalization
     line: 94
-    text: 指導を行うなどカリキュラムを工夫するならば，1年制でも2年制と同等の教育水準を確
-    message: 「指導を行う」は「指導する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
-    verdict: unjudged
-  - rule: nominalization
-    line: 94
     text: 教育を行うこととしている（大学院設置基準第3条第3項）。専門大学院1年制コースに
     message: 「教育を行う」は「教育する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
@@ -372,6 +432,11 @@ findings:
     line: 94
     text: 教育を行うこととすることが適当である。
     message: 「教育を行う」は「教育する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: unjudged
+  - rule: nominalization
+    line: 94
+    text: 指導を行うなどカリキュラムを工夫するならば，1年制でも2年制と同等の教育水準を確
+    message: 「指導を行う」は「指導する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 94
@@ -387,6 +452,11 @@ findings:
     line: 94
     text: 従来の大学院修士課程における1年制コースは，履修形態の工夫とともに，一定の職業経
     message: 「することが可能」は、もっと短く言えます
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 98
+    text: れており，専門大学院1年制コースにおいても，基本的には同様の分野において設置が考
+    message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 98
@@ -405,6 +475,26 @@ findings:
     text: 教育を行うことが可能かどうかを十分慎重に判断し，適切と考えられる場合にのみ専門大
     message: 「教育を行う」は「教育する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 101
+    text: られるかどうかを，十分に考慮することが必要である。
+    message: この文は「付けられる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 105
+    text: られる。
+    message: この文は「見受けられる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 106
+    text: られる。
+    message: この文は「見られる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 106
+    text: られる。しかしながら，上記の修了要件についての状況に関連して，専門大学院における
+    message: この文は「求められる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: nominalization
     line: 106
     text: 助言を行っていくことであると考えられ，ケーススタディ，フィールドワークなどを取り
@@ -419,6 +509,11 @@ findings:
     line: 106
     text: 専門大学院における研究指導は，「特定の課題についての研究の成果」の作成・実行の各
     message: 「適切な」など、あいまいな語が 1000 字あたり 3 個あります（2 個まで）
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 107
+    text: られるべきであるが，今後，専門大学院1年制コースを導入するに当たっては，特に学習
+    message: この文は「ゆだねられる」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: nominalization
     line: 107
@@ -459,13 +554,13 @@ findings:
     verdict: unjudged
   - rule: nominalization
     line: 113
-    text: 工夫を行うことにより，実質的に2年制と同等の教育研究を行い，修士の学位を授与する
-    message: 「工夫を行う」は「工夫する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 研究を行い，修士の学位を授与するにふさわしい水準を確保している。
+    message: 「研究を行う」は「研究する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
   - rule: nominalization
     line: 113
-    text: 研究を行い，修士の学位を授与するにふさわしい水準を確保している。
-    message: 「研究を行う」は「研究する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 工夫を行うことにより，実質的に2年制と同等の教育研究を行い，修士の学位を授与する
+    message: 「工夫を行う」は「工夫する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 113
@@ -495,6 +590,11 @@ findings:
     verdict: unjudged
   - rule: nominalization
     line: 114
+    text: 研究を行うことが可能であり，修士の学位を授与するにふさわしい水準を確保することが
+    message: 「研究を行う」は「研究する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: unjudged
+  - rule: nominalization
+    line: 114
     text: 工夫を行うことにより，実質的に2年制と同等の教育研究を行うことが可能であり，修士
     message: 「工夫を行う」は「工夫する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
@@ -502,11 +602,6 @@ findings:
     line: 114
     text: 指導を行うなどの履修形態の工夫や，学期や学習期間の設定の仕方の工夫，一定の職業経
     message: 「指導を行う」は「指導する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
-    verdict: unjudged
-  - rule: nominalization
-    line: 114
-    text: 研究を行うことが可能であり，修士の学位を授与するにふさわしい水準を確保することが
-    message: 「研究を行う」は「研究する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
   - rule: vague-word-density
     line: 114
@@ -549,6 +644,11 @@ findings:
     text: の大学全体の運営の在り方を工夫していくことも必要になると考えられる。
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 125
+    text: れている。
+    message: この文は「設置され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 125
     text: 通信制大学院は，このような学習需要に，より適切にこたえていくために，授業による比
@@ -589,14 +689,14 @@ findings:
     verdict: unjudged
   - rule: max-sentence-length
     line: 128
-    text: また，大学院における研究指導についても，通学制では「直接の対面指導を行うことが原
-    message: この文は 152 文字あります（140 文字まで）
+    text: また，現在通信制修士課程を開設している大学院においては，社会人が主な対象であり，
+    message: この文は 145 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
   - rule: max-sentence-length
     line: 128
-    text: また，現在通信制修士課程を開設している大学院においては，社会人が主な対象であり，
-    message: この文は 145 文字あります（140 文字まで）
+    text: また，大学院における研究指導についても，通学制では「直接の対面指導を行うことが原
+    message: この文は 152 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
   - rule: max-sentence-length
@@ -622,13 +722,13 @@ findings:
     verdict: unjudged
   - rule: nominalization
     line: 128
-    text: 指導を行うことが原則であること」（「大学設置基準等の一部を改正する省令等の施行等
-    message: 「指導を行う」は「指導する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 研究を行う能力を備えていると考えており，通信制博士課程の制度化を望んでいる。通信
+    message: 「研究を行う」は「研究する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
   - rule: nominalization
     line: 128
-    text: 研究を行う能力を備えていると考えており，通信制博士課程の制度化を望んでいる。通信
-    message: 「研究を行う」は「研究する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 指導を行うことが原則であること」（「大学設置基準等の一部を改正する省令等の施行等
+    message: 「指導を行う」は「指導する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
   - rule: comparative-without-baseline
     line: 129
@@ -666,12 +766,22 @@ findings:
     text: これらを踏まえ，通信制博士課程については，各大学院が専攻分野ごとにその学習内容を
     message: 「必要に応じて」など、あいまいな語が 1000 字あたり 3 個あります（2 個まで）
     verdict: unjudged
+  - rule: agentless-passive
+    line: 139
+    text: られる。
+    message: この文は「見られる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 139
     text: 現在設置されている通信制修士課程においては，従来の印刷教材等の郵送による授業や放
     message: この文は 145 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
+  - rule: agentless-passive
+    line: 140
+    text: られる。また，各大学院においては，個々の学生の多様な研究需要に対応するため，研究
+    message: この文は「求められる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 140
     text: これらを踏まえ，通信制博士課程においては，研究課題に即した適切な研究指導と学生自

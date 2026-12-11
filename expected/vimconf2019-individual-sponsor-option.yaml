@@ -6,6 +6,16 @@ findings:
     text: 下記サイトから「個人スポンサーオプション」を購入頂く事でドネーションの送付とさせ
     message: 「させて頂く」が文書内に 5 回あります（3 回まで）
     verdict: correct
+  - rule: agentless-passive
+    line: 27
+    text: られます。
+    message: この文は「得られ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 32
+    text: れます。
+    message: この文は「掲載され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: sasete-itadaku
     line: 38
     text: 著作権・肖像権への配慮のため、VimConf2019に参加される皆様および個人ス

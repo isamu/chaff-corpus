@@ -1,6 +1,11 @@
 id: cisa-nist-token-protection-guidelines-2026
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 17
+    text: held to discuss feedback that included G
+    message: This sentence is passive ("held") but never says who did it
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 30
     text: CISA urges federal agencies, CSPs and cl

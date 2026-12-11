@@ -37,6 +37,11 @@ findings:
     message: 「融資を行う」は「融資する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「融資を行う」は「融資する」で足りる
+  - rule: agentless-passive
+    line: 39
+    text: れ、令和3年5月に公布、令和4年10月に全面施行された。
+    message: この文は「改正され 施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 41
     text: さらに、住宅リフォーム事業の健全な発達及び消費者が安心してリフォームを行うことが
@@ -163,6 +168,11 @@ findings:
     message: この文は 187 文字あります（140 文字まで）
     verdict: correct
     note: 187 字の一文
+  - rule: agentless-passive
+    line: 111
+    text: れた。
+    message: この文は「盛り込まれ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 111
     text: 「誰一人取り残さない」社会の実現を目指す持続可能な開発目標（SDGs）の達成に向
@@ -471,16 +481,16 @@ findings:
     note: 240 字の一文
   - rule: nominalization
     line: 247
-    text: 保護を行う等、高齢者虐待への早期対応が推進されるよう必要な支援を行った。
-    message: 「保護を行う」は「保護する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
-    verdict: correct
-    note: 「保護を行う」は「保護する」で足りる
-  - rule: nominalization
-    line: 247
     text: 支援を行った。
     message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「支援を行う」は「支援する」で足りる
+  - rule: nominalization
+    line: 247
+    text: 保護を行う等、高齢者虐待への早期対応が推進されるよう必要な支援を行った。
+    message: 「保護を行う」は「保護する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: correct
+    note: 「保護を行う」は「保護する」で足りる
   - rule: unused-definition
     line: 247
     text: 以下「高齢者虐待防止法」という。）に基づき、前年度の養介護施設従事者等による虐待
@@ -549,13 +559,13 @@ findings:
     note: 「補助を行う」は「補助する」で足りる
   - rule: nominalization
     line: 271
-    text: 補助を行った。また、水害や震災により被災した医療施設の復旧事業に要する経費の補助
+    text: 補助を行った。また、震災に備えて建物の耐震整備に要する経費の補助や、非常用自家発
     message: 「補助を行う」は「補助する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「補助を行う」は「補助する」で足りる
   - rule: nominalization
     line: 271
-    text: 補助を行った。また、震災に備えて建物の耐震整備に要する経費の補助や、非常用自家発
+    text: 補助を行った。また、水害や震災により被災した医療施設の復旧事業に要する経費の補助
     message: 「補助を行う」は「補助する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「補助を行う」は「補助する」で足りる

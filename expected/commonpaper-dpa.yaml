@@ -1,12 +1,32 @@
 id: commonpaper-dpa
 chaff: 0.34.0
 findings:
+  - rule: max-sentence-length
+    line: 15
+    text: If <span class="keyterms_link">Provider<
+    message: This sentence runs 68 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 27
+    text: If the GDPR applies to the Processing of
+    message: This sentence runs 71 words (limit 60)
+    verdict: unjudged
   - rule: obligation-without-deadline
     line: 29
     text: notify Customer of any failure by its Su
     message: '"notify" is a duty with no deadline; a time makes it one that can be met or missed'
     verdict: correct
     note: notice of a subprocessor failure with no time for it
+  - rule: max-sentence-length
+    line: 35
+    text: Customer</span> and <span class="keyterm
+    message: This sentence runs 70 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 57
+    text: Customer</span> and <span class="keyterm
+    message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
   - rule: invisible-character
     line: 61
     text: ‎18 of the UK Addendum, the parties will
@@ -19,6 +39,16 @@ findings:
     message: '"ICO" is used without an expansion (3 such acronyms)'
     verdict: correct
     note: ICO is never expanded in the document
+  - rule: max-sentence-length
+    line: 65
+    text: For Personal Data transfers where Swiss
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 69
+    text: Upon becoming aware of any Security Inci
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
   - rule: obligation-without-deadline
     line: 81
     text: notify <span class="keyterms_link">Custo
@@ -41,6 +71,11 @@ findings:
     text: "'s Implementing Decision 2021/914 of 4 J"
     message: The quote mark ' here, where the document usually writes ’‘ (1 of 24)
     verdict: correct
+  - rule: max-sentence-length
+    line: 139
+    text: '"Restricted Transfer"** means (a) where'
+    message: This sentence runs 75 words (limit 60)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 139
     text: which is not subject to adequacy regulat

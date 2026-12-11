@@ -85,6 +85,11 @@ findings:
     message: 'Punctuation is doubled: ",;"'
     verdict: correct
     note: a comma and a semicolon together
+  - rule: max-sentence-length
+    line: 96
+    text: "You agree: (i) not to resell the GitHub"
+    message: This sentence runs 129 words (limit 60)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 96
     text: "' use of the GitHub Products, including,"
@@ -97,12 +102,27 @@ findings:
     message: The quote mark ' here, where the document usually writes ’‘ (3 of 19)
     verdict: correct
     note: a straight apostrophe among curly ones
+  - rule: max-sentence-length
+    line: 106
+    text: You grant GitHub, during the Agreement T
+    message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
   - rule: doubled-punctuation
     line: 136
     text: .. Sections 1 and 3 through 9 will survi
     message: 'Punctuation is doubled: ".."'
     verdict: correct
     note: a doubled full stop
+  - rule: max-sentence-length
+    line: 136
+    text: "Upon termination or expiration: (i) your"
+    message: This sentence runs 79 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 150
+    text: IN NO EVENT WILL EITHER PARTY BE LIABLE
+    message: This sentence runs 88 words (limit 60)
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 184
     text: "'s Privacy Statement, and Order Forms re"

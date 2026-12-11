@@ -1,15 +1,55 @@
 id: nsf-19-582-reu-solicitation
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 25
+    text: increased.
+    message: This sentence is passive ("increased") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 27
     text: Those web pages may describe characteris
     message: This sentence runs 46 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 29
+    text: submitted in accordance with the revised
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 42
+    text: included as a component of proposals for
+    message: This sentence is passive ("included requested") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 42
     text: The Research Experiences for Undergradua
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 80
+    text: identified in the NSF Proposal & Award P
+    message: This sentence is passive ("identified") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 84
+    text: awarded, some NSF units may allow the ad
+    message: This sentence is passive ("awarded made distributed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 84
+    text: designated as Co-Principal Investigator
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 84
+    text: designated as the Principal Investigator
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 84
+    text: listed as Non-Co-PI Senior Personnel. Af
+    message: This sentence is passive ("listed") but never says who did it
     verdict: unjudged
   - rule: expletive-construction
     line: 88
@@ -38,6 +78,16 @@ findings:
     text: "Full Proposals submitted via FastLane: N"
     message: '"Full Proposals submitted" appears 6 times (limit 5)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 114
+    text: prohibited.
+    message: This sentence is passive ("prohibited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 118
+    text: prohibited on Participant Support Costs
+    message: This sentence is passive ("prohibited") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 152
     text: --both disciplinary and interdisciplinar
@@ -48,40 +98,180 @@ findings:
     text: --encompassing efforts by individual inv
     message: '"--" stands in for a dash'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 160
+    text: encouraged to consider students who are
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 160
+    text: encouraged to involve students who are m
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 162
+    text: encouraged to involve students at earlie
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 162
     text: --students who have typically already co
     message: '"--" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 164
+    text: allowed in some cases. New REU Sites are
+    message: This sentence is passive ("allowed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 164
+    text: carried out during the summer months, du
+    message: This sentence is passive ("carried") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 164
+    text: encouraged to apply for no more than thr
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 168
+    text: encouraged to communicate with the NSF R
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 168
+    text: submitted to any of NSF's directorates.
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 170
+    text: considered so that a project can increas
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 172
+    text: recruited from academic institutions whe
+    message: This sentence is passive ("recruited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 174
+    text: encouraged to provide appropriate traini
+    message: This sentence is passive ("encouraged") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 174
     text: They should also encourage continued int
     message: This sentence runs 50 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 176
+    text: reminded that such proposals will be rev
+    message: This sentence is passive ("reminded reviewed awarded") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 182
     text: High-quality mentoring is important in R
     message: This sentence runs 51 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 184
+    text: reminded that support for undergraduate
+    message: This sentence is passive ("reminded included") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 184
     text: Investigators are reminded that support
     message: This sentence runs 50 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 186
+    text: "submitted in either of two ways: (1) Pro"
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 186
+    text: submitted. (2) Investigators holding an
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 190
+    text: required to respond to any of them.
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 194
+    text: called Awards to Stimulate and Support U
+    message: This sentence is passive ("called") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 194
+    text: considered for funding through ASSURE.
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 200
+    text: expected to cost more per student than d
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 202
+    text: committed to the collaboration and will
+    message: This sentence is passive ("committed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 202
     text: Proposals should include a description o
     message: This sentence runs 57 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 208
+    text: included in an international REU project
+    message: This sentence is passive ("included") but never says who did it
     verdict: unjudged
   - rule: max-paragraph-length
     line: 208
     text: NSF encourages research experiences for
     message: This paragraph runs 6 sentences (limit 5)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 212
+    text: funded as a standard or continuing grant
+    message: This sentence is passive ("funded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 214
+    text: allowed in some cases. The typical REU S
+    message: This sentence is passive ("allowed") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 216
     text: The REU experience is a research trainin
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 222
+    text: identified in the NSF Proposal & Award P
+    message: This sentence is passive ("identified") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 226
+    text: awarded, some NSF units may allow the ad
+    message: This sentence is passive ("awarded made distributed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 226
+    text: designated as Co-Principal Investigator
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 226
+    text: designated as the Principal Investigator
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 226
+    text: listed as Non-Co-PI Senior Personnel. Af
+    message: This sentence is passive ("listed") but never says who did it
     verdict: unjudged
   - rule: expletive-construction
     line: 230
@@ -100,15 +290,100 @@ findings:
     message: '"There is ..." appears 4 times (limit 3)'
     verdict: correct
     note: '"There are no restrictions or limits." opens on an empty there'
+  - rule: agentless-passive
+    line: 238
+    text: enrolled as undergraduates are generally
+    message: This sentence is passive ("enrolled") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 238
+    text: enrolled at neither institution during t
+    message: This sentence is passive ("enrolled") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 252
+    text: prepared and submitted in accordance wit
+    message: This sentence is passive ("prepared") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 252
+    text: reminded to identify this program solici
+    message: This sentence is passive ("reminded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 254
+    text: prepared and submitted in accordance wit
+    message: This sentence is passive ("prepared") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 256
+    text: prepared and submitted in accordance wit
+    message: This sentence is passive ("prepared") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 256
     text: To obtain copies of the Application Guid
     message: This sentence runs 56 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 260
+    text: submitted via the NSF FastLane system. P
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 272
     text: If the proposal has an interdisciplinary
     message: This sentence runs 51 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 278
+    text: designated as Co-PI if developing and op
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 278
+    text: designated as Non-Co-PI Senior Personnel
+    message: This sentence is passive ("designated listed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 278
+    text: designated as the Principal Investigator
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 298
+    text: recruited, and intended impact. Provide
+    message: This sentence is passive ("recruited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 300
+    text: described in the "Results from Prior NSF
+    message: This sentence is passive ("described") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 305
+    text: taken and should provide detailed descri
+    message: This sentence is passive ("taken") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 307
+    text: described with as much specificity as po
+    message: This sentence is passive ("described recruited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 309
+    text: conducted in the discipline. The typical
+    message: This sentence is passive ("conducted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 309
+    text: discouraged.
+    message: This sentence is passive ("discouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 309
+    text: recruited from academic institutions whe
+    message: This sentence is passive ("recruited") but never says who did it
     verdict: unjudged
   - rule: number-style-consistency
     line: 309
@@ -120,10 +395,30 @@ findings:
     text: This subsection should describe (1) plan
     message: This sentence runs 66 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 315
+    text: required to have a policy or code of con
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 315
     text: Proposers should provide an orientation
     message: This sentence runs 62 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 317
+    text: achieved. In addition, it is highly desi
+    message: This sentence is passive ("achieved") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 317
+    text: expanded. Evaluation may involve periodi
+    message: This sentence is passive ("expanded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 318
+    text: submitted) resulting from the NSF award.
+    message: This sentence is passive ("submitted") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 318
@@ -135,6 +430,21 @@ findings:
     text: Valuable information typically includes
     message: This sentence runs 51 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 320
+    text: included.
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 322
+    text: designated), and other faculty/professio
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 324
+    text: included in the Supplementary Documents
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 326
     text: Budget. The focus of REU Sites is the st
@@ -145,6 +455,26 @@ findings:
     text: For example, for summer REU Sites, many
     message: This sentence runs 46 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 330
+    text: allowed on Participant Support Costs.
+    message: This sentence is passive ("allowed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 330
+    text: entered as Participant Support Costs. In
+    message: This sentence is passive ("entered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 330
+    text: expected to be approximately $600 per st
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 332
+    text: expected not to exceed $1,350 per studen
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 332
     text: --are generally expected not to exceed $
@@ -154,6 +484,21 @@ findings:
     line: 332
     text: --including all direct costs and indirec
     message: '"--" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 334
+    text: described in the Budget Justification.
+    message: This sentence is passive ("described") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 336
+    text: encouraged to contact the appropriate di
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 338
+    text: encouraged to pay students their stipend
+    message: This sentence is passive ("encouraged") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 338
@@ -165,10 +510,45 @@ findings:
     text: So as not to create a financial hardship
     message: '"on a regular basis" can be said in fewer words'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 340
+    text: reminded that costs of entertainment, am
+    message: This sentence is passive ("reminded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 340
+    text: required and for which there is a formal
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 340
+    text: used to support these expenses. However,
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 340
     text: Although the informal seminars, field tr
     message: This sentence runs 68 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 342
+    text: designated), and other faculty/professio
+    message: This sentence is passive ("designated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 346
+    text: employed, or where international activit
+    message: This sentence is passive ("employed planned") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 346
+    text: permitted.
+    message: This sentence is passive ("permitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 346
+    text: scanned and uploaded into the Supplement
+    message: This sentence is passive ("scanned") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 346
@@ -180,15 +560,60 @@ findings:
     text: --for example, letters of endorsement--a
     message: '"--" stands in for a dash'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 348
+    text: included in the Supplementary Documents.
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 352
+    text: given in the last two paragraphs of this
+    message: This sentence is passive ("given") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 354
+    text: reminded that support for undergraduate
+    message: This sentence is passive ("reminded included") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 354
     text: Investigators are reminded that support
     message: This sentence runs 50 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 358
+    text: included. (PIs are reminded that the stu
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 358
+    text: reminded that the student[s] must be a U
+    message: This sentence is passive ("reminded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 358
+    text: used to request an REU Supplement, the d
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 358
     text: Regardless of which mechanism is used to
     message: This sentence runs 82 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 360
+    text: requested for up to two students, but ex
+    message: This sentence is passive ("requested considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 362
+    text: expected to be comparable to those of RE
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 364
+    text: expected not to exceed $1,350 per studen
+    message: This sentence is passive ("expected") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 364
@@ -200,15 +625,70 @@ findings:
     text: --including all direct costs and indirec
     message: '"--" stands in for a dash'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 366
+    text: included in the annual project report fo
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 368
+    text: allowed on Participant Support Costs. As
+    message: This sentence is passive ("allowed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 368
+    text: embedded in the proposal as follows. Ent
+    message: This sentence is passive ("embedded") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 368
     text: A request for an REU Supplement as part
     message: This paragraph runs 7 sentences (limit 5)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 370
+    text: entered on the Undergraduate Students li
+    message: This sentence is passive ("entered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 372
+    text: allowed on Participant Support Costs.) A
+    message: This sentence is passive ("allowed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 372
+    text: entered as Participant Support Costs (Li
+    message: This sentence is passive ("entered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 372
+    text: submitted if the need for the undergradu
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 372
+    text: supplemented. In the form entitled "Summ
+    message: This sentence is passive ("supplemented") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 372
     text: A request for an REU Supplement to an ex
     message: This paragraph runs 12 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 378
+    text: prohibited.
+    message: This sentence is passive ("prohibited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 382
+    text: prohibited on Participant Support Costs
+    message: This sentence is passive ("prohibited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 386
+    text: expected not to exceed $1,350 per studen
+    message: This sentence is passive ("expected") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 386
@@ -219,6 +699,16 @@ findings:
     line: 386
     text: --is generally expected not to exceed $1
     message: '"--" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 400
+    text: referred to the NSF program staff contac
+    message: This sentence is passive ("referred") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 404
+    text: referred to the NSF program staff contac
+    message: This sentence is passive ("referred") but never says who did it
     verdict: unjudged
   - rule: max-paragraph-length
     line: 404
@@ -231,6 +721,36 @@ findings:
     message: '"email" here, where the document usually writes "e-mail" (1 of 15)'
     verdict: correct
     note: email beside e-mail
+  - rule: agentless-passive
+    line: 406
+    text: completed, the Authorized Organizational
+    message: This sentence is passive ("completed submitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 406
+    text: transferred to the NSF FastLane system f
+    message: This sentence is passive ("transferred") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 408
+    text: used to check the status of an applicati
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 412
+    text: included in PAPPG Exhibit III-1.
+    message: This sentence is passive ("included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 412
+    text: invited to suggest names of persons they
+    message: This sentence is passive ("invited qualified") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 412
+    text: taken to ensure that reviewers have no c
+    message: This sentence is passive ("taken") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 412
     text: Proposals received by NSF are assigned t
@@ -246,35 +766,280 @@ findings:
     text: acknowledgement and, if they meet NSF re
     message: '"acknowledgement" here, where the document usually spells it "acknowledgment" (1 of 13)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 416
+    text: integrated in the program planning and i
+    message: This sentence is passive ("integrated") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 416
     text: " - NSF Strategic Plan for Fiscal Years ("
     message: '"-" stands in for a dash'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 420
+    text: committed to this principle of diversity
+    message: This sentence is passive ("committed") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 424
     text: To identify which projects to support, N
     message: This sentence runs 59 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 431
+    text: accomplished through the research itself
+    message: This sentence is passive ("accomplished") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 431
+    text: justified.
+    message: This sentence is passive ("justified") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 432
+    text: done at a higher, more aggregated, level
+    message: This sentence is passive ("done") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 434
+    text: done at an aggregated level, PIs are exp
+    message: This sentence is passive ("done expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 440
+    text: evaluated through use of the two Nationa
+    message: This sentence is passive ("evaluated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 442
+    text: encouraged to review the criteria, inclu
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 442
+    text: listed below. Both criteria are to be gi
+    message: This sentence is passive ("listed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 444
+    text: asked to consider what the proposers wan
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 444
+    text: asked to evaluate all proposals against
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 449
+    text: considered in the review for both criter
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 461
+    text: accomplished through the research itself
+    message: This sentence is passive ("accomplished") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 461
     text: Such outcomes include, but are not limit
     message: This sentence runs 83 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 463
+    text: reminded that reviewers will also be ask
+    message: This sentence is passive ("reminded asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 467
+    text: asked to interpret the two basic NSF rev
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 467
+    text: asked to place emphasis on the following
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 480
+    text: asked to evaluate proposals using two Na
+    message: This sentence is passive ("asked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 482
+    text: declined or recommended for award. NSF s
+    message: This sentence is passive ("declined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 482
+    text: declined or recommended for funding with
+    message: This sentence is passive ("declined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 484
+    text: cautioned that only a Grants and Agreeme
+    message: This sentence is passive ("cautioned") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 484
+    text: inferred from technical or budgetary dis
+    message: This sentence is passive ("inferred") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 484
+    text: obtained, the proposals recommended for
+    message: This sentence is passive ("obtained forwarded") but never says who did it
     verdict: unjudged
   - rule: article-sound
     line: 484
     text: a NSF Program Officer. A Principal Inves
     message: '"a NSF" takes "an" before that sound'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 486
+    text: made, Principal Investigators are provid
+    message: This sentence is passive ("made provided") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 486
+    text: treated as confidential documents. Verba
+    message: This sentence is passive ("treated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 492
+    text: provided automatically to the Principal
+    message: This sentence is passive ("provided") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 496
+    text: administered in accordance with NSF Coop
+    message: This sentence is passive ("administered") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 496
     text: "An NSF award consists of: (1) the award"
     message: This sentence runs 95 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 498
+    text: accessed electronically on NSF's Website
+    message: This sentence is passive ("accessed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 500
+    text: contained in the NSF Proposal & Award Po
+    message: This sentence is passive ("contained") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 504
+    text: required to submit a final project repor
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 508
+    text: prepared and submitted using Research.go
+    message: This sentence is passive ("prepared") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 508
+    text: required to use NSF's electronic project
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 508
     text: PIs are required to use NSF's electronic
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 510
+    text: contained in the NSF Proposal & Award Po
+    message: This sentence is passive ("contained") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 512
+    text: identified as an "REU Participant," and
+    message: This sentence is passive ("identified") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 512
+    text: required to provide additional informati
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 512
+    text: required to provide the names and other
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 514
+    text: expected to establish a website for the
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 514
+    text: required to furnish the URL for the webs
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 520
+    text: "made to:"
+    message: This sentence is passive ("made") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 538
+    text: informed through e-mail or the user's We
+    message: This sentence is passive ("informed issued") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 540
+    text: accessed via this mechanism. Further inf
+    message: This sentence is passive ("accessed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 540
+    text: obtained at http://www.grants.gov.
+    message: This sentence is passive ("obtained") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 542
+    text: listed, along with the NSF REU point of
+    message: This sentence is passive ("listed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 550
+    text: known, and not known, about undergraduat
+    message: This sentence is passive ("known") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 573
+    text: funded. In addition, the Foundation rece
+    message: This sentence is passive ("funded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 577
+    text: accessed at (703) 292-5090 and (800) 281
+    message: This sentence is passive ("accessed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 579
+    text: reached at (703) 292-5111.
+    message: This sentence is passive ("reached") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 583
+    text: added to the Reviewer file and used to s
+    message: This sentence is passive ("added") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 583
+    text: disclosed to qualified reviewers and sta
+    message: This sentence is passive ("disclosed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 583
+    text: solicited under the authority of the Nat
+    message: This sentence is passive ("solicited") but never says who did it
     verdict: unjudged
   - rule: max-paragraph-length
     line: 583
@@ -290,4 +1055,14 @@ findings:
     line: 583
     text: The information requested may be disclos
     message: '"in order to" can be said in fewer words'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 585
+    text: estimated to average 120 hours per respo
+    message: This sentence is passive ("estimated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 585
+    text: required to respond to, an information c
+    message: This sentence is passive ("required") but never says who did it
     verdict: unjudged

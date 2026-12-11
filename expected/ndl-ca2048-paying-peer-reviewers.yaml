@@ -7,6 +7,16 @@ findings:
     message: 見出し「査読は無償であるべきか？」の深さが 1 から 3 へ飛んでいます（2 のはず）
     verdict: correct
     note: the page's h1 is its own title for the article (number, title, author) and the next heading, the article title again, is h3, so the committed text goes from h1 to h3; the rule exempts only the first heading, not one after a page or site title, the same shape as bousai-wp-r07-* (h1 then h4) and kantei-214/221
+  - rule: max-sentence-length
+    line: 17
+    text: 「反対」陣営はオープンアクセス（OA）非営利出版者PLOSのCEOを務めるマディ
+    message: この文は 170 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 17
+    text: 報酬支払いに「賛成」陣営は、技術系スタートアップ企業の最高科学責任者を務め、20
+    message: この文は 159 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 17
     text: 「反対」陣営はオープンアクセス（OA）非営利出版者PLOSのCEOを務めるマディ
@@ -21,6 +31,11 @@ findings:
     line: 43
     text: たり、また査読を依頼してもらおうと編集者が気に入りそうなコメントをする査読者も出
     message: 「たり」が一つだけで、対になる「〜たり」がありません
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 49
+    text: 近年、Nature誌を題材としたボールドウィン（Melinda Baldwin）
+    message: この文は 180 文字あります（140 文字まで）
     verdict: unjudged
   - rule: nado-closed-list
     line: 51
@@ -42,10 +57,25 @@ findings:
     text: ここまで査読は無償である経緯を述べてきたが、実際には査読者になんらかの報酬を支払
     message: 「ないわけではない」は二重否定です
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 71
+    text: The Arabian Journal for Science and Engi
+    message: この文は 151 文字あります（140 文字まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 85
     text: 一方で、若手の研究者は外発的動機の影響も大きく、特に自身がコミュニティ内で認めら
     message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 87
+    text: また、Wiley社が実施した査読に関する質問紙調査でも、同様の問いに対して、「自
+    message: この文は 180 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 87
+    text: 査読登録プラットフォームPublonsの査読者調査では、今より多くの査読を引き受
+    message: この文は 208 文字あります（140 文字まで）
     verdict: unjudged
   - rule: teki-overuse
     line: 87

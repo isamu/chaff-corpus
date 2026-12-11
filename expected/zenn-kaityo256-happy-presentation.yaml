@@ -25,6 +25,11 @@ findings:
     message: 「中」と書いています（この文書はふつう「なか」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 中 here where the article writes なか for the same word
+  - rule: concrete-evidence-density
+    line: 47
+    text: ""
+    message: 「研究背景」の節に数値もコードもリンクもありません（そういう節が 4/13）
+    verdict: unjudged
   - rule: clause-chain
     line: 51
     text: 燃料電池であればいきなり「高効率な燃料電池を開発します」といってもそれなりに通じ
@@ -38,6 +43,11 @@ findings:
     verdict: false-positive
     needs: reading
     note: the reason for the importance is given in the same sentence (〜となるので); a reason in the same sentence is judged both ways elsewhere, so only reading tells whether the word is empty
+  - rule: concrete-evidence-density
+    line: 61
+    text: ""
+    message: 「手法」の節に数値もコードもリンクもありません（そういう節が 4/13）
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 63
     text: 自分の発表しようとしている研究分野の重要性と、現状の問題点について聴衆と共有でき
@@ -98,12 +108,22 @@ findings:
     message: 「分かる」と書いています（この文書はふつう「わかる」と書く語です。6 箇所のうち 2 箇所が違う）
     verdict: correct
     note: 分かる in kanji where the article mostly writes わかる
+  - rule: concrete-evidence-density
+    line: 117
+    text: ""
+    message: 「審査員の心構え」の節に数値もコードもリンクもありません（そういう節が 4/13）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 125
     text: たとえば「面白いね」「すごいね」といったものだけです。審査員がネガティブな感情を
     message: 「たとえば」と書いています（この文書はふつう「例えば」と書く語です。10 箇所のうち 1 箇所が違う）
     verdict: correct
     note: たとえば in kana where the article writes 例えば
+  - rule: concrete-evidence-density
+    line: 129
+    text: ""
+    message: 「発表者の心構え」の節に数値もコードもリンクもありません（そういう節が 4/13）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 139
     text: 見ました。言うまでもないことですが、本稿も筆者のバックグラウンドに依存する価値観

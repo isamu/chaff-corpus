@@ -1,6 +1,11 @@
 id: yuho-e31918-policy
 chaff: 0.34.0
 findings:
+  - rule: agentless-passive
+    line: 1
+    text: れ、花き業界が担う役割も一層深まっていくものと考えております。このような状況下、
+    message: この文は「注目され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 1
     text: ３Ｒ活動を中心とした取り組みを進めて参ります。(5)優先的に対処すべき事業上及び

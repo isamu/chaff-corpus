@@ -1,6 +1,21 @@
 id: jpo-oi-model-nda-shinsozai-v2-2
 chaff: 0.36.0
 findings:
+  - rule: max-sentence-length
+    line: 6
+    text: 第1条1項（オプション1：秘密情報の範囲：無限定）
+    message: この文は 219 文字あります（200 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 12
+    text: 第1条1項（オプション3：秘密情報の範囲：要秘密指定（口頭開示の事後指定有り））
+    message: この文は 308 文字あります（200 文字まで）
+    verdict: unjudged
+  - rule: max-ten
+    line: 12
+    text: 第1条1項（オプション3：秘密情報の範囲：要秘密指定（口頭開示の事後指定有り））
+    message: 一文に読点が 8 個あります（6 個まで）
+    verdict: unjudged
   - rule: undefined-term
     line: 73
     text: 本違約金額を上回る場合には、その超えた部分についても賠償する。

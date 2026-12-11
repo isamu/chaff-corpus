@@ -1,10 +1,45 @@
 id: crs-r47235-budget-timeline
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 7
+    text: intended to guide the timing and sequenc
+    message: This sentence is passive ("intended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 11
+    text: seen as the beginning of the congression
+    message: This sentence is passive ("seen") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 19
     text: It has been common in recent practice fo
     message: This sentence runs 52 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: completed at some point after the start
+    message: This sentence is passive ("completed considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: completed between October and May but mo
+    message: This sentence is passive ("completed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 21
+    text: enacted prior to the start of the fiscal
+    message: This sentence is passive ("enacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 25
+    text: intended to define how Congress exercise
+    message: This sentence is passive ("intended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 27
+    text: intended to guide the timing and sequenc
+    message: This sentence is passive ("intended") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 29
@@ -16,15 +51,40 @@ findings:
     text: The act created the budget resolution to
     message: This sentence runs 57 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: "completed:"
+    message: This sentence is passive ("completed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 65
+    text: considered in the House.
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 95
+    text: agreed to.a
+    message: This sentence is passive ("agreed") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 95
     text: Prohibits the consideration of legislati
     message: This sentence runs 58 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 97
+    text: agreed to and an allocation has been mad
+    message: This sentence is passive ("agreed made") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 103
     text: CRS Report R47413, Points of Order in th
     message: '"CRS" is used without an expansion (4 such acronyms)'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 107
+    text: waived in the Senate with a simple major
+    message: This sentence is passive ("waived") but never says who did it
     verdict: unjudged
   - rule: max-paragraph-length
     line: 107
@@ -41,25 +101,155 @@ findings:
     text: Section302(g) of the Budget Act (known a
     message: This sentence runs 75 words (limit 45)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 109
+    text: waived in the Senate with a simple major
+    message: This sentence is passive ("waived") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 111
+    text: designed to be related to or required fo
+    message: This sentence is passive ("designed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 115
+    text: waived with the affirmative vote of thre
+    message: This sentence is passive ("waived") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 115
     text: Most of the target and enabling dates es
     message: This paragraph runs 6 sentences (limit 5)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 119
+    text: delayed until after this date for variou
+    message: This sentence is passive ("delayed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 125
+    text: established consequence for missing the
+    message: This sentence is passive ("established") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 129
+    text: prohibited from considering budgetary me
+    message: This sentence is passive ("prohibited") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 137
+    text: adopted since FY1982 (S.Con.Res. 50, 97t
+    message: This sentence is passive ("adopted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 137
+    text: amended to eliminate the second budget r
+    message: This sentence is passive ("amended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 139
+    text: adopted for FY2017, FY2018, FY2021, and
+    message: This sentence is passive ("adopted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 139
+    text: adopted for the upcoming fiscal year in
+    message: This sentence is passive ("adopted") but never says who did it
     verdict: unjudged
   - rule: max-paragraph-length
     line: 139
     text: The Budget Act sets a target date of Apr
     message: This paragraph runs 6 sentences (limit 5)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 141
+    text: adopted for FY1976. All 13 of these inst
+    message: This sentence is passive ("adopted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 145
+    text: considered in the House and Senate under
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 145
+    text: required to first adopt a budget resolut
+    message: This sentence is passive ("required known") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 147
+    text: enacted. These factors may also influenc
+    message: This sentence is passive ("enacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 157
+    text: enacted for FY1981, Congress has passed
+    message: This sentence is passive ("enacted") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 157
     text: Since the first reconciliation legislati
     message: This paragraph runs 8 sentences (limit 5)
     verdict: unjudged
+  - rule: agentless-passive
+    line: 161
+    text: referred to as "appropriated entitlement
+    message: This sentence is passive ("referred provided") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 163
     text: Congress also typically develops and con
     message: This sentence runs 60 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 165
+    text: required to commence a shutdown of affec
+    message: This sentence is passive ("required") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 171
+    text: intended to follow a sequential process
+    message: This sentence is passive ("intended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 175
+    text: delayed, the Appropriations Committees h
+    message: This sentence is passive ("delayed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 181
+    text: marked up at the subcommittee level in t
+    message: This sentence is passive ("marked") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 181
+    text: varied in recent decades. From FY2008 th
+    message: This sentence is passive ("varied") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 191
+    text: enacted for all fiscal years but three s
+    message: This sentence is passive ("enacted set") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 201
+    text: considered full-year appropriations meas
+    message: This sentence is passive ("considered included") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 201
+    text: enacted prior, nor does it preclude pass
+    message: This sentence is passive ("enacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 201
+    text: funded through a full-year CR. These mea
+    message: This sentence is passive ("funded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 201
+    text: represented with a red-striped pattern,
+    message: This sentence is passive ("represented") but never says who did it
     verdict: unjudged
   - rule: max-paragraph-length
     line: 201
@@ -71,10 +261,40 @@ findings:
     text: These measures are considered full-year
     message: '"for the purpose of" can be said in fewer words'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 207
+    text: completed at some point after the start
+    message: This sentence is passive ("completed considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 207
+    text: enacted on or before October 1—through F
+    message: This sentence is passive ("enacted enacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 207
+    text: enacted prior to the start of the fiscal
+    message: This sentence is passive ("enacted") but never says who did it
+    verdict: unjudged
   - rule: repeated-sentence-head
     line: 217
     text: For more on the budget resolution, see C
     message: 6 sentences in a row open with "For more on" (limit 3)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 243
+    text: developed pursuant to different budget r
+    message: This sentence is passive ("developed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 243
+    text: enacted in calendar year 1986, but each
+    message: This sentence is passive ("enacted enacted enacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 243
+    text: enacted pursuant to a single budget reso
+    message: This sentence is passive ("enacted enacted developed enacted developed enacted developed") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 243
@@ -91,20 +311,65 @@ findings:
     text: CBO, "Supplemental Appropriations Enacte
     message: '"CBO" is used without an expansion (4 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 259
+    text: organized into their current structure.
+    message: This sentence is passive ("organized") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 259
+    text: reorganized into 12 parallel subcommitte
+    message: This sentence is passive ("reorganized") but never says who did it
+    verdict: unjudged
   - rule: wordy-phrase
     line: 259
     text: For the purpose of this report, "total p
     message: '"for the purpose of" can be said in fewer words'
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 263
+    text: considered at the subcommittee level in
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 265
+    text: considered in the Senate at the subcommi
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 265
+    text: considered in the Senate at the subcommi
+    message: This sentence is passive ("considered") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 265
     text: HHS-Education appropriations bill) and D
     message: '"HHS" is used without an expansion (4 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 271
+    text: enacted for FY1977 to provide funding fo
+    message: This sentence is passive ("enacted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 277
+    text: used to enact the most regular appropria
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 279
+    text: "enacted on four occasions since FY2000:"
+    message: This sentence is passive ("enacted") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 279
     text: Full-year CRs have been enacted on four
     message: This sentence runs 60 words (limit 45)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 281
+    text: enacted once in October (FY1999), twice
+    message: This sentence is passive ("enacted") but never says who did it
     verdict: unjudged
   - rule: max-sentence-length
     line: 281

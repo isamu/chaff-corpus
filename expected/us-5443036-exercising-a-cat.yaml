@@ -1,3 +1,13 @@
 id: us-5443036-exercising-a-cat
 chaff: 0.36.0
-findings: []
+findings:
+  - rule: max-sentence-length
+    line: 3
+    text: A method for inducing cats to exercise c
+    message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 89
+    text: The coherent nature of a laser light bea
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged

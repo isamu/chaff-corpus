@@ -1,6 +1,21 @@
 id: yuho-e05015-mda
 chaff: 0.34.0
 findings:
+  - rule: agentless-passive
+    line: 1
+    text: れ、敬愛される会社になることを理想としています。
+    message: この文は「信頼され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1
+    text: れております。連結財務諸表を作成するにあたり重要となる会計方針については、『「第
+    message: この文は「作成され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1
+    text: れます。当社グループといたしましては、「地質調査業」及び「建設コンサルタント業」
+    message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: bracket-nesting
     line: 1
     text: 連結財務諸表を作成するにあたり重要となる会計方針については、『「第５経理の状況１
@@ -53,12 +68,12 @@ findings:
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 1
-    text: の予兆把握のための需要が今後も継続することが予想されます。また、国土強靭化計画の
+    text: の減損損失固定資産の減損の兆候を判定するにあたっては、グルーピングされた資産につ
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
   - rule: no-doubled-joshi
     line: 1
-    text: の減損損失固定資産の減損の兆候を判定するにあたっては、グルーピングされた資産につ
+    text: の予兆把握のための需要が今後も継続することが予想されます。また、国土強靭化計画の
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
   - rule: topic-predicate-distance

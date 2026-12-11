@@ -1,16 +1,36 @@
 id: rust-goal-2025h1-vision-doc
 chaff: 0.35.0
 findings:
+  - rule: agentless-passive
+    line: 14
+    text: legislated through RFCs.
+    message: This sentence is passive ("legislated") but never says who did it
+    verdict: unjudged
   - rule: cliche
     line: 19
     text: The document will help us focus our ener
     message: '"move the needle" is a cliché'
     verdict: correct
+  - rule: agentless-passive
+    line: 29
+    text: used for all kinds of things. What are t
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: doubled-word
     line: 35
     text: the little tips and tricks that can get
     message: '"the the" doubles a word; one of the two is left over'
     verdict: correct
+  - rule: agentless-passive
+    line: 47
+    text: done with the same techniques we used wi
+    message: This sentence is passive ("done") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 57
+    text: understood, but the path between will ha
+    message: This sentence is passive ("understood") but never says who did it
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 57
     text: After the Status Quo story gathering, th
@@ -32,6 +52,21 @@ findings:
     text: For each of those, we'll make recommenda
     message: "\"we'll\" is written \"we will\" elsewhere in the document"
     verdict: correct
+  - rule: agentless-passive
+    line: 67
+    text: accepted in 2025H2.
+    message: This sentence is passive ("accepted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 80
+    text: done is building up a **small support te
+    message: This sentence is passive ("done") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 93
+    text: refreshed on a regular basis. This would
+    message: This sentence is passive ("refreshed") but never says who did it
+    verdict: unjudged
   - rule: known-misspelling
     line: 93
     text: completement to the Rust Project Goal sy
@@ -42,6 +77,36 @@ findings:
     text: Assuming this vision doc is successful,
     message: '"on a regular basis" can be said in fewer words'
     verdict: correct
+  - rule: agentless-passive
+    line: 120
+    text: expected to briefly review.
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 122
+    text: expected to be unduly large or complicat
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 124
+    text: expected to require significant context.
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 126
+    text: used to add nightly features that do not
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 126
+    text: used to resolve design details such that
+    message: This sentence is passive ("used written") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 127
+    text: used to propose a 'larger than average'
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
   - rule: wordy-phrase
     line: 134
     text: I think this is a time-limited team crea

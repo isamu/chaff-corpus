@@ -19,12 +19,27 @@ findings:
     message: '"Information gets out of date" and other bold labels open 13 list items (5 needed)'
     verdict: correct
     note: "catalog E18 (bold labels, en): bold lead sentences and bold labels with a colon in the lists from line 13, benefits 33-37 and risks 57-59; the one finding per document now quotes the first item (chaffjs 0.40.0)"
+  - rule: agentless-passive
+    line: 14
+    text: handed off.
+    message: This sentence is passive ("handed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 16
+    text: scattered.** Discussions about tasks hap
+    message: This sentence is passive ("scattered") but never says who did it
+    verdict: unjudged
   - rule: ai-structure
     line: 33
     what: the benefits list mirrors the drawbacks list item by item (out of date -> up-to-date status, ownership unclear -> clear accountability, ...)
     verdict: missed
     needs: reading
     note: "candidate pattern: a benefits list that inverts the problems list"
+  - rule: agentless-passive
+    line: 59
+    text: designed to surface this early.
+    message: This sentence is passive ("designed") but never says who did it
+    verdict: unjudged
   - rule: closing-cliche
     line: 63
     text: We would be happy to discuss any questio

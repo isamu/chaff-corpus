@@ -13,12 +13,22 @@ findings:
     message: Exhibit A is referred to, but the document has no Exhibit A
     verdict: correct
     note: Exhibit A is not in the filed text
+  - rule: max-sentence-length
+    line: 7
+    text: This Agreement (including its Exhibit A
+    message: This sentence runs 83 words (limit 60)
+    verdict: unjudged
   - rule: dangling-figure-reference
     line: 9
     text: Exhibit A, do not include any deployment
     message: Exhibit A is referred to, but the document has no Exhibit A
     verdict: correct
     note: Exhibit A is not in the filed text
+  - rule: max-sentence-length
+    line: 13
+    text: Customer agrees that, except as expressl
+    message: This sentence runs 69 words (limit 60)
+    verdict: unjudged
   - rule: dangling-figure-reference
     line: 17
     text: Exhibit A. All amounts payable hereunder
@@ -31,17 +41,42 @@ findings:
     message: Exhibit A is referred to, but the document has no Exhibit A
     verdict: correct
     note: Exhibit A is not in the filed text
+  - rule: max-sentence-length
+    line: 43
+    text: 6.2 eGain represents and warrants that,
+    message: This sentence runs 66 words (limit 60)
+    verdict: unjudged
   - rule: vague-deadline
     line: 43
     text: promptly modify the Software or the eGai
     message: '"promptly" sets no deadline; a number of days makes it one that can be met or missed'
     verdict: correct
+  - rule: max-sentence-length
+    line: 45
+    text: 6.3 EXCEPT AS PROVIDED IN SECTIONS 6.1-6
+    message: This sentence runs 77 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 47
+    text: 6.4 Without limiting the express warrant
+    message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
   - rule: obligation-without-deadline
     line: 55
     text: return to the other party all confidenti
     message: '"return" is a duty with no deadline; a time makes it one that can be met or missed'
     verdict: correct
     note: return of confidential information on termination with no time limit
+  - rule: max-sentence-length
+    line: 57
+    text: If any portion of the Software or eGain
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 57
+    text: Subject to the limitations set forth in
+    message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
   - rule: undefined-term
     line: 61
     text: Effective Date for a one (1) year period

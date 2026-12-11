@@ -12,3 +12,8 @@ findings:
     text: " 社のサイトから Adobe Acrobat Reader DC をダウンロード"
     message: 日本語と英字のあいだを、空ける所が 6 箇所、詰める所が 11 箇所あります。この文書には書き方が二通りあります
     verdict: correct
+  - rule: agentless-passive
+    line: 71
+    text: れます。なお、賃貸借期間内に税率が改正された場合は、改正後の税率を適用した金額と
+    message: この文は「加算され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged

@@ -18,6 +18,11 @@ findings:
     message: The bold line "Structure" stands in for a heading
     verdict: correct
     note: a bold line alone above its list, heading a subsection under "## Proposed Program"
+  - rule: agentless-passive
+    line: 16
+    text: matched with a mentee from a different t
+    message: This sentence is passive ("matched") but never says who did it
+    verdict: unjudged
   - rule: pseudo-heading
     line: 20
     text: "**Support for participants**"

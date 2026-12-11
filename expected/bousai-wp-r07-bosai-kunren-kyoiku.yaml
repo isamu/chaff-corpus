@@ -7,6 +7,11 @@ findings:
     message: 見出し「1－3　防災訓練・防災教育の取組」の深さが 1 から 4 へ飛んでいます（2 のはず）
     verdict: correct
     note: ページ自身が h1（ページ題）から h4（1－3）へ飛ぶ。冊子の階層をそのまま一節のページに載せている
+  - rule: agentless-passive
+    line: 5
+    text: れている。
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: nominalization
     line: 5
     text: 訓練を実施することとされている。

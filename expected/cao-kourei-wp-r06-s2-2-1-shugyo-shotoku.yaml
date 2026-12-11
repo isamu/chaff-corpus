@@ -25,12 +25,22 @@ findings:
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: 「の」が読点を挟まず三つ続く
+  - rule: agentless-passive
+    line: 21
+    text: れ、①70歳までの定年引上げ、②70歳までの継続雇用制度の導入（他社との契約に基
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 21
     text: 従来の事業主に対する65歳までの雇用確保の義務化に加えて、70歳までの就業確保を
     message: この文は 281 文字あります（140 文字まで）
     verdict: correct
     note: 281 字の一文
+  - rule: agentless-passive
+    line: 25
+    text: れた。
+    message: この文は「なされ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 25
     text: 定年退職後等の高年齢者の多様な就業ニーズに応じ、就業機会を確保提供し、高年齢者の
@@ -43,6 +53,11 @@ findings:
     message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「支援を行う」は「支援する」で足りる
+  - rule: agentless-passive
+    line: 27
+    text: れ、同法違反が認められる企業に対しては是正指導を行い、法違反に当たらないものの、
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: clause-chain
     line: 27
     text: また、雇用形態に関わらない公正な待遇の確保に向け、正規雇用労働者と非正規雇用労働
@@ -75,10 +90,10 @@ findings:
     note: 「の」が読点を挟まず三つ続く
   - rule: nominalization
     line: 27
-    text: 助言を行いつつ、支援ツール等を活用し、企業の制度等の見直しを検討するように促し、
-    message: 「助言を行う」は「助言する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 指導を行い、経営者に対応を求めるなど、同一労働同一賃金の更なる遵守の徹底に向けた
+    message: 「指導を行う」は「指導する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
-    note: 「助言を行う」は「助言する」で足りる
+    note: 「指導を行う」は「指導する」で足りる
   - rule: nominalization
     line: 27
     text: 指導を行い、法違反に当たらないものの、改善に向けた取組が望まれる企業に対しては具
@@ -87,10 +102,10 @@ findings:
     note: 「指導を行う」は「指導する」で足りる
   - rule: nominalization
     line: 27
-    text: 指導を行い、経営者に対応を求めるなど、同一労働同一賃金の更なる遵守の徹底に向けた
-    message: 「指導を行う」は「指導する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 助言を行いつつ、支援ツール等を活用し、企業の制度等の見直しを検討するように促し、
+    message: 「助言を行う」は「助言する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
-    note: 「指導を行う」は「指導する」で足りる
+    note: 「助言を行う」は「助言する」で足りる
   - rule: unused-definition
     line: 27
     text: 以下「パートタイム・有期雇用労働法」という。）が令和3年4月1日に全面施行され、
@@ -111,16 +126,16 @@ findings:
     note: 「支援を行う」は「支援する」で足りる
   - rule: nominalization
     line: 33
-    text: 普及を行うとともに、実践に必要な取組を見える化し、企業の取組を推進するために策定
-    message: 「普及を行う」は「普及する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
-    verdict: correct
-    note: 「普及を行う」は「普及する」で足りる
-  - rule: nominalization
-    line: 33
     text: 検討を行った。
     message: 「検討を行う」は「検討する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「検討を行う」は「検討する」で足りる
+  - rule: nominalization
+    line: 33
+    text: 普及を行うとともに、実践に必要な取組を見える化し、企業の取組を推進するために策定
+    message: 「普及を行う」は「普及する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: correct
+    note: 「普及を行う」は「普及する」で足りる
   - rule: max-sentence-length
     line: 35
     text: 加えて、副業・兼業については、令和4年7月に「副業・兼業の促進に関するガイドライ
@@ -133,6 +148,16 @@ findings:
     message: 「周知を行う」は「周知する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「周知を行う」は「周知する」で足りる
+  - rule: agentless-passive
+    line: 39
+    text: れている。
+    message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 41
+    text: れている。そのため、関係府省庁では、テレワークの一層の普及拡大に向けた環境整備、
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 41
     text: 「デジタル社会の実現に向けた重点計画」（令和5年6月9日閣議決定）においては、「
@@ -195,10 +220,10 @@ findings:
     note: 167 字の一文
   - rule: nominalization
     line: 55
-    text: 促進を行った。
-    message: 「促進を行う」は「促進する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 支援を行った。あわせて、中途採用等支援助成金（中途採用拡大コース）により中途採用
+    message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
-    note: 「促進を行う」は「促進する」で足りる
+    note: 「支援を行う」は「支援する」で足りる
   - rule: nominalization
     line: 55
     text: 助成を実施し、賃金上昇を伴う労働移動の支援を行った。あわせて、中途採用等支援助成
@@ -207,10 +232,10 @@ findings:
     note: 「助成を実施する」は「助成する」で足りる
   - rule: nominalization
     line: 55
-    text: 支援を行った。あわせて、中途採用等支援助成金（中途採用拡大コース）により中途採用
-    message: 「支援を行う」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 促進を行った。
+    message: 「促進を行う」は「促進する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
-    note: 「支援を行う」は「支援する」で足りる
+    note: 「促進を行う」は「促進する」で足りる
   - rule: nominalization
     line: 61
     text: 支援を行った。
@@ -231,16 +256,16 @@ findings:
     note: 169 字の一文
   - rule: nominalization
     line: 67
-    text: 啓発を行うとともに、独立行政法人高齢・障害・求職者雇用支援機構の70歳雇用推進プ
-    message: 「啓発を行う」は「啓発する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
-    verdict: correct
-    note: 「啓発を行う」は「啓発する」で足りる
-  - rule: nominalization
-    line: 67
     text: 援助を行った。
     message: 「援助を行う」は「援助する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「援助を行う」は「援助する」で足りる
+  - rule: nominalization
+    line: 67
+    text: 啓発を行うとともに、独立行政法人高齢・障害・求職者雇用支援機構の70歳雇用推進プ
+    message: 「啓発を行う」は「啓発する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: correct
+    note: 「啓発を行う」は「啓発する」で足りる
   - rule: max-sentence-length
     line: 69
     text: 「労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律
@@ -261,10 +286,10 @@ findings:
     note: 143 字の一文
   - rule: nominalization
     line: 71
-    text: 導入を行う事業主、高年齢者の雇用管理制度の見直し又は導入等や高年齢の有期雇用労働
-    message: 「導入を行う」は「導入する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 支援を実施した。さらに、継続雇用延長・定年引上げに係る具体的な制度改善提案を実施
+    message: 「支援を実施する」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
-    note: 「導入を行う」は「導入する」で足りる
+    note: 「支援を実施する」は「支援する」で足りる
   - rule: nominalization
     line: 71
     text: 提案を実施し、企業への働きかけを行った。
@@ -273,10 +298,10 @@ findings:
     note: 「提案を実施する」は「提案する」で足りる
   - rule: nominalization
     line: 71
-    text: 支援を実施した。さらに、継続雇用延長・定年引上げに係る具体的な制度改善提案を実施
-    message: 「支援を実施する」は「支援する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: 導入を行う事業主、高年齢者の雇用管理制度の見直し又は導入等や高年齢の有期雇用労働
+    message: 「導入を行う」は「導入する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
-    note: 「支援を実施する」は「支援する」で足りる
+    note: 「導入を行う」は「導入する」で足りる
   - rule: max-sentence-length
     line: 73
     text: 加えて、日本政策金融公庫（中小企業事業）の融資制度（地域活性化・雇用促進資金）に
@@ -343,6 +368,11 @@ findings:
     message: 接続詞で始まる段落が 3 続いています（2 まで）
     verdict: correct
     note: 「また」「さらに」などで始まる段落が続く
+  - rule: agentless-passive
+    line: 89
+    text: れた。
+    message: この文は「提出され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 89
     text: の給付率の上限の引上げや教育訓練休暇給付金制度の創設等を内容とする「雇用保険法等
@@ -373,12 +403,27 @@ findings:
     message: この文は 179 文字あります（140 文字まで）
     verdict: correct
     note: 179 字の一文
+  - rule: agentless-passive
+    line: 105
+    text: れており、その円滑な施行に向けた取組を行った。
+    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 105
+    text: れる。こうした社会・経済の変化を年金制度に反映し、長期化する高齢期の経済基盤の充
+    message: この文は「見込まれる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 105
     text: こうした社会・経済の変化を年金制度に反映し、長期化する高齢期の経済基盤の充実を図
     message: この文は 141 文字あります（140 文字まで）
     verdict: correct
     note: 141 字の一文
+  - rule: agentless-passive
+    line: 107
+    text: れており、次期制度改正に向けて、社会保障審議会年金部会等において議論を開始した。
+    message: この文は「盛り込まれ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 111
     text: の繰下げ受給の上限年齢の引上げを踏まえた年金額増額のイメージ等について、分かりや
@@ -415,6 +460,16 @@ findings:
     message: 「広報を行う」は「広報する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「広報を行う」は「広報する」で足りる
+  - rule: agentless-passive
+    line: 121
+    text: れ、関係法令の整備等を行った。また、若年層から高齢層までの幅広い層にとって使い勝
+    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 121
+    text: れた、新しい少額投資非課税制度（以下「NISA」という。）が、令和6年1月から開
+    message: この文は「図られ 開始され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: no-doubled-joshi
     line: 121
     text: の良いNISAの普及の観点から、NISA特設サイトの利用者目線での抜本的な見直し

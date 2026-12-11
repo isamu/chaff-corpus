@@ -1,6 +1,11 @@
 id: ossf-cra-brief-guide
 chaff: 0.35.0
 findings:
+  - rule: quote-style-consistency
+    line: 3
+    text: "'s applicability for those who develop o"
+    message: The quote mark ' here, where the document usually writes ’‘ (4 of 18)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 11
     text: In short, if you are contributing to oth
@@ -31,8 +36,33 @@ findings:
     text: Stewards have fewer obligations than man
     message: This sentence runs 48 words (limit 40)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 43
+    text: "'s known that an organization can be a s"
+    message: The quote mark ' here, where the document usually writes ’‘ (4 of 18)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 47
+    text: "'s always been best practice to clearly"
+    message: The quote mark ' here, where the document usually writes ’‘ (4 of 18)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 47
+    text: "'t learn about vulnerabilities at the sa"
+    message: The quote mark ' here, where the document usually writes ’‘ (4 of 18)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 51
     text: The CRA is part of a broader set of prod
     message: This paragraph runs 8 sentences (limit 5)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 51
+    text: '" and translates to “European Conformity'
+    message: The quote mark " here, where the document usually writes “” (2 of 25)
+    verdict: unjudged
+  - rule: quote-style-consistency
+    line: 51
+    text: '"Conformité Européenne," and translates'
+    message: The quote mark " here, where the document usually writes “” (2 of 25)
+    verdict: unjudged

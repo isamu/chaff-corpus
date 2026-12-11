@@ -1,6 +1,11 @@
 id: ai-en-report-pilot-results
 chaff: 0.36.0
 findings:
+  - rule: agentless-passive
+    line: 10
+    text: assigned to help at the self-checkout ar
+    message: This sentence is passive ("assigned") but never says who did it
+    verdict: unjudged
   - rule: bold-label-list
     line: 23
     text: "**Usage grew each week**: 14% in week 1,"

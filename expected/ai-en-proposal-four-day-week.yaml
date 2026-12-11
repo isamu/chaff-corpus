@@ -18,6 +18,11 @@ findings:
     message: '"honestly," flags this sentence as candid'
     verdict: correct
     note: '"And honestly,": the candour marker generated text adds to sound human'
+  - rule: agentless-passive
+    line: 17
+    text: expected to deliver.
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
   - rule: bold-label-list
     line: 17
     text: "- **Same pay, same goals.** This isn't a"

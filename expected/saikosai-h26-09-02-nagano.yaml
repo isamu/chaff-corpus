@@ -6,6 +6,11 @@ findings:
     text: "## 裁判要旨"
     message: 見出し「裁判要旨」の下に中身がありません
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 18
+    text: 弁護人宮田桂子，同大槻展子の上告趣意のうち，裁判員の参加する刑事裁判に関
+    message: この文は 430 文字あります（350 文字まで）
+    verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 27
     text: ４月６日大法廷判決・刑集9巻4号663頁，最高裁昭和32年（あ）第22
@@ -21,6 +26,11 @@ findings:
     text: 付言すると，本件は，高利貸しを本体とし，建設，水道設備工事業等を経営する
     message: 一文に節が 10 つつながっています（8 つまで）
     verdict: correct
+  - rule: max-ten
+    line: 37
+    text: 付言すると，本件は，高利貸しを本体とし，建設，水道設備工事業等を経営する
+    message: 一文に読点が 12 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 37
     text: 付言すると，本件は，高利貸しを本体とし，建設，水道設備工事業等を経営する
@@ -36,6 +46,11 @@ findings:
     text: 被告人は，会長親子の支配下に入り，前記事業グループの従業員として長年会長
     message: 一文に節が 12 つつながっています（8 つまで）
     verdict: correct
+  - rule: max-ten
+    line: 47
+    text: 被告人は，会長親子の支配下に入り，前記事業グループの従業員として長年会長
+    message: 一文に読点が 12 個あります（6 個まで）
+    verdict: unjudged
   - rule: topic-predicate-distance
     line: 47
     text: 被告人は，会長親子の支配下に入り，前記事業グループの従業員として長年会長
@@ -47,10 +62,20 @@ findings:
     message: 一文に節が 9 つつながっています（8 つまで）
     verdict: false-positive
     note: noun + と異なり (unlike), a comparison like と比べて, is counted as a join; without it the sentence is at the limit
+  - rule: max-ten
+    line: 61
+    text: 本件を主導したのはAであるが，被告人は，
+    message: 一文に読点が 10 個あります（6 個まで）
+    verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 63
     text: Ｂと異なり，準備段階の当初からA
     message: 全角の「Ｂ」と書いています（この文書はふつう半角の「B」。12 箇所のうち 1 箇所が違う）
+    verdict: unjudged
+  - rule: max-ten
+    line: 68
+    text: 以上のような事情に照らすと，被告人の刑事責任は極めて重大であるといわざる
+    message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
   - rule: bracket-width-consistency
     line: 79

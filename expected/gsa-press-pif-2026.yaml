@@ -17,3 +17,8 @@ findings:
     message: '"TTS" is used without an expansion (1 such acronym)'
     verdict: correct
     note: the release writes Technology Transformation Services (30, 34) but never ties TTS to it; lost when the @USGSA false positive went and TTS was left alone below the rule's minimum count; found by chaffjs 0.55.0
+  - rule: agentless-passive
+    line: 34
+    text: housed within GSA since 2013. For more i
+    message: This sentence is passive ("housed") but never says who did it
+    verdict: unjudged

@@ -11,10 +11,30 @@ findings:
     text: NASA’s SpaceX Crew-13 mission to the Int
     message: '"NASA" is used without an expansion (8 such acronyms)'
     verdict: unjudged
+  - rule: agentless-passive
+    line: 17
+    text: updated Sept. 30, 2026 with an updated t
+    message: This sentence is passive ("updated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 25
+    text: scheduled to launch at 11:10 a.m. EDT, T
+    message: This sentence is passive ("scheduled") but never says who did it
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 57
     text: Julianna Scheiman, director, NASA Scienc
     message: This list punctuates differently from the rest (1 in this document)
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 69
+    text: adjusted based on real-time operations a
+    message: This sentence is passive ("adjusted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 79
+    text: uninterrupted until the prelaunch broadc
+    message: This sentence is passive ("uninterrupted") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
     line: 85

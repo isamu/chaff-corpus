@@ -7,6 +7,11 @@ findings:
     message: 見出し「1－10　産業界との連携」の深さが 1 から 4 へ飛んでいます（2 のはず）
     verdict: correct
     note: ページ自身が h1 から h4 へ飛ぶ
+  - rule: agentless-passive
+    line: 7
+    text: れた。
+    message: この文は「設立され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 9
     text: 「防災経済コンソーシアム」では、それぞれの業界の特性に応じた創意工夫により、事業
@@ -49,6 +54,11 @@ findings:
     message: この文は 173 文字あります（140 文字まで）
     verdict: correct
     note: 173 字の一文
+  - rule: agentless-passive
+    line: 31
+    text: れ、地方公共団体等に実際に導入されている先進技術の事例紹介、災害対策・レジリエン
+    message: この文は「開催され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 31
     text: マッチングセミナーは、令和7年3月末までに計10回開催され、地方公共団体等に実際

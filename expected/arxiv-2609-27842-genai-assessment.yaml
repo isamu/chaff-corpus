@@ -1,6 +1,16 @@
 id: arxiv-2609-27842-genai-assessment
 chaff: 0.33.0
 findings:
+  - rule: undefined-acronym
+    line: 5
+    text: "SIGCSE Virtual Working Group: A Taxonomy"
+    message: '"SIGCSE" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 9
+    text: NYU Tandon School of Engineering (engine
+    message: '"NYU" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
   - rule: abstract-length
     line: 55
     text: "### Introduction"
@@ -17,12 +27,37 @@ findings:
     message: "\"can't\" is written \"cannot\" elsewhere in the document"
     verdict: correct
     note: the minority form of this word in the writer's own prose; the document mostly writes the other form
+  - rule: max-sentence-length
+    line: 151
+    text: Rather than grade code, the instructor s
+    message: This sentence runs 52 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 161
+    text: CIA World Factbook, or a historical data
+    message: '"CIA" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 169
+    text: Students collaborate with AI agents on t
+    message: This sentence runs 51 words (limit 50)
+    verdict: unjudged
   - rule: contraction-consistency
     line: 183
     text: How do we design a project that requires
     message: "\"can't\" is written \"cannot\" elsewhere in the document"
     verdict: correct
     note: the minority form of this word in the writer's own prose; the document mostly writes the other form
+  - rule: undefined-acronym
+    line: 199
+    text: LLM “skills” and “agents,” and how do we
+    message: '"LLM" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 205
+    text: ML feature inside an existing open-sourc
+    message: '"ML" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
   - rule: wordy-phrase
     line: 211
     text: Several emphasized asking students to ex
@@ -58,16 +93,41 @@ findings:
     text: recognised that scaling assessment remai
     message: '"recognised" here, where the document usually spells it "recognized" (3 of 26)'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 375
+    text: Turning to the fundamentals themselves,
+    message: This sentence runs 54 words (limit 50)
+    verdict: unjudged
   - rule: contraction-consistency
     line: 399
     text: How do we know process documentation, or
     message: "\"isn't\" is written \"is not\" elsewhere in the document"
     verdict: correct
     note: the minority form of this word in the writer's own prose; the document mostly writes the other form
+  - rule: max-sentence-length
+    line: 419
+    text: But the balance is genuinely hard to str
+    message: This sentence runs 54 words (limit 50)
+    verdict: unjudged
   - rule: wordy-phrase
     line: 419
     text: But the balance is genuinely hard to str
     message: '"in order to" can be said in fewer words'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 425
+    text: The most concrete proposal came from a p
+    message: This sentence runs 53 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 521
+    text: TA or grader support?
+    message: '"TA" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 521
+    text: UTA assessors help carry the load, and h
+    message: '"UTA" is used without an expansion (9 such acronyms)'
     verdict: unjudged
   - rule: contraction-consistency
     line: 535
@@ -81,15 +141,80 @@ findings:
     message: 'Punctuation is doubled: ".."'
     verdict: correct
     note: a doubled full stop after a URL at the end of a sentence
+  - rule: max-sentence-length
+    line: 553
+    text: A CS2 course assesses students in groups
+    message: This sentence runs 52 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 557
+    text: A pre-GenAI software engineering course
+    message: This sentence runs 59 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 559
+    text: Translating that to oral assessment is h
+    message: This sentence runs 57 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 565
+    text: Testing centers change the question from
+    message: This sentence runs 57 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 565
+    text: GDPR prohibits capturing biometric data.
+    message: '"GDPR" is used without an expansion (9 such acronyms)'
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 567
+    text: The closing observations were diagnostic
+    message: This sentence runs 59 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 605
+    text: One participant described being perceive
+    message: This sentence runs 59 words (limit 50)
+    verdict: unjudged
   - rule: spelling-consistency
     line: 605
     text: signalling that cheating was expected.
     message: '"signalling" here, where the document usually spells it "signaling" (5 of 15)'
     verdict: unjudged
+  - rule: max-sentence-length
+    line: 635
+    text: To get a rough read on the mix, one part
+    message: This sentence runs 73 words (limit 50)
+    verdict: unjudged
   - rule: heading-level-skip
     line: 651
     text: "#### Do students still need the fundamen"
     message: Heading "Do students still need the fundamentals, and what are they now?" goes from level 2 to level 4 (expected 3)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 659
+    text: The open-ended design room offered loop
+    message: This sentence runs 105 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 669
+    text: One participant described designing a Re
+    message: This sentence runs 59 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 671
+    text: A facilitator invoked the moment in the
+    message: This sentence runs 58 words (limit 50)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 685
+    text: The responses that participants had actu
+    message: This sentence runs 71 words (limit 50)
+    verdict: unjudged
+  - rule: undefined-acronym
+    line: 703
+    text: NSF-supported research infrastructure as
+    message: '"NSF" is used without an expansion (9 such acronyms)'
     verdict: unjudged
   - rule: spelling-consistency
     line: 723

@@ -6,11 +6,21 @@ findings:
     text: KEP dir in [kubernetes/enhancements] (no
     message: '"KEP" is used without an expansion (4 such acronyms)'
     verdict: correct
+  - rule: agentless-passive
+    line: 47
+    text: documented
+    message: This sentence is passive ("documented") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 48
     text: SIG Architecture and SIG Testing input (
     message: '"SIG" is used without an expansion (4 such acronyms)'
     verdict: correct
+  - rule: agentless-passive
+    line: 53
+    text: created in [kubernetes/website], for pub
+    message: This sentence is passive ("created") but never says who did it
+    verdict: unjudged
   - rule: link-definition-unused
     line: 58
     text: "[kubernetes/kubernetes]: https://git.k8s"
@@ -28,6 +38,31 @@ findings:
     message: This list punctuates differently from the rest (2 in this document)
     verdict: correct
     note: a list without the serial comma where most lists in the KEP have one
+  - rule: agentless-passive
+    line: 107
+    text: released, SIG Release will follow up wit
+    message: This sentence is passive ("released") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 112
+    text: written, lightweight policy for creating
+    message: This sentence is passive ("written") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 114
+    text: scheduled.
+    message: This sentence is passive ("scheduled") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 121
+    text: disbanded](https://github.com/kubernetes
+    message: This sentence is passive ("disbanded") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 133
+    text: graduated. It's
+    message: This sentence is passive ("graduated") but never says who did it
+    verdict: unjudged
   - rule: contraction-consistency
     line: 133
     text: It's
@@ -38,21 +73,51 @@ findings:
     text: " - not on adding more features. These de"
     message: '"-" stands in for a dash'
     verdict: correct
+  - rule: agentless-passive
+    line: 141
+    text: considered out of scope.
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
   - rule: vague-link-text
     line: 175
     text: "[here](https://github.com/kubernetes/sig"
     message: The link text "here" does not say where it goes
     verdict: correct
+  - rule: agentless-passive
+    line: 180
+    text: discussed at several points in the proje
+    message: This sentence is passive ("discussed") but never says who did it
+    verdict: unjudged
   - rule: vague-link-text
     line: 182
     text: "[here](https://github.com/kubernetes/sig"
     message: The link text "here" does not say where it goes
     verdict: correct
+  - rule: agentless-passive
+    line: 193
+    text: noted that fewer releases for the year w
+    message: This sentence is passive ("noted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 196
+    text: discussed and addressed in
+    message: This sentence is passive ("discussed") but never says who did it
+    verdict: unjudged
   - rule: bare-url-mix
     line: 197
     text: https://github.com/kubernetes/sig-releas
     message: The URL "https://github.com/kubernetes/sig-release/issues/1494" is written bare (52 worded links in this document)
     verdict: correct
+  - rule: agentless-passive
+    line: 211
+    text: needed between releases to fully form th
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 213
+    text: compressed and limited in scope, overlap
+    message: This sentence is passive ("compressed") but never says who did it
+    verdict: unjudged
   - rule: unknown-word
     line: 218
     text: Sechedule 2021 (Existing 4 Release Caden
@@ -65,6 +130,11 @@ findings:
     message: '"Sechedule" is not in the dictionary; did you mean "Schedule"?'
     verdict: correct
     note: '"Sechedule" is a misspelling of "Schedule"; found by chaffjs 0.53.0'
+  - rule: agentless-passive
+    line: 245
+    text: "shown below:"
+    message: This sentence is passive ("shown") but never says who did it
+    verdict: unjudged
   - rule: orthographic-variant
     line: 256
     text: Kubecon Break (Oct 12-15) |
@@ -91,21 +161,46 @@ findings:
     text: CI signal role. If we speak
     message: '"CI" is used without an expansion (4 such acronyms)'
     verdict: correct
+  - rule: agentless-passive
+    line: 348
+    text: mitigated on a case-by-case basis, in
+    message: This sentence is passive ("mitigated done") but never says who did it
+    verdict: unjudged
   - rule: undefined-acronym
     line: 354
     text: GA in the minimum 3 releases. However, t
     message: '"GA" is used without an expansion (4 such acronyms)'
     verdict: correct
+  - rule: agentless-passive
+    line: 357
+    text: expected to slow down. As such, advancem
+    message: This sentence is passive ("expected") but never says who did it
+    verdict: unjudged
   - rule: max-sentence-length
     line: 363
     text: At the start of the Kubernetes 1.21 rele
     message: This sentence runs 61 words (limit 45)
     verdict: correct
+  - rule: agentless-passive
+    line: 374
+    text: sent to the [k/dev](https://groups.googl
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: unjudged
   - rule: list-marker-mix
     line: 374
     text: "* Once this KEP has merged, an email wil"
     message: This list uses the bullet "*", while 3 lists at the same depth use "-"
     verdict: correct
+  - rule: agentless-passive
+    line: 375
+    text: used to communicate the change
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 376
+    text: written and published to
+    message: This sentence is passive ("written") but never says who did it
+    verdict: unjudged
   - rule: bare-url-mix
     line: 377
     text: https://kubernetes.io/blog/ that fully e
@@ -116,14 +211,54 @@ findings:
     text: of ~15 weeks.
     message: '"of of" doubles a word; one of the two is left over'
     verdict: correct
+  - rule: agentless-passive
+    line: 408
+    text: considered as blocked from development o
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 415
+    text: enforced.
+    message: This sentence is passive ("enforced") but never says who did it
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 423
     text: SIG Release will draft an experience sur
     message: This list punctuates differently from the rest (2 in this document)
     verdict: correct
     note: a list without the serial comma where most lists in the KEP have one
+  - rule: agentless-passive
+    line: 426
+    text: applied. This survey will include questi
+    message: This sentence is passive ("applied") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 427
+    text: used to make a final decision regarding
+    message: This sentence is passive ("used") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 430
+    text: determined, but we welcome content sugge
+    message: This sentence is passive ("determined") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 437
+    text: opened to solicit community feedback, wh
+    message: This sentence is passive ("opened") but never says who did it
+    verdict: unjudged
   - rule: vague-link-text
     line: 441
     text: "[here](https://docs.google.com/document/"
     message: The link text "here" does not say where it goes
     verdict: correct
+  - rule: agentless-passive
+    line: 445
+    text: covered in the [Risks and
+    message: This sentence is passive ("covered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 450
+    text: discussed in the [Non-goals](#non-goals)
+    message: This sentence is passive ("discussed") but never says who did it
+    verdict: unjudged

@@ -47,6 +47,11 @@ findings:
     message: この段落は 10 文あります（5 文まで）
     verdict: correct
     note: a block that runs from the programme's introduction into the case description; an editor would split it
+  - rule: agentless-passive
+    line: 26
+    text: れています。
+    message: この文は「展開され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: repeated-sentence-ending
     line: 26
     text: 「自分が思う平和について考えをまとめよう」という学習のめあてで、授業が展開されて

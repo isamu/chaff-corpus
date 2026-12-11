@@ -47,3 +47,8 @@ findings:
     text: Also, various different single actions c
     message: '"various different" says the same thing twice'
     verdict: correct
+  - rule: max-sentence-length
+    line: 353
+    text: a single-action ordering component that
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged

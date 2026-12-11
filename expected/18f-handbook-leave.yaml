@@ -34,6 +34,11 @@ findings:
     message: '"OPM" is used without an expansion (6 such acronyms)'
     verdict: correct
     note: OPM (Office of Personnel Management) is never expanded
+  - rule: quote-style-consistency
+    line: 109
+    text: "'ve transferred to TTS from another fede"
+    message: The quote mark ' here, where the document usually writes ’‘ (2 of 15)
+    verdict: unjudged
   - rule: oxford-comma-consistency
     line: 167
     text: You are entitled to 12 weeks of paid tim
@@ -97,3 +102,8 @@ findings:
     text: If a supervisor doesn’t hear from you, a
     message: This sentence runs 42 words (limit 40)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 280
+    text: "'ll also need 2nd level supervisory appr"
+    message: The quote mark ' here, where the document usually writes ’‘ (2 of 15)
+    verdict: unjudged

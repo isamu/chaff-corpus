@@ -1,6 +1,16 @@
 id: yuho-e34814-policy
 chaff: 0.34.0
 findings:
+  - rule: agentless-passive
+    line: 1
+    text: られています。サービス提供に耐えうる設備投資を含め、持続可能なシステム開発に注力
+    message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 1
+    text: れ、アライアンスパートナーを通じた受注件数が拡大しております。今後も、アライアン
+    message: この文は「登録され」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: max-sentence-length
     line: 1
     text: 当社が中長期的な成長を持続し、当社事業の更なる発展・拡大をしていくためには、通信

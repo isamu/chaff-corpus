@@ -28,7 +28,8 @@ text, and the case stays here, so the same mistake cannot come back unnoticed.
    ```
 
    This writes `expected/<id>.yaml` with every finding chaff gives, each one `unjudged`. The corpus runs the chaffjs
-   pinned in `package.json`, with the document's genre and the experimental rules on, so its findings can differ from
+   pinned in `package.json`, with the document's genre, the experimental rules on and the offs lab measured from this
+   corpus ignored, so its findings can differ from
    your own run of chaff. What the corpus finds is what the case is judged against.
 5. **Mark the wrong finding**: change its `verdict` to `false-positive` and add a one-line `note` saying why. Leave
    `rule`, `line` and `text` as they are; they are how the run finds the finding again.

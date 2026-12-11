@@ -1,6 +1,21 @@
 id: fr-2026-16371-nvd-rfi
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 20
+    text: considered.
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 20
+    text: received on or before October 13, 2026,
+    message: This sentence is passive ("received") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 24
+    text: submitted electronically via the Federal
+    message: This sentence is passive ("submitted") but never says who did it
+    verdict: unjudged
   - rule: invisible-character
     line: 32
     text: ​faq. If you require an accommodation or
@@ -11,6 +26,76 @@ findings:
     text: Several trends present both challenges a
     message: This sentence runs 70 words (limit 45)
     verdict: correct
+  - rule: agentless-passive
+    line: 52
+    text: intended to inform future strategic plan
+    message: This sentence is passive ("intended") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 58
+    text: encouraged to address any or all of the
+    message: This sentence is passive ("encouraged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 64
+    text: needed, and how can reviews be arranged
+    message: This sentence is passive ("needed arranged") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 72
+    text: needed to improve the responsible and ti
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 74
+    text: prioritized?
+    message: This sentence is passive ("prioritized") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 82
+    text: enhanced?
+    message: This sentence is passive ("enhanced") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 94
+    text: needed for organizations and open-source
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 96
+    text: needed to prevent erroneous AI-generated
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 106
+    text: needed in organizational structures, pro
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 112
+    text: needed for organizations to efficiently
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 114
+    text: needed to improve machine-readable vulne
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 120
+    text: needed to processes, procedures, standar
+    message: This sentence is passive ("needed") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 126
+    text: integrated into the NVD to increase its
+    message: This sentence is passive ("integrated") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 132
+    text: considered to track and evaluate the suc
+    message: This sentence is passive ("considered") but never says who did it
+    verdict: unjudged
   - rule: invisible-character
     line: 142
     text: ​Downloads.

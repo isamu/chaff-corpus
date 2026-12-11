@@ -1,6 +1,11 @@
 id: mext-toukei-jinzai-kobo
 chaff: 0.34.0
 findings:
+  - rule: agentless-passive
+    line: 13
+    text: れてきました。昨今では、加速度的に進化する生成AIをはじめとするAI技術の急速な
+    message: この文は「いわれ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: unjudged
   - rule: bracket-width-consistency
     line: 13
     text: (DX)の鍵となるといわれてきました。昨今では、加速度的に進化する生成AIをはじ

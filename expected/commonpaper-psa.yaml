@@ -6,6 +6,11 @@ findings:
     text: "'s</span> failure to cooperate as reason"
     message: Quote marks are written two ways in this document (26 curly, 20 straight)
     verdict: correct
+  - rule: max-sentence-length
+    line: 31
+    text: Either party may terminate this Agreemen
+    message: This sentence runs 85 words (limit 60)
+    verdict: unjudged
   - rule: obligation-without-deadline
     line: 34
     text: notify the other of its reason for termi
@@ -18,8 +23,38 @@ findings:
     message: '"return" is a duty with no deadline; a time makes it one that can be met or missed'
     verdict: correct
     note: return or destroy on termination with no time limit
+  - rule: max-sentence-length
+    line: 42
+    text: The following sections will survive expi
+    message: This sentence runs 98 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 45
+    text: Each party represents and warrants to th
+    message: This sentence runs 71 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 47
+    text: Provider</span> represents and warrants
+    message: This sentence runs 96 words (limit 60)
+    verdict: unjudged
   - rule: vague-deadline
     line: 58
     text: promptly notifying the Indemnifying Part
     message: '"promptly" sets no deadline; a number of days makes it one that can be met or missed'
     verdict: correct
+  - rule: max-sentence-length
+    line: 64
+    text: Confidential Information does not includ
+    message: This sentence runs 65 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 79
+    text: Customer</span> may not remove or export
+    message: This sentence runs 63 words (limit 60)
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 97
+    text: '"Pre-Existing Materials"** means any inf'
+    message: This sentence runs 64 words (limit 60)
+    verdict: unjudged

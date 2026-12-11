@@ -1,6 +1,36 @@
 id: cdc-co-poisoning-basics
 chaff: 0.33.0
 findings:
+  - rule: agentless-passive
+    line: 8
+    text: done to prevent it.
+    message: This sentence is passive ("done") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 18
+    text: described as “flu-like.”
+    message: This sentence is passive ("described") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 26
+    text: hospitalized.
+    message: This sentence is passive ("hospitalized") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 30
+    text: found in fumes produced any time you bur
+    message: This sentence is passive ("found") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 50
+    text: fitted tightly.
+    message: This sentence is passive ("fitted") but never says who did it
+    verdict: unjudged
+  - rule: agentless-passive
+    line: 50
+    text: vented properly. Horizontal vent pipes f
+    message: This sentence is passive ("vented") but never says who did it
+    verdict: unjudged
   - rule: hyphen-as-dash
     line: 64
     text: " - gives off CO."
@@ -13,3 +43,8 @@ findings:
     message: '"-" stands in for a dash'
     verdict: correct
     note: a spaced hyphen standing in for a dash (opening of a pair)
+  - rule: agentless-passive
+    line: 92
+    text: pulled into the car or SUV.
+    message: This sentence is passive ("pulled") but never says who did it
+    verdict: unjudged

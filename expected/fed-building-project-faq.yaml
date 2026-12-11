@@ -8,11 +8,21 @@ findings:
     verdict: false-positive
     needs: reading
     note: DC is part of an organisation's proper name (DC Public Space Committee); DC stays reported on its own because it also means direct current, and whether it names a place takes reading
+  - rule: quote-style-consistency
+    line: 51
+    text: ’s initial design included new water fea
+    message: Quote marks are written two ways in this document (6 curly, 8 straight)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 73
     text: Since the project started, the Board has
     message: This paragraph runs 7 sentences (limit 5)
     verdict: correct
+  - rule: quote-style-consistency
+    line: 73
+    text: “really put through its paces...and the
+    message: Quote marks are written two ways in this document (6 curly, 13 straight)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 79
     text: As noted above, the Board generally is n

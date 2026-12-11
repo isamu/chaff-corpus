@@ -22,6 +22,10 @@ findings:
     line: 36
     sha256: 6609c22fc7720c52adfbcafed99eec9327f9266690c5841960ed097d0dca9b82
     verdict: correct
+  - rule: max-sentence-length
+    line: 36
+    sha256: 1aea86a4e49070cf271c78b89425314987f85762dbd1ac1583492efa14293ff7
+    verdict: unjudged
   - rule: orthographic-variant
     line: 36
     sha256: 1e95712383606d4aecd344d31879d75f962a59ea9909b2fb95f54a4a1009d43d
@@ -91,6 +95,10 @@ findings:
     sha256: 6d18ad45da8e9c9aa20618a8997a9c979153f61fb9a670f32bcfaa44bcf30750
     verdict: correct
     note: a redundant expression (the noun and verb share the same kanji)
+  - rule: max-ten
+    line: 62
+    sha256: 7a5b539a3a1b24294ec2eb39ac4c6fe60789b507e9ceb021d0025ea4e318737e
+    verdict: unjudged
   - rule: orthographic-variant
     line: 78
     sha256: e54647fbf4c46aa8ab4f6bbbcae7f69b1248bf5dd3b0b7ba83825695629daaee
@@ -122,11 +130,23 @@ findings:
     line: 105
     sha256: aaeaf7a4d716ce3d852eb00fc77f4c5067865a914a5bd0943a6f7c6a07ba3c06
     verdict: correct
+  - rule: max-ten
+    line: 105
+    sha256: a2469528403e7ac6d74dc4e249cdfce4a6e70b20fd3475170aeb6371dd59c907
+    verdict: unjudged
+  - rule: max-ten
+    line: 112
+    sha256: 2633e95468ecef52b2e10ece586da6ba8e4762b6f9764c26048a2d66991351b9
+    verdict: unjudged
   - rule: heading-marker-no-space
     line: 117
     sha256: 4807230058123de51c5b48aca77acfcfab20000cda4f75effe2e2c9a3cc4a180
     verdict: correct
     note: the one article heading of eighteen written without the space after "##"; CommonMark renders it as a paragraph
+  - rule: max-ten
+    line: 119
+    sha256: 1c31fde472a40a9dec1984a5362a61164ae96e9a88b6bdbcc0f7401a94ed6261
+    verdict: unjudged
   - rule: orthographic-variant
     line: 131
     sha256: 9935c44b1df971cd421efd51d28770b854f91bf2ea4f6bb854e9d1c93a01790c
