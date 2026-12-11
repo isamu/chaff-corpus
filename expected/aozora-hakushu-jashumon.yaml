@@ -5,14 +5,17 @@ findings:
     line: 27
     text: 故に、凡て予が拠る所は僅かなれども生れて享け得たる自己の感覚と刺戟苦き神経の悦楽
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a sentence of the author's classical-style preface (例言); the long chain is the period's literary style, not a slip
   - rule: topic-predicate-distance
     line: 27
     text: 故に、凡て予が拠る所は僅かなれども生れて享け得たる自己の感覚と刺戟苦き神経の悦楽
     message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the same classical-style preface sentence; the distance is the period's literary style
   - rule: max-ten
     line: 2467
     text: 黴くさき穴倉の隅、曇りたる色硝子のより洩れきたる外光の不可思議におぼめきながら煤
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a sentence of the author's literary prose afterword; the commas are its style

@@ -78,12 +78,14 @@ findings:
     line: 985
     text: 男は狼のごつ餓え、女は牝犬のごつ恥知らずたい。そん上、自然はと云へば、黄色か熱と
     message: 「〜たい」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a character's dialect speech in a play; the たい ending is the character's voice
   - rule: repeated-sentence-ending
     line: 1129
     text: あの女が何んと云つたか知りませんが、僕は、自分のリベラルな行為を反省して、今更そ
     message: 「〜です」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a character's spoken explanation; the んです ending is the character's voice
   - rule: clause-chain
     line: 1221
     text: いくら訊いても、はつきりしたこたあ云はんし、昨夜でん、己あ、もう面倒臭うなつたけ

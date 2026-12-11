@@ -11,7 +11,8 @@ findings:
     line: 9
     text: ""
     message: Section "Gothic Tales" has no number, code or link (3 of 4 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: a literary essay section; no number, code or link is expected
   - rule: heading-level-skip
     line: 9
     text: "#### Gothic Tales"
@@ -22,7 +23,8 @@ findings:
     line: 13
     text: ""
     message: Section "The Narrator" has no number, code or link (3 of 4 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: a literary essay section; no number, code or link is expected
   - rule: unbalanced-bracket
     line: 19
     text: “I talked still faster and louder. And t
@@ -38,7 +40,8 @@ findings:
     line: 23
     text: ""
     message: Section "Title, Symbolism, and Descriptive Language" has no number, code or link (3 of 4 sections)
-    verdict: unjudged
+    verdict: false-positive
+    note: a literary essay section; no number, code or link is expected
   - rule: quote-style-consistency
     line: 27
     text: "'s ghastly grip."

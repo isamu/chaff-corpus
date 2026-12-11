@@ -5,7 +5,8 @@ findings:
     line: 5
     text: ""
     message: 「「自分に営業なんてできるのか」」の節に数値もコードもリンクもありません（そういう節が 3/5）
-    verdict: unjudged
+    verdict: false-positive
+    note: an interview answer; no figures expected
   - rule: honesty-marker
     line: 9
     text: 正直、最初は断ろうかと思ったんです。人と話すのが得意なほうではないし、スーツを着
@@ -21,7 +22,8 @@ findings:
     line: 13
     text: ""
     message: 「現場の言葉で話せる」の節に数値もコードもリンクもありません（そういう節が 3/5）
-    verdict: unjudged
+    verdict: false-positive
+    note: as line 5
   - rule: ai-generated-composite
     line: 21
     text: 工場との橋渡しも
@@ -38,4 +40,5 @@ findings:
     line: 21
     text: ""
     message: 「工場との橋渡しも」の節に数値もコードもリンクもありません（そういう節が 3/5）
-    verdict: unjudged
+    verdict: false-positive
+    note: as line 5

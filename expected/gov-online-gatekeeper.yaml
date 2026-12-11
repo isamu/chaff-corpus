@@ -11,7 +11,8 @@ findings:
     line: 11
     text: ""
     message: 「まもろうよ　こころ～誰も自殺に追い込まれることのない社会へ【字幕付】（3分00秒）」の節に数値もコードもリンクもありません（そういう節が 5/8）
-    verdict: unjudged
+    verdict: false-positive
+    note: 動画の題を見出しにした節（動画の埋め込み）で、本文の節ではない
   - rule: orthographic-variant
     line: 13
     text: 持つことで守れる暮らしと命があります。【字幕付】
@@ -34,7 +35,8 @@ findings:
     line: 49
     text: ""
     message: 「元気がない、口数が減った、いつもと様子が違うときは要注意」の節に数値もコードもリンクもありません（そういう節が 5/8）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: list-item-form-mix
     line: 79
     text: 集中したり、物事を決めたりするのが困難
@@ -45,12 +47,14 @@ findings:
     line: 113
     text: ""
     message: 「「る」　セルフヘルプ」の節に数値もコードもリンクもありません（そういう節が 5/8）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: concrete-evidence-density
     line: 122
     text: ""
     message: 「特別な資格は不要。その役割は「気づき」「傾聴」「つなぎ」「見守り」の4つ」の節に数値もコードもリンクもありません（そういう節が 5/8）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: list-item-form-mix
     line: 147
     text: 話せる環境づくり
@@ -61,7 +65,8 @@ findings:
     line: 163
     text: ""
     message: 「見守り」の節に数値もコードもリンクもありません（そういう節が 5/8）
-    verdict: unjudged
+    verdict: false-positive
+    note: 説明や行動の目安を並べた節で、数値やリンクが要る内容ではない
   - rule: missing-final-period
     line: 183
     text: す

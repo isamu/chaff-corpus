@@ -5,24 +5,29 @@ findings:
     line: 6
     text: 宿屋の二階の縁側にその時代にはまだ珍しい白いペンキ塗りの欄干があって、その下は中
     message: 「〜いた」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a remembered scene described in the past progressive (…ていた); the endings are the essayist's choice
   - rule: repeated-sentence-ending
     line: 12
     text: これだけの条件をそのままに全部具備した国土は日本のほかにはどこにもないはずである
     message: 「〜である」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: an essay written in the である style; the endings are the essayist's choice
   - rule: clause-chain
     line: 25
     text: 自分なども時々だいじな会議の日を忘れて遊びに出たり、受け持ちの講義の時間を忘れて
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: an essayist's self-deprecating list (…忘れて遊びに出たり、…没頭していたり); clause count is the author's choice
   - rule: repeated-sentence-ending
     line: 25
     text: たとえば収賄の嫌疑で予審中でありながら○○議員の候補に立つ人や、それをまた最も優
     message: 「〜である」で終わる文が 5 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: an essay written in the である style; the endings are the essayist's choice
   - rule: clause-chain
     line: 26
     text: 友人の話であるが、百貨店の食堂へはいって食卓を見回し、だれかの食い残した皿が見つ
     message: 一文に節が 8 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: an anecdote told in one sentence; clause count is the essayist's choice

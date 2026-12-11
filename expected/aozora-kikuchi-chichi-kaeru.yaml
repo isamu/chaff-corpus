@@ -5,12 +5,14 @@ findings:
     line: 104
     text: 若い時から家の学問はせんで、山師のようなことが好きであったんや。あんなに借金がで
     message: 「〜や」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a character's dialect speech in a play; the ending is the character's voice
   - rule: repeated-sentence-ending
     line: 248
     text: その揚げ句に不義理な借金をこさえ情婦を連れて出奔したのじゃ。女房と子供三人の愛を
     message: 「〜じゃ」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a character's dialect speech in a play; the ending is the character's voice
   - rule: clause-chain
     line: 290
     text: 一文なしで帰って来ては誰にやってばかにされる……俺も五十の声がかかると国が恋しく

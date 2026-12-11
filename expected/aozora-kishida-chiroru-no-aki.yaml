@@ -5,7 +5,8 @@ findings:
     line: 486
     text: 道ばたで、あなたの靴を磨いた男です。
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: deliberate parallel lines (anaphora) in a play's dialogue
   - rule: max-ten
     line: 501
     text: さ、もつと、何か云つて頂戴……
@@ -15,4 +16,5 @@ findings:
     line: 595
     text: 僕には、ほんたうのあなたが、今、わかつたやうな気がするんです。
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: deliberate parallel lines (anaphora) in a play's dialogue
