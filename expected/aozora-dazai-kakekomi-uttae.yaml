@@ -63,7 +63,7 @@ findings:
     note: Judas's breathless monologue; clause count is the author's choice in fiction
   - rule: clause-chain
     line: 6
-    text: 私はあの人に説教させ、群集からこっそり賽銭を巻き上げ、また、村の物持ちから供物を
+    text: 傍の人もみな驚いて、これはどうしたことですか、とあの人に訊ねると、あの人の息せき
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
     note: Judas's breathless monologue; clause count is the author's choice in fiction
@@ -75,7 +75,7 @@ findings:
     note: Judas's breathless monologue; clause count is the author's choice in fiction
   - rule: clause-chain
     line: 6
-    text: 傍の人もみな驚いて、これはどうしたことですか、とあの人に訊ねると、あの人の息せき
+    text: 私はあの人に説教させ、群集からこっそり賽銭を巻き上げ、また、村の物持ちから供物を
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
     note: Judas's breathless monologue; clause count is the author's choice in fiction
@@ -153,7 +153,7 @@ findings:
     note: Judas's breathless monologue; commas pacing one long sentence are the author's choice in fiction
   - rule: max-ten
     line: 6
-    text: 私はあの人に説教させ、群集からこっそり賽銭を巻き上げ、また、村の物持ちから供物を
+    text: 傍の人もみな驚いて、これはどうしたことですか、とあの人に訊ねると、あの人の息せき
     message: 一文に読点が 8 個あります（6 個まで）
     verdict: false-positive
     note: Judas's breathless monologue; commas pacing one long sentence are the author's choice in fiction
@@ -165,7 +165,7 @@ findings:
     note: Judas's breathless monologue; commas pacing one long sentence are the author's choice in fiction
   - rule: max-ten
     line: 6
-    text: 傍の人もみな驚いて、これはどうしたことですか、とあの人に訊ねると、あの人の息せき
+    text: 私はあの人に説教させ、群集からこっそり賽銭を巻き上げ、また、村の物持ちから供物を
     message: 一文に読点が 8 個あります（6 個まで）
     verdict: false-positive
     note: Judas's breathless monologue; commas pacing one long sentence are the author's choice in fiction
@@ -189,6 +189,12 @@ findings:
     note: a deliberate run of short claims (師です。主です。…同じ年です。) in Judas's monologue
   - rule: repeated-sentence-ending
     line: 6
+    text: 知っているからこそ、尚更あの人は私を意地悪く軽蔑するのだ。あの人は傲慢だ。私から
+    message: 「〜だ」で終わる文が 4 文続いています（2 文まで）
+    verdict: false-positive
+    note: the hammering repetition of Judas's monologue (…のだ。…だ。) is the author's rhythm
+  - rule: repeated-sentence-ending
+    line: 6
     text: 私は、ただ、あの人から離れたくないのだ。ただ、あの人の傍にいて、あの人の声を聞き
     message: 「〜だ」で終わる文が 3 文続いています（2 文まで）
     verdict: false-positive
@@ -205,12 +211,6 @@ findings:
     message: 「〜信じない」で終わる文が 3 文続いています（2 文まで）
     verdict: false-positive
     note: a deliberate anaphora (天国を信じない。神も信じない。…復活も信じない。)
-  - rule: repeated-sentence-ending
-    line: 6
-    text: 知っているからこそ、尚更あの人は私を意地悪く軽蔑するのだ。あの人は傲慢だ。私から
-    message: 「〜だ」で終わる文が 4 文続いています（2 文まで）
-    verdict: false-positive
-    note: the hammering repetition of Judas's monologue (…のだ。…だ。) is the author's rhythm
   - rule: topic-predicate-distance
     line: 6
     text: あの人はベタニヤのシモンの家で食事をなさっていたとき、あの村のマルタ奴の妹のマリ
@@ -261,14 +261,8 @@ findings:
     note: a long sentence of Judas's monologue; the topic-to-predicate distance is the author's choice in fiction
   - rule: topic-predicate-distance
     line: 6
-    text: 群集は、刻一刻とその数を増し、あの人の通る道々に、赤、青、黄、色とりどりの彼等の
-    message: 「は」で出した主題から述語まで 87 字あります（80 字まで）
-    verdict: false-positive
-    note: a long sentence of Judas's monologue; the topic-to-predicate distance is the author's choice in fiction
-  - rule: topic-predicate-distance
-    line: 6
-    text: 私はあの人に説教させ、群集からこっそり賽銭を巻き上げ、また、村の物持ちから供物を
-    message: 「は」で出した主題から述語まで 105 字あります（80 字まで）
+    text: 傍の人もみな驚いて、これはどうしたことですか、とあの人に訊ねると、あの人の息せき
+    message: 「は」で出した主題から述語まで 93 字あります（80 字まで）
     verdict: false-positive
     note: a long sentence of Judas's monologue; the topic-to-predicate distance is the author's choice in fiction
   - rule: topic-predicate-distance
@@ -279,8 +273,14 @@ findings:
     note: a long sentence of Judas's monologue; the topic-to-predicate distance is the author's choice in fiction
   - rule: topic-predicate-distance
     line: 6
-    text: 傍の人もみな驚いて、これはどうしたことですか、とあの人に訊ねると、あの人の息せき
-    message: 「は」で出した主題から述語まで 93 字あります（80 字まで）
+    text: 私はあの人に説教させ、群集からこっそり賽銭を巻き上げ、また、村の物持ちから供物を
+    message: 「は」で出した主題から述語まで 105 字あります（80 字まで）
+    verdict: false-positive
+    note: a long sentence of Judas's monologue; the topic-to-predicate distance is the author's choice in fiction
+  - rule: topic-predicate-distance
+    line: 6
+    text: 群集は、刻一刻とその数を増し、あの人の通る道々に、赤、青、黄、色とりどりの彼等の
+    message: 「は」で出した主題から述語まで 87 字あります（80 字まで）
     verdict: false-positive
     note: a long sentence of Judas's monologue; the topic-to-predicate distance is the author's choice in fiction
   - rule: clause-chain

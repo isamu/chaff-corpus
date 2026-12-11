@@ -318,12 +318,6 @@ findings:
     text: "A: First, verify that your most recent v"
     message: This paragraph runs 6 sentences (limit 5)
     verdict: unjudged
-  - rule: max-sentence-length
-    line: 889
-    text: Note:** Vouchers should NOT be amended i
-    message: This sentence runs 54 words (limit 40)
-    verdict: false-positive
-    note: an opening parenthesis the source never closes keeps the sentence break inside it, so two sentences of about half the limit each are counted as one (the unclosed parenthesis is the slip, not the length)
   - rule: unbalanced-bracket
     line: 890
     text: ([IBA to CASH](#positive-balance-on-trav
