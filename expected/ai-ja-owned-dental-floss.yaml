@@ -7,6 +7,11 @@ findings:
     message: 文の長さのばらつきが 33%（36% 以上ほしい）
     verdict: correct
     note: measured sentences of one length from the greeting to the close (catalog J13)
+  - rule: touten-uniformity
+    line: 3
+    what: "23 measured sentences with 読点 counts spread 27% (variance over mean), under the 40% limit: 2 with none, 15 with one, 6 with two"
+    verdict: missed
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
   - rule: weasel-word
     line: 5
     text: 実は、歯ブラシだけで落とせる汚れは、全体の6割ほどといわれています。残りの汚れの

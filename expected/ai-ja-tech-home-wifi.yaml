@@ -14,6 +14,11 @@ findings:
     verdict: false-positive
     needs: reading
     note: a personal account that mixes one-clause asides (正直、これがいちばん効きました。) with long sentences; at 32% a reader does not hear a drone; near the threshold, documents at the same share are judged correct; only reading the asides tells them apart
+  - rule: touten-uniformity
+    line: 3
+    what: "32 measured sentences with 読点 counts spread 30% (variance over mean), under the 40% limit: 3 with none, 17 with one, 12 with two"
+    verdict: missed
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
   - rule: test:invented-detail
     line: 5
     what: 「体験談」が確認手順の一覧と同じ順に進み、どの手順もきれいな数字（200→10→60Mbps）と教訓で終わる

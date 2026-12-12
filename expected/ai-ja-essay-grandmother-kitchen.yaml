@@ -8,6 +8,11 @@ findings:
     verdict: false-positive
     needs: reading
     note: short sentences set against long ones on purpose (それ以上の答えはなかった。, でも、祖母の味とは違った。); at 35% a reader does not hear a drone; short lines placed on purpose; the share alone cannot separate it from a drone
+  - rule: touten-uniformity
+    line: 3
+    what: "34 measured sentences with 読点 counts spread 25% (variance over mean), under the 40% limit: 1 with none, 23 with one, 9 with two, 1 with three"
+    verdict: missed
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
   - rule: ai-generated-composite
     line: 13
     text: 子どものころの私は、正直それほど好きではなかった。黒くて地味だし、甘いのかしょっ

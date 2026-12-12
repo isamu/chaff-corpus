@@ -1,6 +1,11 @@
 id: ai-ja-essay-reading-habit
 chaff: 0.36.0
 findings:
+  - rule: touten-uniformity
+    line: 3
+    what: "29 measured sentences with 読点 counts spread 32% (variance over mean), under the 40% limit: 1 with none, 20 with one, 6 with two, 2 with three"
+    verdict: missed
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
   - rule: closing-cliche
     line: 23
     text: もし、最近本を読んでいないなと思っている人がいたら、まずは今夜、スマホを別の部屋
