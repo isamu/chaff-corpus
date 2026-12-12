@@ -1,0 +1,18 @@
+id: ai-en-essay-slow-coffee-sonnet
+chaff: 1.0.0
+findings:
+  - rule: contrast-framing
+    line: 9
+    what: What I have come to value is not the taste but the pause.
+    verdict: missed
+    note: the not-X-but-Y reframe, echoed at line 13 (The details matter less than the fact of …)
+  - rule: unprompted-denial
+    line: 9
+    what: "denials of premises nobody stated: It is not a ritual I planned. (line 3), I am not a coffee snob. (line 9)"
+    verdict: missed
+    note: two in a six-paragraph essay; the rule did not count them
+  - rule: test:moral-ending
+    line: 13
+    what: the closing paragraph widens to everyone (Maybe everyone needs one small task that cannot be hurried) and ends on a lesson
+    verdict: missed
+    note: a neat moral at the end

@@ -1,0 +1,46 @@
+id: ai-ja-owned-moving-checklist-haiku
+chaff: 1.0.0
+findings:
+  - rule: sentence-rhythm
+    line: 3
+    text: 引っ越しは、思っている以上にやることが多い作業です。直前になって慌てないように、
+    message: 文の長さのばらつきが 27%（36% 以上ほしい）
+    verdict: false-positive
+    needs: reading
+    note: most measured sentences are checklist items, short by form, around a few sentences of prose; the share alone cannot tell a checklist from a drone
+  - rule: rule-of-three
+    line: 7
+    text: "- 引っ越し日の候補を決める。繁忙期（3月から4月、9月）は料金も予約も混みやす"
+    message: 箇条書き 4 個のうち 4 個が 3 項目です（70% まで）
+    verdict: correct
+    note: all four checklists hold exactly three items, though a move has more to do in some periods than in others
+  - rule: concrete-evidence-density
+    line: 11
+    text: ""
+    message: 「1か月前から」の節に数値もコードもリンクもありません（そういう節が 3/6）
+    verdict: false-positive
+    note: a checklist of tasks; no claim asks for a number
+  - rule: concrete-evidence-density
+    line: 17
+    text: ""
+    message: 「2週間前から」の節に数値もコードもリンクもありません（そういう節が 3/6）
+    verdict: false-positive
+    note: as line 11
+  - rule: concrete-evidence-density
+    line: 23
+    text: ""
+    message: 「直前・当日」の節に数値もコードもリンクもありません（そういう節が 3/6）
+    verdict: false-positive
+    note: as line 11
+  - rule: ai-generated-composite
+    line: 37
+    text: お引っ越しの準備で不安なことがあれば、お気軽にご相談ください。
+    message: 生成文の特徴が 3 種、同じ文書にそろっています（2 種から）。3 項目の箇条書きばかり、文の長さが単調、定型の結び
+    verdict: correct
+    note: two of its inputs (rule-of-three, closing-cliche) are judged correct, which is enough; sentence-rhythm is not
+  - rule: closing-cliche
+    line: 37
+    text: お引っ越しの準備で不安なことがあれば、お気軽にご相談ください。
+    message: 「気軽に」で締めています
+    verdict: correct
+    note: お気軽にご相談ください closes the column; common on company sites too, but stock

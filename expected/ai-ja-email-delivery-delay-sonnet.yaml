@@ -1,0 +1,19 @@
+id: ai-ja-email-delivery-delay-sonnet
+chaff: 1.0.0
+findings:
+  - rule: unfilled-placeholder
+    line: 1
+    what: 件名に「○○商品」の空欄が残る（本文は「アルミ製収納ケース（型番：AC-120）」と書いている）
+    verdict: missed
+    note: the subject keeps a template blank the body fills; a business email's subject is not an example inside a sentence
+  - rule: date-weekday-mismatch
+    line: 11
+    what: 「12月18日（木）」「12月21日（日）」（16・18行目の「12月22日（月）」も）：2026年なら金・月・火、どれも2025年の暦の曜日
+    verdict: missed
+    note: the text gives no year; written on 2026-12-13, every weekday is a day off, as in the 2025 calendar
+  - rule: max-sentence-length
+    line: 11
+    text: 当初12月18日（木）にお届けする予定でしたが、塗装工程で品質確認のやり直しが生
+    message: この文は 77 文字あります（70 文字まで）
+    verdict: correct
+    note: 77 characters giving the cause and the new date in one sentence; over the 70 the genre sets

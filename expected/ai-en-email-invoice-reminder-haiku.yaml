@@ -1,0 +1,32 @@
+id: ai-en-email-invoice-reminder-haiku
+chaff: 1.0.0
+findings:
+  - rule: max-sentence-length
+    line: 5
+    text: I am writing to remind you that invoice
+    message: This sentence runs 30 words (limit 18)
+    verdict: correct
+    note: 30 words; over the limit of 18 that business/email sets, so correct by the rule's text
+  - rule: agentless-passive
+    line: 7
+    text: sent, please accept our thanks and disre
+    message: This sentence is passive ("sent") but never says who did it
+    verdict: false-positive
+    note: "If payment has already been sent: the customer is the plain sender, and naming them would read as an accusation"
+  - rule: max-sentence-length
+    line: 7
+    text: Should you need a copy of the invoice or
+    message: This sentence runs 19 words (limit 18)
+    verdict: correct
+    note: 19 words; over the limit of 18 that business/email sets, so correct by the rule's text
+  - rule: max-sentence-length
+    line: 9
+    text: If there is a problem with the invoice,
+    message: This sentence runs 26 words (limit 18)
+    verdict: correct
+    note: 26 words; over the limit of 18 that business/email sets, so correct by the rule's text
+  - rule: email-stock-courtesy
+    line: 15
+    what: stock courtesies from the opener (I hope you are well.) to the close (Thank you for your attention to this. We value working with you and appreciate your prompt response.)
+    verdict: missed
+    note: the courtesies pile up; the rule did not count them

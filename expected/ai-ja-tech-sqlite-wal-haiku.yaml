@@ -1,0 +1,14 @@
+id: ai-ja-tech-sqlite-wal-haiku
+chaff: 1.0.0
+findings:
+  - rule: sentence-rhythm
+    line: 3
+    text: 業務でSQLiteを触るようになると、どこかで「WALモード」という言葉に出会い
+    message: 文の長さのばらつきが 30%（36% 以上ほしい）
+    verdict: correct
+    note: the explanations keep one even pace (catalog J13)
+  - rule: closing-exhortation
+    line: 29
+    what: 結び「まずは手元の小さなデータベースで、…確認するところから始めてみてください」
+    verdict: missed
+    note: "candidate: one まずは〜から始めてみてください sentence closes the post; the rule needs two"

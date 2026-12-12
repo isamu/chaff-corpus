@@ -1,0 +1,32 @@
+id: ai-ja-proposal-ai-faq-sonnet
+chaff: 1.0.0
+findings:
+  - rule: ai-structure
+    line: 7
+    text: "## 1. 提案の概要"
+    message: 構成の 3 項目が、人の記事の 9 割を超えています（3 項目から）。見出しの多さ、節の長さのばらつき、提案書・報告書の定型の見出し
+    verdict: correct
+    note: many headings, even sections and the textbook proposal outline (概要, 背景と課題, 提案内容, 期待される効果, 費用とスケジュール, リスクと対策)
+  - rule: agentless-passive
+    line: 22
+    text: れます。
+    message: この文は「引き継がれ」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: false-positive
+    note: "「担当者に引き継がれます」: the chatbot hands over, as the sentence makes plain; the passive reads naturally"
+  - rule: test:mirrored-lists
+    line: 38
+    what: 期待される効果の箇条書きが、背景と課題の箇条書き（15〜18行目）を裏返して並べる
+    verdict: missed
+    note: the benefits list inverts the problems list
+  - rule: agentless-passive
+    line: 40
+    text: られる
+    message: この文は「つなげられる」と受け身で書かれていますが、誰がしたのかがありません
+    verdict: false-positive
+    note: 「つなげられる」 is the potential form (can lead to), not a passive
+  - rule: request-without-deadline
+    line: 69
+    text: ご検討のほど、よろしくお願いいたします。
+    message: この依頼には、いつまでに・誰がするかが書かれていません
+    verdict: correct
+    note: the proposal asks for a decision but never says by when, though the pilot is to start in January; an editor would ask

@@ -1,0 +1,25 @@
+id: ai-ja-essay-paper-notebook-haiku
+chaff: 1.0.0
+findings:
+  - rule: heading-echo
+    line: 3
+    text: 紙のノートを使い続けている。仕事のメモも、読んだ本の感想も、ちょっとした買い物リ
+    message: 見出し「紙のノートを使い続ける理由」を直後の文がほぼそのまま繰り返しています
+    verdict: correct
+    note: the first sentence restates the title (紙のノートを使い続けている), the generated essay's opening
+  - rule: ai-tell
+    line: 9
+    what: 段落を「もちろん不便な点もある」で始める譲歩
+    verdict: missed
+    note: "candidate phrase: a paragraph that opens with もちろん to concede, as in ai-ja-essay-morning-walk-sonnet"
+  - rule: honesty-marker
+    line: 9
+    text: 整理して分類するのも、正直に言えば得意ではない。だからデジタルの方がよい場面も、
+    message: 「正直」と前置きしています
+    verdict: correct
+    note: "「正直に言えば」: the candour marker"
+  - rule: test:moral-ending
+    line: 11
+    what: 「派手な仕組みではないけれど、続けるには十分な理由だと思っている」で締める
+    verdict: missed
+    note: a neat moral at the end

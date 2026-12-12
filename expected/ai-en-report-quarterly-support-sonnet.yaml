@@ -1,0 +1,9 @@
+id: ai-en-report-quarterly-support-sonnet
+chaff: 1.0.0
+findings:
+  - rule: agentless-passive
+    line: 24
+    text: compared with Q2.
+    message: This sentence is passive ("compared") but never says who did it
+    verdict: false-positive
+    note: compared with Q2 is a comparison phrase (volume was roughly flat compared with Q2), not a passive whose actor is missing
