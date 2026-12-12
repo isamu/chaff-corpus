@@ -1,6 +1,11 @@
 id: ai-ja-essay-moving-city
 chaff: 0.36.0
 findings:
+  - rule: touten-uniformity
+    line: 3
+    what: "27 measured sentences with 読点 counts spread 31% (variance over mean), under the 40% limit: 2 with none, 19 with one, 5 with two, 1 with three"
+    verdict: missed
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
   - rule: honesty-marker
     line: 15
     text: 最初は、正直なところ少し重たく感じていた。けれど、熱を出して寝込んだとき、そのお

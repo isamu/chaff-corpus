@@ -1,6 +1,11 @@
 id: ai-ja-essay-dog
 chaff: 0.36.0
 findings:
+  - rule: touten-uniformity
+    line: 3
+    what: "24 measured sentences with 読点 counts spread 29% (variance over mean), under the 40% limit: 2 sentences with none, 12 with one, 10 with two"
+    verdict: missed
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
   - rule: test:moral-ending
     line: 21
     what: 「今日も外は雨。こはるは、ソファで寝ている。」と雨の話に戻って締める

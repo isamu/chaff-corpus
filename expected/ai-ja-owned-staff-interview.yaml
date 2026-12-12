@@ -1,6 +1,11 @@
 id: ai-ja-owned-staff-interview
 chaff: 0.36.0
 findings:
+  - rule: touten-uniformity
+    line: 3
+    what: "26 measured sentences with 読点 counts spread 38% (variance over mean), under the 40% limit: 3 with none, 17 with one, 5 with two, 1 with three"
+    verdict: missed
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
   - rule: concrete-evidence-density
     line: 5
     text: ""
