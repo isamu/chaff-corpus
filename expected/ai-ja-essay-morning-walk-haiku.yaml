@@ -1,0 +1,13 @@
+id: ai-ja-essay-morning-walk-haiku
+chaff: 1.0.0
+findings:
+  - rule: ai-tell
+    line: 11
+    what: 段落を「もちろん、朝に起きるのは簡単ではない」で始める譲歩
+    verdict: missed
+    note: "candidate phrase: a paragraph that opens with もちろん to concede, as in ai-ja-essay-morning-walk-sonnet"
+  - rule: test:invented-detail
+    line: 13
+    what: 「もう半年になる」（3行目）散歩で、春・夏・秋・冬の四季の景色を語る
+    verdict: missed
+    note: the seasons list outruns the half year the essay states

@@ -1,0 +1,13 @@
+id: ai-ja-proposal-office-cleaning-haiku
+chaff: 1.0.0
+findings:
+  - rule: test:inflated-significance
+    line: 11
+    what: 「どれも小さな問題に見えますが、積み重なると働く環境の印象に影響します」
+    verdict: missed
+    note: small issues inflated into the impression of the workplace
+  - rule: test:moral-ending
+    line: 30
+    what: 「清掃は目立たない仕事ですが、毎日の安心につながると考えています」で締める
+    verdict: missed
+    note: a neat moral at the end

@@ -1,0 +1,9 @@
+id: ai-ja-email-reschedule-haiku
+chaff: 1.0.0
+findings:
+  - rule: request-without-deadline
+    line: 19
+    text: ご確認のほど、よろしくお願いいたします。
+    message: この依頼には、いつまでに・誰がするかが書かれていません
+    verdict: correct
+    note: the email asks the client to agree to a new date but gives no date to answer by; an editor would add one

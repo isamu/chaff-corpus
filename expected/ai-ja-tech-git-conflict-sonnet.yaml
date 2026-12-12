@@ -1,0 +1,24 @@
+id: ai-ja-tech-git-conflict-sonnet
+chaff: 1.0.0
+findings:
+  - rule: touten-uniformity
+    line: 3
+    what: 21 measured sentences with 読点 counts spread 35% (variance over mean), under the 40% limit
+    verdict: missed
+    note: given by lab main (touten-uniformity), not by the pinned chaffjs; long sentences get no more 読点 than short ones
+  - rule: rule-of-three
+    line: 35
+    text: "- 自分の変更だけを残す"
+    message: 箇条書き 2 個のうち 2 個が 3 項目です（70% まで）
+    verdict: false-positive
+    note: "only two lists: the three ways to settle a conflict are the real three, and the prevention tips are one list; two lists are too few to show a habit"
+  - rule: closing-exhortation
+    line: 64
+    what: 結びで「コンフリクトは失敗ではなく、チーム開発では日常の一部です」と請け合い、「一度経験してみてください」と励ます
+    verdict: missed
+    note: the closing reassures and cheers the reader on; the rule did not count it
+  - rule: unprompted-denial
+    line: 64
+    what: 誰も言っていない前提の否定が二つ：「怖いものではありません」（3行目）と「失敗ではなく」（64行目）
+    verdict: missed
+    note: the rule did not count them

@@ -1,0 +1,21 @@
+id: ai-ja-tech-react-state-sonnet
+chaff: 1.0.0
+findings:
+  - rule: latin-spacing
+    line: 3
+    text: で開発していると、状態管理ライブラリの選択肢の多さに迷うことがあります。Redu
+    message: 日本語と英字のあいだを詰めています（この文書はふつう空ける。13 箇所のうち 2 箇所が違う）
+    verdict: correct
+    note: Reactで is set solid while the document spaces Latin words (Context API など, useState で)
+  - rule: sentence-rhythm
+    line: 3
+    text: Reactで開発していると、状態管理ライブラリの選択肢の多さに迷うことがあります
+    message: 文の長さのばらつきが 22%（36% 以上ほしい）
+    verdict: correct
+    note: the explanations keep one even pace (catalog J13)
+  - rule: latin-spacing
+    line: 35
+    text: から取得したデータは、クライアントの状態とは性質が異なります。キャッシュ、再取得
+    message: 日本語と英字のあいだを詰めています（この文書はふつう空ける。13 箇所のうち 2 箇所が違う）
+    verdict: correct
+    note: APIから is set solid against the document's spaced habit

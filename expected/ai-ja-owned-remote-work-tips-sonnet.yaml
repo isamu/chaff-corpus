@@ -1,0 +1,25 @@
+id: ai-ja-owned-remote-work-tips-sonnet
+chaff: 1.0.0
+findings:
+  - rule: empty-intensifier
+    line: 3
+    text: 数字を扱う業務は、集中が切れると入力ミスにつながりやすいため、環境づくりが欠かせ
+    message: 「欠かせません」は、中身を言わずに強調だけしています
+    verdict: correct
+    note: 「欠かせません」 asserts importance without saying what fails without it
+  - rule: weasel-word
+    line: 21
+    text: 長時間続けて作業するより、短い区切りで休憩を挟むほうが、ミスが減るといわれていま
+    message: 「といわれている」は、誰が言ったのかを言っていません
+    verdict: correct
+    note: 「ミスが減るといわれています」 names no one for the claim
+  - rule: closing-exhortation
+    line: 41
+    what: 結びで「すべてを一度に取り入れる必要はありません。まずは気になった一つから、お試しください。」と請け合い、励ます
+    verdict: missed
+    note: the closing reassures and cheers the reader on; the rule did not count it
+  - rule: test:moral-ending
+    line: 41
+    what: まとめを「集中力は、気合いではなく環境と習慣で支えるものです」という教訓で始める
+    verdict: missed
+    note: a neat moral in the summary

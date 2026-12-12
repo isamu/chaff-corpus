@@ -1,0 +1,21 @@
+id: ai-en-email-meeting-reschedule-sonnet
+chaff: 1.0.0
+findings:
+  - rule: max-sentence-length
+    line: 5
+    text: A deadline on another project has landed
+    message: This sentence runs 24 words (limit 18)
+    verdict: correct
+    note: 24 words giving the reason; over the limit of 18 that business/email sets, so correct by the rule's text
+  - rule: max-sentence-length
+    line: 13
+    text: If none of them suit you, send me a coup
+    message: This sentence runs 20 words (limit 18)
+    verdict: correct
+    note: over the limit of 18 that business/email sets, so correct by the rule's text
+  - rule: max-sentence-length
+    line: 13
+    text: "The agenda stays the same: we will revie"
+    message: This sentence runs 19 words (limit 18)
+    verdict: correct
+    note: over the limit of 18 that business/email sets, so correct by the rule's text
