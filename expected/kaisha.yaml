@@ -11,16 +11,6 @@ findings:
     text: ２　前項の規定による払込みは、発起人が定めた銀行等（銀行（銀行法（昭和五十六年法
     message: 括弧が 3 重になっています（2 重まで）
     verdict: unjudged
-  - rule: use-before-definition
-    line: 306
-    text: 創立総会（第八十四条に規定する種類創立総会をいう。）若しくは種類株主総会において
-    message: 「創立総会」を、449 行目の定義より前で使っています
-    verdict: unjudged
-  - rule: use-before-definition
-    line: 328
-    text: 設立時代表執行役（第四十八条第一項第三号に規定する設立時代表執行役をいう。）に通
-    message: 「設立時代表執行役」を、344 行目の定義より前で使っています
-    verdict: unjudged
   - rule: max-ten
     line: 465
     text: 第六十八条　創立総会を招集するには、発起人は、創立総会の日の二週間（前条第一項第
@@ -45,11 +35,6 @@ findings:
     line: 1282
     text: 第百七十九条　株式会社の特別支配株主（株式会社の総株主の議決権の十分の九（これを
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
-  - rule: use-before-definition
-    line: 1309
-    text: 登録新株予約権質権者（第二百七十条第一項に規定する登録新株予約権質権者をいう。）
-    message: 「登録新株予約権質権者」を、2163 行目の定義より前で使っています
     verdict: unjudged
   - rule: max-ten
     line: 1751
@@ -181,11 +166,6 @@ findings:
     text: 第三百七十三条　第三百六十九条第一項の規定にかかわらず、取締役会設置会社（指名委
     message: 「は」で出した主題から述語まで 218 字あります（200 字まで）
     verdict: unjudged
-  - rule: bracket-nesting
-    line: 3046
-    text: この場合における第三百六十六条第一項本文及び第三百六十八条の規定の適用については
-    message: 括弧が 5 重になっています（2 重まで）
-    verdict: unjudged
   - rule: max-sentence-length
     line: 3046
     text: この場合における第三百六十六条第一項本文及び第三百六十八条の規定の適用については
@@ -200,11 +180,6 @@ findings:
     line: 3046
     text: この場合における第三百六十六条第一項本文及び第三百六十八条の規定の適用については
     message: 「は」で出した主題から述語まで 216 字あります（200 字まで）
-    verdict: unjudged
-  - rule: use-before-definition
-    line: 3053
-    text: 臨時計算書類（第四百四十一条第一項に規定する臨時計算書類をいう。以下この章におい
-    message: 「臨時計算書類」を、3703 行目の定義より前で使っています
     verdict: unjudged
   - rule: orthographic-variant
     line: 3234
@@ -302,11 +277,6 @@ findings:
     text: 「「清算人会」と、同条第二項中「第三百五十六条第一項各号」とあるのは「第四百八十
     message: 「「」が閉じていません
     verdict: unjudged
-  - rule: bracket-nesting
-    line: 4172
-    text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
-    message: 括弧が 13 重になっています（2 重まで）
-    verdict: unjudged
   - rule: max-sentence-length
     line: 4172
     text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
@@ -317,10 +287,10 @@ findings:
     text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
     message: 一文に読点が 21 個あります（6 個まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 4172
-    text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
-    message: 「は」で出した主題から述語まで 448 字あります（200 字まで）
+  - rule: max-ten
+    line: 4173
+    text: この場合において、第三百六十九条第一項中「取締役の」とあるのは「清算人の」と、同
+    message: 一文に読点が 8 個あります（6 個まで）
     verdict: unjudged
   - rule: bracket-nesting
     line: 4306

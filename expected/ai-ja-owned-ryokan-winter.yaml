@@ -9,9 +9,10 @@ findings:
     note: four sections of two short paragraphs each; the tidy outline under a casual voice
   - rule: touten-uniformity
     line: 3
-    what: "29 measured sentences with 読点 counts spread 18% (variance over mean), under the 40% limit: 1 with none, 22 with one, 6 with two"
-    verdict: missed
-    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
+    text: こんにちは、宿の若女将の千春です。
+    message: 文ごとの読点の数がそろっています（29 文、ばらつき 18%、40% 以上ほしい）
+    verdict: correct
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones; found by chaffjs 1.4.0
   - rule: test:invented-detail
     line: 19
     what: 近所の佐々木さんのきのこ、朝7時のおすすめ（13行）、ゴム草履（15行）、まつりが第2土曜で徒歩5分、長靴とカイロの貸し出し（31行）— 依頼にない

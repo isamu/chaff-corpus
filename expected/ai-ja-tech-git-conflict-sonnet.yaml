@@ -3,9 +3,10 @@ chaff: 1.0.0
 findings:
   - rule: touten-uniformity
     line: 3
-    what: 21 measured sentences with 読点 counts spread 35% (variance over mean), under the 40% limit
-    verdict: missed
-    note: given by lab main (touten-uniformity), not by the pinned chaffjs; long sentences get no more 読点 than short ones
+    text: チーム開発を始めると、ほぼ確実に出会うのが「コンフリクト（衝突）」です。画面に
+    message: 文ごとの読点の数がそろっています（21 文、ばらつき 35%、40% 以上ほしい）
+    verdict: correct
+    note: given by lab main (touten-uniformity), not by the pinned chaffjs; long sentences get no more 読点 than short ones; found by chaffjs 1.4.0
   - rule: rule-of-three
     line: 35
     text: "- 自分の変更だけを残す"

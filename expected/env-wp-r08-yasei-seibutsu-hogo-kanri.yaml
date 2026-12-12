@@ -166,26 +166,26 @@ findings:
     note: 一段落に八文
   - rule: no-doubled-joshi
     line: 81
-    text: の安全の確保の下での銃猟（緊急銃猟）を可能とする改正鳥獣保護管理法が2025年4
-    message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: correct
-    note: 「安全の確保の下での銃猟」と「の」が三つ続く
-  - rule: no-doubled-joshi
-    line: 81
     text: の堅果類の結実量の影響等もあり、数年おきに人里への大量出没を繰り返し、市街地への
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: 「秋の堅果類の結実量の影響」と「の」が三つ続く
-  - rule: nominalization
+  - rule: no-doubled-joshi
     line: 81
-    text: 拡充を実施しています。さらに、こうした取組の実効性を高めるため、2026年3月に
-    message: 「拡充を実施する」は「拡充する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    text: の安全の確保の下での銃猟（緊急銃猟）を可能とする改正鳥獣保護管理法が2025年4
+    message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
-    note: 「〜を実施する／行う」は動詞一語で足りる
+    note: 「安全の確保の下での銃猟」と「の」が三つ続く
   - rule: nominalization
     line: 81
     text: 対策を実施します（写真2-5-1、写真2-5-2）。
     message: 「対策を実施する」は「対策する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
+    verdict: correct
+    note: 「〜を実施する／行う」は動詞一語で足りる
+  - rule: nominalization
+    line: 81
+    text: 拡充を実施しています。さらに、こうした取組の実効性を高めるため、2026年3月に
+    message: 「拡充を実施する」は「拡充する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「〜を実施する／行う」は動詞一語で足りる
   - rule: topic-predicate-distance

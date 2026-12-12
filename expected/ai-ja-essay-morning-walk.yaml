@@ -9,9 +9,10 @@ findings:
     note: an essay cut into three parallel headed benefits of one size plus おわりに; a reader takes the outline as generated
   - rule: touten-uniformity
     line: 3
-    what: "29 measured sentences with 読点 counts spread 35% (variance over mean), under the 40% limit: 4 with none, 17 with one, 8 with two"
-    verdict: missed
-    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
+    text: 半年ほど前から、朝の散歩を続けている。きっかけは、健康診断で「運動不足ですね」と
+    message: 文ごとの読点の数がそろっています（29 文、ばらつき 35%、40% 以上ほしい）
+    verdict: correct
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones; found by chaffjs 1.4.0
   - rule: honesty-marker
     line: 5
     text: 最初の1週間は、正直つらかった。目覚ましを止めて布団から出るのがおっくうで、歩い

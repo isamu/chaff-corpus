@@ -61,11 +61,6 @@ findings:
     text: これは2024年12月までのパイロットプロジェクトとして開始され、その後JUST
     message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
     verdict: unjudged
-  - rule: bracket-width-consistency
-    line: 84
-    text: (参照 2024-03-20).
-    message: 丸括弧を、全角で 64 箇所、半角で 19 箇所書いています。この文書には書き方が二通りあります
-    verdict: unjudged
   - rule: undefined-acronym
     line: 95
     text: R&P提案に合意”. JUSTICE. 2022-11-18.
@@ -75,4 +70,14 @@ findings:
     line: 98
     text: T&FがR&P提案に合意”. JUSTICE. 2022-12-15.
     message: 「T&F」が説明なしで使われています（説明のない略語 2 個）
+    verdict: unjudged
+  - rule: bracket-width-consistency
+    line: 116
+    text: (仮訳)（2023年5月20日）. 首相官邸, 39p. https://www
+    message: 括弧を「()」と書いています（この文書はふつう「（）」。68 箇所のうち 4 箇所が違う）
+    verdict: unjudged
+  - rule: bracket-width-consistency
+    line: 124
+    text: (JUSTICE)のオープンアクセスに関する取り組み. 情報の科学と技術. 20
+    message: 括弧を「()」と書いています（この文書はふつう「（）」。68 箇所のうち 4 箇所が違う）
     verdict: unjudged

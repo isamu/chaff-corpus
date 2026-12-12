@@ -3,16 +3,16 @@ chaff: 0.49.0
 findings:
   - rule: nominalization
     line: 5
-    text: 記録を行ってください。
-    message: 「記録を行う」は「記録する」で足ります（動詞を名詞にした言い方が 1000 字あたり 5 個、2 個まで）
-    verdict: correct
-    note: 記録を行う for 記録する; part of the same pile
-  - rule: nominalization
-    line: 5
     text: 申請を行う方法について説明するものです。全従業員は本マニュアルに従って、正確な勤
     message: 「申請を行う」は「申請する」で足ります（動詞を名詞にした言い方が 1000 字あたり 5 個、2 個まで）
     verdict: correct
     note: 〜を行う piled up through the manual (申請を行う, 記録を行う, 処理を行う); 〜する is enough. Stiff, though common in human manuals too
+  - rule: nominalization
+    line: 5
+    text: 記録を行ってください。
+    message: 「記録を行う」は「記録する」で足ります（動詞を名詞にした言い方が 1000 字あたり 5 個、2 個まで）
+    verdict: correct
+    note: 記録を行う for 記録する; part of the same pile
   - rule: nominalization
     line: 53
     text: 申請を行ってください。
