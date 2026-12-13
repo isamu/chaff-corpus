@@ -10,7 +10,8 @@ findings:
     line: 11
     what: 「12月18日（木）」「12月21日（日）」（16・18行目の「12月22日（月）」も）：2026年なら金・月・火、どれも2025年の暦の曜日
     verdict: missed
-    note: the text gives no year; written on 2026-12-13, every weekday is a day off, as in the 2025 calendar
+    needs: reading
+    note: "candidate pattern (weekday of the wrong year): the text gives no year, so the rule cannot check it (chaff takes a year only from the document, never from the clock); written on 2026-12-13, every weekday is a day off, as in the 2025 calendar"
   - rule: max-sentence-length
     line: 11
     text: 当初12月18日（木）にお届けする予定でしたが、塗装工程で品質確認のやり直しが生

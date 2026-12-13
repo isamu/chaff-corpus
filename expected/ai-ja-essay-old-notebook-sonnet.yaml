@@ -10,9 +10,10 @@ findings:
     note: short sentences set against long ones (ひとつも叶っていない。, いや、バイトと課題に追われていたはずだ。); at 29% a reader does not hear a drone; the share alone cannot separate it from a drone
   - rule: touten-uniformity
     line: 3
-    what: 26 measured sentences with 読点 counts spread 36% (variance over mean), under the 40% limit
-    verdict: missed
-    note: given by lab main (touten-uniformity), not by the pinned chaffjs; long sentences get no more 読点 than short ones
+    text: 先週末、引っ越しの準備で押し入れを整理していたら、段ボールの底から大学時代のノー
+    message: 文ごとの読点の数がそろっています（26 文、ばらつき 36%、40% 以上ほしい）
+    verdict: correct
+    note: given by lab main (touten-uniformity), not by the pinned chaffjs; long sentences get no more 読点 than short ones; found by chaffjs 1.4.0
   - rule: test:moral-ending
     line: 11
     what: 冒頭の「将来やりたいこと」の三項目に戻り、「島だけなら、今年の夏にでも叶えられそうだから」と締める

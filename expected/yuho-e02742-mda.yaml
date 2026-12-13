@@ -33,11 +33,6 @@ findings:
     verdict: unjudged
   - rule: max-sentence-length
     line: 1
-    text: 経営方針・経営戦略、経営上の目標の達成状況を判断するための客観的な指標等につきま
-    message: この文は 195 文字あります（140 文字まで）
-    verdict: unjudged
-  - rule: max-sentence-length
-    line: 1
     text: 当社グループの係わる電線業界におきましては、電線の主材料である銅の価格が、１トン
     message: この文は 154 文字あります（140 文字まで）
     verdict: unjudged
@@ -45,6 +40,11 @@ findings:
     line: 1
     text: 流動資産は70,830百万円で現金及び預金、売上債権及び棚卸資産が増加したことな
     message: この文は 147 文字あります（140 文字まで）
+    verdict: unjudged
+  - rule: max-sentence-length
+    line: 1
+    text: 経営方針・経営戦略、経営上の目標の達成状況を判断するための客観的な指標等につきま
+    message: この文は 195 文字あります（140 文字まで）
     verdict: unjudged
   - rule: ngram-repetition
     line: 1
@@ -88,18 +88,13 @@ findings:
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 1
-    text: これは主に税金等調整前当期純利益8,766百万円、仕入債務の増加1,793百万円
-    message: 「は」で出した主題から述語まで 123 字あります（80 字まで）
-    verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 1
     text: これは主に定期預金の払戻による収入1,270百万円、保険積立金の解約による収入1
     message: 「は」で出した主題から述語まで 148 字あります（80 字まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 1
-    text: 経営方針・経営戦略、経営上の目標の達成状況を判断するための客観的な指標等につきま
-    message: 「は」で出した主題から述語まで 114 字あります（80 字まで）
+    text: これは主に税金等調整前当期純利益8,766百万円、仕入債務の増加1,793百万円
+    message: 「は」で出した主題から述語まで 123 字あります（80 字まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 1
@@ -109,11 +104,16 @@ findings:
     note: the topic (は) carries to the final predicate of the sentence, past the limit
   - rule: topic-predicate-distance
     line: 1
+    text: 流動負債は47,713百万円で仕入債務が増加したことなどにより、前連結会計年度末
+    message: 「は」で出した主題から述語まで 94 字あります（80 字まで）
+    verdict: unjudged
+  - rule: topic-predicate-distance
+    line: 1
     text: 流動資産は70,830百万円で現金及び預金、売上債権及び棚卸資産が増加したことな
     message: 「は」で出した主題から述語まで 140 字あります（80 字まで）
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 1
-    text: 流動負債は47,713百万円で仕入債務が増加したことなどにより、前連結会計年度末
-    message: 「は」で出した主題から述語まで 94 字あります（80 字まで）
+    text: 経営方針・経営戦略、経営上の目標の達成状況を判断するための客観的な指標等につきま
+    message: 「は」で出した主題から述語まで 114 字あります（80 字まで）
     verdict: unjudged

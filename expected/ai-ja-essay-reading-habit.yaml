@@ -3,12 +3,13 @@ chaff: 0.36.0
 findings:
   - rule: touten-uniformity
     line: 3
-    what: "29 measured sentences with 読点 counts spread 32% (variance over mean), under the 40% limit: 1 with none, 20 with one, 6 with two, 2 with three"
-    verdict: missed
-    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
+    text: 学生のころは、本ばかり読んでいた。通学の電車で一冊、寝る前に一冊。図書館の貸し出
+    message: 文ごとの読点の数がそろっています（29 文、ばらつき 32%、40% 以上ほしい）
+    verdict: correct
+    note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones; found by chaffjs 1.4.0
   - rule: ai-generated-composite
     line: 23
-    what: "定型の結びと結びで励ます文が同じ文書にそろう"
+    what: 定型の結びと結びで励ます文が同じ文書にそろう
     verdict: missed
     note: "given by lab main, not by the pinned chaffjs: it counts the closing-exhortation signal the pinned version lacks; both signals are right here"
   - rule: closing-cliche
@@ -19,6 +20,6 @@ findings:
     note: catalog J26 (closing exhortation); found by chaffjs 0.40.0
   - rule: closing-exhortation
     line: 23
-    what: "結び「まずは今夜、スマホを別の部屋に置いてみてほしい」と読み手を励ます"
+    what: 結び「まずは今夜、スマホを別の部屋に置いてみてほしい」と読み手を励ます
     verdict: missed
-    note: "given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; the essay ends by urging the reader on"
+    note: given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; the essay ends by urging the reader on

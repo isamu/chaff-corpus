@@ -3,16 +3,16 @@ chaff: 0.36.0
 findings:
   - rule: unfilled-placeholder
     line: 3
-    text: 〇〇株式会社（本社：東京都〇〇区、代表取締役：〇〇 〇〇、以下「当社」）は、従業
-    message: 「〇〇株式会社」が埋まっていません
-    verdict: correct
-    note: catalog J27; found by chaffjs 0.38.0
-  - rule: unfilled-placeholder
-    line: 3
     text: 〇〇区、代表取締役：〇〇 〇〇、以下「当社」）は、従業員50名以下の中小企業を対
     message: 「〇〇区」が埋まっていません
     verdict: correct
     note: "catalog J27: a 〇〇 blank a template leaves for the user, in the address, signature or a field of a business document"
+  - rule: unfilled-placeholder
+    line: 3
+    text: 〇〇株式会社（本社：東京都〇〇区、代表取締役：〇〇 〇〇、以下「当社」）は、従業
+    message: 「〇〇株式会社」が埋まっていません
+    verdict: correct
+    note: catalog J27; found by chaffjs 0.38.0
   - rule: ai-tell
     line: 7
     what: 背景を「働き方の多様化に伴い」で始める

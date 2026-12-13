@@ -86,14 +86,14 @@ findings:
     note: a sentence over the limit that an editor would split
   - rule: no-doubled-joshi
     line: 26
-    text: の教育研究の質の一層の向上を図ることが必要です。また、これらを実現するための方策
-    message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
+    text: の役割分担の在り方の明確化などを図りつつ、各機関の教育研究の質の一層の向上を図る
+    message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
   - rule: no-doubled-joshi
     line: 26
-    text: の役割分担の在り方の明確化などを図りつつ、各機関の教育研究の質の一層の向上を図る
-    message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
+    text: の教育研究の質の一層の向上を図ることが必要です。また、これらを実現するための方策
+    message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
     verdict: correct
     note: a chain of の an editor would break up
   - rule: max-sentence-length
@@ -157,12 +157,12 @@ findings:
     verdict: unjudged
   - rule: agentless-passive
     line: 41
-    text: れています。私立大学については、学部学生の約8割の教育を担い、「建学の精神」に基
+    text: れています。特に地方にある中小規模の私立大学は、地域社会の維持に不可欠な専門人材
     message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: agentless-passive
     line: 41
-    text: れています。特に地方にある中小規模の私立大学は、地域社会の維持に不可欠な専門人材
+    text: れています。私立大学については、学部学生の約8割の教育を担い、「建学の精神」に基
     message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: repeated-sentence-ending
