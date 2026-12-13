@@ -100,7 +100,8 @@ findings:
   - rule: date-format-consistency
     line: 572
     sha256: 6d03a4ed7cb4dc56561dd8e8b67d5c3ee3ec633c2e61e06befe5521aede4cdc5
-    verdict: unjudged
+    verdict: false-positive
+    note: "day-month date, the RFC style the prose uses; the form it is compared with is the timestamp printed in the test vectors"
   - rule: ngram-repetition
     line: 604
     sha256: bbe795d61d7d41e5e111935b8c33fa35a4bb01255fde949f68e75a3713de92f4
@@ -136,7 +137,8 @@ findings:
   - rule: date-format-consistency
     line: 938
     sha256: 53877ea5654cbd18c1f8bb0f893b1516a4800cc007946e960892fbebc252f859
-    verdict: unjudged
+    verdict: false-positive
+    note: "day-month date, the RFC style the prose uses; the form it is compared with is the timestamp printed in the test vectors"
   - rule: max-sentence-length
     line: 942
     sha256: 34d43c9cd4a2c83ee93dafadc97044914c6cde9b5b3e1a6fd254a1f4f70de1a2
@@ -164,7 +166,8 @@ findings:
   - rule: date-format-consistency
     line: 1178
     sha256: 3657d6ef2b786aab7ceb77a90b40ce5ebe26579dc354b042db6330dc47c7d3a8
-    verdict: unjudged
+    verdict: correct
+    note: "an ISO date in prose that otherwise writes day-month dates (15 October 1582, 1 Jan 1970)"
   - rule: max-sentence-length
     line: 1185
     sha256: 66ef8872d07a76a24ed12055fc14f0719e0f64e7d00b97523499275a3fbc0fb7

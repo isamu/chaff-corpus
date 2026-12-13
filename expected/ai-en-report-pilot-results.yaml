@@ -5,7 +5,8 @@ findings:
     line: 10
     text: assigned to help at the self-checkout ar
     message: This sentence is passive ("assigned") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "One staff member was assigned: the store running the pilot assigned them; who did does not matter to the result"
   - rule: bold-label-list
     line: 23
     text: "**Usage grew each week**: 14% in week 1,"

@@ -7,6 +7,11 @@ findings:
     message: 文の長さのばらつきが 30%（36% 以上ほしい）
     verdict: correct
     note: the explanations keep one even pace (catalog J13)
+  - rule: ai-generated-composite
+    line: 29
+    what: "文の長さが単調なことと結びで励ます文が同じ文書にそろう"
+    verdict: missed
+    note: "given by lab main, not by the pinned chaffjs: it counts the closing-exhortation signal the pinned version lacks; both signals are judged correct here"
   - rule: closing-exhortation
     line: 29
     what: 結び「まずは手元の小さなデータベースで、…確認するところから始めてみてください」

@@ -17,7 +17,8 @@ findings:
     line: 17
     text: attributed to the September app update,
     message: This sentence is passive ("attributed") but never says who did it
-    verdict: unjudged
+    verdict: correct
+    note: "can be attributed to: the report never says who attributed the growth or on what basis; report-speak a reader hears as generated"
   - rule: bold-label-list
     line: 23
     text: "- **New triage process:** Tickets are no"
@@ -39,17 +40,20 @@ findings:
     line: 29
     text: concentrated in September and closely tr
     message: This sentence is passive ("concentrated") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "was concentrated in September describes a distribution; no actor is missing"
   - rule: agentless-passive
     line: 33
     text: reported after the September app update
     message: This sentence is passive ("reported signed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "were reported: customers reported them; being signed out: the app did; both plain from context"
   - rule: agentless-passive
     line: 35
     text: released in early October. We have alrea
     message: This sentence is passive ("released") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "a fix was released: the clause before names engineering"
   - rule: test:empty-conclusion
     line: 45
     what: the Conclusion restates the Executive Summary (busy quarter, faster responses, the login issue) and adds "highlighted the value of closer coordination"

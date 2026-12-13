@@ -5,7 +5,8 @@ findings:
     line: 9
     text: especially if we're deliberate about how
     message: 16 -ly adverbs per 1000 words (limit 15)
-    verdict: unjudged
+    verdict: correct
+    note: "filler adverbs (honestly, really, actually, probably, pretty quickly) in a casual voice; over the limit"
   - rule: cliche
     line: 9
     text: Most of the hard thinking happens in a f
@@ -22,7 +23,8 @@ findings:
     line: 17
     text: expected to deliver.
     message: This sentence is passive ("expected") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "what we're expected to deliver states a standing expectation; no actor is missing"
   - rule: bold-label-list
     line: 17
     text: "- **Same pay, same goals.** This isn't a"
