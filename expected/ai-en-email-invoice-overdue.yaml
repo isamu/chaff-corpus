@@ -34,7 +34,8 @@ findings:
     line: 13
     text: sent, please disregard this message, and
     message: This sentence is passive ("sent") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "If payment has already been sent: the customer is the plain sender, and naming them would read as an accusation; lab main no longer gives it"
   - rule: email-stock-courtesy
     line: 13
     text: If there's an issue with the invoice or
@@ -58,6 +59,11 @@ findings:
     message: Closes with "prompt attention to this matter"
     verdict: correct
     note: catalog E35/E36 (stock email courtesies); found by chaffjs 0.42.0
+  - rule: email-stock-courtesy
+    line: 17
+    what: "the closing Thank you for your prompt attention to this matter., a fourth stock courtesy after lines 5, 9 and 13"
+    verdict: missed
+    note: "given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the stock close is one more courtesy in the pile"
   - rule: unfilled-placeholder
     line: 21
     text: "[Your Name]"

@@ -28,7 +28,8 @@ findings:
     line: 11
     text: scheduled for next week. No major blocke
     message: This sentence is passive ("scheduled") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "is scheduled for next week: the team the status report is about schedules it"
   - rule: unfilled-placeholder
     line: 34
     text: "[Name] |"

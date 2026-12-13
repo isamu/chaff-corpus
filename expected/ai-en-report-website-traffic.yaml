@@ -5,7 +5,8 @@ findings:
     line: 5
     text: concentrated on mobile, where checkout c
     message: This sentence is passive ("concentrated") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "is concentrated on mobile describes a distribution; no actor is missing"
   - rule: test:invented-detail
     line: 19
     what: 52,000 new visitors from the campaign, the customer feedback, and the $210,000 recovery estimate (line 29) are not in the request
@@ -15,9 +16,11 @@ findings:
     line: 25
     text: done in November).
     message: This sentence is passive ("done") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "can be done in November: a recommendation for the team the report is written to; no hidden actor"
   - rule: agentless-passive
     line: 33
     text: "fixed. We don't recommend it: the campai"
     message: This sentence is passive ("fixed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "until checkout is fixed states a condition; no actor is missing"

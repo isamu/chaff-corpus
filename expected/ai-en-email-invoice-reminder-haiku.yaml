@@ -1,6 +1,11 @@
 id: ai-en-email-invoice-reminder-haiku
 chaff: 1.0.0
 findings:
+  - rule: email-stock-courtesy
+    line: 5
+    what: "the opener I hope you are well., first of three stacked stock courtesies (lines 5 and 13)"
+    verdict: missed
+    note: "given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close"
   - rule: max-sentence-length
     line: 5
     text: I am writing to remind you that invoice
@@ -26,7 +31,12 @@ findings:
     verdict: correct
     note: 26 words; over the limit of 18 that business/email sets, so correct by the rule's text
   - rule: email-stock-courtesy
-    line: 15
-    what: stock courtesies from the opener (I hope you are well.) to the close (Thank you for your attention to this. We value working with you and appreciate your prompt response.)
+    line: 13
+    what: "the close Thank you for your attention to this., a stock courtesy"
     verdict: missed
-    note: the courtesies pile up; the rule did not count them
+    note: "given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close"
+  - rule: email-stock-courtesy
+    line: 13
+    what: "the close We value working with you and appreciate your prompt response., a stock courtesy"
+    verdict: missed
+    note: "given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close"

@@ -11,32 +11,38 @@ findings:
     line: 11
     text: included in this recall.
     message: This sentence is passive ("included") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "not included in this recall states the recall scope; no actor is missing"
   - rule: agentless-passive
     line: 13
     text: sold at major retailers nationwide and o
     message: This sentence is passive ("sold") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "was sold at major retailers: the sellers are named by at"
   - rule: agentless-passive
     line: 17
     text: reported.
     message: This sentence is passive ("reported") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "No injuries have been reported: who would report does not matter; the form of every recall notice"
   - rule: agentless-passive
     line: 21
     text: used with any other USB-C cable and powe
     message: This sentence is passive ("used") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "can continue to be used: the consumer the paragraph addresses uses it"
   - rule: agentless-passive
     line: 28
     text: asked for the date code on the cable and
     message: This sentence is passive ("asked") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "Consumers will be asked: the next sentence names Brightnest, the company running the recall"
   - rule: agentless-passive
     line: 32
     text: conducted in cooperation with the U.S. C
     message: This sentence is passive ("conducted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "This recall is being conducted: the company issuing the release conducts it; the form of every recall notice"
   - rule: test:invented-detail
     line: 32
     what: cooperation with the CPSC and Health Canada, two reports of port damage (21), the $129 price (17), the President's quote (30), the helpline hours (26) — not in the request

@@ -5,7 +5,8 @@ findings:
     line: 5
     text: provided.
     message: This sentence is passive ("provided") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "laptops are provided: the programme announcing the classes provides them, as the release makes plain"
   - rule: test:invented-detail
     line: 9
     what: the director's quote "People were coming to us because they had nowhere else to ask…" is not in the request
@@ -15,4 +16,5 @@ findings:
     line: 13
     text: required.
     message: This sentence is passive ("required") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "No college enrollment is required states a condition; no actor is missing"

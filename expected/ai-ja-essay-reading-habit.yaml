@@ -6,9 +6,19 @@ findings:
     what: "29 measured sentences with 読点 counts spread 32% (variance over mean), under the 40% limit: 1 with none, 20 with one, 6 with two, 2 with three"
     verdict: missed
     note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones
+  - rule: ai-generated-composite
+    line: 23
+    what: "定型の結びと結びで励ます文が同じ文書にそろう"
+    verdict: missed
+    note: "given by lab main, not by the pinned chaffjs: it counts the closing-exhortation signal the pinned version lacks; both signals are right here"
   - rule: closing-cliche
     line: 23
     text: もし、最近本を読んでいないなと思っている人がいたら、まずは今夜、スマホを別の部屋
     message: 「てみてほしい」で締めています
     verdict: correct
     note: catalog J26 (closing exhortation); found by chaffjs 0.40.0
+  - rule: closing-exhortation
+    line: 23
+    what: "結び「まずは今夜、スマホを別の部屋に置いてみてほしい」と読み手を励ます"
+    verdict: missed
+    note: "given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; the essay ends by urging the reader on"
