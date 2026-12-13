@@ -5,7 +5,8 @@ findings:
     line: 5
     text: shown to the public for the first time.
     message: This sentence is passive ("shown") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "being shown to the public: the museum announcing the exhibit is the actor, as the release makes plain"
   - rule: test:invented-detail
     line: 14
     what: the curator's quote, the crew's descendants speaking at the opening (16), the hands-on signals area (11), the opening hours (24) — not in the notes
@@ -21,9 +22,11 @@ findings:
     line: 24
     text: included in general admission.
     message: This sentence is passive ("included") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "included in general admission states what a ticket covers; no actor is missing"
   - rule: agentless-passive
     line: 26
     text: booked through the museum's education of
     message: This sentence is passive ("booked") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "can be booked through the education office: the reader books, and the sentence names where"

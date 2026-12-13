@@ -5,22 +5,26 @@ findings:
     line: 9
     text: charged twice for the same order. The du
     message: This sentence is passive ("charged") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "were charged twice: the store charged them, and the root cause section says the release did it; the summary form of every incident report"
   - rule: agentless-passive
     line: 9
     text: exposed.
     message: This sentence is passive ("exposed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "No card data was exposed states an outcome; no actor is missing"
   - rule: agentless-passive
     line: 13
     text: charged twice. Of these, 211 contacted c
     message: This sentence is passive ("charged") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "as line 9: the store charged them, and the report gives the cause"
   - rule: agentless-passive
     line: 15
     text: affected; each customer received one ord
     message: This sentence is passive ("affected") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "was not affected states the impact; no actor is missing"
   - rule: test:invented-detail
     line: 32
     what: '"a period of high load at the provider between 14:00 and 15:00" and "211 contacted customer support" (line 13) are not in the request'
@@ -30,9 +34,11 @@ findings:
     line: 52
     text: given a script for follow-up questions.
     message: This sentence is passive ("given") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "Customer support has been given a script: the team writing the report gave it; a small follow-up step"
   - rule: agentless-passive
     line: 52
     text: sent to all affected customers on Novemb
     message: This sentence is passive ("sent") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "An apology email was sent: the company writing the report sent it, as the context makes plain"

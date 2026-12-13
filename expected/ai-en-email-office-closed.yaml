@@ -5,7 +5,8 @@ findings:
     line: 5
     text: closed this Friday, November 7, while th
     message: This sentence is passive ("closed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "the office will be closed states a state, not an act whose actor is missing"
   - rule: max-sentence-length
     line: 13
     text: If you've got something on Friday that r

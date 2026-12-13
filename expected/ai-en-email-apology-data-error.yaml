@@ -11,12 +11,14 @@ findings:
     line: 7
     text: paid. Your account balance in our system
     message: This sentence is passive ("paid") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "charges that had already been paid: the customer paid, as the sentence makes plain"
   - rule: agentless-passive
     line: 7
     text: taken from your account as a result of t
     message: This sentence is passive ("taken") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "no additional payment was taken: the company writing the email is the only one who could take it; the actor is plain"
   - rule: max-sentence-length
     line: 7
     text: Due to a processing error on our part, t
