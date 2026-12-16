@@ -46,11 +46,6 @@ findings:
     text: If the degree of arrogance is not too gr
     message: This sentence runs 29 words (limit 18)
     verdict: unjudged
-  - rule: agentless-passive
-    line: 19
-    text: drawn, I do not, now and here, argue aga
-    message: This sentence is passive ("drawn") but never says who did it
-    verdict: unjudged
   - rule: max-sentence-length
     line: 19
     text: If there be in it any inferences which I
@@ -135,6 +130,11 @@ findings:
     line: 37
     text: If you can find any person, anywhere, pr
     message: This sentence runs 77 words (limit 18)
+    verdict: unjudged
+  - rule: max-ten
+    line: 37
+    text: If you can find any person, anywhere, pr
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: agentless-passive
     line: 59

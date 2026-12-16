@@ -1,9 +1,19 @@
 id: gutenberg-wilde-lady-windermeres-fan
 chaff: 0.36.0
 findings:
+  - rule: max-ten
+    line: 540
+    text: —such nice domestic creatures—plain, dre
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 1926
     text: "[_Enter_ LORD DARLINGTON, MR. DUMBY, LOR"
     message: '"[" is never closed'
     verdict: correct
     note: the stage direction [Enter LORD DARLINGTON, … MR. CECIL GRAHAM. is never closed, unlike every other one
+  - rule: max-ten
+    line: 2534
+    text: But rather than my wife should know—that
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged

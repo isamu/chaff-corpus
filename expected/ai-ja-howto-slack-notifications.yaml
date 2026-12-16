@@ -27,6 +27,7 @@ findings:
     note: catalog J26 (closing promise 〜はず); found by chaffjs 0.40.0
   - rule: closing-exhortation
     line: 53
-    what: "結び「まずは1の基本設定から試してみてください。それだけでも、かなり静かになるはずです」"
-    verdict: missed
-    note: "given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; an urge and a promise close the how-to"
+    text: まずは1の基本設定から試してみてください。それだけでも、かなり静かになるはずです
+    message: 文書の最後の段落を、読み手を励ます文（「まずは」）で結んでいます
+    verdict: correct
+    note: given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; an urge and a promise close the how-to; found by chaffjs 1.5.0

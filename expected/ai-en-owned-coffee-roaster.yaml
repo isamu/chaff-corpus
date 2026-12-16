@@ -27,6 +27,7 @@ findings:
     note: catalog D (closing cheer, "Happy X!"); found by chaffjs 0.40.0
   - rule: closing-exhortation
     line: 35
-    what: "the last paragraph is the cheer Happy brewing!"
-    verdict: missed
-    note: "given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; a closing cheer to the reader"
+    text: Happy brewing!
+    message: The last paragraph closes by cheering the reader on ("Happy")
+    verdict: correct
+    note: given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; a closing cheer to the reader; found by chaffjs 1.5.0

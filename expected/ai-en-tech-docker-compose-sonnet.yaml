@@ -1,17 +1,12 @@
 id: ai-en-tech-docker-compose-sonnet
 chaff: 1.0.0
 findings:
-  - rule: section-length-uniformity
-    line: 1
-    text: ""
-    message: Section length varies by only 29% (want at least 35%)
-    verdict: false-positive
-    note: the example section (a compose file, a command and three bold-led paragraphs) is several times the two-sentence sections; a reader sees no sections filled to one size
   - rule: bold-label-list
     line: 47
-    what: three paragraphs in a row open with a bold sentence label (**Services find each other by name.** and two more)
-    verdict: missed
-    note: "candidate pattern: bold-led paragraphs; the rule counts list items, not paragraphs"
+    text: "**Services find each other by name.** Th"
+    message: '"Services find each other by name" and other bold statements open 3 paragraphs (3 needed)'
+    verdict: correct
+    note: "candidate pattern: bold-led paragraphs; the rule counts list items, not paragraphs; found by chaffjs 1.5.0"
   - rule: bold-label-list
     line: 65
     text: "- **`depends_on` does not wait for readi"

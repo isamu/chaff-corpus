@@ -3,9 +3,10 @@ chaff: 1.0.0
 findings:
   - rule: contrast-framing
     line: 9
-    what: What I have come to value is not the taste but the pause.
-    verdict: missed
-    note: the not-X-but-Y reframe, echoed at line 13 (The details matter less than the fact of …)
+    text: What I have come to value is not the tas
+    message: '"is not" and other contrast frames: 7.1% of sentences (limit 4.8%)'
+    verdict: correct
+    note: the not-X-but-Y reframe, echoed at line 13 (The details matter less than the fact of …); found by chaffjs 1.5.0
   - rule: unprompted-denial
     line: 9
     what: "denials of premises nobody stated: It is not a ritual I planned. (line 3), I am not a coffee snob. (line 9)"
@@ -13,9 +14,10 @@ findings:
     note: two in a six-paragraph essay; the rule did not count them
   - rule: contrast-framing
     line: 13
-    what: The details matter less than the fact of having something that asks you to slow down
-    verdict: missed
-    note: "given by lab main (contrast-framing, isamu/lab#3212), not by the pinned chaffjs; the X-matters-less-than-Y reframe echoing line 9"
+    text: The details matter less than the fact of
+    message: '"matter less than" and other contrast frames: 7.1% of sentences (limit 4.8%)'
+    verdict: correct
+    note: given by lab main (contrast-framing, isamu/lab#3212), not by the pinned chaffjs; the X-matters-less-than-Y reframe echoing line 9; found by chaffjs 1.5.0
   - rule: test:moral-ending
     line: 13
     what: the closing paragraph widens to everyone (Maybe everyone needs one small task that cannot be hurried) and ends on a lesson

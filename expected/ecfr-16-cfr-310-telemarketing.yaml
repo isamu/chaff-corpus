@@ -71,6 +71,11 @@ findings:
     text: § 310.4(b)(1)(iii)(B)(i) or (ii), and th
     message: '"§ 310.4(b)(1)(iii)(B)(i)" (address 310.4.b.1.iii.B.i) is not in this document'
     verdict: unjudged
+  - rule: max-ten
+    line: 557
+    text: (a) It is a violation of this part for a
+    message: 11 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: dangling-reference
     line: 559
     text: (ii), and the seller does not access the
@@ -80,6 +85,16 @@ findings:
     line: 559
     text: § 310.4(b)(1)(iii)(B)(i) or (ii), and th
     message: '"§ 310.4(b)(1)(iii)(B)(i)" (address 310.4.b.1.iii.B.i) is not in this document'
+    verdict: unjudged
+  - rule: max-ten
+    line: 559
+    text: (b) It is a violation of this part for a
+    message: 11 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 561
+    text: (c) The annual fee, which must be paid b
+    message: 10 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: title-case-consistency
     line: 569

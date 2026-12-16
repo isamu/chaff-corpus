@@ -11,6 +11,11 @@ findings:
     text: The title of the plaintiffs originates i
     message: This sentence runs 68 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 7
+    text: The title of the plaintiffs originates i
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 13
     text: On the first point, is has been argued,
@@ -20,6 +25,21 @@ findings:
     line: 13
     text: To correct this mischief, by restraining
     message: This sentence runs 82 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 13
+    text: On the first point, is has been argued,
+    message: 9 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 13
+    text: Taken in its broad, unlimited sense, the
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 13
+    text: To correct this mischief, by restraining
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 15
@@ -32,6 +52,11 @@ findings:
     text: If the act of incorporation be a grant o
     message: This sentence runs 85 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 17
+    text: If the act of incorporation be a grant o
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 19
     text: But if this be a private eleemosynary in
@@ -42,15 +67,35 @@ findings:
     text: Or, if they have themselves disappeared,
     message: This sentence runs 95 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 19
+    text: But if this be a private eleemosynary in
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 19
+    text: Or, if they have themselves disappeared,
+    message: 11 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 21
     text: "'In consideration of the premises,' 'for"
     message: This sentence runs 77 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 21
+    text: In this pious work, he employed the Rev.
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 23
     text: The trustees have power to appoint and d
     message: This sentence runs 87 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 23
+    text: The charter proceeds to appoint Eleazer
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: max-paragraph-length
     line: 25
@@ -67,6 +112,11 @@ findings:
     text: Had he employed assistant-tutors with th
     message: This sentence runs 82 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 29
+    text: Doctor Wheelock, as the keeper of his ch
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 33
     text: A corporation is an artificial being, in
@@ -76,6 +126,11 @@ findings:
     line: 33
     text: If, then, a natural person, employed by
     message: This sentence runs 76 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 33
+    text: If, then, a natural person, employed by
+    message: 10 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: unknown-word
     line: 35
@@ -93,15 +148,30 @@ findings:
     text: From this review of the charter, it appe
     message: This sentence runs 101 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 43
+    text: From this review of the charter, it appe
+    message: 9 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 47
     text: The court has bestowed on this argument
     message: This paragraph runs 14 sentences (limit 12)
     verdict: correct
+  - rule: max-ten
+    line: 49
+    text: Yet, then, as now, the donors would have
+    message: 12 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 51
     text: It is, then, a contract within the lette
     message: This sentence runs 67 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 51
+    text: It is, then, a contract within the lette
+    message: 10 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: spelling-consistency
     line: 57
@@ -119,20 +189,50 @@ findings:
     text: It is probable, that no man ever was, an
     message: This sentence runs 68 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 61
+    text: If every man finds in his own bosom stro
+    message: 9 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 61
+    text: It is probable, that no man ever was, an
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 63
     text: It has been urged repeatedly, and certai
     message: This sentence runs 61 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 63
+    text: It has been urged repeatedly, and certai
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 71
+    text: From the review of this charter, which h
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: max-sentence-length
     line: 75
     text: It has been already stated, that the act
     message: This sentence runs 78 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 75
+    text: It has been already stated, that the act
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 79
     text: Even if the proposition of the counsel f
     message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 79
+    text: But the court has deemed it unnecessary
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: unknown-word
     line: 79
@@ -155,6 +255,11 @@ findings:
     text: If a doubt could exist that a grant is a
     message: This sentence runs 116 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 89
+    text: If a doubt could exist that a grant is a
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: which-that-consistency
     line: 89
     text: that is the object of the stipulation. H
@@ -164,6 +269,11 @@ findings:
     line: 91
     text: There is also an implied contract, that
     message: This sentence runs 72 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 91
+    text: If, then, a grant be a contract, within
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: redundant-expression
     line: 91
@@ -181,6 +291,16 @@ findings:
     text: These corporations, civil and eleemosyna
     message: This paragraph runs 13 sentences (limit 12)
     verdict: correct
+  - rule: max-ten
+    line: 99
+    text: Although the king, by the grant of the c
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 99
+    text: It is a franchise, or incorporeal heredi
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: unknown-word
     line: 101
     text: substitued in its place; thus disappoint
@@ -208,6 +328,16 @@ findings:
     text: Neither the king, nor the province of Ne
     message: This sentence runs 80 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 113
+    text: Upon the whole, I am of opinion, that th
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 123
+    text: It will be necessary, however, before we
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: doubled-punctuation
     line: 125
     text: .. 2 T. R. 346; Porter's Case, 1 Co. 22
@@ -230,6 +360,16 @@ findings:
     text: It was, indeed, supposed at the argument
     message: This paragraph runs 18 sentences (limit 12)
     verdict: correct
+  - rule: max-ten
+    line: 133
+    text: So it would be, if the endowment, instea
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 133
+    text: The charity, then, may, in this sense, b
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 135
     text: When, then, the argument assumes, that b
@@ -239,6 +379,11 @@ findings:
     line: 135
     text: When the corporation is said, at the bar
     message: This sentence runs 62 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 135
+    text: When, then, the argument assumes, that b
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: unknown-word
     line: 135
@@ -276,6 +421,11 @@ findings:
     text: It begins, by a recital, among other thi
     message: This sentence runs 166 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 147
+    text: It begins, by a recital, among other thi
+    message: 16 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 149
     text: It further declares, that the trustees,
@@ -301,6 +451,16 @@ findings:
     text: Wheelock also authorized the trustees to
     message: This sentence runs 268 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 149
+    text: It further declares, that, the said trus
+    message: 9 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 149
+    text: Wheelock also authorized the trustees to
+    message: 10 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 151
     text: As founder, too, Dr. Wheelock and his he
@@ -316,6 +476,11 @@ findings:
     text: But it is objected, that the charter of
     message: This paragraph runs 22 sentences (limit 12)
     verdict: correct
+  - rule: max-ten
+    line: 157
+    text: But it is objected, that the charter of
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 163
     text: Now, among these recitals, it appears, t
@@ -326,6 +491,11 @@ findings:
     text: Now, among these recitals, it appears, t
     message: This sentence runs 160 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 163
+    text: Now, among these recitals, it appears, t
+    message: 9 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 165
     text: This is not all. A charter may be grante
@@ -335,6 +505,11 @@ findings:
     line: 165
     text: He there said, 'I do not know how to rea
     message: This sentence runs 73 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 167
+    text: From the very nature of the case, theref
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: unknown-word
     line: 173
@@ -357,15 +532,45 @@ findings:
     text: Take the case of a bank, incorporated fo
     message: This sentence runs 87 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 177
+    text: It behooves those also, who hold, that a
+    message: 11 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 177
+    text: Suppose, an act declaring that all perso
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 177
+    text: Take the case of a bank, incorporated fo
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 179
     text: It is, in the first place, contended, th
     message: This sentence runs 74 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 179
+    text: It is, in the first place, contended, th
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: max-sentence-length
     line: 181
     text: It is admitted, that the state legislatu
     message: This sentence runs 78 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 181
+    text: But when the legislature makes a contrac
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 181
+    text: It is admitted, that the state legislatu
+    message: 10 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: max-paragraph-length
     line: 183
@@ -382,12 +587,22 @@ findings:
     text: If, under the faith of existing laws, a
     message: This sentence runs 68 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 183
+    text: If, under the faith of existing laws, a
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 183
     text: "  It may be the only effectual mode of e"
     message: 2 spaces after this sentence, where the document usually leaves 1 (2 of 563)
     verdict: correct
     note: two spaces after a sentence where the opinion leaves one
+  - rule: max-ten
+    line: 187
+    text: The only authority remaining to the gove
+    message: 8 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: doubled-punctuation
     line: 189
     text: .. 14 Johns. 527; Zebach v. Smith, 3 Bin
@@ -403,6 +618,11 @@ findings:
     line: 189
     text: Another objection growing out of, and co
     message: This sentence runs 78 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 189
+    text: Another objection growing out of, and co
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: spelling-consistency
     line: 189
@@ -426,6 +646,11 @@ findings:
     message: '"its its" doubles a word; one of the two is left over'
     verdict: correct
     note: "'its its' doubles a word"
+  - rule: max-ten
+    line: 193
+    text: They were the private demesnes of the co
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: spelling-consistency
     line: 193
     text: pretence can it take away or restrain th
@@ -453,6 +678,11 @@ findings:
     message: '"injurid" is not in the dictionary; did you mean "injured"?'
     verdict: correct
     note: a transcription typo for injuria
+  - rule: max-ten
+    line: 199
+    text: The principal objections having been thu
+    message: 9 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: doubled-punctuation
     line: 201
     text: .. 1 Ves. jr. 243. The principal questio
@@ -468,6 +698,16 @@ findings:
     line: 201
     text: The principal question in that case was,
     message: This sentence runs 80 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 201
+    text: And he very unnecessarily added, that he
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
+  - rule: max-ten
+    line: 201
+    text: The principal question in that case was,
+    message: 7 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: max-paragraph-length
     line: 203

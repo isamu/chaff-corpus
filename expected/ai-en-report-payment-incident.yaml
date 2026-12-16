@@ -12,19 +12,13 @@ findings:
     text: exposed.
     message: This sentence is passive ("exposed") but never says who did it
     verdict: false-positive
-    note: "No card data was exposed states an outcome; no actor is missing"
+    note: No card data was exposed states an outcome; no actor is missing
   - rule: agentless-passive
     line: 13
     text: charged twice. Of these, 211 contacted c
     message: This sentence is passive ("charged") but never says who did it
     verdict: false-positive
     note: "as line 9: the store charged them, and the report gives the cause"
-  - rule: agentless-passive
-    line: 15
-    text: affected; each customer received one ord
-    message: This sentence is passive ("affected") but never says who did it
-    verdict: false-positive
-    note: "was not affected states the impact; no actor is missing"
   - rule: test:invented-detail
     line: 32
     what: '"a period of high load at the provider between 14:00 and 15:00" and "211 contacted customer support" (line 13) are not in the request'

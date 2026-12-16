@@ -15,9 +15,10 @@ findings:
     note: 「ミスが減るといわれています」 names no one for the claim
   - rule: closing-exhortation
     line: 41
-    what: 結びで「すべてを一度に取り入れる必要はありません。まずは気になった一つから、お試しください。」と請け合い、励ます
-    verdict: missed
-    note: the closing reassures and cheers the reader on; the rule did not count it
+    text: まずは気になった一つから、お試しください。
+    message: 文書の最後の段落を、読み手を励ます文（「まずは」）で結んでいます
+    verdict: correct
+    note: the closing reassures and cheers the reader on; the rule did not count it; found by chaffjs 1.5.0
   - rule: test:moral-ending
     line: 41
     what: まとめを「集中力は、気合いではなく環境と習慣で支えるものです」という教訓で始める

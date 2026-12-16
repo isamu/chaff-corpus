@@ -21,6 +21,11 @@ findings:
     text: SUCH A CODE may be approved for a trade
     message: This sentence runs 91 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 11
+    text: The code has eight articles entitled (1)
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 17
     text: (15 USCA § 707(a). The minimum number of
@@ -106,7 +111,7 @@ findings:
     text: The Federal Trade Commission Act [sectio
     message: This paragraph runs 23 sentences (limit 12)
     verdict: correct
-    note: "a paragraph of ten or more sentences; citations add to the count, but it is long by any count"
+    note: a paragraph of ten or more sentences; citations add to the count, but it is long by any count
   - rule: unbalanced-bracket
     line: 43
     text: (15 USCA § 45  introduced the expression

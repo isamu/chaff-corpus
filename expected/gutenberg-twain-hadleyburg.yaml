@@ -1,9 +1,19 @@
 id: gutenberg-twain-hadleyburg
 chaff: 0.36.0
 findings:
+  - rule: max-ten
+    line: 765
+    text: Yes, he could
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: unbalanced-bracket
     line: 1311
     text: ”
     message: '"”" closes nothing that was opened'
     verdict: correct
     note: "the quotation marks of this reading do not balance: the line before already closes the Chair's speech with a right double quote"
+  - rule: max-ten
+    line: 1633
+    text: This was received with great enthusiasm,
+    message: 10 commas in one sentence (limit 6)
+    verdict: unjudged

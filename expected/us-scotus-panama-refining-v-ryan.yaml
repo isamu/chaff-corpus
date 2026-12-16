@@ -61,6 +61,11 @@ findings:
     text: The government's announcement that, by r
     message: This sentence runs 93 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 31
+    text: The government's announcement that, by r
+    message: 9 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 31
     text: "  The case is not one where a subsequent"
@@ -128,6 +133,11 @@ findings:
     text: They were inspired by the vexations of A
     message: This sentence runs 62 words (limit 60)
     verdict: unjudged
+  - rule: max-ten
+    line: 61
+    text: At the very outset, amid the disturbance
+    message: 7 commas in one sentence (limit 6)
+    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 61
     text: "  These early acts were not the subject"
@@ -137,6 +147,11 @@ findings:
     line: 63
     text: That act expired on May 1, 1810,  when C
     message: This sentence runs 120 words (limit 60)
+    verdict: unjudged
+  - rule: max-ten
+    line: 63
+    text: That act expired on May 1, 1810,  when C
+    message: 11 commas in one sentence (limit 6)
     verdict: unjudged
   - rule: max-paragraph-length
     line: 65
