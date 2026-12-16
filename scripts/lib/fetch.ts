@@ -6,10 +6,14 @@ import { join } from "node:path";
 import { CACHE } from "./corpus.ts";
 import { decodeFetched } from "./html/fetched-text.ts";
 import { hfRowUrl, hfText, isPinned, type HfRow } from "./hf-row.ts";
+import { httpsFetcherAs } from "./https-fetcher.ts";
 import { EXTENSION, MAX_TEXT_BYTES, sha256Of, type Meta, type Source } from "./meta.ts";
 import { convertedText } from "./source-format.ts";
 
 const FETCH_TIMEOUT_MS = 30 * 1000;
+
+/** Node's fetch sends Sec-Fetch-Mode, which web.archive.org answers with HTTP 429. */
+const fetchOverHttps = httpsFetcherAs("chaff-corpus-fetch");
 
 /** A dataset's JSONL file holds many records; the record, not the file, is held to MAX_TEXT_BYTES. */
 const MAX_HF_FILE_BYTES = 64 * 1024 * 1024;
@@ -22,7 +26,7 @@ const fetchText = async (url: string, maxBytes: number = MAX_TEXT_BYTES): Promis
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
   try {
-    const response = await fetch(url, { signal: controller.signal });
+    const response = await fetchOverHttps(url, { signal: controller.signal });
     if (!response.ok) throw new Error(`HTTP ${String(response.status)}`);
     if (Number(response.headers.get("content-length") ?? 0) > maxBytes) throw new Error(`larger than ${String(maxBytes)} bytes`);
     return decodeFetched(new Uint8Array(await response.arrayBuffer()), response.headers.get("content-type"));
