@@ -3,9 +3,10 @@ chaff: 0.36.0
 findings:
   - rule: unfilled-placeholder
     line: 1
-    what: 件名「〇〇案件の納期延長のお願い」に〇〇の空欄が残る
-    verdict: missed
-    note: "given by lab main (unfilled-placeholder, isamu/lab#3213), not by the pinned chaffjs; the same template blank as the address and signature, here in the subject"
+    text: 〇〇案件の納期延長のお願い
+    message: 「〇〇」が埋まっていません
+    verdict: correct
+    note: given by lab main (unfilled-placeholder, isamu/lab#3213), not by the pinned chaffjs; the same template blank as the address and signature, here in the subject; found by chaffjs 1.5.0
   - rule: unfilled-placeholder
     line: 3
     text: 〇〇

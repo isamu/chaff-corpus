@@ -19,12 +19,6 @@ findings:
     message: 日本語と後ろの数字のあいだを空けています（この文書はふつう詰める。7 箇所のうち 3 箇所が違う）
     verdict: correct
     note: the summary sets 1,284万円, 103.2% and 96.5% apart from the Japanese, while 約2割, 2週間 and 12月上旬 are set solid; one document, two habits
-  - rule: total-mismatch
-    line: 17
-    text: 103.2% | 19,960 | 643 |
-    message: 合計「103.2%」が、内訳の和（305.20%）と合いません
-    verdict: false-positive
-    note: the 合計 row's 103.2% is the year-on-year ratio of the total, not a sum of the store ratios; the column holds ratios
   - rule: rule-of-three
     line: 29
     text: "- ホットラテ、ほうじ茶ラテが前月比で増加"

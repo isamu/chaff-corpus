@@ -19,12 +19,6 @@ findings:
     message: 「〇〇市」が埋まっていません
     verdict: correct
     note: "catalog J27: a 〇〇 blank a template leaves for the user, in the address, signature or a field of a business document"
-  - rule: agentless-passive
-    line: 13
-    text: れる。昨年は自費で8人が走っている
-    message: この文は「免除される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: "参加費が免除される: the race organiser waives it as a sponsor benefit; the actor is plain"
   - rule: test:invented-detail
     line: 18
     what: 採用での効果（14行）と広告宣伝費の残り約120万円が依頼にない

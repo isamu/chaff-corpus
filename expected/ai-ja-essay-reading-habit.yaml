@@ -9,9 +9,10 @@ findings:
     note: given by lab main (touten-uniformity, isamu/lab#3181), not by the pinned chaffjs; long sentences get no more 読点 than short ones; found by chaffjs 1.4.0
   - rule: ai-generated-composite
     line: 23
-    what: 定型の結びと結びで励ます文が同じ文書にそろう
-    verdict: missed
-    note: "given by lab main, not by the pinned chaffjs: it counts the closing-exhortation signal the pinned version lacks; both signals are right here"
+    text: もし、最近本を読んでいないなと思っている人がいたら、まずは今夜、スマホを別の部屋
+    message: 生成文の特徴が 2 種、同じ文書にそろっています（2 種から）。定型の結び、結びで励ます・請け合う文が重なる
+    verdict: correct
+    note: "given by lab main, not by the pinned chaffjs: it counts the closing-exhortation signal the pinned version lacks; both signals are right here; found by chaffjs 1.5.0"
   - rule: closing-cliche
     line: 23
     text: もし、最近本を読んでいないなと思っている人がいたら、まずは今夜、スマホを別の部屋
@@ -20,6 +21,7 @@ findings:
     note: catalog J26 (closing exhortation); found by chaffjs 0.40.0
   - rule: closing-exhortation
     line: 23
-    what: 結び「まずは今夜、スマホを別の部屋に置いてみてほしい」と読み手を励ます
-    verdict: missed
-    note: given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; the essay ends by urging the reader on
+    text: もし、最近本を読んでいないなと思っている人がいたら、まずは今夜、スマホを別の部屋
+    message: 文書の最後の段落を、読み手を励ます文（「てみてほしい」）で結んでいます
+    verdict: correct
+    note: given by lab main (closing-exhortation, isamu/lab#3207), not by the pinned chaffjs; the essay ends by urging the reader on; found by chaffjs 1.5.0

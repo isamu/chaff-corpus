@@ -9,9 +9,10 @@ findings:
     note: given by lab main (touten-uniformity), not by the pinned chaffjs; long sentences get no more 読点 than short ones; found by chaffjs 1.4.0
   - rule: honesty-marker
     line: 5
-    what: 「最初の一週間は正直つらかった」：読点の無い「は正直」の前置き
-    verdict: missed
-    note: the candour marker; the rule takes 「、正直」 and 「正直に言えば」 but not 「は正直」
+    text: 最初の一週間は正直つらかった。目覚ましを止めてから玄関を出るまでの数分間に、布団
+    message: 「は正直」と前置きしています
+    verdict: correct
+    note: the candour marker; the rule takes 「、正直」 and 「正直に言えば」 but not 「は正直」; found by chaffjs 1.5.0
   - rule: ai-tell
     line: 11
     what: 段落を「もちろん続かない日もある」で始める譲歩

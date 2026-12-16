@@ -3,21 +3,16 @@ chaff: 1.0.0
 findings:
   - rule: email-stock-courtesy
     line: 5
-    what: "the opener I hope you are well., first of three stacked stock courtesies (lines 5 and 13)"
-    verdict: missed
-    note: "given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close"
+    text: I hope you are well. I am writing to rem
+    message: '"hope you are well" and other stock courtesies in 3 sentences (2 needed)'
+    verdict: correct
+    note: given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close; found by chaffjs 1.5.0
   - rule: max-sentence-length
     line: 5
     text: I am writing to remind you that invoice
     message: This sentence runs 30 words (limit 18)
     verdict: correct
     note: 30 words; over the limit of 18 that business/email sets, so correct by the rule's text
-  - rule: agentless-passive
-    line: 7
-    text: sent, please accept our thanks and disre
-    message: This sentence is passive ("sent") but never says who did it
-    verdict: false-positive
-    note: "If payment has already been sent: the customer is the plain sender, and naming them would read as an accusation"
   - rule: max-sentence-length
     line: 7
     text: Should you need a copy of the invoice or
@@ -32,11 +27,13 @@ findings:
     note: 26 words; over the limit of 18 that business/email sets, so correct by the rule's text
   - rule: email-stock-courtesy
     line: 13
-    what: "the close Thank you for your attention to this., a stock courtesy"
-    verdict: missed
-    note: "given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close"
+    text: Thank you for your attention to this. We
+    message: '"thank you for your attention to this" and other stock courtesies in 3 sentences (2 needed)'
+    verdict: correct
+    note: given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close; found by chaffjs 1.5.0
   - rule: email-stock-courtesy
     line: 13
-    what: "the close We value working with you and appreciate your prompt response., a stock courtesy"
-    verdict: missed
-    note: "given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close"
+    text: We value working with you and appreciate
+    message: '"value working with you" and other stock courtesies in 3 sentences (2 needed)'
+    verdict: correct
+    note: given by lab main (email-stock-courtesy, isamu/lab#3208), not by the pinned chaffjs; the courtesies pile up from the opener to the close; found by chaffjs 1.5.0

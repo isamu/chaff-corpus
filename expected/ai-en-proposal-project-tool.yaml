@@ -24,13 +24,7 @@ findings:
     text: handed off.
     message: This sentence is passive ("handed") but never says who did it
     verdict: false-positive
-    note: "when tasks are handed off describes a general situation; anyone hands them off"
-  - rule: agentless-passive
-    line: 16
-    text: scattered.** Discussions about tasks hap
-    message: This sentence is passive ("scattered") but never says who did it
-    verdict: false-positive
-    note: "Collaboration is scattered is an adjective, not an act whose actor is missing"
+    note: when tasks are handed off describes a general situation; anyone hands them off
   - rule: ai-structure
     line: 33
     what: the benefits list mirrors the drawbacks list item by item (out of date -> up-to-date status, ownership unclear -> clear accountability, ...)

@@ -1,12 +1,6 @@
 id: ai-en-report-website-traffic
 chaff: 0.36.0
 findings:
-  - rule: agentless-passive
-    line: 5
-    text: concentrated on mobile, where checkout c
-    message: This sentence is passive ("concentrated") but never says who did it
-    verdict: false-positive
-    note: "is concentrated on mobile describes a distribution; no actor is missing"
   - rule: test:invented-detail
     line: 19
     what: 52,000 new visitors from the campaign, the customer feedback, and the $210,000 recovery estimate (line 29) are not in the request
@@ -23,4 +17,4 @@ findings:
     text: "fixed. We don't recommend it: the campai"
     message: This sentence is passive ("fixed") but never says who did it
     verdict: false-positive
-    note: "until checkout is fixed states a condition; no actor is missing"
+    note: until checkout is fixed states a condition; no actor is missing
