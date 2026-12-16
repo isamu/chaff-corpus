@@ -493,8 +493,8 @@ findings:
   - rule: max-ten
     line: 616
     sha256: ae9c869d1ac6165f374173a204f0bf3f1d09c7358a37a9074a1981d36560e9fa
-    verdict: correct
-    note: clause and aside commas outnumber the list commas
+    verdict: false-positive
+    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: max-ten
     line: 616
     sha256: c4c8cdbeda487b097fe5a3c9a481ed2f908a547ad83f7a8d3b0668354d2111bb
@@ -1217,8 +1217,8 @@ findings:
   - rule: max-ten
     line: 1168
     sha256: e1c02d342f0a7c6043cb6812c82c89f9eeac321759ff987f238df481d73ef458
-    verdict: correct
-    note: paired aside commas and provisos cut the sentence
+    verdict: false-positive
+    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: use-before-definition
     line: 1168
     sha256: 9797dfec946c0f687cc9b61d13a0ea748fcb203932a49dd64d30a6bb7ef3be6b
