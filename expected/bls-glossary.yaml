@@ -120,7 +120,8 @@ findings:
     line: 1511
     text: Total money earnings and selected money
     message: 7 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: every counted comma separates items of a long series whose items hold and themselves or run past six words (series missed)
   - rule: max-sentence-length
     line: 1525
     text: "Note: Workers identified as self-employe"

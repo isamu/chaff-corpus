@@ -190,7 +190,8 @@ findings:
     line: 3541
     text: (1) In this Act—
     message: 7 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: a definitions subsection whose definitions are joined by semicolons is read as one sentence; no definition passes the limit
   - rule: max-sentence-length
     line: 3544
     text: an enactment comprised in, or in an inst
