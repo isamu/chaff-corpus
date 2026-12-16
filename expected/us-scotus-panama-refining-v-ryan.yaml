@@ -65,7 +65,8 @@ findings:
     line: 31
     text: The government's announcement that, by r
     message: 9 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: most counted commas stand inside a quotation marked with straight single quotes, which is not read as a quotation
   - rule: sentence-spacing-consistency
     line: 31
     text: "  The case is not one where a subsequent"
@@ -137,7 +138,8 @@ findings:
     line: 61
     text: At the very outset, amid the disturbance
     message: 7 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: clause and aside commas outnumber the three commas of a series of infinitive phrases
   - rule: sentence-spacing-consistency
     line: 61
     text: "  These early acts were not the subject"
@@ -152,7 +154,8 @@ findings:
     line: 63
     text: That act expired on May 1, 1810,  when C
     message: 11 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: clause and aside commas outside the single-quoted statute text still pass the limit
   - rule: max-paragraph-length
     line: 65
     text: In Field v. Clark, supra, the Court appl

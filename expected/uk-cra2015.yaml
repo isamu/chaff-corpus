@@ -65,7 +65,8 @@ findings:
     line: 808
     text: (1) These definitions apply in this Part
     message: 7 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: a definitions subsection whose definitions are joined by semicolons is read as one sentence; no definition passes the limit
   - rule: unused-definition
     line: 810
     text: “Consumer Rights Directive” means Direct

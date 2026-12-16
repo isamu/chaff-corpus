@@ -45,7 +45,8 @@ findings:
     line: 17
     text: All Inventions created or prepared by Em
     message: 7 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: clause and aside commas (including, but not limited to) outnumber the two numbered-item commas
   - rule: max-sentence-length
     line: 19
     text: If, in the course of Employee’s employme
@@ -70,7 +71,8 @@ findings:
     line: 41
     text: Employee agrees that during the term of
     message: 8 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: five of the counted commas separate two verb series whose last item carries its object, so the closing item is too long to close the series
   - rule: max-sentence-length
     line: 43
     text: Employee agrees that during the term of

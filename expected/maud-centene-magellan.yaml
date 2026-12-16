@@ -429,7 +429,8 @@ findings:
     line: 57
     text: At the Effective Time, (a) by virtue of
     message: 8 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: clause commas and a proviso (provided, however, that, if) outnumber the list commas
   - rule: obligation-without-deadline
     line: 57
     text: deliver the Merger Consideration to the
@@ -505,12 +506,14 @@ findings:
     line: 73
     text: (g)         In the event any Certificate
     message: 11 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: clause and aside commas pass the limit even without the three-item series commas
   - rule: max-ten
     line: 73
     text: Any interest, gains and other income res
     message: 8 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: clause commas and a proviso cut the sentence
   - rule: requirement-smell
     line: 73
     text: as needed, the Merger Consideration to b
@@ -714,7 +717,8 @@ findings:
     line: 113
     text: (b)          As of the close of business
     message: 7 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: most counted commas separate the numbered items of a capitalization list
   - rule: undefined-term
     line: 113
     text: Equity Securities of the Company describ
@@ -788,7 +792,8 @@ findings:
     line: 129
     text: (a)          The Company’s execution and
     message: 12 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: clause commas and long verb-phrase items cut the sentence
   - rule: undefined-term
     line: 129
     text: Lien on any of the respective properties
@@ -834,7 +839,8 @@ findings:
     line: 145
     text: No Company Subsidiary is, or has at any
     message: 10 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: clause and aside commas only
   - rule: max-sentence-length
     line: 153
     text: (d)          The Company has established
@@ -936,7 +942,8 @@ findings:
     line: 169
     text: (a)          Except as has not resulted
     message: 10 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: aside commas (individually or in the aggregate; since a date) cut the sentence
   - rule: undefined-acronym
     line: 169
     text: MCC Transaction Agreement and the consum
@@ -966,7 +973,8 @@ findings:
     line: 185
     text: (v)          (1) each Company Entity has
     message: 22 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: max-sentence-length
     line: 193
     text: Except as has not resulted in and would
@@ -1021,12 +1029,14 @@ findings:
     line: 201
     text: (d)          None of the Company Entitie
     message: 7 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: aside commas (to the Company's Knowledge; in each case) cut the sentence
   - rule: max-ten
     line: 201
     text: (f)          There are no pending or, to
     message: 9 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: aside commas cut the sentence
   - rule: which-that-consistency
     line: 201
     text: which is subject to Section 412 of the C
@@ -1071,7 +1081,8 @@ findings:
     line: 219
     text: (a)          (i) each Company Entity is,
     message: 18 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: the first semicolon sub-item alone passes the limit with clause and aside commas
   - rule: undefined-term
     line: 219
     text: Environmental Claims pending or, to the
@@ -1111,7 +1122,8 @@ findings:
     line: 227
     text: (i)            a Company Entity has a go
     message: 9 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit
   - rule: undefined-term
     line: 227
     text: Liens for Taxes upon any property or ass
@@ -1146,7 +1158,8 @@ findings:
     line: 243
     text: (v)           any Contract material to t
     message: 14 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit
   - rule: dangling-reference
     line: 251
     text: Section 3.21 with respect to Contracts w
@@ -1177,12 +1190,14 @@ findings:
     line: 251
     text: (b)          Except as has not resulted
     message: 10 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: aside commas cut the sentence
   - rule: max-ten
     line: 251
     text: (xi)          any Contract under which a
     message: 11 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: false-positive
+    note: sub-items ending in semicolons are read as one sentence, and most of the rest separate numbered items
   - rule: orthographic-variant
     line: 251
     text: non-disclosure agreements entered into i
@@ -1238,7 +1253,8 @@ findings:
     line: 267
     text: (ii)           (1) to the Company’s Know
     message: 25 commas in one sentence (limit 6)
-    verdict: unjudged
+    verdict: correct
+    note: one semicolon sub-item alone passes the limit with clause and aside commas
   - rule: requirement-smell
     line: 267
     text: as applicable, through contractual oblig
