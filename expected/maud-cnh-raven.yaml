@@ -93,11 +93,6 @@ findings:
     line: 280
     sha256: b8ab45d639389d98baa2431ae985bc8de162038c85e18f78e4e62be302be19c1
     verdict: unjudged
-  - rule: max-ten
-    line: 280
-    sha256: b8ab45d639389d98baa2431ae985bc8de162038c85e18f78e4e62be302be19c1
-    verdict: false-positive
-    note: most counted commas separate lettered items (A)-(E) and noun series whose last item runs on
   - rule: max-sentence-length
     line: 292
     sha256: ecb3162381e916eb3791b7d185f310b3d4601e53814b8054a07156ba49eb1317
@@ -492,11 +487,6 @@ findings:
     verdict: unjudged
   - rule: max-ten
     line: 616
-    sha256: ae9c869d1ac6165f374173a204f0bf3f1d09c7358a37a9074a1981d36560e9fa
-    verdict: false-positive
-    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
-  - rule: max-ten
-    line: 616
     sha256: c4c8cdbeda487b097fe5a3c9a481ed2f908a547ad83f7a8d3b0668354d2111bb
     verdict: correct
     note: clause and aside commas cut the sentence
@@ -519,11 +509,6 @@ findings:
   - rule: max-ten
     line: 631
     sha256: 499fcba15ad8385dfb8a4857707b80a5ed451b20a3d9a4503c464e21b28fb9e6
-    verdict: false-positive
-    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
-  - rule: max-ten
-    line: 631
-    sha256: cd18e1e1e313836bff7071293664bee5e0460127f46e7dd7727c8363a957e1ba
     verdict: false-positive
     note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: numbering-gap
@@ -550,11 +535,6 @@ findings:
     line: 643
     sha256: a3f164f8899ba3d38b0896dee3923fdb984da71c644e5d6d2f3bca1705e8e525
     verdict: unjudged
-  - rule: max-ten
-    line: 643
-    sha256: 93a72a89b8ecb71bed4ed360153a958824161544ebe7da9d6d2ff14c3d4397ed
-    verdict: false-positive
-    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: max-paragraph-length
     line: 655
     sha256: e11af9017ce6de19f7dd1bcacb3b86126e5e156273b18ce0258a65142cb1374a
@@ -774,11 +754,6 @@ findings:
     line: 856
     sha256: b319703d20ddcc2df815d171294f90cb3c507686179462b29fe63dbbdae09d94
     verdict: unjudged
-  - rule: max-ten
-    line: 856
-    sha256: b319703d20ddcc2df815d171294f90cb3c507686179462b29fe63dbbdae09d94
-    verdict: false-positive
-    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: max-sentence-length
     line: 868
     sha256: af0ea12b4e424e13f10b81efb6feabab6ff01bb4c89e638393098c35312b7a9c
@@ -1214,11 +1189,6 @@ findings:
     line: 1168
     sha256: e1c02d342f0a7c6043cb6812c82c89f9eeac321759ff987f238df481d73ef458
     verdict: unjudged
-  - rule: max-ten
-    line: 1168
-    sha256: e1c02d342f0a7c6043cb6812c82c89f9eeac321759ff987f238df481d73ef458
-    verdict: false-positive
-    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: use-before-definition
     line: 1168
     sha256: 9797dfec946c0f687cc9b61d13a0ea748fcb203932a49dd64d30a6bb7ef3be6b
