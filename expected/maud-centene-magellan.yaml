@@ -1118,12 +1118,6 @@ findings:
     text: Except as has not resulted in and would
     message: This sentence runs 330 words (limit 60)
     verdict: unjudged
-  - rule: max-ten
-    line: 227
-    text: (i)            a Company Entity has a go
-    message: 9 commas in one sentence (limit 6)
-    verdict: false-positive
-    note: sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit
   - rule: undefined-term
     line: 227
     text: Liens for Taxes upon any property or ass
@@ -1154,12 +1148,6 @@ findings:
     text: (v)           any Contract material to t
     message: This sentence runs 305 words (limit 60)
     verdict: unjudged
-  - rule: max-ten
-    line: 243
-    text: (v)           any Contract material to t
-    message: 14 commas in one sentence (limit 6)
-    verdict: false-positive
-    note: sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit
   - rule: dangling-reference
     line: 251
     text: Section 3.21 with respect to Contracts w
@@ -1192,12 +1180,6 @@ findings:
     message: 10 commas in one sentence (limit 6)
     verdict: correct
     note: aside commas cut the sentence
-  - rule: max-ten
-    line: 251
-    text: (xi)          any Contract under which a
-    message: 11 commas in one sentence (limit 6)
-    verdict: false-positive
-    note: sub-items ending in semicolons are read as one sentence, and most of the rest separate numbered items
   - rule: orthographic-variant
     line: 251
     text: non-disclosure agreements entered into i
