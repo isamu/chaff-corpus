@@ -16,11 +16,27 @@ findings:
     text: and/or in each of the Path Item's [Opera
     message: '"and/or" does not say whether both are meant or either is enough'
     verdict: unjudged
+  - rule: agreement-slip
+    line: 77
+    what: '"An exception is if the path item is empty, …, matching path parameters are not required": two sentences run together'
+    verdict: missed
+    needs: reading
+    note: seen only by reading the sentence
   - rule: wordy-phrase
     line: 130
     text: In order to preserve the ability to roun
     message: '"in order to" can be said in fewer words'
     verdict: unjudged
+  - rule: agreement-slip
+    line: 157
+    what: '"a.k.a long" without its last full stop'
+    verdict: missed
+    note: "no rule reads this shape yet: an abbreviation cut short"
+  - rule: name-variant
+    line: 170
+    what: '"PathItem Object" for "Path Item Object"'
+    verdict: missed
+    note: a space inside a name that is also a link label is not compared
   - rule: sentence-spacing-consistency
     line: 172
     text: "  If the representation of the reference"
@@ -32,6 +48,16 @@ findings:
     text: webhook, while the (optionally reference
     message: '"webhook" here, where the document usually writes "WebHook" (1 of 3)'
     verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 198
+    what: an extra "]" at the end of the type in a table cell
+    verdict: missed
+    note: table cells are not read
+  - rule: agreement-slip
+    line: 200
+    what: '"Only one of the security requirement objects need to be satisfied"'
+    verdict: missed
+    note: "no rule reads this shape yet: subject and verb"
   - rule: ngram-repetition
     line: 205
     text: This object MAY be extended with [Specif

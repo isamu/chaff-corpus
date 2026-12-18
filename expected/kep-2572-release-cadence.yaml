@@ -16,6 +16,11 @@ findings:
     text: SIG Architecture and SIG Testing input (
     message: '"SIG" is used without an expansion (4 such acronyms)'
     verdict: correct
+  - rule: agreement-slip
+    line: 49
+    what: '"Graduation criteria is": criteria is plural'
+    verdict: missed
+    note: "no rule reads this shape yet: subject and verb"
   - rule: agentless-passive
     line: 53
     text: created in [kubernetes/website], for pub
@@ -27,11 +32,22 @@ findings:
     message: No link uses the definition "kubernetes/kubernetes"
     verdict: correct
     note: no [kubernetes/kubernetes] reference anywhere in the text; the KEP template's definition left in
+  - rule: agreement-slip
+    line: 64
+    what: '"in ad hoc manner" without "an"'
+    verdict: missed
+    needs: reading
+    note: whether a noun needs an article takes reading
   - rule: max-sentence-length
     line: 75
     text: As a result, SIG Release received severa
     message: This sentence runs 49 words (limit 45)
     verdict: correct
+  - rule: agreement-slip
+    line: 78
+    what: '"need to be able plan ahead" without "to"'
+    verdict: missed
+    note: "no rule reads this shape yet: able before a base verb"
   - rule: oxford-comma-consistency
     line: 87
     text: Going
@@ -49,6 +65,12 @@ findings:
     message: This sentence is passive ("written") but never says who did it
     verdict: false-positive
     note: written is an adjective before policy, not a passive
+  - rule: agreement-slip
+    line: 112
+    what: '"is written, lightweight policy" without "a"'
+    verdict: missed
+    needs: reading
+    note: whether a noun needs an article takes reading
   - rule: agentless-passive
     line: 114
     text: scheduled.
@@ -133,6 +155,12 @@ findings:
     message: '"Sechedule" is not in the dictionary; did you mean "Schedule"?'
     verdict: correct
     note: '"Sechedule" is a misspelling of "Schedule"; found by chaffjs 0.53.0'
+  - rule: known-misspelling
+    line: 237
+    what: '"Probable KubeCon EU Break" where the other rows write "Probably KubeCon" (241, 264, 266)'
+    verdict: missed
+    needs: reading
+    note: both are words; only the other rows show which was meant
   - rule: orthographic-variant
     line: 256
     text: Kubecon Break (Oct 12-15) |
@@ -144,16 +172,49 @@ findings:
     message: '"Sechedule" is not in the dictionary; did you mean "Schedule"?'
     verdict: correct
     note: '"Sechedule" is a misspelling of "Schedule"; found by chaffjs 0.53.0'
+  - rule: unbalanced-bracket
+    line: 266
+    what: '"(August 22" in a table cell is never closed'
+    verdict: missed
+    note: table cells are not read
+  - rule: table-row-overflow
+    line: 267
+    what: the row ends after three cells; the table has four columns
+    verdict: missed
+    note: the rule reads rows with too many cells, not too few
+  - rule: agreement-slip
+    line: 289
+    what: '"The technical aspects—for example, the release automation—reflects": plural subject, singular verb'
+    verdict: missed
+    note: "no rule reads this shape yet: subject and verb"
   - rule: hyphen-as-dash
     line: 295
     text: " - only 3 releases per year will relax t"
     message: '"-" stands in for a dash'
     verdict: correct
+  - rule: agreement-slip
+    line: 307
+    what: '"room for maintaining their mental health, prepare for events … or work on": -ing, then base verbs'
+    verdict: missed
+    needs: reading
+    note: a broken parallel, seen only by reading the sentence
+  - rule: agreement-slip
+    line: 312
+    what: '"to push contributors in doing more": "in" for "into"'
+    verdict: missed
+    needs: reading
+    note: the preposition a verb takes needs reading
   - rule: contraction-consistency
     line: 332
     text: It's the responsibility of SIG Release,
     message: "\"it's\" is written \"it is\" elsewhere in the document"
     verdict: correct
+  - rule: agreement-slip
+    line: 339
+    what: '"assumes that the same periods for Code and Test Freeze." has no verb in the clause'
+    verdict: missed
+    needs: reading
+    note: seen only by reading the sentence
   - rule: undefined-acronym
     line: 341
     text: CI signal role. If we speak
@@ -179,6 +240,11 @@ findings:
     text: At the start of the Kubernetes 1.21 rele
     message: This sentence runs 61 words (limit 45)
     verdict: correct
+  - rule: agreement-slip
+    line: 368
+    what: '"Some downstream projects, such as Helm have already begun": the aside opened by a comma is never closed'
+    verdict: missed
+    note: no rule reads this shape yet
   - rule: agentless-passive
     line: 374
     text: sent to the [k/dev](https://groups.googl
@@ -206,6 +272,16 @@ findings:
     text: https://kubernetes.io/blog/ that fully e
     message: The URL "https://kubernetes.io/blog/" is written bare (52 worded links in this document)
     verdict: correct
+  - rule: agreement-slip
+    line: 378
+    what: '"A tweet … will sent": a participle after will'
+    verdict: missed
+    note: "no rule reads this shape yet: modal and verb form"
+  - rule: agreement-slip
+    line: 385
+    what: '"a 3-phase features" (the article is on line 384)'
+    verdict: missed
+    note: a number and noun joined by a hyphen between the article and the noun stop the rule
   - rule: doubled-word
     line: 406
     text: of ~15 weeks.

@@ -113,3 +113,8 @@ findings:
     text: In their discussions of monetary policy
     message: '"members agreed that" appears 7 times (limit 5)'
     verdict: correct
+  - rule: agreement-slip
+    line: 206
+    what: '"the unemployment rate had showed": had takes shown'
+    verdict: missed
+    note: "no rule reads this shape yet: have and verb form"

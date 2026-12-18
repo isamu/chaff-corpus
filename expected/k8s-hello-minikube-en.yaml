@@ -1,6 +1,12 @@
 id: k8s-hello-minikube-en
 chaff: 0.36.0
 findings:
+  - rule: agreement-slip
+    line: 43
+    what: '"control plane Nodes are typically isolated from worker Node"'
+    verdict: missed
+    needs: reading
+    note: whether one or many is meant takes reading
   - rule: title-case-consistency
     line: 65
     text: ""
@@ -13,3 +19,8 @@ findings:
     message: '"add-on" here, where the document usually writes "addon" (1 of 3)'
     verdict: correct
     note: 「add-on」 in prose where the page writes addon(s) elsewhere
+  - rule: name-variant
+    line: 354
+    what: '"the Minikube cluster" for "minikube cluster" everywhere else (also 360)'
+    verdict: missed
+    note: the case of a name's first letter is not compared

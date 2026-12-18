@@ -6,6 +6,11 @@ findings:
     text: Backend Engineers at GitLab work on our
     message: The first sentence repeats the heading "Backend Engineering Roles at GitLab"
     verdict: unjudged
+  - rule: agreement-slip
+    line: 10
+    what: '"both the open source version of GitLab, the enterprise editions, and the GitLab.com service": both before three things'
+    verdict: missed
+    note: no rule reads this shape yet
   - rule: agentless-passive
     line: 68
     text: expected to have **significant** profess
@@ -27,6 +32,11 @@ findings:
     text: defined as being
     message: This sentence is passive ("defined") but never says who did it
     verdict: unjudged
+  - rule: agreement-slip
+    line: 85
+    what: '"Ruby and, Ruby on Rails": a comma after and, between two names'
+    verdict: missed
+    note: no rule reads this shape yet
   - rule: undefined-acronym
     line: 92
     text: MR Review Time (OMRT)](/handbook/enginee
@@ -55,6 +65,11 @@ findings:
     verdict: false-positive
     needs: reading
     note: the company hiring invites the candidates
+  - rule: orthographic-variant
+    line: 165
+    what: '"a 30 minute screening call" without its hyphen (also 166, 167 and 168)'
+    verdict: missed
+    note: "no rule reads this shape yet: a number and a unit before a noun"
   - rule: agentless-passive
     line: 166
     text: invited to schedule a 90 minute technica
@@ -111,11 +126,22 @@ findings:
     message: '"OSI" is used without an expansion (13 such acronyms)'
     verdict: correct
     note: OSI is never tied to its full name in the document
+  - rule: agreement-slip
+    line: 253
+    what: '"all levels of OSI network model" without "the"'
+    verdict: missed
+    needs: reading
+    note: whether a noun needs an article takes reading
   - rule: redundant-expression
     line: 263
     text: Develop security components from proposa
     message: '"end result" says the same thing twice'
     verdict: correct
+  - rule: list-item-form-mix
+    line: 264
+    what: '"Integrating" among "Develop", "Complete" and "Manage" (also 279)'
+    verdict: missed
+    note: the rule counts an -ing word as neither form
   - rule: heading-echo
     line: 268
     text: Focus on security features for GitLab. T
@@ -142,16 +168,43 @@ findings:
     text: written in Rails and Go.
     message: This sentence is passive ("written") but never says who did it
     verdict: unjudged
+  - rule: agreement-slip
+    line: 338
+    what: '"a few million of CI/CD jobs": no "of" after a few million'
+    verdict: missed
+    note: no rule reads this shape yet
   - rule: agentless-passive
     line: 339
     text: interlaced with a number of teams across
     message: This sentence is passive ("interlaced") but never says who did it
     verdict: unjudged
+  - rule: missing-space-after-comma
+    line: 351
+    what: '"ex.:by allowing" with no space after the colon (also 352)'
+    verdict: missed
+    note: the rule reads commas only
+  - rule: agreement-slip
+    line: 354
+    what: '"with infrastructure team" and "talk about plan for the work" without "the"'
+    verdict: missed
+    needs: reading
+    note: whether a noun needs an article takes reading
   - rule: agentless-passive
     line: 409
     text: validated.
     message: This sentence is passive ("validated") but never says who did it
     verdict: unjudged
+  - rule: agreement-slip
+    line: 409
+    what: '"Setting standards that changes are not affecting memory utilization": the clause has no grammatical link to standards'
+    verdict: missed
+    needs: reading
+    note: seen only by reading the sentence
+  - rule: agreement-slip
+    line: 421
+    what: '"some of the following qualifications, may not": a comma between subject and verb'
+    verdict: missed
+    note: no rule reads this shape yet
   - rule: undefined-acronym
     line: 426
     text: OOP languages (e.g. Python, C++, Java, C
@@ -212,16 +265,39 @@ findings:
     text: Golang experience required
     message: '"Golang" is written "GoLang" elsewhere in the document (case, width or punctuation)'
     verdict: correct
+  - rule: agreement-slip
+    line: 553
+    what: '"Delivery specialist is an engineer" without an article'
+    verdict: missed
+    needs: reading
+    note: whether a noun needs an article takes reading
   - rule: spelling-consistency
     line: 573
     text: optimising GitLab.com
     message: '"optimising" here, where the document usually spells it "optimizing" (4 of 23)'
     verdict: correct
+  - rule: agreement-slip
+    line: 585
+    what: '"Candidate should ideally be" without an article'
+    verdict: missed
+    needs: reading
+    note: whether a noun needs an article takes reading
+  - rule: list-item-form-mix
+    line: 590
+    what: '"Have working knowledge" among items that describe the person ("Methodical when …", "Experienced in …")'
+    verdict: missed
+    note: the minority item opens with a verb, the others with an adjective
   - rule: agentless-passive
     line: 594
     text: expected in Ruby and the ability to cont
     message: This sentence is passive ("expected") but never says who did it
     verdict: unjudged
+  - rule: agreement-slip
+    line: 595
+    what: '"Knowledge of profiling, and performance testing": a comma inside a pair'
+    verdict: missed
+    needs: reading
+    note: whether the comma splits a pair or two clauses takes reading
   - rule: spelling-consistency
     line: 596
     text: optimisation mechanisms.
@@ -243,3 +319,8 @@ findings:
     message: '"-" stands in for a dash'
     verdict: correct
     note: a spaced hyphen standing in for a dash
+  - rule: list-item-form-mix
+    line: 611
+    what: '"Building" before "Improve and implement"'
+    verdict: missed
+    note: the rule counts an -ing word as neither form

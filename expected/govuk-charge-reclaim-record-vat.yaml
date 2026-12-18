@@ -18,17 +18,32 @@ findings:
     text: 3 rates of VAT (standard, reduced and ze
     message: '"3" here, where the document usually writes numbers below ten like "two" (1 of 3)'
     verdict: correct
+  - rule: agreement-slip
+    line: 32
+    what: '"if the circumstances of the sale meets certain rules"'
+    verdict: missed
+    note: "no rule reads this shape yet: subject and verb"
   - rule: hyphen-as-dash
     line: 50
     text: " - you can check if the VAT number is va"
     message: '"-" stands in for a dash'
     verdict: correct
     note: a spaced hyphen standing in for a dash
+  - rule: orthographic-variant
+    line: 50
+    what: '"a VAT registered EU business" where lines 3 and 5 write "VAT-registered"'
+    verdict: missed
+    note: two uses each, so there is no minority
   - rule: quote-style-consistency
     line: 110
     text: "'re moving goods permanently from:"
     message: Quote marks are written two ways in this document (9 curly, 6 straight)
     verdict: unjudged
+  - rule: empty-section
+    line: 115
+    what: '"What you need to do is different if you are:" is followed by a heading, and no case is listed'
+    verdict: missed
+    note: a lead-in with nothing after it is not read
   - rule: numbering-gap
     line: 121
     text: "### 3 Get your business ready to export"
