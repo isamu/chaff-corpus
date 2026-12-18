@@ -61,12 +61,6 @@ findings:
     text: The government's announcement that, by r
     message: This sentence runs 93 words (limit 60)
     verdict: unjudged
-  - rule: max-ten
-    line: 31
-    text: The government's announcement that, by r
-    message: 9 commas in one sentence (limit 6)
-    verdict: false-positive
-    note: most counted commas stand inside a quotation marked with straight single quotes, which is not read as a quotation
   - rule: sentence-spacing-consistency
     line: 31
     text: "  The case is not one where a subsequent"

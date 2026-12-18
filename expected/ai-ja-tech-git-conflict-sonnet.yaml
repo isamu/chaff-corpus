@@ -13,11 +13,17 @@ findings:
     message: 箇条書き 2 個のうち 2 個が 3 項目です（70% まで）
     verdict: false-positive
     note: "only two lists: the three ways to settle a conflict are the real three, and the prevention tips are one list; two lists are too few to show a habit"
+  - rule: ai-generated-composite
+    line: 64
+    text: 最初のうちは先輩に画面を見てもらいながら、一度経験してみてください。
+    message: 生成文の特徴が 2 種、同じ文書にそろっています（2 種から）。3 項目の箇条書きばかり、結びで励ます・請け合う文が重なる
+    verdict: unjudged
   - rule: closing-exhortation
     line: 64
-    what: 結びで「コンフリクトは失敗ではなく、チーム開発では日常の一部です」と請け合い、「一度経験してみてください」と励ます
-    verdict: missed
-    note: the closing reassures and cheers the reader on; the rule did not count it
+    text: 最初のうちは先輩に画面を見てもらいながら、一度経験してみてください。
+    message: 文書の最後の段落を、読み手を励ます文（「経験してみてください」）で結んでいます
+    verdict: correct
+    note: the closing reassures and cheers the reader on; the rule did not count it; found by chaffjs 1.5.2
   - rule: unprompted-denial
     line: 64
     what: 誰も言っていない前提の否定が二つ：「怖いものではありません」（3行目）と「失敗ではなく」（64行目）
