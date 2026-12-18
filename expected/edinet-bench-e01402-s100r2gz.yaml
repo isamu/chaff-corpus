@@ -363,12 +363,14 @@ findings:
     line: 25
     text: 対応策として、当社グループはすべての役員、従業員等に対し、情報の取扱いに関する管
     message: 「は」で出した主題から述語まで 82 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 25
     text: 対応策として、当社グループはニアライン向けデータストレージに関する技術動向につい
     message: 「は」で出した主題から述語まで 105 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: bracket-width-consistency
     line: 29
     text: (トンネル磁気抵抗効果)ICチップを搭載した磁気式電流センサーをラインナップに加
@@ -393,7 +395,8 @@ findings:
     line: 29
     text: のファイバーの商用化の拡大による調芯機能を有した製品の需要増加が見込まれており、
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: orthographic-variant
     line: 29
     text: さらにワイヤー加工技術の開発を進めると共に、より信頼性向上が図れる新規材料開発を
@@ -560,7 +563,8 @@ findings:
     line: 41
     text: の設備の新設のセグメント別計画は、次のとおりであります。(1) 重要な設備の新設
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: max-kanji-continuous
     line: 49
     text: ②【発行済株式】種類事業年度末現在発行数（株）（2023年３月31日）提出日現在
@@ -639,7 +643,8 @@ findings:
     line: 77
     text: の年２回の剰余金の配当を行なうことを基本方針としております。これらの剰余金の配当
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: orthographic-variant
     line: 77
     text: 参ります。当社は、中間配当と期末配当の年２回の剰余金の配当を行なうことを基本方針
@@ -666,7 +671,8 @@ findings:
     line: 93
     text: 当社は、金融商品取引法第193条の２第１項の規定に基づき、連結会計年度（2022
     message: 「は」で出した主題から述語まで 128 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: bracket-width-consistency
     line: 101
     text: (2022年３月31日)当連結会計年度(2023年３月31日)負債の部  流動負
@@ -788,7 +794,8 @@ findings:
     line: 121
     text: の平均残存勤務期間以内の一定の年数（15年）による定額法により按分した額をそれぞ
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: orthographic-variant
     line: 121
     text: または検収時点で収益を認識しております。ただし、製品の国内の販売については、出荷
@@ -842,7 +849,8 @@ findings:
     line: 121
     text: ４．会計方針に関する事項(1) 重要な資産の評価基準及び評価方法① 有価証券　そ
     message: 「は」で出した主題から述語まで 233 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the first は is inside a note in brackets (評価差額は…処理し、), whose predicate follows at once; the sentence outside the brackets is another
   - rule: max-sentence-length
     line: 125
     text: １．連結の範囲に関する事項連結子会社の数　11社連結子会社の名称サンコールエンジ

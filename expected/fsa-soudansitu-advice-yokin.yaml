@@ -11,7 +11,9 @@ findings:
     line: 31
     text: のない外国の銀行の預金口座を開設したり、預金をしたりするには、「外国銀行代理銀行
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: one の marks the subject of a short clause before the chain, which holds two; the same shape is judged correct elsewhere, so only reading decides it
   - rule: orthographic-variant
     line: 38
     text: 手続きに時間を要した。どうにかならないでしょうか。
@@ -94,7 +96,9 @@ findings:
     line: 134
     text: 投資信託は預金とは異なり元本が保証されておらず、投資対象（国内株式、国内債券、外
     message: 「は」で出した主題から述語まで 123 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (生じるので、); the rest is the writer's advice; form cannot tell whether a topic runs on past a reason clause
   - rule: heading-numbering-mix
     line: 137
     text: "## 5.-3  外貨定期預金に関する相談等"

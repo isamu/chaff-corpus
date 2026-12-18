@@ -15,7 +15,8 @@ findings:
     line: 4
     text: 特に休業日明けの時期は、子供たちが暑さや運動等に体が慣れていない場合があり、熱中
     message: 「は」で出した主題から述語まで 101 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (考えられますので、); the rest is the writer's request; a polite reason before a request ends the topic's clause
   - rule: vague-word-density
     line: 4
     text: 特に休業日明けの時期は、子供たちが暑さや運動等に体が慣れていない場合があり、熱中
@@ -71,7 +72,8 @@ findings:
     line: 41
     text: ・　休業日明け等の子供たちの体がまだ暑さや学校における様々な活動等に慣れていない
     message: 「は」で出した主題から述語まで 95 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: vague-word-density
     line: 41
     text: ・　休業日明け等の子供たちの体がまだ暑さや学校における様々な活動等に慣れていない
@@ -147,7 +149,8 @@ findings:
     line: 69
     text: ・　運動するときはその前後も含めて適切に水分を補給し休憩をとること、汗をかく際に
     message: 「は」で出した主題から述語まで 133 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: vague-word-density
     line: 69
     text: ・　運動するときはその前後も含めて適切に水分を補給し休憩をとること、汗をかく際に
@@ -192,4 +195,5 @@ findings:
     line: 90
     text: 追補版は、気候変動適応法等の一部を改正する法律の施行による制度の概要や最近の事故
     message: 「は」で出した主題から述語まで 117 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit

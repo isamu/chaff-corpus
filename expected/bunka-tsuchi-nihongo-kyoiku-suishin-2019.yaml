@@ -126,7 +126,8 @@ findings:
     line: 83
     text: の関係者相互間の連携の強化その他必要な体制の整備に努めるものとすること。
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: nominalization
     line: 83
     text: 支援を行う団体等の関係者相互間の連携の強化その他必要な体制の整備に努めるものとす
@@ -146,7 +147,8 @@ findings:
     line: 83
     text: "[1]国及び地方公共団体は，国内における日本語教育が適切に行われるよう，関係省庁"
     message: 「は」で出した主題から述語まで 203 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 84
     text: "[2]国は，海外における日本語教育が持続的かつ適切に行われるよう，独立行政法人国"
@@ -222,7 +224,9 @@ findings:
     line: 121
     text: の指導等の充実その他の日本語教育の充実を図るため，これらの指導等の充実を可能とす
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: その他の joins two phrases side by side, neither of which holds a chain; the same shape is judged correct elsewhere, so only reading decides it
   - rule: nominalization
     line: 121
     text: 支援を行う者をいう。）の配置に係る制度の整備，教員等の養成及び研修の充実，就学の
@@ -262,7 +266,8 @@ findings:
     line: 126
     text: ア国は，大学及び大学院に在学する外国人留学生等であって日本語を理解し，使用する能
     message: 「は」で出した主題から述語まで 142 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 127
     text: イ国は，外国人留学生等（大学及び大学院に在学する者を除く。）であって日本語能力を
@@ -358,7 +363,8 @@ findings:
     line: 151
     text: ア国は，海外における日本語教育が外国人等の我が国に対する理解と関心の増進，我が国
     message: 「は」で出した主題から述語まで 236 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 152
     text: イ国は，外国人等であって我が国への留学を希望するものが我が国の大学等で教育を受け
@@ -388,7 +394,8 @@ findings:
     line: 162
     text: の機会の確保の促進その他の必要な施策を講ずるものとすること。
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: nominalization
     line: 162
     text: 教育を行う機関における日本語教育の水準の維持向上を図るため，日本語教育を行う機関
@@ -454,7 +461,8 @@ findings:
     line: 185
     text: 国は，外国人等が日本語教育に関して必要な情報を得られるよう，外国人等のために日本
     message: 「は」で出した主題から述語まで 124 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 189
     text: 地方公共団体は，3（（2）を除く。）の国の施策を勘案し，その地方公共団体の地域の
@@ -510,7 +518,9 @@ findings:
     line: 200
     text: の基本的な方針その他の日本語教育の推進に関する重要事項を調査審議させるため，条例
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: その他の joins two phrases side by side, neither of which holds a chain; the same shape is judged correct elsewhere, so only reading decides it
   - rule: max-sentence-length
     line: 210
     text: 国は，次に掲げる事項その他日本語教育を行う機関であって日本語教育の水準の維持向上

@@ -27,7 +27,8 @@ findings:
     line: 11
     text: 日本国内でも2016年にはSAT大正蔵図像DBがIIIFを全面採用し、東京大学人
     message: 「は」で出した主題から述語まで 88 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the time the topic sets frames the one clause that follows, and that clause's predicate is past the limit
   - rule: undefined-acronym
     line: 11
     text: DBがIIIFを全面採用し、東京大学人文情報学拠点が日本から初めてIIIFコンソ
@@ -42,7 +43,8 @@ findings:
     line: 17
     text: 当時はまだIIIFの開発コミュニティもそれほど大きくなかったこともあり、リリース
     message: 「は」で出した主題から述語まで 92 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 19
     text: これらはいずれも、筆者がIIIFコミュニティに参加し始めた2016年5月頃にはす
@@ -64,7 +66,8 @@ findings:
     line: 23
     text: IIIF Image APIは、ウェブサイトに対して画像を取得するリクエストを送
     message: 「は」で出した主題から述語まで 111 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 25
     text: 要求フォーマットは、JPEGやPNG、Pyramid TIFFやJPEG2000
@@ -116,7 +119,8 @@ findings:
     line: 29
     text: 一方、IIIF Presentation APIは、たとえば、1冊の写本に含まれ
     message: 「は」で出した主題から述語まで 132 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: undefined-acronym
     line: 31
     text: JSON-LD形式で記述して、そのファイルをウェブサーバに置いておくだけでよく、

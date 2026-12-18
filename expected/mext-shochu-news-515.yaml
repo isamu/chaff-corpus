@@ -26,7 +26,8 @@ findings:
     line: 32
     text: 今月号は、2月号に引き続き 学習指導要領実施状況調査結果を踏まえた学習指導の改善
     message: 「は」で出した主題から述語まで 96 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: unbalanced-bracket
     line: 32
     text: 」をテーマに特集1を掲載しており、生活科、特別の教科 道徳、外国語活動、総合的な
@@ -46,7 +47,9 @@ findings:
     line: 58
     text: 特集は「コミュニティ・スクールを活用した教育活動の展開」
     message: 「は」で出した主題から述語まで 86 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic's predicate is the quoted title right after it; another sentence is run into the same line; the title alone cannot show where its sentence ends
   - rule: orthographic-variant
     line: 75
     text: 是非御活用ください。

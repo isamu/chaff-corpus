@@ -20,7 +20,8 @@ findings:
     line: 39
     text: 大阪市教育委員会は、教員免許を取得している方（取得見込みの方を含む）で、学校で講
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: orthographic-variant
     line: 41
     text: または教職経験はあるがしばらく教職を離れている方
@@ -62,7 +63,8 @@ findings:
     line: 58
     text: の教員免許状の取り扱いの詳細につきましては文部科学省ホームページや大阪府ホームペ
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: orthographic-variant
     line: 79
     text: または高等学校の免許状をお持ちで小学校の講師として勤務を希望する方も登録可能です

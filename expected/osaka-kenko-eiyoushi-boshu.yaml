@@ -86,7 +86,9 @@ findings:
     line: 182
     text: 「採用候補者名簿」の登載は令和9年4月1日までとなり、採用決定者の採用辞退や退職
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (4月1日までとなり、); the rest says what the writer does; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: agentless-passive
     line: 188
     text: れます。

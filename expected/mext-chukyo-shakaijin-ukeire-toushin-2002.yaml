@@ -81,7 +81,8 @@ findings:
     line: 41
     text: の促進のための当面の具体的な改革方策について成案を得たので，以下のとおり提言を行
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: no-doubled-joshi
     line: 41
     text: の受入れ促進のための各般の施策を踏まえ調査検討を行い，その一層の促進のための当面
@@ -198,7 +199,8 @@ findings:
     line: 59
     text: 当該学生は，職業等との兼ね合いにより，通常の修業年限在学する学生よりも1年間又は
     message: 「は」で出した主題から述語まで 164 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: vague-word-density
     line: 63
     text: 人々の多様な学習需要に対応し，高等教育機関における学習機会をできるだけ拡大する観
@@ -242,7 +244,8 @@ findings:
     line: 73
     text: 大学等は，本来，学生が計画的に履修を行い学位等の取得を目指す場であることにかんが
     message: 「は」で出した主題から述語まで 113 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate within a clause made a noun (目指す場であることにかんがみれば，); a new topic takes the rest
   - rule: max-paragraph-length
     line: 74
     text: また，長期履修学生の年間修得単位数については，より柔軟に履修できるようにする観点
@@ -309,7 +312,8 @@ findings:
     line: 79
     text: の算定上の収容定員の取扱いについては，長期履修学生は正規の学生として受け入れる以
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: vague-word-density
     line: 79
     text: 設置基準の適用上や私学助成の算定上の収容定員の取扱いについては，長期履修学生は正
@@ -510,7 +514,8 @@ findings:
     line: 106
     text: 専門大学院における研究指導は，「特定の課題についての研究の成果」の作成・実行の各
     message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (考えられ，); a new subject (努めることが) takes the rest
   - rule: vague-word-density
     line: 106
     text: 専門大学院における研究指導は，「特定の課題についての研究の成果」の作成・実行の各
@@ -594,7 +599,8 @@ findings:
     line: 114
     text: の設定の仕方の工夫，一定の職業経験等の成果を生かした特定課題についての研究成果の
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: nominalization
     line: 114
     text: 工夫を行うことにより，実質的に2年制と同等の教育研究を行うことが可能であり，修士
@@ -650,7 +656,8 @@ findings:
     line: 120
     text: の大学全体の運営の在り方を工夫していくことも必要になると考えられる。
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: agentless-passive
     line: 125
     text: れている。
@@ -668,7 +675,8 @@ findings:
     line: 125
     text: 通信制大学院は，このような学習需要に，より適切にこたえていくために，授業による比
     message: 「は」で出した主題から述語まで 124 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: vague-word-density
     line: 125
     text: 通信制大学院は，このような学習需要に，より適切にこたえていくために，授業による比

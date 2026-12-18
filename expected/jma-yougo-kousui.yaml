@@ -38,7 +38,8 @@ findings:
     line: 283
     text: の過去の気象データ検索の天気概況については、該当期間に30ｍｍ以上の雨の場合に記
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: bracket-width-consistency
     line: 303
     text: (雪)
@@ -85,7 +86,8 @@ findings:
     line: 547
     text: の過去の気象データ検索の天気概況については、該当期間に北海道内の気象官署と青森、
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: fullwidth-alnum-consistency
     line: 621
     text: １０ｍｍ以上の日数を「雨日数」としている。
@@ -96,7 +98,8 @@ findings:
     line: 646
     text: の正の値の合計を「降雪の深さ」として用いる。
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: bracket-width-consistency
     line: 668
     text: (観測を行う場所)の地面の半ば以上を雪が覆う現象。「積雪なし」とは、露場の地面に

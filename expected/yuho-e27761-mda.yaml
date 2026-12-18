@@ -48,7 +48,8 @@ findings:
     line: 1
     text: これは、主に短期借入金の純減額１億20百万円（前事業年度は20億円）、長期借入金
     message: 「は」で出した主題から述語まで 109 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 1
     text: これは、主に税引前当期純利益36億53百万円（前事業年度は27億43百万円）、減
@@ -59,12 +60,14 @@ findings:
     line: 1
     text: これは、売上高が増加した一方で、原材料価格の高騰により売上原価19億81百万円（
     message: 「は」で出した主題から述語まで 162 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 1
     text: 以上の結果、当事業年度における売上高は169億７百万円（前事業年度は145億７百
     message: 「は」で出した主題から述語まで 120 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic's figure follows at once, and parallel topics (営業利益は、経常利益は) take the rest
   - rule: topic-predicate-distance
     line: 1
     text: 当社は、原則として、飲食部門に係る食材仕入費、店舗運営に係る人件費及び地代家賃等

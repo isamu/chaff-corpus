@@ -28,7 +28,8 @@ findings:
     line: 19
     text: これらは、佐藤も指摘するように、中央政府もまだまだ脆弱で、地域においては近世以来
     message: 「は」で出した主題から述語まで 89 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-kanji-continuous
     line: 21
     text: 例えば北海道では、「最近5年間出入船舶輸出入貨物噸数価額」の調査に際し、突然かつ
@@ -39,7 +40,8 @@ findings:
     line: 21
     text: の要のはずの海運の状況を直接把握するために作成される港湾統計が、1920（大正9
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: repeated-conjunction
     line: 21
     text: しかし、近代化の要のはずの海運の状況を直接把握するために作成される港湾統計が、1
@@ -85,7 +87,8 @@ findings:
     line: 37
     text: の敗戦時の統計操作の挿話と京都府の「真実数」をなぜ我々は認識し得ているのか。これ
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: comparative-without-baseline
     line: 47
     text: より深い課題解決支援サービスやオープンデータの提供につながることが期待される。そ

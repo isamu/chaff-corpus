@@ -20,7 +20,9 @@ findings:
     line: 36
     text: 個人サーバーや村サーバーは所謂小規模コミュニティであるため、自ずから見知った人間
     message: 「は」で出した主題から述語まで 83 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (コミュニティであるため、); a new subject (モデレーション活動も) takes the rest; form cannot tell whether a topic runs on past a reason clause
   - rule: max-sentence-length
     line: 45
     text: 利用規約が存在することによって得られるメリットは、不特定多数の人間に対して一律か
@@ -30,7 +32,8 @@ findings:
     line: 45
     text: 利用規約が存在することによって得られるメリットは、不特定多数の人間に対して一律か
     message: 「は」で出した主題から述語まで 174 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic's own first predicate is itself past the limit
   - rule: no-mixed-desumasu
     line: 49
     text: ・規模に問わず不特定多数の利用者が登録する。
@@ -66,7 +69,9 @@ findings:
     line: 75
     text: また、そういった面でのトラブルは法的紛争に発展しやすい点からも、自身がどのように
     message: 「は」で出した主題から述語まで 89 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic is said within a phrase of reason (発展しやすい点からも、); the rest has a subject of its own; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: orthographic-variant
     line: 96
     text: 物になるでしょう。

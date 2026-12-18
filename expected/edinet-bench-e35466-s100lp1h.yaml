@@ -123,7 +123,8 @@ findings:
     line: 9
     text: の利活用のための分析ツールの提案といった経営戦略に直結するソリューションをワンス
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: repeated-sentence-ending
     line: 9
     text: インフラソリューションサービスは、特定の業種に偏ることなく、設計、構築に力を入れ
@@ -252,7 +253,9 @@ findings:
     line: 21
     text: の事業分野の更なる強化ITサービスの多様化とサービスの低価格化で、ますます競争が
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a run-in item heading joined to the following sentence (one-line extraction) adds its の to the count; the characters cannot delimit a run-in item heading, so only reading decides it
   - rule: orthographic-variant
     line: 21
     text: さらには日本を代表する企業となるため、社員一人ひとりが率先して経営を考えます。一
@@ -348,7 +351,9 @@ findings:
     line: 25
     text: のアクセス証跡の記録等各種の情報セキュリティ対策を講じ個人情報を含む重要な情報資
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 等 ends one phrase and a new one starts with no comma between; neither holds a chain; whether 等 ends a phrase takes reading
   - rule: repeated-sentence-ending
     line: 25
     text: 当社グループが提供するシステムソリューションサービスは、景気の影響を受けやすい傾
@@ -684,7 +689,8 @@ findings:
     line: 121
     text: の平均残存勤務期間以内の一定の年数（６年）による定額法により費用処理しております
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: repeated-sentence-ending
     line: 121
     text: ３．連結子会社の事業年度等に関する事項連結子会社の事業年度の末日は、連結決算日と
