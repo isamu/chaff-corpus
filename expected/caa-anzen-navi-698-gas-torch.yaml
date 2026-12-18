@@ -23,7 +23,9 @@ findings:
     line: 34
     text: れ、マークが表示されていない製品の販売が禁止されています。購入する際には、「◇(
     message: この文は「表示され 禁止され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 規制の内容を言う文で、禁じているのは前の文の規制
   - rule: max-sentence-length
     line: 34
     text: 国の定める安全に関する基準を満たしたガストーチには下記の「◇(菱形)PSLPGマ

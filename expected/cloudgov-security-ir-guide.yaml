@@ -82,7 +82,9 @@ findings:
     line: 132
     text: used for most asynchronous communication
     message: This sentence is passive ("used") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: an instruction to the responders the guide addresses
   - rule: undefined-acronym
     line: 145
     text: DM'ing people in Slack. The response tea
@@ -127,7 +129,9 @@ findings:
     line: 195
     text: performed.
     message: This sentence is passive ("performed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: until forensics can be performed states a time limit for the responder addressed
   - rule: contraction-consistency
     line: 197
     text: For example, if there's a
@@ -167,7 +171,9 @@ findings:
     line: 228
     text: sent to Slack, to GSA-IT, US-CERT, and [
     message: This sentence is passive ("sent") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence before names the incident commander, who sends the reports
   - rule: undefined-acronym
     line: 228
     text: GSA-IT, US-CERT, and [FedRAMP ISSO (JAB
@@ -222,7 +228,9 @@ findings:
     line: 280
     text: sent approximately twice a day.
     message: This sentence is passive ("sent") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the guide names the incident commander as the sender of the reports
   - rule: agentless-passive
     line: 294
     text: sent approximately daily.

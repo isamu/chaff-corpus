@@ -47,7 +47,8 @@ findings:
     line: 47
     text: designed to be different. The creation o
     message: This sentence is passive ("designed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: is designed to states the purpose of the roadmap
   - rule: agentless-passive
     line: 47
     text: developed with government’s most senior
@@ -92,7 +93,9 @@ findings:
     line: 89
     text: implemented. The latter will further imp
     message: This sentence is passive ("implemented") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the service the sentence is about implements its own checks
   - rule: hyphen-as-dash
     line: 89
     text: " - including those without a passport or"
@@ -163,7 +166,9 @@ findings:
     line: 148
     text: recognised in the private sector as the
     message: This sentence is passive ("recognised") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: recognised in the private sector says who recognises it
   - rule: agentless-passive
     line: 157
     text: detailed in the specific missions that a
@@ -240,7 +245,8 @@ findings:
     line: 254
     text: translated into quantifiable, department
     message: This sentence is passive ("translated measured") but never says who did it
-    verdict: unjudged
+    verdict: correct
+    note: commitments are being translated into targets for each department, without saying who sets the targets; a reader holding departments to them needs to know
   - rule: agentless-passive
     line: 270
     text: chosen based on importance, frequency of

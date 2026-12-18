@@ -22,7 +22,8 @@ findings:
     line: 17
     text: れ、我が国は、まさに社会機能を維持できるかどうかの瀬戸際と呼ぶべき状況に置かれて
     message: この文は「予想され 置かれ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 人口の予測と、国が置かれた状況を言う
   - rule: agentless-passive
     line: 18
     text: れています。
@@ -61,7 +62,9 @@ findings:
     line: 23
     text: れ、低所得者世帯の進学率が着実に上昇しつつあります。加えて、2023年5月のG7
     message: この文は「導入され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 国の制度の導入を背景として言う。誰が導入したかは自明
   - rule: agentless-passive
     line: 24
     text: られています。そして、このような人材の育成が、ひいては個人及び社会のウェルビーイ
@@ -71,7 +74,9 @@ findings:
     line: 24
     text: られます。とりわけ、今後の複雑に変化する社会においては、基礎的で普遍的な知識・理
     message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、役割を果たす側（高等教育機関）が書いてある
   - rule: teki-overuse
     line: 24
     text: とりわけ、今後の複雑に変化する社会においては、基礎的で普遍的な知識・理解と汎用的
@@ -164,7 +169,9 @@ findings:
     line: 41
     text: れています。私立大学については、学部学生の約8割の教育を担い、「建学の精神」に基
     message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に担い手が書いてあり、期待するのは書き手の審議会
   - rule: repeated-sentence-ending
     line: 41
     text: 国立大学については、世界最高水準の教育研究の先導、知の多様性・イノベーションの源

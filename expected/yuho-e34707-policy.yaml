@@ -5,12 +5,16 @@ findings:
     line: 1
     text: られ、社会課題解決の取り組みにおいて企業が果たす役割がますます重要となっておりま
     message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 社会一般の要請を言う
   - rule: agentless-passive
     line: 1
     text: れます。ただし、世界的な金融引締めや不透明な国際情勢等を背景とした海外景気の下振
     message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の会社の景気の見方を言う
   - rule: bracket-width-consistency
     line: 1
     text: (1）経営方針当社グループは、これまで中古マンションを取り巻くお客様のニーズにい

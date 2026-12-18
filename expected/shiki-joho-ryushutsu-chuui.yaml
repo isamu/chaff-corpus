@@ -12,7 +12,9 @@ findings:
     line: 30
     text: れていますか
     message: この文は「管理され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 読み手への点検の問いかけで、管理するのは読み手
   - rule: bracket-width-consistency
     line: 46
     text: (代表)

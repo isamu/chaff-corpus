@@ -16,9 +16,13 @@ findings:
     line: 19
     text: disrupted, so are the businesses and com
     message: This sentence is passive ("disrupted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "whenever infrastructure is disrupted: a general condition, whatever the cause"
   - rule: agentless-passive
     line: 37
     text: reviewed and drilled on an annual basis
     message: This sentence is passive ("reviewed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: advice to the organizations the list addresses; they review their own plans

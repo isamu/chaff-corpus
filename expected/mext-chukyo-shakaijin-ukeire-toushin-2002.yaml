@@ -74,7 +74,9 @@ findings:
     line: 41
     text: れ，これらの人々に多様で柔軟な学習機会を提供していくことが求められている。このた
     message: この文は「開かれ 求められ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、開く側・求められる側（大学等）が書いてある
   - rule: no-doubled-joshi
     line: 41
     text: の促進のための当面の具体的な改革方策について成案を得たので，以下のとおり提言を行
@@ -222,7 +224,9 @@ findings:
     line: 66
     text: れる。例えば，社会人を含めた地域の学習需要にこたえるために，多様なコースを設定し
     message: この文は「望まれる」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 望んでいるのは書き手の審議会で、する側（短期大学）は書いてある
   - rule: repeated-conjunction
     line: 67
     text: また，高等専門学校においても，専攻科については大学と同様に単位制を採用しているこ
@@ -457,7 +461,9 @@ findings:
     line: 98
     text: れており，専門大学院1年制コースにおいても，基本的には同様の分野において設置が考
     message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 期待しているのは、同じ文の答申
   - rule: max-sentence-length
     line: 98
     text: 専門大学院は，その設置を提言した平成10年の大学審議会答申「21世紀の大学像と今
@@ -648,7 +654,9 @@ findings:
     line: 125
     text: れている。
     message: この文は「設置され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 設置済みの数を言う文
   - rule: max-sentence-length
     line: 125
     text: 通信制大学院は，このような学習需要に，より適切にこたえていくために，授業による比

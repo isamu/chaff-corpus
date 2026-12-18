@@ -96,12 +96,16 @@ findings:
     line: 21
     text: れつつあります。いずれも将来の物流事業の収益基盤拡大に資する設備計画となります。
     message: この文は「実現され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の会社の設備の話で、実現するのは会社
   - rule: agentless-passive
     line: 21
     text: れております。また、人事施策面では研修制度の多様化・充実化や継続雇用制度の拡充に
     message: この文は「図られ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の会社の事業の話で、図るのは会社
   - rule: bracket-width-consistency
     line: 21
     text: （2022－2026）の具体的各施策を展開しております。 (3) 優先的に対処す
@@ -156,7 +160,8 @@ findings:
     line: 25
     text: れます。このため各物件についての老朽化対策、防災対策等きめ細かい管理を行い逐次補
     message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 書き手の会社が予想している
   - rule: max-paragraph-length
     line: 25
     text: ３ 【事業等のリスク】有価証券報告書に記載した事業の状況、経理の状況等に関する事

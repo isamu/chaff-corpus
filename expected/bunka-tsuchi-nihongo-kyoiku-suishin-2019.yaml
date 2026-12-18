@@ -10,7 +10,9 @@ findings:
     line: 38
     text: れました。
     message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の公布・施行は、誰がしたかを問わない決まった言い方
   - rule: max-sentence-length
     line: 42
     text: また，各都道府県教育委員会におかれては所管の学校（専修学校・各種学校を含む。以下
@@ -61,7 +63,9 @@ findings:
     line: 63
     text: れ，総合的に行われなければならないこと。
     message: この文は「図られ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の条文の要約で、推進する者への一般的な定め
   - rule: max-sentence-length
     line: 63
     text: "[3]日本語教育の推進は，外国人等に係る教育及び労働，出入国管理その他の関連施策"

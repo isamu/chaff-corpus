@@ -56,7 +56,8 @@ findings:
     line: 38
     text: capitalized;
     message: This sentence is passive ("capitalized") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: is well capitalized is a state, a term of bank supervision
   - rule: agentless-passive
     line: 39
     text: assigned,
@@ -106,7 +107,9 @@ findings:
     line: 51
     text: required but for the 18-month examinatio
     message: This sentence is passive ("required") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "would have been required: the examination rules the letter is about require it"
   - rule: max-sentence-length
     line: 51
     text: The branch or agency has not experienced
@@ -131,7 +134,9 @@ findings:
     line: 59
     text: made effective September 14, 2026, the d
     message: This sentence is passive ("made") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "was made effective on a date: the agencies whose rule the letter announces did so"
   - rule: max-sentence-length
     line: 59
     text: The expanded 18-month examination cycle
@@ -176,7 +181,9 @@ findings:
     line: 65
     text: asked to distribute this letter to SMBs
     message: This sentence is passive ("asked") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the writer of the letter does the asking; the form of every supervisory letter
   - rule: agentless-passive
     line: 65
     text: sent via the Board's public website.

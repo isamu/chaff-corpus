@@ -10,7 +10,9 @@ findings:
     line: 21
     text: assured consideration, written or electr
     message: This sentence is passive ("assured received") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "comments must be received: the agency issuing the notice receives them"
   - rule: agentless-passive
     line: 30
     text: posted without change to http://regulati
@@ -61,7 +63,8 @@ findings:
     line: 56
     text: intended to solicit input from multiple
     message: This sentence is passive ("intended") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: are intended to states the purpose of the questions
   - rule: agentless-passive
     line: 58
     text: posted on https://www.regulations.gov. T
@@ -155,7 +158,9 @@ findings:
     line: 84
     text: assessed to determine whether they meet
     message: This sentence is passive ("assessed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the question asks how the assessment should be set up, its assessor included
   - rule: agentless-passive
     line: 84
     text: used, including to assess onboarding eff
@@ -170,7 +175,9 @@ findings:
     line: 116
     text: coordinated, and what monitoring, audit,
     message: This sentence is passive ("coordinated") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the question asks how the roles should be coordinated, the coordinator included
   - rule: agentless-passive
     line: 130
     text: considered?

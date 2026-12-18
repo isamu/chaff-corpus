@@ -47,12 +47,16 @@ findings:
     line: 29
     text: adopted in 2003, particularly in light o
     message: This sentence is passive ("adopted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the adoption of regulations in a given year, as background; the letter names the agencies
   - rule: agentless-passive
     line: 29
     text: enacted into law.  The importance of col
     message: This sentence is passive ("enacted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the enactment of a statute; everyone knows who enacts one
   - rule: max-sentence-length
     line: 29
     text: Generally, to fulfill the CIP Rule’s ide
@@ -104,7 +108,9 @@ findings:
     line: 33
     text: sent via the Federal Reserve Board’s pub
     message: This sentence is passive ("sent") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "may be sent via: the reader sends the questions"
   - rule: max-sentence-length
     line: 33
     text: Questions concerning this SR letter or t
@@ -163,7 +169,8 @@ findings:
     line: 57
     text: defined at 31 CFR 1020.100(a) and (b), r
     message: This sentence is passive ("defined") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: are defined at says where the definition stands; the cited regulation is the source
   - rule: max-sentence-length
     line: 63
     text: Regarding credit card accounts, the CIP

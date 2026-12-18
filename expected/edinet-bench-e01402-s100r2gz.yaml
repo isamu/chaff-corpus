@@ -220,7 +220,9 @@ findings:
     line: 25
     text: れます。　対応策として、当社グループは、非常時の初期対応他災害発生の際に適切な対
     message: この文は「想定され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の会社が想定している
   - rule: clause-chain
     line: 25
     text: また災害の発生を防ぎ、万が一災害が発生した場合の被害を最小限に抑えるために、防災

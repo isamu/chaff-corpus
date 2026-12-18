@@ -31,7 +31,9 @@ findings:
     line: 56
     text: られ、その執行を終わるまで又はその執行を受けることがなくなるまでの者
     message: この文は「処せられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の欠格事由の定型文
   - rule: bracket-width-consistency
     line: 64
     text: (注)日本国籍を有しない方も受験できます。
@@ -41,7 +43,9 @@ findings:
     line: 66
     text: れません。
     message: この文は「採用され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 採用しないのは募集している市
   - rule: agentless-passive
     line: 96
     text: れます。
@@ -63,7 +67,9 @@ findings:
     line: 108
     text: れます。
     message: この文は「支給され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 手当を支給するのは募集している市
   - rule: no-doubled-joshi
     line: 110
     text: の間の報酬額の例示です。今後、給与改定等により変更される場合があります。
@@ -73,7 +79,9 @@ findings:
     line: 114
     text: れます。
     message: この文は「付与され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 規則に基づく付与の決まりを言う
   - rule: bracket-width-consistency
     line: 164
     text: (会計年度任用職員)任用候補者登録試験採用申込書

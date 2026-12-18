@@ -11,7 +11,9 @@ findings:
     line: 47
     text: needed to fully understand the effects o
     message: This sentence is passive ("needed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: further analysis is needed states a need of research; no one is accountable for it
   - rule: max-paragraph-length
     line: 47
     text: New OECD analysis highlights a sharp ris
@@ -22,7 +24,8 @@ findings:
     line: 55
     text: needed to integrate climate change consi
     message: This sentence is passive ("needed") but never says who did it
-    verdict: unjudged
+    verdict: correct
+    note: says further efforts are needed without saying whose; a reader of a policy summary needs to know who should act
   - rule: max-paragraph-length
     line: 57
     text: Beyond water policy, effective drought m

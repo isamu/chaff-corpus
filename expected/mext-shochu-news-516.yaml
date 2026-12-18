@@ -21,7 +21,8 @@ findings:
     line: 17
     text: れます
     message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 法律の施行は、誰がしたかを問わない決まった言い方
   - rule: max-sentence-length
     line: 32
     text: 4月号では「国語科」と「社会科」におけるワーキンググループの検討事項を分かりやす
@@ -56,7 +57,8 @@ findings:
     line: 129
     text: れます。法務省HP上のQ＆A形式の解説資料には、学校教育に関してはどのようなもの
     message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 法律の施行は、誰がしたかを問わない決まった言い方
   - rule: max-sentence-length
     line: 129
     text: 法務省HP上のQ＆A形式の解説資料には、学校教育に関してはどのようなものが「監護
@@ -96,7 +98,9 @@ findings:
     line: 173
     text: れますので、ぜひ足を運んでみてください。
     message: この文は「実施され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 「全国の科学館等で」と、実施する所が書いてある
   - rule: orthographic-variant
     line: 174
     text: あわせて、学習資料「一家に1枚 地球」を制作しました。
