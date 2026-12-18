@@ -45,7 +45,8 @@ findings:
   - rule: undefined-acronym
     line: 52
     sha256: 1a3eb0269390f02df91c4a698acc9df49650b7833e6bf2aa2cf6198ad9cec2f0
-    verdict: unjudged
+    verdict: correct
+    note: the protocol's letters are never spelled out and are not an everyday word
   - rule: undefined-acronym
     line: 52
     sha256: 29e50418e83d0b1619d6068fb44b7bb25ba3eaa776a4b818ddf749d47489b4a4
@@ -70,7 +71,9 @@ findings:
   - rule: undefined-acronym
     line: 54
     sha256: 690c91514f85180d13a54501e2a447689d8645b39f0e916f71f6e183a4a21042
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the everyday word for the same document stands right before it
   - rule: undefined-acronym
     line: 62
     sha256: 8d706c1066104ee67f8f0a8b5129a896ca6d719d6b03b6fb4a8a203fdafca799
@@ -139,7 +142,8 @@ findings:
   - rule: undefined-acronym
     line: 227
     sha256: 6b8abbf18690b460504568af76036fa83dec43e682ee7336b9e47890e0645edf
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: contraction-consistency
     line: 229
     sha256: dfbd66dfe72284547120313163ff0c3c28096a7edffd80ca921e438a66023992

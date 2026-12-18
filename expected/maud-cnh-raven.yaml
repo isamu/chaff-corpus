@@ -83,7 +83,8 @@ findings:
   - rule: undefined-acronym
     line: 256
     sha256: f87ddbe7c98c4261395d6b401b1ab21bc2ba3005989f264dea79c5b21496109e
-    verdict: unjudged
+    verdict: false-positive
+    note: the document defines the name of the act the letters stand in
   - rule: max-sentence-length
     line: 268
     sha256: 433fb4b0eceea81e58ca7456850b40554a517cf9fc52a2331213ee75b5df1c6b
@@ -132,7 +133,8 @@ findings:
   - rule: undefined-acronym
     line: 358
     sha256: 4bfb076d3f224cfebc67c22c5e4283b28b35426dfc070086ad0358e0544c88b7
-    verdict: unjudged
+    verdict: false-positive
+    note: the full name stands right before a bracket that defines a short name starting with the letters
   - rule: undefined-acronym
     line: 358
     sha256: bce48cee32b37ab0b36d3fce4d75ae2e827d4a4860b87370e28c73836120d0db
@@ -620,7 +622,8 @@ findings:
   - rule: undefined-acronym
     line: 739
     sha256: 087bcc1d49f245b144efebb06b3be4fa56d96b03240a6f8da785cdf6632adb94
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 742
     sha256: cd18e1e1e313836bff7071293664bee5e0460127f46e7dd7727c8363a957e1ba

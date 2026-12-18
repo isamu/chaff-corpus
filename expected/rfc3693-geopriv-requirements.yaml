@@ -28,7 +28,8 @@ findings:
   - rule: undefined-acronym
     line: 293
     sha256: 5184dfe26dbf826bb74aabb1303793cd72c9e05148afdd863aa7e48f02ee55ae
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 355
     sha256: becd1c3a16248a33333396d0c6edd3e153d97a27cfeab7b70c4836cd5ba40394
@@ -37,7 +38,8 @@ findings:
   - rule: undefined-acronym
     line: 358
     sha256: a56018ecceef05991abda60efbde52fdbc8562dc7a3f4f0b431f565816ddfd18
-    verdict: unjudged
+    verdict: false-positive
+    note: a later entry of the terms writes the full name and the letters in a bracket, then explains them
   - rule: max-sentence-length
     line: 380
     sha256: f53f51a8d6b8017b0654f38d9f9feb382f4088229cac9eaef94494fce28aeb2d
@@ -78,7 +80,8 @@ findings:
   - rule: undefined-acronym
     line: 946
     sha256: a331d55c8a3b1c9da61b76b4598113d1727a40c865d8a23ca2d4f9e471e1f21d
-    verdict: unjudged
+    verdict: false-positive
+    note: a later entry of the terms writes the full name and the letters in a bracket, then explains them
   - rule: article-sound
     line: 1026
     sha256: ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb
@@ -95,7 +98,8 @@ findings:
   - rule: undefined-acronym
     line: 1302
     sha256: 125c04eb5696bb9edd6850689fc7b0767f8eb4ef5daa7afe0d8279a408fa9cb2
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 1312
     sha256: ee5477c0b32ef5335e8c4200ed3448f386c2ebc41f681910bc96cd0e2f856bba
@@ -128,7 +132,8 @@ findings:
   - rule: undefined-acronym
     line: 1531
     sha256: 929821829f4eac118e885318aad6cf96828c4545836189925659b73306e80d21
-    verdict: unjudged
+    verdict: correct
+    note: the series is cited once by number, and its name is never tied to the letters
   - rule: undefined-acronym
     line: 1580
     sha256: 3230c519ff2f97d00bc4c023ac8b503aba7e38f19cd11155f4f18237a069e7ea
@@ -137,7 +142,9 @@ findings:
   - rule: undefined-acronym
     line: 1580
     sha256: 65460597668e7953e724a6b79c83557065071cd9a9173379d870142977767dd0
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a department's code in an author's postal address
   - rule: undefined-acronym
     line: 1589
     sha256: 6e7255e0950edebdded543e7ba5c505326bfea2b54fb4a4490cf98abfe3d2d42
@@ -188,4 +195,5 @@ findings:
   - rule: undefined-acronym
     line: 1656
     sha256: db237822c1ba79f35a5f4306c8235ff9beb7f4c9a8eadc012ae91a08a0bb076a
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
