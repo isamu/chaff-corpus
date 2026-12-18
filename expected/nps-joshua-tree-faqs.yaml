@@ -16,6 +16,17 @@ findings:
     text: Temperatures are most comfortable in the
     message: This paragraph runs 7 sentences (limit 5)
     verdict: correct
+  - rule: number-without-unit
+    line: 15
+    what: '"70-85°F (21-29°C) and lows around 50 (10°C)": 50 without °F'
+    verdict: missed
+    note: a figure glossed in another unit is not read
+  - rule: name-variant
+    line: 39
+    what: '"Black Rock Visitor Center" for the "Black Rock Nature Center" of lines 11 and 35'
+    verdict: missed
+    needs: reading
+    note: two centres could exist; the document shows one
   - rule: heading-level-skip
     line: 51
     text: "#### Where can I purchase a pass?"
@@ -32,6 +43,26 @@ findings:
     text: "#### How do I get campsite reservations?"
     message: Heading "How do I get campsite reservations?" goes from level 2 to level 4 (expected 3)
     verdict: correct
+  - rule: agreement-slip
+    line: 79
+    what: '"reservations can only made" and "Reservations be made"'
+    verdict: missed
+    note: "no rule reads this shape yet: modal and verb form"
+  - rule: nonstandard-word
+    line: 90
+    what: '"first-come, first-serve" in a heading, "first-served" on lines 83 and 96'
+    verdict: missed
+    note: not in the word list
+  - rule: nonstandard-word
+    line: 92
+    what: '"First-come, first-serve campsites"'
+    verdict: missed
+    note: not in the word list
+  - rule: range-notation-consistency
+    line: 92
+    what: '"from Sept-May": from needs to'
+    verdict: missed
+    note: ranges of names after from are not read
   - rule: quote-style-consistency
     line: 104
     text: ’s a two-vehicle limit if they fit. The
@@ -42,16 +73,37 @@ findings:
     text: ’s typically two and sometimes one. For
     message: The quote mark ’ here, where the document usually writes ' (4 of 18)
     verdict: unjudged
+  - rule: nonstandard-word
+    line: 104
+    what: '"first-come, first-serve sites"'
+    verdict: missed
+    note: not in the word list
+  - rule: orthographic-variant
+    line: 118
+    what: "\"How do I check-in\": the noun's hyphen on the verb"
+    verdict: missed
+    note: "no rule reads this shape yet: a hyphenated noun used as a verb"
   - rule: max-paragraph-length
     line: 132
     text: Campfires are allowed in the provided ca
     message: This paragraph runs 8 sentences (limit 5)
     verdict: correct
+  - rule: range-notation-consistency
+    line: 152
+    what: '"between $5-$30": between needs and'
+    verdict: missed
+    note: a range mark after between is not read
   - rule: heading-level-skip
     line: 156
     text: "#### Are there dump stations?"
     message: Heading "Are there dump stations?" goes from level 2 to level 4 (expected 3)
     verdict: correct
+  - rule: agreement-slip
+    line: 164
+    what: "\"What size of RV's\": an apostrophe in a plural (also 166)"
+    verdict: missed
+    needs: reading
+    note: a plural and a possessive are told apart only by reading
   - rule: contraction-consistency
     line: 166
     text: If you're searching for a campsite to ac
@@ -67,6 +119,12 @@ findings:
     text: " - near accessible parking spots. This t"
     message: '"-" stands in for a dash'
     verdict: correct
+  - rule: known-misspelling
+    line: 202
+    what: '"This trial has areas of deep sand" for trail'
+    verdict: missed
+    needs: reading
+    note: both are words; only the sense shows the slip
   - rule: max-paragraph-length
     line: 207
     text: Biking is allowed on dirt and paved road
@@ -77,6 +135,21 @@ findings:
     text: "#### Are there any ranger programs going"
     message: Heading "Are there any ranger programs going on?" goes from level 2 to level 4 (expected 3)
     verdict: correct
+  - rule: range-notation-consistency
+    line: 217
+    what: '"run from October-April": from needs to; line 213 writes "from October to April"'
+    verdict: missed
+    note: ranges of names after from are not read
+  - rule: name-variant
+    line: 219
+    what: "\"Key's Ranch\" for the \"Keys Ranch\" of lines 43, 213, 215 and 217"
+    verdict: missed
+    note: the 's is read as a possessive
+  - rule: less-for-fewer
+    line: 221
+    what: '"The amount of tours" for "The number of tours"'
+    verdict: missed
+    note: the rule reads less, not amount
   - rule: heading-level-skip
     line: 225
     text: "#### When and where can I see wildflower"
@@ -122,3 +195,8 @@ findings:
     text: ’a, huêlye, dirk pear tree, yucca tree,
     message: The quote mark ’ here, where the document usually writes ' (4 of 18)
     verdict: unjudged
+  - rule: phone-number-variant
+    line: 270
+    what: '"760 367-5500" where line 213 writes "760-367-5500"'
+    verdict: missed
+    note: the digits agree; only the grouping differs

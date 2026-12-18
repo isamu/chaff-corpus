@@ -73,12 +73,22 @@ findings:
     message: Section 5 is called "“Trademark Release”" here, but its heading is "Term and Termination."
     verdict: correct
     note: the cross-reference names the trademark section by the wrong number
+  - rule: agreement-slip
+    line: 82
+    what: '"no later than 30 days of the Agreement Effective Date": of for after'
+    verdict: missed
+    note: no rule reads this shape yet
   - rule: defined-term-form
     line: 86
     text: GitHub products and services to Qualifie
     message: '"GitHub Products" is defined with a capital on line 32, but written in lower case here'
     verdict: correct
     note: the defined term written in lower case
+  - rule: agreement-slip
+    line: 86
+    what: '"for GitHub to communication with": a noun after to where a verb belongs'
+    verdict: missed
+    note: "no rule reads this shape yet: to and verb form"
   - rule: doubled-punctuation
     line: 96
     text: ",; and (v) only your Designated Admin sh"
@@ -102,17 +112,32 @@ findings:
     message: The quote mark ' here, where the document usually writes ’‘ (3 of 19)
     verdict: correct
     note: a straight apostrophe among curly ones
+  - rule: agreement-slip
+    line: 96
+    what: '"in any way (iv) to support": no semicolon before (iv), though every other item has one'
+    verdict: missed
+    note: "no rule reads this shape yet: separators of a run-in list"
   - rule: max-sentence-length
     line: 106
     text: You grant GitHub, during the Agreement T
     message: This sentence runs 62 words (limit 60)
     verdict: unjudged
+  - rule: agreement-slip
+    line: 106
+    what: '"GitHub is not obligated to use the Partner Materials, however, any Partner Materials …": two sentences joined by a comma'
+    verdict: missed
+    note: no rule reads this shape yet
   - rule: max-ten
     line: 110
     text: Education Partner grants to GitHub, duri
     message: 7 commas in one sentence (limit 6)
     verdict: correct
     note: asides (during the Agreement Term, if at all) and clause commas outnumber the two adjective-series commas
+  - rule: undefined-term
+    line: 124
+    what: '"each Renewal Term" is never defined; only "Initial Term" is'
+    verdict: missed
+    note: only terms after a possessive are read
   - rule: doubled-punctuation
     line: 136
     text: .. Sections 1 and 3 through 9 will survi
@@ -124,14 +149,29 @@ findings:
     text: "Upon termination or expiration: (i) your"
     message: This sentence runs 79 words (limit 60)
     verdict: unjudged
+  - rule: dangling-reference
+    line: 136
+    what: '"Sections 1 and 3 through 9": the agreement ends at Section 8'
+    verdict: missed
+    note: the end of a run written with through is not read
   - rule: max-sentence-length
     line: 150
     text: IN NO EVENT WILL EITHER PARTY BE LIABLE
     message: This sentence runs 88 words (limit 60)
     verdict: unjudged
+  - rule: nonstandard-word
+    line: 176
+    what: '"regardless if" for "regardless of whether"'
+    verdict: missed
+    note: not in the word list
   - rule: quote-style-consistency
     line: 184
     text: "'s Privacy Statement, and Order Forms re"
     message: The quote mark ' here, where the document usually writes ’‘ (3 of 19)
     verdict: correct
     note: a straight apostrophe among curly ones
+  - rule: agreement-slip
+    line: 184
+    what: '"Should GitHub materially amends" and "these … represent … and governs"'
+    verdict: missed
+    note: "no rule reads this shape yet: modal and verb form, two verbs of one subject"
