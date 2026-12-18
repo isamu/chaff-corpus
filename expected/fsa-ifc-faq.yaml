@@ -100,12 +100,6 @@ findings:
     text: 又は免除を受けた場合は、下記の税率とは異なる。）
     message: 「又は」と書いています（この文書はふつう「または」と書く語です。18 箇所のうち 2 箇所が違う）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 152
-    text: 外国の投資家（LP）が、GPが日本に所在する組合型のファンド（投資事業有限責任組
-    message: 「投資事業有限責任組合」は漢字が 10 字続いています（8 字まで）
-    verdict: false-positive
-    note: a statutory form of business entity (投資事業有限責任組合)
   - rule: max-sentence-length
     line: 152
     text: ただし、各LPのファンドの持分割合が25%未満（投資組合に諮問委員会を設置する場

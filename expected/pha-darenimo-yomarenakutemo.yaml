@@ -1,11 +1,6 @@
 id: pha-darenimo-yomarenakutemo
 chaff: 1.5.2
 findings:
-  - rule: topic-predicate-distance
-    line: 13
-    sha256: 092325fa42b90d6cad35fd21a077986d5b04fe08b4cc90da8bf4ca641dcb2960
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause
   - rule: orthographic-variant
     line: 17
     sha256: 322ff5fd07850bb9b5cdf7d864ab5b549ae4601d86fa06ff7bb4422214320ada
@@ -14,16 +9,6 @@ findings:
     line: 21
     sha256: 87d310ad16af07d51487b404c76e581ebaf95ff3c4f4e7bb3a46761f91730cff
     verdict: correct
-  - rule: rule-of-three
-    line: 33
-    sha256: 8532fcb721165ef477a092fb2a32530fe0a4776abbb295b0adc932ad134be539
-    verdict: false-positive
-    note: the three fields of the blog host's product box, not a list the writer made
-  - rule: topic-predicate-distance
-    line: 51
-    sha256: b7fd14905c6661040f1a7da368b7024188512994edd007b9d40ee76c9fb286eb
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause
   - rule: heading-level-skip
     line: 57
     sha256: 4e01096f437873b01cb09edb12bfb2a372331b452cf8d27cb0b90e18d9b6898e

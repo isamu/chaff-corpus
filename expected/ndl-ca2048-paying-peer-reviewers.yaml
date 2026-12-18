@@ -47,12 +47,6 @@ findings:
     text: の同好の士の集まり、有志団体であり、その会誌に載せるものの決定に会員が参加してい
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 57
-    text: 商業誌にまで査読制度が普及した経緯は拙稿（CA2001参照）でも紹介したが、制度
-    message: 「は」で出した主題から述語まで 91 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (紹介したが、); a new topic (重視され始めるのは) takes the rest
   - rule: double-negative
     line: 69
     text: ここまで査読は無償である経緯を述べてきたが、実際には査読者になんらかの報酬を支払

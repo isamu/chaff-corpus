@@ -22,12 +22,6 @@ findings:
     text: 医療費の領収書から「医療費控除の明細書」または「セルフメディケーション税制の明細
     message: 一文だけの段落が 6 個続いています（4 個まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 63
-    text: （注2）医療費通知とは、医療保険者が発行する医療費の額等を通知する書類で、次のす
-    message: 「後期高齢者医療広域連合」は漢字が 11 字続いています（8 字まで）
-    verdict: false-positive
-    note: a public body's official name
   - rule: max-sentence-length
     line: 63
     text: （注2）医療費通知とは、医療保険者が発行する医療費の額等を通知する書類で、次のす

@@ -84,12 +84,6 @@ findings:
     text: そうした中、我が国は、戦後最も厳しく複雑な安全保障環境に直面しています。中国は、
     message: 「〜います」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 155
-    text: データ基盤や重要物資のサプライチェーン強靱化といった経済基盤の強化、官民一体での
-    message: 「政府安全保障能力強化支援」は漢字が 12 字続いています（8 字まで）
-    verdict: false-positive
-    note: a programme name the text gives an abbreviation for
   - rule: max-sentence-length
     line: 155
     text: データ基盤や重要物資のサプライチェーン強靱化といった経済基盤の強化、官民一体での

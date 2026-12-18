@@ -107,11 +107,6 @@ findings:
     text: られている。科目等履修生は非正規の学生であり，科目等履修生としての単位修得のみを
     message: この文は「設けられ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
-  - rule: agentless-passive
-    line: 47
-    text: れている。
-    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
   - rule: max-sentence-length
     line: 47
     text: 現在，我が国の大学においては，職業等を有しながら学習を希望する人々の様々な学習需
@@ -487,11 +482,6 @@ findings:
     message: この文は「付けられる」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: agentless-passive
-    line: 105
-    text: られる。
-    message: この文は「見受けられる」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
-  - rule: agentless-passive
     line: 106
     text: られる。
     message: この文は「見られる」と受け身で書かれていますが、誰がしたのかがありません
@@ -680,12 +670,6 @@ findings:
     message: この文は 180 文字あります（140 文字まで）
     verdict: correct
     note: a sentence over the limit that an editor would split
-  - rule: topic-predicate-distance
-    line: 126
-    text: 通信制博士課程の設置については，上記答申において，博士課程は研究課題に即した研究
-    message: 「は」で出した主題から述語まで 147 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (中心であるため，); a new topic (得られるか否かについては) takes the rest
   - rule: max-sentence-length
     line: 127
     text: 平成12年の大学審議会答申「グローバル化時代に求められる高等教育の在り方について

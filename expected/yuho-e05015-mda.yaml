@@ -15,18 +15,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: 自社の財務諸表が会計基準に沿うことを言う定型文
-  - rule: agentless-passive
-    line: 1
-    text: れます。当社グループといたしましては、「地質調査業」及び「建設コンサルタント業」
-    message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 書き手の会社が予想している
-  - rule: bracket-nesting
-    line: 1
-    text: 連結財務諸表を作成するにあたり重要となる会計方針については、『「第５経理の状況１
-    message: 括弧が 3 重になっています（2 重まで）
-    verdict: false-positive
-    note: the number of an item in a quoted list is counted as a bracket
   - rule: bracket-width-consistency
     line: 1
     text: （以下、「経営成績等」という。）の状況の概要は次のとおりであります。なお、文中の

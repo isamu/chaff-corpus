@@ -254,12 +254,6 @@ findings:
     text: の大学院の課程の修了者については，「修士（○○）」，「博士（○○）」（○○は専攻
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 139
-    text: （1）既存の大学院の課程の修了者については，「修士（○○）」，「博士（○○）」（
-    message: 「は」で出した主題から述語まで 115 字あります（80 字まで）
-    verdict: false-positive
-    note: the first は is inside a note in brackets (○○は…), not the sentence's topic; its predicate follows at once and a new topic takes the rest
   - rule: max-sentence-length
     line: 141
     text: その結果，「○○修士（専門職）」（例えば，経営管理修士（専門職））や「○○修士（

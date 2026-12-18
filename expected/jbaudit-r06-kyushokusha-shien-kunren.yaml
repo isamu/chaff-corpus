@@ -67,11 +67,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: 「〜とされている」は、同じ文の要領が決めている内容を言う
-  - rule: agentless-passive
-    line: 41
-    text: れている。そして、認定職業訓練実施奨励金支給要領（平成23年職発0930第18号
-    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
   - rule: nominalization
     line: 41
     text: 訓練を行う訓練実施機関に対して、認定職業訓練実施奨励金（以下「奨励金」という。）
@@ -112,12 +107,6 @@ findings:
     text: 検査を行い、適正でないと思われる事態があった場合には、更に機構及び厚生労働省に調
     message: 「検査を行う」は「検査する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
-  - rule: agentless-passive
-    line: 59
-    text: られた。
-    message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: max-sentence-length
     line: 61
     text: 訓練実施機関Aは、平成31年4月から令和6年9月までの間に東京都内又は大阪府内で

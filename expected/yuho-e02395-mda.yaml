@@ -55,12 +55,6 @@ findings:
     note: 83,494百万 drops 円; every other amount in the section is 百万円
   - rule: repeated-sentence-ending
     line: 1
-    text: これは主に、配当金の支払額2,300百万円により資金が減少したことによるものであ
-    message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: a bracketed label at the head of a sentence starts a new item, and the run goes across it
-  - rule: repeated-sentence-ending
-    line: 1
     text: 総資産の増加1,233百万円は、流動資産の減少1,315百万円及び固定資産の増加
     message: 「〜であります」で終わる文が 7 文続いています（2 文まで）
     verdict: correct

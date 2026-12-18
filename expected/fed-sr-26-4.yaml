@@ -81,12 +81,6 @@ findings:
     message: 2 spaces after this sentence, where the document usually leaves 1 (4 of 9)
     verdict: correct
     note: two spaces after a sentence where the letter mostly leaves one
-  - rule: agentless-passive
-    line: 51
-    text: expired;
-    message: This sentence is passive ("expired") but never says who did it
-    verdict: false-positive
-    note: is expired is a state of the authorization; nobody expired it
   - rule: max-sentence-length
     line: 57
     text: Banking organizations may consider wheth

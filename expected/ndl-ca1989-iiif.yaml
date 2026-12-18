@@ -70,12 +70,6 @@ findings:
     text: 要求フォーマットは、JPEGやPNG、Pyramid TIFFやJPEG2000
     message: この文は 167 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 25
-    text: 要求フォーマットは、JPEGやPNG、Pyramid TIFFやJPEG2000
-    message: 「は」で出した主題から述語まで 155 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (様々だが、); a new topic (負荷は) takes the rest
   - rule: undefined-acronym
     line: 25
     text: JEPG画像をタイルに分割するタイプの画像サーバソフトに比べるとサーバの負荷は小

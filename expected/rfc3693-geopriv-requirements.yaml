@@ -29,15 +29,6 @@ findings:
     line: 293
     sha256: 5184dfe26dbf826bb74aabb1303793cd72c9e05148afdd863aa7e48f02ee55ae
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 355
-    sha256: becd1c3a16248a33333396d0c6edd3e153d97a27cfeab7b70c4836cd5ba40394
-    verdict: false-positive
-    note: the full term stands right before the letters in brackets, earlier in the document
-  - rule: undefined-acronym
-    line: 358
-    sha256: a56018ecceef05991abda60efbde52fdbc8562dc7a3f4f0b431f565816ddfd18
-    verdict: unjudged
   - rule: max-sentence-length
     line: 380
     sha256: f53f51a8d6b8017b0654f38d9f9feb382f4088229cac9eaef94494fce28aeb2d
@@ -74,10 +65,6 @@ findings:
   - rule: max-sentence-length
     line: 853
     sha256: db31449be5e5447b53289c4f23ab46f4514c1b6533aca887130e530a601d6661
-    verdict: unjudged
-  - rule: undefined-acronym
-    line: 946
-    sha256: a331d55c8a3b1c9da61b76b4598113d1727a40c865d8a23ca2d4f9e471e1f21d
     verdict: unjudged
   - rule: article-sound
     line: 1026
@@ -147,36 +134,6 @@ findings:
     line: 1637
     sha256: 28e914e818f004ee495aeb61bf3e6491f323537a3ff3579cf6eaa35d02bad28b
     verdict: unjudged
-  - rule: all-caps-shouting
-    line: 1638
-    sha256: 7c608857864835871c36e7a990549d9fd34841bc4130f6debdfcba366d3f20da
-    verdict: false-positive
-    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
-  - rule: all-caps-shouting
-    line: 1639
-    sha256: 48a09c4419f116f0399de36ec0190198251a9ce8e404eba75ef7d0d5971d3532
-    verdict: false-positive
-    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
-  - rule: all-caps-shouting
-    line: 1639
-    sha256: 53e63e3b601e55bf870bbb8a94c77dec39ead0d0d0bb64a9e52bb0eb1d023718
-    verdict: false-positive
-    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
-  - rule: all-caps-shouting
-    line: 1641
-    sha256: 0967630b4695a0253a0e068b8be22be0060dd4aff416e26a067d14ab45a2fb20
-    verdict: false-positive
-    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
-  - rule: all-caps-shouting
-    line: 1642
-    sha256: 4b2884676078ee11a86b64a5d0f419c9c719cd6b22f85ab03a1bce4461771dff
-    verdict: false-positive
-    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
-  - rule: all-caps-shouting
-    line: 1643
-    sha256: e39aca566b2037404e67ba933f6006bbda62239d07d5dc0e936b075e94999296
-    verdict: false-positive
-    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
   - rule: max-sentence-length
     line: 1647
     sha256: 3218e55a4ac34d4536058a15c36b59ae72a78ad357d54d5522cd62c210a7fa2d

@@ -47,12 +47,6 @@ findings:
     text: ２　所有者不明建物管理命令の効力は、当該所有者不明建物管理命令の対象とされた建物
     message: 「は」で出した主題から述語まで 248 字あります（200 字まで）
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 1564
-    text: 引受けがあったときは、根抵当権者は、引受人の債務について、その根抵当権を行使する
-    message: 「引受け」と書いています（この文書はふつう「引受」と書く語です。24 箇所のうち 2 箇所が違う）
-    verdict: false-positive
-    note: the act (債務の引受け) is compared with the compound nouns 債務引受 and 引受人, which the statute writes without okurigana
   - rule: max-ten
     line: 1799
     text: ２　前項に規定する行為が、債務者の義務に属せず、又はその時期が債務者の義務に属し
@@ -73,12 +67,6 @@ findings:
     text: ２　前項の規定にかかわらず、譲受人その他の第三者が譲渡制限の意思表示がされたこと
     message: 一文に読点が 7 個あります（6 個まで）
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 2133
-    text: 引受け
-    message: 「引受け」と書いています（この文書はふつう「引受」と書く語です。24 箇所のうち 2 箇所が違う）
-    verdict: false-positive
-    note: the act (債務の引受け) is compared with the compound nouns 債務引受 and 引受人, which the statute writes without okurigana
   - rule: max-ten
     line: 3739
     text: ３　養子が、成年に達せず、又は行為能力を回復しない間に、管理の計算が終わった場合

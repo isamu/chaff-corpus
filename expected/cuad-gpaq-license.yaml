@@ -151,12 +151,6 @@ findings:
     message: 11 commas in one sentence (limit 6)
     verdict: correct
     note: clause and qualifier commas (including, without limitation; which shall include) cut the sentence
-  - rule: numbering-gap
-    line: 29
-    text: 2.4 The Village Media Company shall have
-    message: '"2.4" follows "1.2" (expected number 3)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: requirement-smell
     line: 29
     text: and/or licensors of PFHOF Works that may
@@ -178,12 +172,6 @@ findings:
     text: If PFHOF desires to offer a license to a
     message: This sentence runs 70 words (limit 60)
     verdict: unjudged
-  - rule: numbering-gap
-    line: 39
-    text: 2.7 PFHOF agrees not to grant licenses t
-    message: '"2.7" follows "2.4" (expected number 5)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: vague-deadline
     line: 39
     text: promptly communicate such offer, includi
@@ -215,12 +203,6 @@ findings:
     message: 8 commas in one sentence (limit 6)
     verdict: correct
     note: clause and aside commas outnumber the lettered-item commas
-  - rule: numbering-gap
-    line: 49
-    text: 2.10 PFHOF represents and warrants to th
-    message: '"2.10" follows "2.7" (expected number 8)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: unbalanced-bracket
     line: 49
     text: ) or (f) any failure of the Village Medi
@@ -236,12 +218,6 @@ findings:
     text: In addition, (a) PFHOF shall bear its pr
     message: This sentence runs 117 words (limit 60)
     verdict: unjudged
-  - rule: numbering-gap
-    line: 59
-    text: 2.14 Except for Section 3.5, nothing in
-    message: '"2.14" follows "2.10" (expected number 11)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: undefined-term
     line: 59
     text: Manager of the Village Media Company. 3.
@@ -273,12 +249,6 @@ findings:
     message: 9 commas in one sentence (limit 6)
     verdict: correct
     note: clause commas and a proviso (provided, further, that) cut the sentence
-  - rule: numbering-gap
-    line: 69
-    text: 3.4 The Advisory Board shall meet regula
-    message: '"3.4" follows "2.14" (expected number 15)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: dangling-reference
     line: 79
     text: Section 2.6, the Village Media Company s
@@ -309,12 +279,6 @@ findings:
     text: FEES 5.1 Subject to Section 2.6, the Vil
     message: This sentence runs 89 words (limit 60)
     verdict: unjudged
-  - rule: numbering-gap
-    line: 79
-    text: 4.4 In addition to and without limiting
-    message: '"4.4" follows "3.4" (expected number 5)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: undefined-term
     line: 79
     text: Closing Date during the Term.
@@ -357,12 +321,6 @@ findings:
     message: 7 commas in one sentence (limit 6)
     verdict: correct
     note: clause and qualifier commas outnumber the two commas of a series closed after a semicolon
-  - rule: numbering-gap
-    line: 89
-    text: 5.2 In consideration of any license gran
-    message: '"5.2" follows "4.4" (expected number 5)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: max-sentence-length
     line: 99
     text: "(b) Each Receiving Party agrees: (i) not"
@@ -393,12 +351,6 @@ findings:
     text: Any notice required or permitted by this
     message: This sentence runs 65 words (limit 60)
     verdict: unjudged
-  - rule: numbering-gap
-    line: 109
-    text: (e) Each Party acknowledges that a breac
-    message: '"(e)" follows "(b)" (expected number 3)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: max-paragraph-length
     line: 119
     text: (c) In any action, suit, proceeding, cla
@@ -409,12 +361,6 @@ findings:
     text: (c) In any action, suit, proceeding, cla
     message: This sentence runs 111 words (limit 60)
     verdict: unjudged
-  - rule: numbering-gap
-    line: 119
-    text: (c) In any action, suit, proceeding, cla
-    message: '"(c)" follows "(e)" (expected number 6)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: dangling-reference
     line: 129
     text: Section 4.5) and the Village Media Compa

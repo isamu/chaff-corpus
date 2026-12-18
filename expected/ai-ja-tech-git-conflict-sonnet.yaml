@@ -1,24 +1,17 @@
 id: ai-ja-tech-git-conflict-sonnet
 chaff: 1.0.0
 findings:
+  - rule: cold-open
+    line: 3
+    text: チーム開発を始めると、ほぼ確実に出会うのが「コンフリクト（衝突）」です。画面に
+    message: 読み手の経験を言い当てる文（「出会うのが」）で書き出しています
+    verdict: unjudged
   - rule: touten-uniformity
     line: 3
     text: チーム開発を始めると、ほぼ確実に出会うのが「コンフリクト（衝突）」です。画面に
     message: 文ごとの読点の数がそろっています（21 文、ばらつき 35%、40% 以上ほしい）
     verdict: correct
     note: given by lab main (touten-uniformity), not by the pinned chaffjs; long sentences get no more 読点 than short ones; found by chaffjs 1.4.0
-  - rule: rule-of-three
-    line: 35
-    text: "- 自分の変更だけを残す"
-    message: 箇条書き 2 個のうち 2 個が 3 項目です（70% まで）
-    verdict: false-positive
-    note: "only two lists: the three ways to settle a conflict are the real three, and the prevention tips are one list; two lists are too few to show a habit"
-  - rule: ai-generated-composite
-    line: 64
-    text: 最初のうちは先輩に画面を見てもらいながら、一度経験してみてください。
-    message: 生成文の特徴が 2 種、同じ文書にそろっています（2 種から）。3 項目の箇条書きばかり、結びで励ます・請け合う文が重なる
-    verdict: false-positive
-    note: one of its two inputs, rule-of-three, is judged false-positive here (two lists do not show a habit), so only one real signal stands
   - rule: closing-exhortation
     line: 64
     text: 最初のうちは先輩に画面を見てもらいながら、一度経験してみてください。

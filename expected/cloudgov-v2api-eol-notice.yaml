@@ -22,12 +22,6 @@ findings:
     needs: reading
     note: until v2 is discontinued states an end date the page announces for its own platform
   - rule: agentless-passive
-    line: 37
-    text: detailed in the table below.
-    message: This sentence is passive ("detailed") but never says who did it
-    verdict: false-positive
-    note: is detailed in the table says where to read something
-  - rule: agentless-passive
     line: 83
     text: "listed below:"
     message: This sentence is passive ("listed") but never says who did it

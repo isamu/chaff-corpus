@@ -131,11 +131,6 @@ findings:
     sha256: aaeaf7a4d716ce3d852eb00fc77f4c5067865a914a5bd0943a6f7c6a07ba3c06
     verdict: correct
   - rule: max-ten
-    line: 105
-    sha256: a2469528403e7ac6d74dc4e249cdfce4a6e70b20fd3475170aeb6371dd59c907
-    verdict: false-positive
-    note: the commas separate the numbers of the articles cited, each with a bracketed note; a list
-  - rule: max-ten
     line: 112
     sha256: 2633e95468ecef52b2e10ece586da6ba8e4762b6f9764c26048a2d66991351b9
     verdict: correct
@@ -144,11 +139,6 @@ findings:
     sha256: 4807230058123de51c5b48aca77acfcfab20000cda4f75effe2e2c9a3cc4a180
     verdict: correct
     note: the one article heading of eighteen written without the space after "##"; CommonMark renders it as a paragraph
-  - rule: max-ten
-    line: 119
-    sha256: 1c31fde472a40a9dec1984a5362a61164ae96e9a88b6bdbcc0f7401a94ed6261
-    verdict: false-positive
-    note: the commas separate the numbers of the articles cited, each with a bracketed note; a list
   - rule: orthographic-variant
     line: 131
     sha256: 9935c44b1df971cd421efd51d28770b854f91bf2ea4f6bb854e9d1c93a01790c

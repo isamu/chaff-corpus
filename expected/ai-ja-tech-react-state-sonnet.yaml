@@ -1,6 +1,11 @@
 id: ai-ja-tech-react-state-sonnet
 chaff: 1.0.0
 findings:
+  - rule: cold-open
+    line: 3
+    text: Reactで開発していると、状態管理ライブラリの選択肢の多さに迷うことがあります
+    message: 読み手の経験を言い当てる文（「ことがあります」）で書き出しています
+    verdict: unjudged
   - rule: latin-spacing
     line: 3
     text: で開発していると、状態管理ライブラリの選択肢の多さに迷うことがあります。Redu

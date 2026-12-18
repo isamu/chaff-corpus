@@ -42,12 +42,6 @@ findings:
     message: 「行っております。」が 20 回出てきます（5 回まで）
     verdict: correct
     note: re-judged by the maintainer's policy, the rule's not_flagged says an ending scattered through a document, or one holding a verb with content, is still a phrasing, and 行っております。 is both
-  - rule: agentless-passive
-    line: 17
-    text: れ、2021年３月31日現在の組合員数は497名で上部団体の日本化学エネルギー産
-    message: この文は「置かれ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 労働組合の支部が置かれている状態を言う
   - rule: topic-predicate-distance
     line: 17
     text: 当社の労働組合は日本化学工業労働組合と称し、本社及び工場ごとに支部が置かれ、20
@@ -76,11 +70,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: 感染症で経済活動が制限されたという世の中の状況を言う
-  - rule: agentless-passive
-    line: 21
-    text: れ、関東珪曹硝子株式会社での製品の生産を終了させ、会社を解散することにいたしまし
-    message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
   - rule: max-sentence-length
     line: 21
     text: (3）経営上の目標の達成状況を判断するための客観的な指標等前中期経営計画は202
@@ -251,12 +240,6 @@ findings:
     message: 「は」で出した主題から述語まで 94 字あります（80 字まで）
     verdict: correct
     note: the topic (は) stands far from its predicate, over the limit
-  - rule: max-kanji-continuous
-    line: 37
-    text: (2）国内子会社2021年３月31日現在 会社名事業所名（所在地）セグメントの名
-    message: 「空調関連空調設備機器設計」は漢字が 12 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 37
     text: (1）提出会社2021年３月31日現在 事業所名（所在地）セグメントの名称設備の
@@ -282,36 +265,11 @@ findings:
     text: ）提出会社2021年３月31日現在 事業所名（所在地）セグメントの名称設備の内容
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 41
-    text: 会社名事業所名所在地セグメントの名称設備の内容投資予定金額資金調達方法着手及び完
-    message: 「着手完了当社徳山工場山口県周南市機能品電子」は漢字が 21 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
-  - rule: max-kanji-continuous
-    line: 49
-    text: ②【発行済株式】種類事業年度末現在発行数（株）(2021年３月31日)提出日現在
-    message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
-  - rule: max-kanji-continuous
-    line: 53
-    text: (4)【発行済株式総数、資本金等の推移】年月日発行済株式総数増減数（株）発行済株
-    message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: unbalanced-bracket
     line: 53
     text: ）資本金増減額（百万円）資本金残高（百万円）資本準備金増減額（百万円）資本準備金
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 61
-    text: ②【自己株式等】    2021年３月31日現在所有者の氏名又は名称所有者の住所
-    message: 「日本化学工業株式会社東京都江東区亀戸九丁目」は漢字が 21 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 73
     text: （4）【取得自己株式の処理状況及び保有状況】区分当事業年度当期間株式数（株）処分
@@ -353,13 +311,6 @@ findings:
     message: 「EY」が説明なしで使われています（説明のない略語 2 個）
     verdict: correct
     note: EY, part of the audit firm's name, is never expanded; organisation names stay reported by the maintainer's decision (names in chaff.yaml, the rule's how_to_fix)
-  - rule: max-kanji-continuous
-    line: 113
-    text: ③【連結株主資本等変動計算書】前連結会計年度（自　2019年４月１日　至　202
-    message: 「資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 28 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 117
     text: ④【連結キャッシュ・フロー計算書】  (単位：百万円) 前連結会計年度(自　20

@@ -50,12 +50,6 @@ findings:
     text: which may limit the types of cookies you
     message: This restrictive clause opens with "which"; the document mostly uses "that"
     verdict: unjudged
-  - rule: use-before-definition
-    line: 257
-    text: GPC) to communicate your privacy prefere
-    message: '"GPC" is used here, before it is defined on line 289'
-    verdict: false-positive
-    note: "the place is itself a definition: the name in brackets right after the long name"
   - rule: undefined-acronym
     line: 259
     text: DAA](http://optout.aboutads.info/)

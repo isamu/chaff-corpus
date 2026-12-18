@@ -193,11 +193,6 @@ findings:
     line: 177
     sha256: d91e6c23aea5fbaaed39676c1ae9f9e59403837c9eb43a54bc2dd460dc710650
     verdict: unjudged
-  - rule: all-caps-shouting
-    line: 189
-    sha256: ac7458442b12b4e313b21c14347bb08473bbdb2a2a14a279eab3f1bc14ea5833
-    verdict: false-positive
-    note: a list of ions, each an element symbol and a roman numeral; notation, not words in capitals
   - rule: max-sentence-length
     line: 189
     sha256: d0ab81901fe1c2c7949ed5d1354f180b9458e3c181dde592da517551cc7cfd54
@@ -298,11 +293,6 @@ findings:
     line: 255
     sha256: a0de822e40709567a72e568d8b40462980191985067a581db3970c626627488d
     verdict: unjudged
-  - rule: article-sound
-    line: 261
-    sha256: 306d5451495a2654f71a524d49bbaa73b75269dc7b74f697e6b684d8ed1ad57c
-    verdict: false-positive
-    note: an initialism with a lower-case tail, read by its letters
   - rule: undefined-acronym
     line: 261
     sha256: 4496020215bb4dc88474bef542a4dfc11a5d849001e09ceb46ac34d8f1205087
@@ -979,20 +969,10 @@ findings:
     line: 925
     sha256: d4337f5366315c1ec46e721148ce94dac35a17efc304b379d677850cb0214a39
     verdict: unjudged
-  - rule: name-variant
-    line: 931
-    sha256: 888e4edadad019252cdadd9b6a1ac5627d2854b89672db043bab13f97a59f99e
-    verdict: false-positive
-    note: a department of a university against the name of a journal
   - rule: max-paragraph-length
     line: 937
     sha256: 3c435014120881eacdf2cde09fb806b6bb5584f03658f9ac3007ca10916998af
     verdict: unjudged
-  - rule: name-variant
-    line: 937
-    sha256: cd5510e32da6730a203cfc2b773062aadb40a89e11f654df2dbfc0dd09d59621
-    verdict: false-positive
-    note: the capitals inside the name spell the acronym in the bracket after it
   - rule: undefined-acronym
     line: 937
     sha256: 4015677a02170ac3c1c589dea6459485db29806bd472dbcd8f51ac1771475c09
@@ -1119,10 +1099,6 @@ findings:
   - rule: hyphen-as-dash
     line: 1043
     sha256: f775dbef822ac47f2b771416734fd183bc1b343a45831d1fc5d7f3c95c29eaa8
-    verdict: unjudged
-  - rule: undefined-acronym
-    line: 1049
-    sha256: 0744831abf7f154cc36a7c8a4738fc0ebc348cf1f51bff4a02f529856d6c6b5f
     verdict: unjudged
   - rule: date-format-consistency
     line: 1057

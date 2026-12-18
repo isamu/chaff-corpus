@@ -5,29 +5,14 @@ findings:
     line: 49
     sha256: 9e33bd527375d241e5facb2306db9d25de7e2b245ac83728f855605b239463a6
     verdict: unjudged
-  - rule: numbering-gap
-    line: 76
-    sha256: d1a4ad3de6c0da568d2a20b0cdb5a7fe5d1679c0eb683cfc941388867e92a52c
-    verdict: false-positive
-    note: the label before this one is written inside a line the tree does not read
   - rule: dangling-reference
     line: 88
     sha256: f8e379e3b37acc70931c87efa7b3cb361827e50022bfbd197d187267cac55348
     verdict: unjudged
-  - rule: numbering-gap
-    line: 112
-    sha256: 06a16bfa98093da8df02f35f59f7f2198a83c47705fa84f5ec2c0c709acca69c
-    verdict: false-positive
-    note: the label before this one is written inside a line the tree does not read
   - rule: max-sentence-length
     line: 151
     sha256: 0036fec34e389b4af86a7747848c8f020c61bbd2baf442c73e565476d904a02f
     verdict: unjudged
-  - rule: use-before-definition
-    line: 157
-    sha256: 60857bb5a34a4cb05c71ff8299ef1dab5e0962580a9a84f763e107ff6fdce366
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 187
     sha256: 565c63e52620b163971afa30be5279baf8ef90715fea37b9d54787c7a04bbb0e
@@ -49,11 +34,6 @@ findings:
     line: 235
     sha256: 2dae15eedca7bcf5e21cc895fdd1a27ce5bea6a9eb851d5c0b86c7016e856409
     verdict: unjudged
-  - rule: use-before-definition
-    line: 250
-    sha256: 76e7315c038b87b96c80302a5f00aa82c2412929868ceae3b0b621d08356d494
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 253
     sha256: d9664c400acb969b93ddeb2cfd4e75d09a1db4523e0b93054d4a7c00fe29d888
@@ -83,16 +63,6 @@ findings:
     line: 286
     sha256: ff7a25cb3803f0a27c034c2aff26f7c036f260decba68791c16c14a2e861f963
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 292
-    sha256: 8f1adc4bef7fd2909b39f056948a3f583c8a58f216d3dd686a582490c9985f9f
-    verdict: false-positive
-    note: part of a term the agreement defines in quotes
-  - rule: use-before-definition
-    line: 307
-    sha256: e629f1342bef51e500003c9bc5a0288e6cbfb222331e6156c9acc5d88723985c
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 346
     sha256: 390327268ec1522312c3e185f63be6dae5b6a6d553bfadf3e171e183ea8cc642
@@ -129,11 +99,6 @@ findings:
     line: 415
     sha256: b53d216f410756115f5c90d492cb56cc359c46f2b4901335798fa2853faa4f5b
     verdict: unjudged
-  - rule: use-before-definition
-    line: 415
-    sha256: c123bb812d131f785fdc8f5e0ab727912e06f314897fadb942de6a3a440d1050
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: orthographic-variant
     line: 430
     sha256: 0688b4da33183645e0a38ac57394d507ec76f8696c4d4d97c3d94ca210937112
@@ -200,20 +165,6 @@ findings:
     line: 529
     sha256: b7a7bb526f2e412a885f4285fe7d3c5b372966a37ca67e2a9c187725b44e4818
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 541
-    sha256: 01d035f44d7873c0d1ff011152ae593a671cc94dc23a94d5ddfc84a594dc8018
-    verdict: false-positive
-    note: part of a term the agreement defines in quotes
-  - rule: undefined-acronym
-    line: 541
-    sha256: 6742167c4fa18699e60fc0468ed30051e9c04eeae5f79f7f20db4f52b9446854
-    verdict: unjudged
-  - rule: undefined-acronym
-    line: 541
-    sha256: ae8e9438d2c59806f64e05e8e63191653ad521a846aae33417124b6eb9f12bcd
-    verdict: false-positive
-    note: part of a term the agreement defines in quotes
   - rule: max-paragraph-length
     line: 553
     sha256: 36bfebd02243b41663ca491fbd2b7baf73cd41f3738168b88289e36b4f2afc0b
@@ -231,11 +182,6 @@ findings:
     sha256: e46c4ebb2cdf945a18238f2ac0c244641610da41ab89efa43da6808ef5d7af8a
     verdict: correct
     note: clause and aside commas cut the sentence
-  - rule: use-before-definition
-    line: 568
-    sha256: b05ab034b6053850a9ad4af52218456dc73301bfc968b63a78b6105a03bcfe5f
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 571
     sha256: e13735e214038026a711f3d9cafebc61857bd39338442b82c15db9c0257914e2
@@ -341,11 +287,6 @@ findings:
     line: 745
     sha256: 40681823ff638f71ec14c5ca6f10f8e278939f73d57031c9bdb4608d08073c22
     verdict: unjudged
-  - rule: use-before-definition
-    line: 760
-    sha256: 5350b00d7100afb4b7d868ec3a8e5dbee7ab1108aaf76c64c3c2f40818736e54
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 763
     sha256: 4117d136866922ab3f64c4643f821829a4656a21f4db120bc626b7e0ba4ba157
@@ -372,11 +313,6 @@ findings:
     sha256: e626cd7276440c528404c0b96d0c7db3035677a356054232865725f6ed5d9993
     verdict: correct
     note: clause and aside commas cut the sentence
-  - rule: use-before-definition
-    line: 778
-    sha256: 31bcbf185a16552790d41af8fa46feb2da2e6338db4e7ce20a93e6f3ac58edfe
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 781
     sha256: 827acc1567a53880841169ff35da510469d4d475f0c5a9a14a95b0f246225551
@@ -618,11 +554,6 @@ findings:
     line: 1141
     sha256: cb88f7c374d330750ae80f75bcb9adbe019e8f6ddf99b9903cc5b8c896be3359
     verdict: unjudged
-  - rule: use-before-definition
-    line: 1141
-    sha256: e7cf6338b878f82aa8165fb45d45e004b87b5b0fb77fd124ebaeb7779b11624b
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 1162
     sha256: 0fb0b9269e4e87088d61e265fb472637747e9ee2ebfac627d94d3720816c1700
@@ -1066,11 +997,6 @@ findings:
     line: 1648
     sha256: 7f9971c7c365c6ab22a04252afb4632d0d22d7fe9e149d2bb1d93ea9589b017d
     verdict: unjudged
-  - rule: use-before-definition
-    line: 1648
-    sha256: c7fd8b6f0db45d818c4508f0b3af17dddd2bbbecebf7158f9527c5c73b6fbcee
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 1669
     sha256: b6dfce8dc47da36a6ee0b8febabcc14673520ae0a189a67b3f3b30cd5a96168d
@@ -1167,11 +1093,6 @@ findings:
     line: 1804
     sha256: 6f5f2fddf616737c5e4ab7827dde4a2247f85bcff3dc10c0878e8e55d3cceb90
     verdict: unjudged
-  - rule: use-before-definition
-    line: 1804
-    sha256: f2f8c7c43e92dfe27e6a3f8bb843f624a7f56454fe1a64180238ecb72720f5d1
-    verdict: false-positive
-    note: the list of defined terms in the first article names the section that defines the term
   - rule: max-sentence-length
     line: 1810
     sha256: 8e06b45da205f9fd498323abc2ec7d6bc56d8f34dbc0ab2808825ccceed52d42
@@ -1340,11 +1261,6 @@ findings:
     line: 2104
     sha256: a0eba1ab2fd79003c6088346d1ba891f5dc8693557ed539d4aa636ea80b105b4
     verdict: unjudged
-  - rule: numbering-gap
-    line: 2104
-    sha256: a0eba1ab2fd79003c6088346d1ba891f5dc8693557ed539d4aa636ea80b105b4
-    verdict: false-positive
-    note: the label before this one is written inside a line the tree does not read
   - rule: max-sentence-length
     line: 2116
     sha256: 489d20583d9dfe877de3ae3dd8b8a2b86ab24e8a8ec544d633014f0d5ec12ec8

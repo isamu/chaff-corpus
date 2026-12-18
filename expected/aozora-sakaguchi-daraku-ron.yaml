@@ -11,13 +11,7 @@ findings:
     text: 生きて捕虜の恥を受けるべからず、というが、こういう規定がないと日本人を戦闘にかり
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
-  - rule: topic-predicate-distance
-    line: 10
-    text: 政治家の大多数は常にそうであるけれども、少数の天才は管理や支配の方法に独創をもち
-    message: 「は」で出した主題から述語まで 84 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (そうであるけれども、); a new topic (天才は) takes the rest
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 11
     text: 天皇は時に自ら陰謀を起したこともあるけれども、概して何もしておらず、その陰謀は常
@@ -28,31 +22,19 @@ findings:
     text: 宮本武蔵は一乗寺下り松の果し場へ急ぐ途中、八幡様の前を通りかかって思わず拝みかけ
     message: 一文に節が 7 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
-  - rule: topic-predicate-distance
-    line: 13
-    text: 宮本武蔵は一乗寺下り松の果し場へ急ぐ途中、八幡様の前を通りかかって思わず拝みかけ
-    message: 「は」で出した主題から述語まで 132 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (というが、); a new topic (教訓は) takes the rest
-  - rule: topic-predicate-distance
-    line: 13
-    text: 我々は靖国神社の下を電車が曲るたびに頭を下げさせられる馬鹿らしさには閉口したが、
-    message: 「は」で出した主題から述語まで 130 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (閉口したが、); the same topic is said again (我々は) for the last clause
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 15
     text: 要するに天皇制というものも武士道と同種のもので、女心は変り易いから「節婦は二夫に
     message: 一文に節が 7 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: max-ten
     line: 15
     text: 要するに天皇制というものも武士道と同種のもので、女心は変り易いから「節婦は二夫に
     message: 一文に読点が 7 個あります（6 個まで）
     verdict: false-positive
-    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
+    note: commas pacing the sentence are the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 15
     text: 要するに天皇制というものも武士道と同種のもので、女心は変り易いから「節婦は二夫に
@@ -63,13 +45,13 @@ findings:
     text: そのくせ私は臆病で、昭和二十年の四月四日という日、私は始めて四周に二時間にわたる
     message: 一文に節が 7 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 23
     text: 節婦は二夫に見えず、忠臣は二君に仕えず、と規約を制定してみても人間の転落は防ぎ得
     message: 一文に節が 7 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 23
     text: 徳川幕府の思想は四十七士を殺すことによって永遠の義士たらしめようとしたのだが、四

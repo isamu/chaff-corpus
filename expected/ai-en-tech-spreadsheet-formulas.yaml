@@ -1,6 +1,11 @@
 id: ai-en-tech-spreadsheet-formulas
 chaff: 0.36.0
 findings:
+  - rule: cold-open
+    line: 3
+    text: If you work in an office, there's a good
+    message: The opening guesses what the reader has met ("there's a good chance you")
+    verdict: unjudged
   - rule: bold-label-list
     line: 71
     text: "- **Lock your ranges when copying formul"

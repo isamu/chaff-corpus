@@ -13,6 +13,11 @@ findings:
     message: 「わかりやすく解説」が揃っています（点 5、4 まで）
     verdict: correct
     note: the SEO-template title of a generated beginner article; candidate phrase for the ai-tell list (わかりやすく解説); found by chaffjs 0.41.0
+  - rule: cold-open
+    line: 3
+    text: Pythonを勉強し始めると、「仮想環境を作りましょう」という説明をよく目にしま
+    message: 読み手の経験を言い当てる文（「よく目にします」）で書き出しています
+    verdict: unjudged
   - rule: padded-intro
     line: 3
     text: でも、なぜ必要なのか、どうやって使うのかがよくわからないという方も多いのではない

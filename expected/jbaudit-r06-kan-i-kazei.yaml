@@ -139,12 +139,6 @@ findings:
     text: の適用の可否の判定は、引き続き、原則として基準期間における課税売上高により行うこ
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 174
-    text: 24年報告の後、みなし仕入率の見直しは行われているが、簡易課税制度の適用の可否の
-    message: 「は」で出した主題から述語まで 150 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (行われているが、); a new topic (可否の判定は) takes the rest
   - rule: agentless-passive
     line: 176
     text: られている。
@@ -212,12 +206,6 @@ findings:
     text: 吸収分割により事業を承継した吸収分割承継法人であるB法人の吸収分割後最初の課税期
     message: この文は 162 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 240
-    text: そして、B法人は分割1期目には基準期間がなく、また分割2期目における基準期間は4
-    message: 「は」で出した主題から述語まで 100 字あります（80 字まで）
-    verdict: false-positive
-    note: the same topic is said again with は after a comma, so the first one's clause has ended well within the limit
   - rule: max-sentence-length
     line: 242
     text: 一方、仮にA法人が4年4月に事業の一部を分割してB法人を設立していた場合、B法人
@@ -284,12 +272,6 @@ findings:
     text: "#### ア　基準期間がない法人について、判定対象者の基準期間に相当する期間にお"
     message: 見出し「ア　基準期間がない法人について、判定対象者の基準期間に相当する期間における課税売上高を用いた場合の簡易課税制度の適用」は 57 文字あります（50 文字まで）
     verdict: unjudged
-  - rule: agentless-passive
-    line: 294
-    text: られた。
-    message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: max-sentence-length
     line: 294
     text: 延べ4,796法人のうち、基準期間がない延べ243法人について、①の指標である判
@@ -355,12 +337,6 @@ findings:
     text: の適用の可否の判定は、引き続き、原則として基準期間における課税売上高により行うこ
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 330
-    text: 24年報告の後、みなし仕入率の見直しは行われているが、簡易課税制度の適用の可否の
-    message: 「は」で出した主題から述語まで 150 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (行われているが、); a new topic (可否の判定は) takes the rest
   - rule: agentless-passive
     line: 332
     text: られており、消費税の納税義務の判定においても同様の指標が用いられている。
@@ -385,17 +361,6 @@ findings:
     line: 334
     text: そこで、本院は、消費税に関する国民の関心が高い中で、簡易課税制度を適用している法
     message: 「は」で出した主題から述語まで 179 字あります（80 字まで）
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 336
-    text: られ、中には設立の日の翌日から41日で事業を承継しているものも見受けられた。
-    message: この文は「見受けられ 見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
-  - rule: agentless-passive
-    line: 338
-    text: られた。そして、判定対象者の基準期間に相当する期間における課税売上高があることを
-    message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
     verdict: unjudged
   - rule: max-sentence-length
     line: 338

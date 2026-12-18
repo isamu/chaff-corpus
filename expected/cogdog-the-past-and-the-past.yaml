@@ -6,12 +6,6 @@ findings:
     text: "### Inside the Photo"
     message: Heading "Inside the Photo" goes from level 1 to level 3 (expected 2)
     verdict: correct
-  - rule: doubled-word
-    line: 13
-    text: a short life span, and here it is lying
-    message: '"its a" doubles a word; one of the two is left over'
-    verdict: false-positive
-    note: its is a slip for it's, not a doubled determiner; homophone-slip reports the same words for what they are
   - rule: homophone-slip
     line: 13
     text: This flower maybe have lasted 2 weeks, m

@@ -599,12 +599,6 @@ findings:
     text: As of the Effective Time, each Company R
     message: This sentence runs 121 words (limit 60)
     verdict: unjudged
-  - rule: numbering-gap
-    line: 89
-    text: (b)          Company PSUs. As of the Eff
-    message: '"(b)" follows "(e)" (expected number 6)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: undefined-acronym
     line: 89
     text: RSA that is outstanding immediately prio
@@ -730,12 +724,6 @@ findings:
     text: Except for the outstanding Equity Securi
     message: This sentence runs 75 words (limit 60)
     verdict: unjudged
-  - rule: numbering-gap
-    line: 121
-    text: (c)          Except for acquisitions, or
-    message: '"(c)" follows "(d)" (expected number 5)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: undefined-term
     line: 121
     text: Beneficially Owns all of the outstanding
@@ -1220,12 +1208,6 @@ findings:
     text: Except as has not resulted in and would
     message: This sentence runs 86 words (limit 60)
     verdict: unjudged
-  - rule: numbering-gap
-    line: 259
-    text: (c)          Prior to the date hereof, t
-    message: '"(c)" follows "(f)" (expected number 7)'
-    verdict: false-positive
-    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: dangling-reference
     line: 267
     text: Section 3.16 below), and, since December
