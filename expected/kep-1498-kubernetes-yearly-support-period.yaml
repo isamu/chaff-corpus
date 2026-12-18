@@ -99,7 +99,8 @@ findings:
     line: 84
     text: WG LTS showed that a significant subset
     message: '"WG" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: WG is never tied to its full name in the document
   - rule: agentless-passive
     line: 96
     text: believed viable from an implementation p
@@ -130,7 +131,8 @@ findings:
     line: 120
     text: CI for 6-7 weeks beyond the 9 months int
     message: '"CI" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CI is never tied to its full name in the document
   - rule: agentless-passive
     line: 133
     text: chosen to allow the oldest kubelet to wo
@@ -145,7 +147,8 @@ findings:
     line: 136
     text: an n-1 kubectl to work against all suppo
     message: '"an n" takes "a" before that sound'
-    verdict: unjudged
+    verdict: false-positive
+    note: "\"an n-1\" is right: the letter n is read by its name"
   - rule: agentless-passive
     line: 143
     text: added to testgrid.  These are all copies

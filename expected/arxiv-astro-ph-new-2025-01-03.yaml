@@ -101,7 +101,8 @@ findings:
   - rule: undefined-acronym
     line: 101
     sha256: 805892d66c5243dc15f6ff487f796644ba5df57f55b69f281291924baca4484c
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 101
     sha256: f46632b164ec74b93fd1cf45aed1d2aba8f091676be59e32d4cbfd526a77ac9c
@@ -121,7 +122,9 @@ findings:
   - rule: number-style-consistency
     line: 123
     sha256: b47c22d496bd5c559a5cefc90491257142d513e320bb4689b9c647926a7a7e33
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: undefined-acronym
     line: 123
     sha256: e19efbd78401d8c1e3079eabfcc9dc2b9794168cf95e414629da24fb050c262f
@@ -145,19 +148,27 @@ findings:
   - rule: number-style-consistency
     line: 143
     sha256: 7a0f202bc376b52d816977e5a4c131892f9330f41326e16e6b251f70b659cc2c
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: number-style-consistency
     line: 143
     sha256: 91f8c992da6e666c2cf45ddb978563bd2ad84d23a9c3a973203eec88b75d259b
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: number-style-consistency
     line: 143
     sha256: a035d4ff82b004656401564792b2f91c5a8d08aa51bc38c62347974dd7688873
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: number-style-consistency
     line: 143
     sha256: e9f74acdb2e05b30ce99f1dc59d94b9ec66e92e46d54272ecc9d34d5b3ff9d59
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: undefined-acronym
     line: 151
     sha256: eb6965a62bee5fe6e364cca809983c3b01826516d8a68d0296ea0bc228e39286
@@ -185,7 +196,8 @@ findings:
   - rule: all-caps-shouting
     line: 189
     sha256: ac7458442b12b4e313b21c14347bb08473bbdb2a2a14a279eab3f1bc14ea5833
-    verdict: unjudged
+    verdict: false-positive
+    note: a list of ions, each an element symbol and a roman numeral; notation, not words in capitals
   - rule: max-sentence-length
     line: 189
     sha256: d0ab81901fe1c2c7949ed5d1354f180b9458e3c181dde592da517551cc7cfd54
@@ -245,7 +257,9 @@ findings:
   - rule: number-style-consistency
     line: 229
     sha256: 700076e413780f5c2110e7446a649af45f68081a796b9606b7507a0619f9d079
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: undefined-acronym
     line: 229
     sha256: dc893fba00b9fb82fc9d5d27762165eb878d6d937d7eefa81b90387f5d1788a7
@@ -257,7 +271,9 @@ findings:
   - rule: number-style-consistency
     line: 239
     sha256: 197fda338861ab92c752aa1fc7d01a29b9b98c722a90cf34f21d9813440fe5c2
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: numeral-sentence-start
     line: 239
     sha256: 9d107a015efe90bcae2ab21949515b5a1b2f05fec92098fb76b78ebd7e48e848
@@ -285,7 +301,8 @@ findings:
   - rule: article-sound
     line: 261
     sha256: 306d5451495a2654f71a524d49bbaa73b75269dc7b74f697e6b684d8ed1ad57c
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a lower-case tail, read by its letters
   - rule: undefined-acronym
     line: 261
     sha256: 4496020215bb4dc88474bef542a4dfc11a5d849001e09ceb46ac34d8f1205087
@@ -297,7 +314,8 @@ findings:
   - rule: undefined-acronym
     line: 261
     sha256: 9204284c0f07eb7a5c7101fdc3dc4f51359d51ebd4ddf44fccf8ee5d8b918b76
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-paragraph-length
     line: 271
     sha256: 39aff7a74ff9d743b6eda01d32ee5b4b539fe998355b17d949e3c3cd6c014f5a
@@ -333,7 +351,9 @@ findings:
   - rule: number-style-consistency
     line: 291
     sha256: 6325ba8cb3c42e88905a6e1407b84a3d60323a02c13ffcc4ea84ac9b2e2a12e1
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: max-paragraph-length
     line: 301
     sha256: cf32dc5b22e805b9941c31b52a615a5446739f192928285d75ac034c732df303
@@ -393,11 +413,15 @@ findings:
   - rule: number-style-consistency
     line: 353
     sha256: 57e3b6fb61c022c621b9adc46f5ae4faf86256449475a475c2c99073cf3f19f1
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: number-style-consistency
     line: 353
     sha256: da907f92f6194ff299c3481c233cb1e45030e502c35ed626d50d03bbb5add710
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: undefined-acronym
     line: 365
     sha256: 04f96e9a70e993bbfe51ea66c960252bfdb60d7faeb9618a93374b79499f8c0d
@@ -417,11 +441,15 @@ findings:
   - rule: number-style-consistency
     line: 375
     sha256: 4067f408676aeb6571f958d3b5e00b62e925b86fc79dfa036d8bfff11b4427b6
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: number-style-consistency
     line: 375
     sha256: 9ef2acfa292071cfb68023e5e25d9b3e6b2b9d7cbcf181a5b84c86d55c388ec0
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: undefined-acronym
     line: 375
     sha256: 3f0dbab30def65b227e0a47bb301b09322fa9c2a22a3e8fecdc68b284fead529
@@ -458,7 +486,9 @@ findings:
   - rule: number-style-consistency
     line: 407
     sha256: 1675b65775557742badf57ed2e79f8d44db34d51689653e435332456d5025000
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: hyphen-as-dash
     line: 415
     sha256: cdac37997b1a26d312af2ac0f8acd7acea7e2417fe6c0adbb1498cb96031cb40
@@ -502,7 +532,9 @@ findings:
   - rule: number-style-consistency
     line: 487
     sha256: b4182138f82d8a60b243ee3459f5cfdbba766ea1976cb541b34b34ff2ff025d2
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: undefined-acronym
     line: 487
     sha256: 2039696d757b126914d82c449c8dd87c3ffc75a79205be14b8706c535469164e
@@ -554,7 +586,9 @@ findings:
   - rule: undefined-acronym
     line: 521
     sha256: 0e7cf2e2a7260ecf3d07153062f5d307e4c4f2fccd855c52ab3e32bb12b1c73f
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: notation for a state of a gas, not an initialism
   - rule: undefined-acronym
     line: 521
     sha256: 91ceba8b22214820250eae2d18046d151b2b6cf50d3fd414aace6ed4846370bc
@@ -614,7 +648,9 @@ findings:
   - rule: number-style-consistency
     line: 585
     sha256: 41d4909b02a1819302f7dbe477868377dc16655e8089fbc2a37be6f7ae687320
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: spelling-consistency
     line: 585
     sha256: dbae88bbf7408776463323b665a83f340546e82408991c2023227675789bcbbc
@@ -654,7 +690,9 @@ findings:
   - rule: number-style-consistency
     line: 639
     sha256: 9b93c391ce3ecfdfad68b49712ab13d276eb4d6bc4c8d54de297394465bba002
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: undefined-acronym
     line: 651
     sha256: 42c2aba07c0bfe03a78707b26c0014a51d220219bdd228fa2d496f906d3c432b
@@ -746,7 +784,8 @@ findings:
   - rule: undefined-acronym
     line: 731
     sha256: ac332f30f15d71c25cd681519e26ea1ba18cd581428660cdbde2e5dbbe26aadc
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 733
     sha256: 474af3c91e7f98c92b39e636b54a280a8976252a8ff3e0df296328850a031fbe
@@ -786,7 +825,9 @@ findings:
   - rule: number-style-consistency
     line: 769
     sha256: cb734d4d6bfdc3d19b1b33b594723f384fb6a88b81268efd1deaed79a9425cc9
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: spelling-consistency
     line: 769
     sha256: 1f5148e62a821eb8e759c0b907ec69d59d62a56c1ec0eda63bf3d17f362cd2cf
@@ -818,7 +859,8 @@ findings:
   - rule: number-style-consistency
     line: 809
     sha256: 61b8cc228e45ac7fc331184ce3d5df42a050091f42eed99a3c3fcad42b4f3ac5
-    verdict: unjudged
+    verdict: false-positive
+    note: "four-digit numbers are all written plain and longer ones grouped: one consistent style"
   - rule: undefined-acronym
     line: 809
     sha256: 8c294540e4adc10ea2d38c0bf9b35900c14db9c4a10f5c7cba161cdc89ecb5d5
@@ -847,11 +889,14 @@ findings:
   - rule: number-style-consistency
     line: 831
     sha256: 0d2da7c31ced5b01de52ca958e19b574ce80dacf8c800f3deedb361ab86042da
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: number-style-consistency
     line: 831
     sha256: 61491699be9e1521a785743f29c2df4520ca6a238f45e6c02fc9b0067355d921
-    verdict: unjudged
+    verdict: false-positive
+    note: "four-digit numbers are all written plain and longer ones grouped: one consistent style"
   - rule: undefined-acronym
     line: 831
     sha256: 10d3c1dc27cc4366b6fe8aa1a543927d31fe0ba6779818b30f571ff264933522
@@ -863,7 +908,9 @@ findings:
   - rule: number-style-consistency
     line: 841
     sha256: ea2a63876db3d63e81393d6abfdf30c4e67a4d76c7c63e141457d236ea3dcc9a
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: undefined-acronym
     line: 841
     sha256: 9289ac27c8a19ca7d8ec45120a8045554ee0706ca2c3c9e163ec3c0148d6e914
@@ -883,7 +930,9 @@ findings:
   - rule: number-style-consistency
     line: 885
     sha256: f38141d771f77a04381bb0c2a0771d9decee3f228120d2d321296b64e71966aa
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: max-sentence-length
     line: 893
     sha256: f48775345ebc313b574bfd3b652aab4d8d6c65abb2375ad48db268d31442cbe8
@@ -931,7 +980,8 @@ findings:
   - rule: name-variant
     line: 931
     sha256: 888e4edadad019252cdadd9b6a1ac5627d2854b89672db043bab13f97a59f99e
-    verdict: unjudged
+    verdict: false-positive
+    note: a department of a university against the name of a journal
   - rule: max-paragraph-length
     line: 937
     sha256: 3c435014120881eacdf2cde09fb806b6bb5584f03658f9ac3007ca10916998af
@@ -939,11 +989,13 @@ findings:
   - rule: name-variant
     line: 937
     sha256: cd5510e32da6730a203cfc2b773062aadb40a89e11f654df2dbfc0dd09d59621
-    verdict: unjudged
+    verdict: false-positive
+    note: the capitals inside the name spell the acronym in the bracket after it
   - rule: undefined-acronym
     line: 937
     sha256: 4015677a02170ac3c1c589dea6459485db29806bd472dbcd8f51ac1771475c09
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 941
     sha256: 16ba4d07dcb9db51a5fe13efccc20c2a277ce82c122ac4f9ca1db59613585b7b
@@ -955,7 +1007,9 @@ findings:
   - rule: name-variant
     line: 947
     sha256: 2048fafe8a39216a291001e90967a678915a12d04c729b6836b4aeb1fe694a91
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one spelling cannot be asked of the whole"
   - rule: undefined-acronym
     line: 947
     sha256: cf513e38d060aa1e2d01b9cd8b07bbdc1f37587693cd577d44a536c487b42adf
@@ -999,11 +1053,15 @@ findings:
   - rule: number-style-consistency
     line: 1003
     sha256: 09b0d183005e6f221e9bf0230594ff73cc90544900871be62336f0e1053f8fb8
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: number-style-consistency
     line: 1003
     sha256: a228fb10b23de1d16a6f77d697272f9762adb3acd6921d152f8a020fc3cbe7f7
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
   - rule: redundant-expression
     line: 1003
     sha256: f703a57b1a9dc36acb513e8c1c6bae369cab7cae78b211d5eed2c3f446429e37
@@ -1080,4 +1138,6 @@ findings:
   - rule: number-style-consistency
     line: 1057
     sha256: e16e9cf41cb046a9a305566730cb00ff3a351fcabf6f27a7e9dda50e342213c3
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"

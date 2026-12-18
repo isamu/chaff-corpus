@@ -10,12 +10,14 @@ findings:
     line: 104
     text: VS Code website](https://code.visualstud
     message: '"VS" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the full name of the product is written out right before its short form
   - rule: undefined-acronym
     line: 114
     text: GDPR, ensuring a lawful basis for each p
     message: '"GDPR" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GDPR is never tied to its full name in the document
   - rule: contraction-consistency
     line: 117
     text: "Legal Obligation: We process data when i"
@@ -52,17 +54,20 @@ findings:
     line: 257
     text: GPC) to communicate your privacy prefere
     message: '"GPC" is used here, before it is defined on line 289'
-    verdict: unjudged
+    verdict: false-positive
+    note: "the place is itself a definition: the name in brackets right after the long name"
   - rule: undefined-acronym
     line: 259
     text: DAA](http://optout.aboutads.info/)
     message: '"DAA" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DAA is never tied to its full name in the document
   - rule: undefined-acronym
     line: 259
     text: NAI](http://optout.networkadvertising.or
     message: '"NAI" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: NAI is never tied to its full name in the document
   - rule: quote-style-consistency
     line: 281
     text: '" which includes GitHub applications, so'

@@ -32,7 +32,8 @@ findings:
     line: 70
     text: GitHub (PII, etc.).
     message: '"GitHub" is written "Github" elsewhere in the document (case, width or punctuation)'
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: orthographic-variant
     line: 70
     text: GitHub (PII, etc.).
@@ -89,7 +90,8 @@ findings:
     line: 145
     text: DM'ing people in Slack. The response tea
     message: '"DM" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DM is never tied to its full name in the document
   - rule: agentless-passive
     line: 151
     text: done, the IC should update the Google Do
@@ -178,7 +180,8 @@ findings:
     line: 228
     text: GSA-IT, US-CERT, and [FedRAMP ISSO (JAB
     message: '"GSA-IT" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GSA-IT is never tied to its full name in the document
   - rule: agentless-passive
     line: 236
     text: prevented, how responses could be better

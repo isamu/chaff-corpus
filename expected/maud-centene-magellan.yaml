@@ -16,7 +16,8 @@ findings:
     line: 9
     text: SEC Documents; Financial Statements; Rel
     message: '"SEC" is used without an expansion (16 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SEC is never tied to its full name in the document
   - rule: dangling-reference
     line: 17
     text: Section 3.18 Capital or Surplus Maintena
@@ -355,12 +356,14 @@ findings:
     line: 35
     text: Merger and the other transactions contem
     message: '"Merger" is used here, before it is defined on line 41'
-    verdict: unjudged
+    verdict: correct
+    note: the term is used before the clause that defines it, and the agreement has no index of defined terms
   - rule: use-before-definition
     line: 35
     text: Surviving Corporation;   WHEREAS, the Co
     message: '"Surviving Corporation" is used here, before it is defined on line 41'
-    verdict: unjudged
+    verdict: correct
+    note: the term is used before the clause that defines it, and the agreement has no index of defined terms
   - rule: max-paragraph-length
     line: 41
     text: ARTICLE I   THE MERGER   Section 1.1
@@ -381,7 +384,8 @@ findings:
     line: 41
     text: Liabilities of the Company and Merger Su
     message: '"Liabilities" is used here, before it is defined on line 161'
-    verdict: unjudged
+    verdict: correct
+    note: the term is used before the clause that defines it, and the agreement has no index of defined terms
   - rule: dangling-reference
     line: 49
     text: Article VII, the outstanding shares of C
@@ -599,12 +603,14 @@ findings:
     line: 89
     text: (b)          Company PSUs. As of the Eff
     message: '"(b)" follows "(e)" (expected number 6)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: undefined-acronym
     line: 89
     text: RSA that is outstanding immediately prio
     message: '"RSA" is used without an expansion (16 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: part of a short name the clause defines in quotes right after the full term
   - rule: undefined-acronym
     line: 89
     text: RSU that is outstanding immediately prio
@@ -728,7 +734,8 @@ findings:
     line: 121
     text: (c)          Except for acquisitions, or
     message: '"(c)" follows "(d)" (expected number 5)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: undefined-term
     line: 121
     text: Beneficially Owns all of the outstanding
@@ -808,7 +815,8 @@ findings:
     line: 137
     text: HSR Clearance and the Filings required b
     message: '"HSR" is used without an expansion (16 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: HSR is never tied to its full name in the document
   - rule: max-sentence-length
     line: 145
     text: (a)          The Company has filed with
@@ -911,7 +919,8 @@ findings:
     line: 161
     text: Company Regulated Subsidiary that submit
     message: '"Company Regulated Subsidiary" is used here, before it is defined on line 193'
-    verdict: unjudged
+    verdict: correct
+    note: the term is used before the clause that defines it, and the agreement has no index of defined terms
   - rule: max-sentence-length
     line: 169
     text: (a)          Except as has not resulted
@@ -983,7 +992,8 @@ findings:
     line: 193
     text: CMS, state insurance departments, state
     message: '"CMS" is used without an expansion (16 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CMS is never tied to its full name in the document
   - rule: undefined-term
     line: 193
     text: Regulated Business (each, a “Company Reg
@@ -1183,7 +1193,8 @@ findings:
     line: 251
     text: PBA Agreement.   (b)          Except as
     message: '"PBA" is used without an expansion (16 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: PBA is never tied to its full name in the document
   - rule: undefined-term
     line: 251
     text: Employer Group, (4) any Company Benefit
@@ -1213,7 +1224,8 @@ findings:
     line: 259
     text: (c)          Prior to the date hereof, t
     message: '"(c)" follows "(f)" (expected number 7)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: dangling-reference
     line: 267
     text: Section 3.16 below), and, since December

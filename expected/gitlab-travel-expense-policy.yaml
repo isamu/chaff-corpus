@@ -26,7 +26,8 @@ findings:
     line: 61
     text: VP or higher in the Accounting Organizat
     message: '"VP" is used without an expansion (15 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: VP is never tied to its full name in the document
   - rule: latin-abbreviation-form
     line: 63
     text: eg. Although you paid for a year upfront
@@ -185,7 +186,8 @@ findings:
     line: 284
     text: EV charging fees and mileage.
     message: '"EV" is used without an expansion (15 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: EV is never tied to its full name in the document
   - rule: unknown-word
     line: 286
     text: ubers) at $300 limit per round trip and
@@ -218,17 +220,20 @@ findings:
     line: 336
     text: GL Code NON-COGS:** 6080 - Other Travel-
     message: '"GL" is used without an expansion (15 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GL is never tied to its full name in the document
   - rule: undefined-acronym
     line: 336
     text: NON-COGS:** 6080 - Other Travel- Visas,
     message: '"NON-COGS" is used without an expansion (15 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: a prefix on an acronym that is reported on its own
   - rule: undefined-acronym
     line: 337
     text: COGS:** 5080 - Other Travel- Visas, Perm
     message: '"COGS" is used without an expansion (15 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: COGS is never tied to its full name in the document
   - rule: heading-numbering-mix
     line: 346
     text: "### 4.1 NON-TRAVEL RELATED EXPENSES"

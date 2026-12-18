@@ -33,7 +33,8 @@ findings:
     line: 121
     text: "### 3 Get your business ready to export"
     message: '"3" follows "1" (expected number 2)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the step between is labelled "and", as GOV.UK step lists do, and takes the number between
   - rule: undefined-acronym
     line: 123
     text: EORI number that starts with GB to expor

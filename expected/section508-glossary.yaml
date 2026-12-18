@@ -32,7 +32,8 @@ findings:
     line: 141
     text: RSA tokens.
     message: '"RSA" is used without an expansion (11 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: RSA is never tied to its full name in the document
   - rule: unbalanced-bracket
     line: 199
     text: “Completely Automated Public Turing Test
@@ -138,7 +139,8 @@ findings:
     line: 823
     text: HQ whereas a "component" would be Transp
     message: '"HQ" is used without an expansion (11 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: HQ is never tied to its full name in the document
   - rule: undefined-acronym
     line: 827
     text: OPM in position description development
@@ -164,7 +166,8 @@ findings:
     line: 993
     text: CIO whose duties include developing and
     message: '"CIO" is used without an expansion (11 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CIO is never tied to its full name in the document
   - rule: max-sentence-length
     line: 1081
     text: In a complex data table, a column header

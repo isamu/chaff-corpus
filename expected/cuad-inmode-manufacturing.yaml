@@ -261,7 +261,8 @@ findings:
     line: 131
     text: DLP Controller Card Assy Distribution Ca
     message: '"DLP" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DLP is never tied to its full name in the document
   - rule: undefined-acronym
     line: 131
     text: HP Fractora Firm Harness Harness for Der
@@ -281,7 +282,8 @@ findings:
     line: 131
     text: PCB Card A InMode RF HPS Set InMode Lase
     message: '"PCB" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: PCB is never tied to its full name in the document
   - rule: undefined-acronym
     line: 131
     text: PS Shelf Assy Pump Assy Heat Exchanger A
@@ -296,7 +298,8 @@ findings:
     line: 139
     text: PRO InMode System 2 Color 2 Triton Fract
     message: '"PRO" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: an ordinary word in capitals in the name of a product
   - rule: undefined-acronym
     line: 139
     text: PSU Card Assy. Gear Pump Assy. Heat Exch
@@ -311,7 +314,8 @@ findings:
     line: 147
     text: FX Programmer Tite FX TESTER Hi-POT CLIP
     message: '"FX" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FX is never tied to its full name in the document
   - rule: undefined-acronym
     line: 147
     text: LOGO Placement Jig Side Label Placement
@@ -331,7 +335,8 @@ findings:
     line: 147
     text: TEK P5000100(PROB_) PP016 ADAPTOR Cable
     message: '"TEK" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: TEK is never tied to its full name in the document
   - rule: undefined-acronym
     line: 147
     text: TORC-GEDORE In Mode TESTER Laboratory DC

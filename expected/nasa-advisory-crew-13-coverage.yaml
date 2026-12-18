@@ -10,7 +10,8 @@ findings:
     line: 13
     text: NASA’s SpaceX Crew-13 mission to the Int
     message: '"NASA" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: NASA is never tied to its full name in the document
   - rule: agentless-passive
     line: 17
     text: updated Sept. 30, 2026 with an updated t
@@ -46,17 +47,20 @@ findings:
     line: 85
     text: FM mode, heard within Brevard County on
     message: '"FM" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FM is never tied to its full name in the document
   - rule: undefined-acronym
     line: 85
     text: UHF radio frequency 444.925 MHz, FM mode
     message: '"UHF" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: UHF is never tied to its full name in the document
   - rule: undefined-acronym
     line: 85
     text: VHF radio frequency 146.940 MHz and KSC
     message: '"VHF" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: VHF is never tied to its full name in the document
   - rule: undefined-acronym
     line: 103
     text: ISS, ISS National Lab

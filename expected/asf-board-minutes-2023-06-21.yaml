@@ -56,7 +56,8 @@ findings:
   - rule: all-caps-shouting
     line: 122
     sha256: a37df8e91295ba54465afb90ecce936e13a3a13a013314a7c9fc46db28a4fd9f
-    verdict: unjudged
+    verdict: false-positive
+    note: a caption in capitals that ends in a colon, with a number in it
   - rule: expletive-construction
     line: 125
     sha256: 3f33c6f037d0ef27803c36b89ef2b526e8b2a769606d8407fd2ca8165a122cd8
@@ -130,7 +131,8 @@ findings:
   - rule: number-style-consistency
     line: 836
     sha256: 8a9e7b085886bb80e96add5ff6d1a1bfe213452d00bd46021f54a62eb4a88dc1
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: undefined-acronym
     line: 848
     sha256: 87587cd204ea5d38bea5ab97928b9004409cf6800d6fedab7a13e1b21afc8aea
@@ -154,7 +156,8 @@ findings:
   - rule: undefined-acronym
     line: 939
     sha256: c2371be3e8d82cd00c02a5f57610504ecbc913c0559c854793f7bc3b5f2881cc
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 960
     sha256: af6152f83ecbeebe610fca49003ac35e1f737326d3a0477ed0edffc3a267f414
@@ -210,7 +213,8 @@ findings:
   - rule: name-variant
     line: 1060
     sha256: 1f3b8fe16ae20452a7f56a833efc034fe125ab2275ab44391bd731bf23470de9
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: undefined-acronym
     line: 1068
     sha256: 4f2c80dd038be9eb9ace6b0e9665c67638b2c08d66434d5548d4a74075d79613
@@ -230,7 +234,8 @@ findings:
   - rule: undefined-acronym
     line: 1187
     sha256: 08827296832c22e32ec84068de34c242754921f13ed202254b314f3e974c9a67
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1188
     sha256: 0aa3f0134a5869789440901c3265fe5403af996df3ad1e0686eee588444dde61
@@ -298,7 +303,8 @@ findings:
   - rule: name-variant
     line: 1292
     sha256: 15f8849e1db005efbdc067c30b28aa3e2bff502fe23a9228686f9a97ed98a624
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: orthographic-variant
     line: 1292
     sha256: 15f8849e1db005efbdc067c30b28aa3e2bff502fe23a9228686f9a97ed98a624
@@ -314,7 +320,8 @@ findings:
   - rule: numbering-gap
     line: 1301
     sha256: e39ba041eb0971888680c0e3801b1c6280e98a2907c3dae96f78283fb8d79d70
-    verdict: unjudged
+    verdict: false-positive
+    note: a version number at the head of a hard-wrapped line, not an item number
   - rule: quote-style-consistency
     line: 1302
     sha256: 9a9244494f1c83d20b5ca890beba6ff7501d2df708c5184943ed80b3edf5ca6f
@@ -374,11 +381,13 @@ findings:
   - rule: number-style-consistency
     line: 1358
     sha256: 12a1df03e6e4c90424d5295d86e96a16111f8a4dc99fdb4d153d4cad6cc1bbf3
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: number-style-consistency
     line: 1358
     sha256: 65b39978b380a49694d1ecb8fad6547b3c87d778c055b2b3eace0ab4892a07c5
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: space-before-punctuation
     line: 1361
     sha256: 2ff67e11f64ee702946b56fdb185488cd1e31c143c2e5ed63ea14dca5339a7df
@@ -484,7 +493,8 @@ findings:
   - rule: name-variant
     line: 1870
     sha256: 58f02b72a7c80070d4370f152370c4de8bb0b13216cbfbae390efbd2208b5a55
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: spelling-consistency
     line: 1875
     sha256: 591404bee5f2d3a9d8f1bd3c79daf1285090955ed7742cbd96df94eed1479c10
@@ -496,7 +506,8 @@ findings:
   - rule: number-style-consistency
     line: 1901
     sha256: ec3259f3202c01e051cb0ae349dd0377bce504064e3eed7c64a7fa40f407e4ea
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: max-sentence-length
     line: 1905
     sha256: e03597f100922ef3cc77f3e14353a19c2615e4bac703ee0f0ce6301f176e2db5
@@ -538,7 +549,8 @@ findings:
   - rule: name-variant
     line: 2043
     sha256: e97a6613009a4cf82431e984b9c7293c1358d86564e0e50361097cf3f8be427c
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: orthographic-variant
     line: 2043
     sha256: afda5ccefd9f87135b20e8bf865f9b94a16897e9bb47a88464359375f6501255
@@ -672,7 +684,8 @@ findings:
   - rule: name-variant
     line: 2397
     sha256: 647558abb764efe3e4957267c1fcb51c23fd15cb85829d1b6b99af3e10c27167
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: unknown-word
     line: 2398
     sha256: 4c9889400055da8be1aede92e578340958436f5e969823831958e6c47f957fa6
@@ -685,7 +698,8 @@ findings:
   - rule: undefined-acronym
     line: 2490
     sha256: 513050fef0bc83b6df4e8ffb7d407a56c8576715e10999d20a923356cb940f3b
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 2540
     sha256: de93b5d0ac11d074b7e20d5bfde8ce5e3d37f2c2f724a609202d9bc2510d454e
@@ -722,7 +736,8 @@ findings:
   - rule: numbering-gap
     line: 2667
     sha256: 76ac8ac68f3a5aa2585103c9aa77afc772ca755d08641420bcd0e3a69f74c627
-    verdict: unjudged
+    verdict: false-positive
+    note: a version number at the head of a hard-wrapped line, not an item number
   - rule: expletive-construction
     line: 2669
     sha256: 9faa6e549c0689919418371f164a5c539f83ea4ad2c58611cc1adabb4ed58872
@@ -889,7 +904,8 @@ findings:
   - rule: undefined-acronym
     line: 3575
     sha256: 1cbc18314e8ab33c4af7fd912f41c61f7531486e31e7bebe9b16072d68b1658b
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: heading-echo
     line: 3598
     sha256: e29f0a6c6af2ae573913bb29ee87b32bec252a6988a4524edd7bbf4fc51014f8
@@ -950,7 +966,8 @@ findings:
   - rule: numbering-gap
     line: 4146
     sha256: 908ea8d674f1cb5efe4ac41f0586e723f8a1d672675930e5054c3e35a6315678
-    verdict: unjudged
+    verdict: false-positive
+    note: a version number at the head of a hard-wrapped line, not an item number
   - rule: max-sentence-length
     line: 4149
     sha256: 534b0e3e49a5f7251465de39464afdf690a7d35e54aa83798671af8848b0caa9
@@ -1018,7 +1035,8 @@ findings:
   - rule: undefined-acronym
     line: 4408
     sha256: 1d848c419b4607459af815b722ff7dcbe16a75ce02ca103ca96516f6a7abacc4
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: date-format-consistency
     line: 4468
     sha256: da84271785efb5262a9761e17a7e5cae601c25707e5c777ebb49f47f62aac455
@@ -1140,11 +1158,13 @@ findings:
   - rule: number-style-consistency
     line: 4774
     sha256: 5571b4bb574b3625d31bbc4a91178e8722158456bca637d39e9c42a678b7100b
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: name-variant
     line: 4793
     sha256: a168af3f25e239c81ca66c2d6f78b0b431ff677f39a76aa7fac2eadf99601282
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: orthographic-variant
     line: 4793
     sha256: a168af3f25e239c81ca66c2d6f78b0b431ff677f39a76aa7fac2eadf99601282
@@ -1374,7 +1394,8 @@ findings:
   - rule: number-style-consistency
     line: 5410
     sha256: 8dcc404c04884fecff4237ccd47bb740f020b3e1f53538e296da0b39a2ef1c1d
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: expletive-construction
     line: 5461
     sha256: 78238e823b91e35409700c2be25fd0b4dd742931ed6c23fa937163291e98c08a
@@ -1403,7 +1424,8 @@ findings:
   - rule: number-style-consistency
     line: 5564
     sha256: b26b94d35ecaca615acb14d8417e009556c767507f9edd4557cbbe06b1e7667e
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: wordy-phrase
     line: 5564
     sha256: 761e56c0538f18899761a4cca7eefedf5c9133d43e44c99f28bd18a48bc76b13

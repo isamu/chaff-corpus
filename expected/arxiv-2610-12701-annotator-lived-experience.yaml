@@ -5,7 +5,8 @@ findings:
     line: 7
     text: NLP has established that annotator posit
     message: '"NLP" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: NLP is never tied to its full name in the document
   - rule: max-sentence-length
     line: 11
     text: This observation grounds the perspectivi
@@ -35,7 +36,8 @@ findings:
     line: 109
     text: SD=0.32), nearly all running to the five
     message: '"SD" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SD is never tied to its full name in the document
   - rule: numeral-sentence-start
     line: 113
     text: 104 annotators were recruited via Prolif
@@ -46,7 +48,9 @@ findings:
     line: 113
     text: CAD 15–20/hour prorated by condition. Ta
     message: '"CAD" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a currency code before an amount; whether it is one takes reading, as the code is kept off the currency list
   - rule: contraction-consistency
     line: 175
     text: Annotators are not converging on uncerta

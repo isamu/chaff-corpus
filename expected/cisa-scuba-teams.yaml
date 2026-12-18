@@ -20,7 +20,8 @@ findings:
   - rule: all-caps-shouting
     line: 20
     sha256: 3fc52477e56f412f5d5120d0b0e6e63b4a71d361c625f0db95b1ed286dba57b0
-    verdict: unjudged
+    verdict: correct
+    note: ordinary words of one sentence set in capitals to stress them
   - rule: max-paragraph-length
     line: 20
     sha256: 3899be28d3be9acf808406ba52723811af3c137efd988df572af61611e442527
@@ -33,7 +34,8 @@ findings:
   - rule: undefined-acronym
     line: 31
     sha256: 5f3e8c434f9072d8c115d64a79db2468a8d70850de848e8451401375fa440054
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 49
     sha256: 666a192c54370792152cfa469f51825dddca3818a3a0fb273bd277d89532ef09
@@ -41,11 +43,13 @@ findings:
   - rule: undefined-acronym
     line: 57
     sha256: 91f38faca05e8ced2ce614cb0562574058ba55a8c38cb02b5a6d7f004ee9282e
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 82
     sha256: 226bed4dfc15fa24aaf9d21a0b8a1e39cb05cc485dd6053a075942e1fbc385a6
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: wordy-phrase
     line: 190
     sha256: 15fce7e1d7eca5f72c2ae0d72c6e4e1b133200ac82f8cf21a563c15e7947275c
@@ -129,7 +133,8 @@ findings:
   - rule: undefined-acronym
     line: 323
     sha256: 8936cca8f66b81d2b4f415e0bbcb66edeca4e2c0b0ba3767d6a2a3b120cb0b05
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: hyphen-as-dash
     line: 375
     sha256: 7b1af5b4d696d7d630533104d3f81942960573b9af44fb224da4eb2dee0bc8a4
@@ -169,7 +174,8 @@ findings:
   - rule: numbering-gap
     line: 459
     sha256: 7e6c7872ca18024c80729c89796497b7c51cb9e0f22bec2bdafa486c3a9e8b9b
-    verdict: unjudged
+    verdict: correct
+    note: the numbered sections skip one
   - rule: vague-word-density
     line: 460
     sha256: 5733b40c41a378b7c41f4ab82b83b38832bd0af164cef9508bbaf288c7545556
@@ -181,7 +187,8 @@ findings:
   - rule: undefined-acronym
     line: 500
     sha256: 50d35d36fde71898b412abcff70a711cad4cb1ebb7cf4571c22ad03fcc5c469f
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: vague-word-density
     line: 502
     sha256: c211536cf87a64c51485f933bcf5f1641073bf30c1236f6340ee67c1c884006b

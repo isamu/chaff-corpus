@@ -5,7 +5,8 @@ findings:
     line: 7
     text: Information & Technology (OIT) End User
     message: '"Information & Technology" is written "Information Technology" elsewhere in the document (case, width or punctuation)'
-    verdict: unjudged
+    verdict: false-positive
+    note: an office with "&" in its name against the field named with "and" left out; two different names
   - rule: agentless-passive
     line: 13
     text: located within the Department of Veteran
@@ -80,7 +81,8 @@ findings:
     line: 158
     text: ESD policies and procedures. The trouble
     message: '"ESD" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ESD is never tied to its full name in the document
   - rule: agentless-passive
     line: 165
     text: aligned to the following NICE Cybersecur
@@ -295,7 +297,8 @@ findings:
     line: 301
     text: HRA/OSP) at The Fair Chance Act.
     message: '"HRA" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: one half of a pair joined by a slash, right after the two names the pair stands for
   - rule: undefined-acronym
     line: 301
     text: OSP) at The Fair Chance Act.
@@ -346,17 +349,20 @@ findings:
     line: 321
     text: USA Hire Assessment includes a cut score
     message: '"USA Hire Assessment" is written "USAHire Assessment" elsewhere in the document (case, width or punctuation)'
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: all-caps-shouting
     line: 323
     text: IN DESCRIBING YOUR EXPERIENCE, PLEASE BE
     message: '"IN DESCRIBING YOUR EXPERIENCE, PLEASE BE CLEAR AND SPECIFIC" is written in capitals'
-    verdict: unjudged
+    verdict: correct
+    note: an instruction to the applicant set in capitals to stress it
   - rule: all-caps-shouting
     line: 323
     text: WE WILL NOT MAKE ASSUMPTIONS REGARDING Y
     message: '"WE WILL NOT MAKE ASSUMPTIONS REGARDING YOUR EXPERIENCE" is written in capitals'
-    verdict: unjudged
+    verdict: correct
+    note: an instruction to the applicant set in capitals to stress it
   - rule: agentless-passive
     line: 327
     text: considered for this position, you must c
@@ -386,7 +392,8 @@ findings:
     line: 329
     text: JPG, JPEG, PNG, RTF, TXT, PDF, ODT or Wo
     message: '"JPG" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the same file format as JPEG, which the rule counts as common
   - rule: undefined-acronym
     line: 329
     text: ODT or Word (DOC or DOCX). We do not acc
@@ -396,7 +403,8 @@ findings:
     line: 329
     text: RTF, TXT, PDF, ODT or Word (DOC or DOCX)
     message: '"RTF" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: RTF is never tied to its full name in the document
   - rule: undefined-acronym
     line: 329
     text: TXT, PDF, ODT or Word (DOC or DOCX). We
@@ -545,7 +553,8 @@ findings:
     line: 431
     text: DAS for Information Technology - 103
     message: '"DAS" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DAS is never tied to its full name in the document
   - rule: undefined-acronym
     line: 432
     text: NW

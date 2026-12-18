@@ -25,7 +25,8 @@ findings:
     line: 1
     text: HOF Media Company"). AGREEMENT NOW THERE
     message: '"HOF" is used without an expansion (7 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: part of a short name the same sentence defines in quotes
   - rule: max-sentence-length
     line: 9
     text: 1.2 "Affiliate" with respect to the Vill
@@ -50,17 +51,20 @@ findings:
     line: 9
     text: IVOD, pay per view, OTT, theatrical prof
     message: '"IVOD" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IVOD is never tied to its full name in the document
   - rule: undefined-acronym
     line: 9
     text: OTT, theatrical professional/non-profess
     message: '"OTT" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: OTT is never tied to its full name in the document
   - rule: undefined-acronym
     line: 9
     text: SVOD, IVOD, pay per view, OTT, theatrica
     message: '"SVOD" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SVOD is never tied to its full name in the document
   - rule: unused-definition
     line: 9
     text: '"Person" means an individual, corporatio'
@@ -151,7 +155,8 @@ findings:
     line: 29
     text: 2.4 The Village Media Company shall have
     message: '"2.4" follows "1.2" (expected number 3)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: requirement-smell
     line: 29
     text: and/or licensors of PFHOF Works that may
@@ -161,7 +166,8 @@ findings:
     line: 29
     text: Annual Guarantee for the calendar year i
     message: '"Annual Guarantee" is used here, before it is defined on line 79'
-    verdict: unjudged
+    verdict: correct
+    note: the term is used before the clause that defines it, and nothing before the use says where it is defined
   - rule: max-paragraph-length
     line: 39
     text: 2.7 PFHOF agrees not to grant licenses t
@@ -176,7 +182,8 @@ findings:
     line: 39
     text: 2.7 PFHOF agrees not to grant licenses t
     message: '"2.7" follows "2.4" (expected number 5)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: vague-deadline
     line: 39
     text: promptly communicate such offer, includi
@@ -212,7 +219,8 @@ findings:
     line: 49
     text: 2.10 PFHOF represents and warrants to th
     message: '"2.10" follows "2.7" (expected number 8)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: unbalanced-bracket
     line: 49
     text: ) or (f) any failure of the Village Medi
@@ -232,7 +240,8 @@ findings:
     line: 59
     text: 2.14 Except for Section 3.5, nothing in
     message: '"2.14" follows "2.10" (expected number 11)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: undefined-term
     line: 59
     text: Manager of the Village Media Company. 3.
@@ -268,7 +277,8 @@ findings:
     line: 69
     text: 3.4 The Advisory Board shall meet regula
     message: '"3.4" follows "2.14" (expected number 15)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: dangling-reference
     line: 79
     text: Section 2.6, the Village Media Company s
@@ -303,7 +313,8 @@ findings:
     line: 79
     text: 4.4 In addition to and without limiting
     message: '"4.4" follows "3.4" (expected number 5)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: undefined-term
     line: 79
     text: Closing Date during the Term.
@@ -350,7 +361,8 @@ findings:
     line: 89
     text: 5.2 In consideration of any license gran
     message: '"5.2" follows "4.4" (expected number 5)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: max-sentence-length
     line: 99
     text: "(b) Each Receiving Party agrees: (i) not"
@@ -385,7 +397,8 @@ findings:
     line: 109
     text: (e) Each Party acknowledges that a breac
     message: '"(e)" follows "(b)" (expected number 3)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: max-paragraph-length
     line: 119
     text: (c) In any action, suit, proceeding, cla
@@ -400,7 +413,8 @@ findings:
     line: 119
     text: (c) In any action, suit, proceeding, cla
     message: '"(c)" follows "(e)" (expected number 6)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number before this one is written inside the line above, after the end of a sentence
   - rule: dangling-reference
     line: 129
     text: Section 4.5) and the Village Media Compa
@@ -440,4 +454,5 @@ findings:
     line: 155
     text: EA Sports (or its successor) with respec
     message: '"EA" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: EA is never tied to its full name in the document

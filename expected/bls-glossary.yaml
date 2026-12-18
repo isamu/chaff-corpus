@@ -80,7 +80,8 @@ findings:
     line: 1243
     text: ECEC, full-time and part-time statuses a
     message: '"ECEC" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ECEC is never tied to its full name in the document
   - rule: max-paragraph-length
     line: 1281
     text: "Note: State employment includes counts o"
@@ -140,7 +141,8 @@ findings:
     line: 1727
     text: KLEMS
     message: '"KLEMS" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: KLEMS is never tied to its full name in the document
   - rule: max-sentence-length
     line: 1793
     text: "Note: Includes involuntary separations i"
@@ -200,7 +202,8 @@ findings:
     line: 2205
     text: ON-CALL workers. Were you an ON-CALL wor
     message: '"ON-CALL" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: an ordinary hyphenated word set in capitals in a quoted question
   - rule: max-sentence-length
     line: 2269
     text: Amount paid in interest on mortgages, in
@@ -280,7 +283,8 @@ findings:
     line: 3281
     text: OES survey)
     message: '"OES" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: OES is never tied to its full name in the document
   - rule: max-sentence-length
     line: 3357
     text: "Note: The requirements of usually workin"

@@ -10,22 +10,28 @@ findings:
     line: 25
     text: CERN, Geneva, May 25-27, 1994). The Hype
     message: '"CERN" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CERN is never tied to its full name in the document
   - rule: undefined-acronym
     line: 25
     text: "GENVL and WWWW: Tools for Taming the Web"
     message: '"GENVL" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a word in the title of a cited paper, kept as the paper writes it
   - rule: undefined-acronym
     line: 25
     text: IDD Information Services, (http://rankde
     message: '"IDD" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IDD is never tied to its full name in the document
   - rule: undefined-acronym
     line: 25
     text: "WWWW: Tools for Taming the Web, First In"
     message: '"WWWW" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a word in the title of a cited paper, kept as the paper writes it
   - rule: max-sentence-length
     line: 43
     text: obtaining a plurality of documents, at l
