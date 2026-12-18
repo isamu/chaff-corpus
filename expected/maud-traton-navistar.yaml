@@ -54,11 +54,6 @@ findings:
     line: 253
     sha256: d9664c400acb969b93ddeb2cfd4e75d09a1db4523e0b93054d4a7c00fe29d888
     verdict: unjudged
-  - rule: max-ten
-    line: 253
-    sha256: d9664c400acb969b93ddeb2cfd4e75d09a1db4523e0b93054d4a7c00fe29d888
-    verdict: false-positive
-    note: most counted commas set off the date, parties and role of each agreement in a numbered list of instruments (citation-like details)
   - rule: undefined-acronym
     line: 253
     sha256: 09bf30175c16524ae5abed35ac5b844333206043d947a00e144fa438da247ab3
@@ -709,11 +704,6 @@ findings:
     line: 1282
     sha256: 1f93aa14592cb0c23d3d87d0f36ca29c79e8909346ac937088b4998c6fac2d3b
     verdict: unjudged
-  - rule: max-ten
-    line: 1282
-    sha256: 1f93aa14592cb0c23d3d87d0f36ca29c79e8909346ac937088b4998c6fac2d3b
-    verdict: false-positive
-    note: most counted commas separate numbered items and an adjective series whose last item runs on
   - rule: dangling-reference
     line: 1285
     sha256: d746beb8572435d90cca46c7a44cfb3e24ce9396dd445938d17bb3cb567171ba
@@ -857,11 +847,6 @@ findings:
     line: 1426
     sha256: 241a9841d7bcbd4959bc52f64ffc8fcf2a27f2ea90190a5926dff346eaafacc7
     verdict: unjudged
-  - rule: max-ten
-    line: 1426
-    sha256: 241a9841d7bcbd4959bc52f64ffc8fcf2a27f2ea90190a5926dff346eaafacc7
-    verdict: false-positive
-    note: most counted commas separate a series of verb phrases, each with its object, and a numbered item
   - rule: defined-term-form
     line: 1429
     sha256: 007431b7010ac1ae59342a7fdd702d0eac549ca81e73d79666eddd08f721aa77
@@ -888,29 +873,14 @@ findings:
     line: 1444
     sha256: cb579fa06b35b9b510f11273d15663275cc6116a00e0df7800c1df425c8d4b66
     verdict: unjudged
-  - rule: max-ten
-    line: 1444
-    sha256: cb579fa06b35b9b510f11273d15663275cc6116a00e0df7800c1df425c8d4b66
-    verdict: false-positive
-    note: most counted commas separate numbered items and noun series whose last item runs on
   - rule: max-sentence-length
     line: 1456
     sha256: f756e44579bebfd4fa339746e6f4deea5ccb3a1395f71e34a8b86ad8219e5527
     verdict: unjudged
-  - rule: max-ten
-    line: 1456
-    sha256: f756e44579bebfd4fa339746e6f4deea5ccb3a1395f71e34a8b86ad8219e5527
-    verdict: false-positive
-    note: most counted commas separate numbered items (iv)-(vii) and a verb series; the clause commas alone stay within the limit
   - rule: max-sentence-length
     line: 1459
     sha256: 15e88bb97c6caf373c45ae12ca57d46f8e869849e0367f24b65bfa99838d7cc9
     verdict: unjudged
-  - rule: max-ten
-    line: 1459
-    sha256: 15e88bb97c6caf373c45ae12ca57d46f8e869849e0367f24b65bfa99838d7cc9
-    verdict: false-positive
-    note: most counted commas separate lettered items and a verb series
   - rule: max-sentence-length
     line: 1471
     sha256: ba1812a5e1f2b3867c84abb8b9be888f914c4e2a22ff9a806f864c5351f0a559
@@ -1137,11 +1107,6 @@ findings:
     line: 1741
     sha256: 538d18b68f5e0f7ada1279440d47d5a140414414fa937205560a43932b41231d
     verdict: unjudged
-  - rule: max-ten
-    line: 1741
-    sha256: 538d18b68f5e0f7ada1279440d47d5a140414414fa937205560a43932b41231d
-    verdict: false-positive
-    note: sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit
   - rule: reference-title-mismatch
     line: 1741
     sha256: b60b48821239c8bc7d13def25d68a38052a60667f83a9e5df752bf0d1c114c51
