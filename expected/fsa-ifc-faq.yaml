@@ -45,7 +45,9 @@ findings:
     line: 41
     text: 投資運用業者においては、以下の(a)(b)(c)の投資運用関係業務（コンプライア
     message: 「投資運用関係業務受託業者」は漢字が 12 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a statutory term; a proper or official name with nothing in the text marking it as one; only reading tells it from a long compound the rule should report
   - rule: max-sentence-length
     line: 49
     text: これら以外の場合には、コンプライアンス担当者を自社（登録申請者）に置くことなく、
@@ -70,7 +72,9 @@ findings:
     line: 91
     text: 投資運用関係業務受託業
     message: 「投資運用関係業務受託業」は漢字が 11 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a statutory term; a proper or official name with nothing in the text marking it as one; only reading tells it from a long compound the rule should report
   - rule: repeated-conjunction
     line: 100
     text: ただし、日本で何らかの事業を行う海外の事業者に対しては、できる限りのサポートを行
@@ -100,7 +104,8 @@ findings:
     line: 152
     text: 外国の投資家（LP）が、GPが日本に所在する組合型のファンド（投資事業有限責任組
     message: 「投資事業有限責任組合」は漢字が 10 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a statutory form of business entity (投資事業有限責任組合)
   - rule: max-sentence-length
     line: 152
     text: ただし、各LPのファンドの持分割合が25%未満（投資組合に諮問委員会を設置する場

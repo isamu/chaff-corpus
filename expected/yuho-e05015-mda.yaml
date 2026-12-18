@@ -20,7 +20,8 @@ findings:
     line: 1
     text: 連結財務諸表を作成するにあたり重要となる会計方針については、『「第５経理の状況１
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the number of an item in a quoted list is counted as a bracket
   - rule: bracket-width-consistency
     line: 1
     text: （以下、「経営成績等」という。）の状況の概要は次のとおりであります。なお、文中の
@@ -30,7 +31,9 @@ findings:
     line: 1
     text: ｄ．業務損失引当金期末日現在における未成業務の損失発生見込額について、合理的に見
     message: 「業務損失引当金期末日現在」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a heading glued to the text under it by the conversion; the writer did not write this run
   - rule: max-sentence-length
     line: 1
     text: ａ．繰延税金資産の回収可能性繰延税金資産の計上にあたっては、将来の課税所得見込み

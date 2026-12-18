@@ -46,12 +46,16 @@ findings:
     line: 37
     text: 外国為替証拠金取引を取扱うには金融商品取引業（旧金融先物取引法上の金融先物取引業
     message: 「外国為替証拠金取引」は漢字が 9 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a statutory term (外国為替証拠金取引) the page title it cites also uses
   - rule: max-kanji-continuous
     line: 38
     text: 外国為替取引を行う際は、金融庁ウェブサイトの「外国為替証拠金取引について」をご参
     message: 「外国為替証拠金取引」は漢字が 9 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a statutory term (外国為替証拠金取引) the page title it cites also uses
   - rule: bracket-width-consistency
     line: 40
     text: (注)　取引所を介する外国為替証拠金取引については、この規制はありません。
@@ -61,12 +65,16 @@ findings:
     line: 40
     text: (注)　取引所を介する外国為替証拠金取引については、この規制はありません。
     message: 「外国為替証拠金取引」は漢字が 9 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a statutory term (外国為替証拠金取引) the page title it cites also uses
   - rule: max-kanji-continuous
     line: 51
     text: 外国為替証拠金取引に関する個別の取引に関するトラブルについては、会社とよく話し合
     message: 「外国為替証拠金取引」は漢字が 9 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a statutory term (外国為替証拠金取引) the page title it cites also uses
   - rule: max-sentence-length
     line: 51
     text: 外国為替証拠金取引に関する個別の取引に関するトラブルについては、会社とよく話し合
@@ -81,12 +89,14 @@ findings:
     line: 73
     text: ○投資事業有限責任組合から出資を勧められていますが、迷っています。注意点があれば
     message: 「投資事業有限責任組合」は漢字が 10 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a statutory form of business entity (投資事業有限責任組合)
   - rule: max-kanji-continuous
     line: 75
     text: ○投資ファンドや未公開株等に投資する投資事業有限責任組合から執拗な勧誘を受けてい
     message: 「投資事業有限責任組合」は漢字が 10 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a statutory form of business entity (投資事業有限責任組合)
   - rule: bracket-width-consistency
     line: 79
     text: )コードであり、登録番号ではありません。

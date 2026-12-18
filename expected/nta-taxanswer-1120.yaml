@@ -26,7 +26,8 @@ findings:
     line: 63
     text: （注2）医療費通知とは、医療保険者が発行する医療費の額等を通知する書類で、次のす
     message: 「後期高齢者医療広域連合」は漢字が 11 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a public body's official name
   - rule: max-sentence-length
     line: 63
     text: （注2）医療費通知とは、医療保険者が発行する医療費の額等を通知する書類で、次のす
@@ -46,7 +47,8 @@ findings:
     line: 69
     text: イ　社会保険診療報酬支払基金および国民健康保険団体連合会の医療保険者等の医療費の
     message: 「社会保険診療報酬支払基金」は漢字が 12 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a public body's official name
   - rule: max-sentence-length
     line: 69
     text: イ　社会保険診療報酬支払基金および国民健康保険団体連合会の医療保険者等の医療費の
@@ -61,12 +63,14 @@ findings:
     line: 71
     text: ロ　医療保険者等の医療費の額を通知する書類に記載すべき事項を記録した電子証明書等
     message: 「電磁的記録印刷書面」は漢字が 9 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a statutory term; a proper or official name with nothing in the text marking it as one; only reading tells it from a long compound the rule should report
   - rule: bracket-nesting
     line: 83
     text: ◆動画を見る（「YouTube「国税庁動画チャンネル」」へ）
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 122
     text: 及び疾病の予防への取組を行っている場合

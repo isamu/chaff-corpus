@@ -10,27 +10,28 @@ findings:
     line: 5
     text: 1948年12月東京都江東区高橋営業所の戦災跡地に倉庫復興工事着手。1963年１
     message: 「月東京都江東区高橋営業所」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a place and an office name, with the 月 of the date before it
   - rule: max-kanji-continuous
     line: 5
     text: 1981年６月仙台営業所鶴代倉庫開設。1981年11月東北丸八運輸株式会社(宮城
     message: 「月仙台営業所鶴代倉庫開設」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 5
     text: 1987年６月宅地建物取引業免許取得。1990年６月埼玉営業所日比田倉庫開設。1
     message: 「月宅地建物取引業免許取得」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 5
     text: 1990年６月埼玉営業所日比田倉庫開設。1993年４月埼玉県所沢市日比田に埼玉営
     message: 「月埼玉営業所日比田倉庫開設」は漢字が 13 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 5
     text: 2003年11月丸八クリエイト株式会社が宅地建物取引業免許取得。2005年２月本
     message: 「宅地建物取引業免許取得」は漢字が 11 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 5
     text: ２ 【沿革】1934年３月資本金300,000円をもって創立。1938年６月三菱
@@ -76,7 +77,8 @@ findings:
     line: 17
     text: 丸八倉庫労働組合と全日本建設交運一般労働組合とが併存しております。 (4) 管理
     message: 「全日本建設交運一般労働組合」は漢字が 13 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a labour union's name
   - rule: max-paragraph-length
     line: 17
     text: ５ 【従業員の状況】(1) 連結会社の状況2023年11月30日現在セグメントの
@@ -207,12 +209,16 @@ findings:
     line: 49
     text: ② 【発行済株式】 種類事業年度末現在発行数(株)(2023年11月30日)提出
     message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-kanji-continuous
     line: 53
     text: (4) 【発行済株式総数、資本金等の推移】 年月日発行済株式総数増減数(株)発行
     message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 57
     text: ① 【発行済株式】2023年11月30日現在区分株式数(株)議決権の数(個)内容
@@ -222,7 +228,9 @@ findings:
     line: 61
     text: ② 【自己株式等】2023年11月30日現在所有者の氏名又は名称所有者の住所自己
     message: 「丸八倉庫株式会社東京都江東区富岡」は漢字が 16 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 73
     text: (4) 【取得自己株式の処理状況及び保有状況】区分当事業年度当期間株式数(株)処
@@ -262,7 +270,9 @@ findings:
     line: 113
     text: ③【連結株主資本等変動計算書】  前連結会計年度(自 2021年12月１日　至
     message: 「株主資本資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 32 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 117
     text: ④【連結キャッシュ・フロー計算書】           (単位：千円)
@@ -272,12 +282,16 @@ findings:
     line: 121
     text: ③　役員退職慰労引当金役員の退職金の支払いに充てるため、内規に基づき、連結会計年
     message: 「役員退職慰労引当金役員」は漢字が 11 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a heading glued to the text under it by the conversion; the writer did not write this run
   - rule: max-kanji-continuous
     line: 121
     text: ４　会計方針に関する事項(1) 重要な資産の評価基準及び評価方法有価証券満期保有
     message: 「評価方法有価証券満期保有目的」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a heading glued to the text under it by the conversion; the writer did not write this run
   - rule: max-paragraph-length
     line: 121
     text: (連結財務諸表作成のための基本となる重要な事項)１　連結の範囲に関する事項連結子

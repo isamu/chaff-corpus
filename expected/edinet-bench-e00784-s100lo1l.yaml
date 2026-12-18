@@ -20,12 +20,12 @@ findings:
     line: 5
     text: 2002年12月名古屋証券取引所、札幌証券取引所上場廃止。2003年４月大阪証券
     message: 「札幌証券取引所上場廃止」は漢字が 11 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 5
     text: 2003年４月大阪証券取引所上場廃止。2004年３月バライト工業㈱を清算結了。2
     message: 「月大阪証券取引所上場廃止」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: katakana-long-vowel
     line: 9
     text: フィルタの製造販売、空調設備機器の設計・施工及び販売するほか、子会社ロックゲート
@@ -62,12 +62,12 @@ findings:
     line: 17
     text: ）提出会社の状況   2021年３月31日現在従業員数（人）平均年齢（歳）平均勤
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 17
     text: ）連結会社の状況 2021年３月31日現在セグメントの名称従業員数（人）化学品事
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: agentless-passive
     line: 21
     text: れ、第１四半期連結会計期間は大幅に景気が悪化しました。第２四半期以降は経済活動の
@@ -156,22 +156,22 @@ findings:
     line: 21
     text: ）中期経営計画前中期経営計画は2020年３月期が最終年度で、通常では当連結会計年
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 21
     text: ）経営上の目標の達成状況を判断するための客観的な指標等前中期経営計画は2020年
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 21
     text: ）経営方針当社は「人を大切に、技を大切に」を企業理念として、株主、顧客、従業員、
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 21
     text: ）経営環境並びに優先的に対処すべき事業上及び財務上の課題当社グループを取り巻く事
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: agentless-passive
     line: 25
     text: れ、新たな税負担が生じた場合、当社グループの財政状態及び経営成績等に影響を及ぼす
@@ -246,7 +246,9 @@ findings:
     line: 37
     text: (2）国内子会社2021年３月31日現在 会社名事業所名（所在地）セグメントの名
     message: 「空調関連空調設備機器設計」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 37
     text: (1）提出会社2021年３月31日現在 事業所名（所在地）セグメントの名称設備の
@@ -256,47 +258,55 @@ findings:
     line: 37
     text: )22,591－(注)１．帳簿価額のうち「その他」は、工具、器具及び備品、リース
     message: 「（」を「)」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 37
     text: ）国内子会社2021年３月31日現在 会社名事業所名（所在地）セグメントの名称設
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 37
     text: ）在外子会社　在外子会社には、主要な設備はないため記載を省略しております。
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 37
     text: ）提出会社2021年３月31日現在 事業所名（所在地）セグメントの名称設備の内容
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 41
     text: 会社名事業所名所在地セグメントの名称設備の内容投資予定金額資金調達方法着手及び完
     message: 「着手完了当社徳山工場山口県周南市機能品電子」は漢字が 21 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-kanji-continuous
     line: 49
     text: ②【発行済株式】種類事業年度末現在発行数（株）(2021年３月31日)提出日現在
     message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-kanji-continuous
     line: 53
     text: (4)【発行済株式総数、資本金等の推移】年月日発行済株式総数増減数（株）発行済株
     message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: unbalanced-bracket
     line: 53
     text: ）資本金増減額（百万円）資本金残高（百万円）資本準備金増減額（百万円）資本準備金
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 61
     text: ②【自己株式等】    2021年３月31日現在所有者の氏名又は名称所有者の住所
     message: 「日本化学工業株式会社東京都江東区亀戸九丁目」は漢字が 21 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 73
     text: （4）【取得自己株式の処理状況及び保有状況】区分当事業年度当期間株式数（株）処分
@@ -316,12 +326,12 @@ findings:
     line: 81
     text: ）当社の連結財務諸表は、「連結財務諸表の用語、様式及び作成方法に関する規則」（昭
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 85
     text: ）当社の財務諸表は、「財務諸表等の用語、様式及び作成方法に関する規則」（昭和38
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: stray-space
     line: 89
     text: 　　ます。
@@ -342,7 +352,9 @@ findings:
     line: 113
     text: ③【連結株主資本等変動計算書】前連結会計年度（自　2019年４月１日　至　202
     message: 「資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 28 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 117
     text: ④【連結キャッシュ・フロー計算書】  (単位：百万円) 前連結会計年度(自　20
@@ -382,44 +394,44 @@ findings:
     line: 121
     text: ）その他連結財務諸表作成のための重要な事項①消費税等の会計処理　消費税等の会計処
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 121
     text: ）のれんの償却方法及び償却期間　のれんの償却については、５年間の定額法により償却
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 121
     text: ）退職給付に係る会計処理の方法①退職給付見込額の期間帰属方法　退職給付債務の算定
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 121
     text: ）連結キャッシュ・フロー計算書における資金の範囲　手許現金、随時引き出し可能な預
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 121
     text: ）重要なヘッジ会計の方法①ヘッジ会計の方法　繰延ヘッジ処理を採用しております。な
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 121
     text: ）重要な外貨建の資産又は負債の本邦通貨への換算の基準  外貨建金銭債権債務は、連
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 121
     text: ）重要な引当金の計上基準①貸倒引当金　債権の貸倒れによる損失に備えるため、一般債
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 121
     text: ）重要な減価償却資産の減価償却の方法①有形固定資産　主として定額法によっておりま
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 121
     text: ）重要な資産の評価基準及び評価方法①有価証券その他有価証券時価のあるもの　連結決
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct

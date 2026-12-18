@@ -35,12 +35,14 @@ findings:
     line: 85
     text: 第60条から第63条までに規定する罪を犯し、刑に処せられた者
     message: 「第60条」（番地 60）はこの文書にありません
-    verdict: unjudged
+    verdict: false-positive
+    note: an excerpt of another law, under a heading that names it
   - rule: dangling-reference
     line: 85
     text: 第63条までに規定する罪を犯し、刑に処せられた者
     message: 「第63条」（番地 63）はこの文書にありません
-    verdict: unjudged
+    verdict: false-positive
+    note: an excerpt of another law, under a heading that names it
   - rule: url-run-on
     line: 97
     text: https://lgpos.task-asp.net/cu/271004/ea/
@@ -65,7 +67,7 @@ findings:
     line: 166
     text: ）
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: bracket-width-consistency
     line: 174
     text: (火曜日)

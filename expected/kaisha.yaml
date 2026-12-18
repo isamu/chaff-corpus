@@ -5,12 +5,12 @@ findings:
     line: 240
     text: 三　現物出資財産等について定款に記載され、又は記録された価額が相当であることにつ
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: bracket-nesting
     line: 250
     text: ２　前項の規定による払込みは、発起人が定めた銀行等（銀行（銀行法（昭和五十六年法
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 465
     text: 第六十八条　創立総会を招集するには、発起人は、創立総会の日の二週間（前条第一項第
@@ -35,7 +35,7 @@ findings:
     line: 1282
     text: 第百七十九条　株式会社の特別支配株主（株式会社の総株主の議決権の十分の九（これを
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 1751
     text: 第二百十八条　株券発行会社は、その株式（種類株式発行会社にあっては、全部の種類の
@@ -80,7 +80,7 @@ findings:
     line: 2638
     text: この場合において、第二百九十七条第一項中「総株主」とあるのは「総株主（ある種類の
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 2643
     text: 第三百二十五条の二　株式会社は、取締役が株主総会（種類株主総会を含む。）の招集の
@@ -90,7 +90,7 @@ findings:
     line: 2662
     text: 第三百二十五条の四　前条第一項の規定により電子提供措置をとる場合における第二百九
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 2672
     text: ２　取締役は、第三百二十五条の三第一項の規定により電子提供措置をとる場合には、第
@@ -135,7 +135,7 @@ findings:
     line: 2863
     text: 第三百四十七条　第百八条第一項第九号に掲げる事項（取締役（監査等委員会設置会社に
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 2863
     text: 第三百四十七条　第百八条第一項第九号に掲げる事項（取締役（監査等委員会設置会社に
@@ -145,7 +145,7 @@ findings:
     line: 2864
     text: ２　第百八条第一項第九号に掲げる事項（監査役に関するものに限る。）についての定め
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 2864
     text: ２　第百八条第一項第九号に掲げる事項（監査役に関するものに限る。）についての定め
@@ -231,7 +231,7 @@ findings:
     line: 3802
     text: ５　債権者が第二項第三号の期間内に異議を述べたときは、株式会社は、当該債権者に対
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 3931
     text: 第四百六十五条　株式会社が次の各号に掲げる行為をした場合において、当該行為をした
@@ -256,7 +256,8 @@ findings:
     line: 4166
     text: この場合において、第三百六十三条第二項中「前項各号」とあるのは「第四百八十九条第
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the third level is an opening bracket quoted as a character by the clause that rereads the text
   - rule: max-sentence-length
     line: 4166
     text: この場合において、第三百六十三条第二項中「前項各号」とあるのは「第四百八十九条第
@@ -271,12 +272,14 @@ findings:
     line: 4166
     text: 「「取締役会」とあるのは「「清算人会」と、同条第二項中「第三百五十六条第一項各号
     message: 「「」が閉じていません
-    verdict: unjudged
+    verdict: false-positive
+    note: the clause quotes words that start with an opening bracket; the inner 「 is a quoted character
   - rule: unbalanced-bracket
     line: 4166
     text: 「「清算人会」と、同条第二項中「第三百五十六条第一項各号」とあるのは「第四百八十
     message: 「「」が閉じていません
-    verdict: unjudged
+    verdict: false-positive
+    note: the clause quotes words that start with an opening bracket; the inner 「 is a quoted character
   - rule: max-sentence-length
     line: 4172
     text: この場合において、第三百六十七条第一項中「監査役設置会社、監査等委員会設置会社及
@@ -297,7 +300,7 @@ findings:
     line: 4306
     text: 三　清算株式会社の財産に対して既にされている共助対象外国租税（租税条約等の実施に
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 4320
     text: 第五百十五条　特別清算開始の命令があったときは、破産手続開始の申立て、清算株式会
@@ -362,7 +365,7 @@ findings:
     line: 5851
     text: 二　吸収分割承継株式会社が吸収分割により吸収分割会社から承継する資産、債務、雇用
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 5871
     text: ２　前項の規定にかかわらず、第七百八十九条第一項第二号（第七百九十三条第二項にお
@@ -387,7 +390,7 @@ findings:
     line: 5935
     text: 五　新設分割設立株式会社が新設分割により新設分割をする会社（以下この編において「
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 5955
     text: ２　前項の規定にかかわらず、第八百十条第一項第二号（第八百十三条第二項において準
@@ -432,7 +435,7 @@ findings:
     line: 6515
     text: この場合において、同項中「株主及び債権者」とあるのは「株主及び債権者（株式交換完
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 6612
     text: 第八百九条　新株予約権買取請求があった場合において、新株予約権（当該新株予約権が
