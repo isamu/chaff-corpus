@@ -6,6 +6,11 @@ findings:
     text: "### 第1条 目的"
     message: 見出し「第1条 目的」の深さが 1 から 3 へ飛んでいます（2 のはず）
     verdict: correct
+  - rule: term-consistency
+    line: 8
+    what: 題名は「規程」、4・7・61行目も「規程」なのに、8・11・16・22行目は「本規定」
+    verdict: missed
+    note: "candidate rule: a document whose title ends in 規程 calls itself 本規程; another self-name of the same kind (本規定, 本規則) is a slip"
   - rule: latin-spacing
     line: 16
     text: " 種類とし、その定義は以下の各号に定めるところとする。"
@@ -33,6 +38,16 @@ findings:
     message: 読点を「,」と書いています（この文書はふつう「、」。39 箇所のうち 1 箇所が違う）
     verdict: correct
     note: an ASCII comma between Japanese words (自家用自動車,社用車) where the document writes 、; found by chaffjs 0.40.0
+  - rule: agreement-slip
+    line: 38
+    what: 「前項まで定めによらず」（「前項までの」の「の」が抜けている）
+    verdict: missed
+    note: no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it
+  - rule: term-consistency
+    line: 65
+    what: 題名は「規程」なのに「本規則は…施行する」
+    verdict: missed
+    note: "candidate rule: the self-name of the document against the last word of its title, as on line 8"
   - rule: yori-as-from
     line: 65
     text: より施行する。

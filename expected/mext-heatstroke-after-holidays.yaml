@@ -120,6 +120,11 @@ findings:
     text: また、同サイトでは、環境省による熱中症警戒アラート（暑さ指数予測値に基づき、前日
     message: この文は 197 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agreement-slip
+    line: 58
+    what: 「重要であるにことに」（余計な「に」）
+    verdict: missed
+    note: "no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it: に between an attributive form and こと"
   - rule: vague-word-density
     line: 58
     text: なお、域内の暑さ指数の実況値・予測値、熱中症警戒アラート・熱中症特別警戒アラート

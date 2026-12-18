@@ -1,17 +1,34 @@
 id: future-aws-resource-naming-convention
 chaff: 0.35.0
 findings:
+  - rule: katakana-long-vowel
+    line: 47
+    what: 「アベイラビリティーゾーン」と146行目の見出しの「アベイラビリティゾーン」
+    verdict: missed
+    needs: reading
+    note: each spelling is written once or as often as the other, and the rule stays quiet on a tie by design
   - rule: orthographic-variant
     line: 64
     text: 事で、誤った環境のリソースを操作してしまうミスを低減する
     message: 「事」と書いています（この文書はふつう「こと」と書く語です。40 箇所のうち 1 箇所が違う）
     verdict: correct
+  - rule: agreement-slip
+    line: 84
+    what: 「テスト環境 (Test) 呼ぶが」（「と」が抜けている）
+    verdict: missed
+    needs: reading
+    note: a missing particle leaves a string the parser still reads; only the sense shows it
   - rule: undefined-acronym
     line: 90
     text: ELB は最大 32 文字である)
     message: 「ELB」が説明なしで使われています（説明のない略語 19 個）
     verdict: correct
     note: ELB は文書の中で説明されていない
+  - rule: known-misspelling
+    line: 93
+    what: 「多くならないず、」（「多くならず」）
+    verdict: missed
+    note: "candidate pattern: ない followed by ず, which no grammar gives"
   - rule: undefined-acronym
     line: 121
     text: CI/CD サーバに `jenkins` といった名称を使っても良い。
@@ -40,6 +57,17 @@ findings:
     message: 「DWH」が説明なしで使われています（説明のない略語 19 個）
     verdict: correct
     note: DWH is not expanded anywhere
+  - rule: undefined-term
+    line: 259
+    what: 要素の一覧（37〜51行目）に無い「{aws_service}」を259・260・709・745・779行目で使っている
+    verdict: missed
+    note: "candidate rule: a placeholder in a pattern that the table of placeholders does not list"
+  - rule: agreement-slip
+    line: 266
+    what: 「ドキュメントは確認できなかったら、…指定可能」（「確認できなかったが」）
+    verdict: missed
+    needs: reading
+    note: たら is grammatical; only the sense shows the slip
   - rule: undefined-acronym
     line: 281
     text: REST, HTTP) が存在するが、命名には含めない
@@ -68,6 +96,12 @@ findings:
     text: LB には ALB/NLB/CLB などの種類があるが、いずれも以下の命名規約に
     message: 「LB」が説明なしで使われています（説明のない略語 19 個）
     verdict: unjudged
+  - rule: announced-count-mismatch
+    line: 328
+    what: 例「stg-fuga-web-public-blue」が、型「{env}-{product}-{role}-{usage}-{access}-blue」より一つ少ない
+    verdict: missed
+    needs: reading
+    note: which part is missing takes reading the names; the count of parts alone also differs where a part holds a hyphen
   - rule: missing-final-period
     line: 345
     text: る
@@ -106,6 +140,11 @@ findings:
     message: 「RDB」が説明なしで使われています（説明のない略語 19 個）
     verdict: correct
     note: RDB は文書の中で説明されていない
+  - rule: undefined-term
+    line: 518
+    what: 「{use}」（518・530行目）と「{service}」（524行目）：一覧は「{usage}」
+    verdict: missed
+    note: "candidate rule: a placeholder in a pattern that the table of placeholders does not list"
   - rule: orthographic-variant
     line: 551
     text: 毎に分離することもあるため、デバイス名やセンサー名などの発生源の名前を持たせる。
@@ -122,11 +161,23 @@ findings:
     text: 付けることは不可
     message: 「付ける」と書いています（この文書はふつう「つける」と書く語です。6 箇所のうち 2 箇所が違う）
     verdict: correct
+  - rule: name-variant
+    line: 784
+    what: 「future-develop」（784・786行目）と674・683行目の「future-developer」
+    verdict: missed
+    needs: reading
+    note: a name in code; whether the two are one group takes reading
   - rule: hiragana-fukushi
     line: 790
     text: 予め用意されているポリシーの名前は `PascalCase` 形式であるが (例
     message: 「予め」は ひらがなで書くのが読みやすいです
     verdict: correct
+  - rule: modal-conflict
+    line: 790
+    what: 「snake_case で命名する」：171行目は snake_case を使わないと決め、このすぐ上の命名規約と例も kebab-case
+    verdict: missed
+    needs: reading
+    note: the rule does not see a ban and an order about naming in two sections as one act
   - rule: hiragana-fukushi
     line: 861
     text: など、予め取りうるタグ値のパターンが決まっている場合に利用

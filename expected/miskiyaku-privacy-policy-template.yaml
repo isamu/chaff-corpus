@@ -1,6 +1,18 @@
 id: miskiyaku-privacy-policy-template
 chaff: 0.35.0
 findings:
+  - rule: party-role-name
+    line: 5
+    what: 運営者を「当運営」（5・87・89行目）と「管理者」の二通りで呼び、どちらも定めていない
+    verdict: missed
+    needs: reading
+    note: the rule needs a defined party; that the two are one takes reading
+  - rule: party-role-name
+    line: 5
+    what: 同じ相手を「利用者」と「ユーザー」の二通りで呼び、どちらも定めていない
+    verdict: missed
+    needs: reading
+    note: the rule needs a defined party; that the two are one takes reading
   - rule: orthographic-variant
     line: 13
     text: 頂きます。

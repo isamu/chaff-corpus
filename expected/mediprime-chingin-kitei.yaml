@@ -11,11 +11,46 @@ findings:
     text: 時はいずれもその端数を切り上げる。
     message: 条件を言うなら「時」は「とき」と書きます
     verdict: correct
+  - rule: agreement-slip
+    line: 53
+    what: 「虚偽の届け出や記録等の提出したことにより」（「記録等を提出した」）
+    verdict: missed
+    needs: reading
+    note: の before a noun used with する also marks the subject (委員会の決定したこと), so whether it is a slip takes reading
+  - rule: name-variant
+    line: 63
+    what: 「勤続成績」と44行目の「勤務成績」
+    verdict: missed
+    needs: reading
+    note: written once each, so the count cannot say which is the slip
   - rule: fullwidth-alnum-consistency
     line: 96
     text: ５時）に労働した時間
     message: 全角の「５」と書いています（この文書はふつう半角の「5」。19 箇所のうち 3 箇所が違う）
     verdict: correct
+  - rule: defined-term-form
+    line: 97
+    what: 手当の種類の一覧だけ「休日時間」、ほかの所はすべて「休日労働」「休日労働時間」
+    verdict: missed
+    needs: reading
+    note: the list is not a quoted definition; that it names the same thing takes reading
+  - rule: modal-conflict
+    line: 111
+    what: 法定外労働の項なのに「この時間帯は超過労働時間から除外する」（105行目の写しが残っている）
+    verdict: missed
+    needs: reading
+    note: a sentence copied from the item above, its subject not changed; only reading the item tells
+  - rule: modal-conflict
+    line: 118
+    what: 深夜労働と法定外労働の重なりを言いながら「休日労働に係る手当と重複支給」
+    verdict: missed
+    needs: reading
+    note: only reading the sentence tells that 法定外労働 was meant
+  - rule: dangling-reference
+    line: 127
+    what: 「第１項2号から5号」：第1項には番号の付いた号が無く、算出の号は第2項にある
+    verdict: missed
+    note: the items under 第1項 are unnumbered, so the reference has no target; the rule did not report it
   - rule: fullwidth-alnum-consistency
     line: 127
     text: １項2号から5号により算出した手当額の総計
@@ -26,6 +61,11 @@ findings:
     text: ｡
     message: 半角の片仮名「｡」があります（全角は「。」）
     verdict: correct
+  - rule: term-consistency
+    line: 151
+    what: 題名も7・11・39行目も「規程」なのに「本規則は…」
+    verdict: missed
+    note: "candidate rule: the self-name of the document against the last word of its title, as in mk-system-shutcho-ryohi"
   - rule: yori-as-from
     line: 151
     text: より施行する。

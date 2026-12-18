@@ -61,12 +61,22 @@ findings:
     text: 外国為替証拠金取引に関する個別の取引に関するトラブルについては、会社とよく話し合
     message: この文は 152 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: number-style-consistency
+    line: 51
+    what: 「第１種金融商品取引業者」（ほかは「第一種金融商品取引業」）
+    verdict: missed
+    note: the number is inside a term, where the rule does not count; a term compared with its numerals evened out would find it
   - rule: topic-predicate-distance
     line: 51
     text: 外国為替証拠金取引に関する個別の取引に関するトラブルについては、会社とよく話し合
     message: 「は」で出した主題から述語まで 91 字あります（80 字まで）
     verdict: correct
     note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
+  - rule: heading-numbering-mix
+    line: 55
+    what: 見出しの番号が、4〜9だけ全角（「４.」）で、1〜3と10は半角（「1.」）
+    verdict: missed
+    note: the rule compares the form of the number (1. and 第1章), not its width
   - rule: bracket-width-consistency
     line: 79
     text: )コードであり、登録番号ではありません。
@@ -88,6 +98,12 @@ findings:
     text: いずれの業であっても、金融商品取引業として一つの登録制で一つの登録手続を受ければ
     message: この文は 147 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: agreement-slip
+    line: 132
+    what: 「…届いていないか」執拗に電話があった」（「と」が抜けている）
+    verdict: missed
+    needs: reading
+    note: a missing particle leaves a string the parser still reads; only the sense shows it
   - rule: orthographic-variant
     line: 134
     text: 良い会社である等の説明を受けた。信用できるでしょうか。

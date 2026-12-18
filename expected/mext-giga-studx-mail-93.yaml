@@ -19,6 +19,12 @@ findings:
     message: 「DX」が説明なしで使われています（説明のない略語 2 個）
     verdict: correct
     note: DX is never expanded and is not on chaff's common-acronym list; that this audience knows it is the team's to say under names in chaff.yaml (the rule's how_to_fix)
+  - rule: stray-space
+    line: 17
+    what: 「○○さんが 違う考え方を」の余計な空白
+    verdict: missed
+    needs: reading
+    note: inside a quotation, whose spelling the rule leaves alone by design
   - rule: max-sentence-length
     line: 20
     text: また、教師は子供が自分で学びを進めることができるようにと、自分の考えの説明の仕方
