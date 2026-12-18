@@ -31,7 +31,7 @@ findings:
     line: 190
     text: ２　個人情報取扱事業者は、第三者に提供される個人データについて、本人の求めに応じ
     message: 一文に読点が 10 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 199
     text: ３　個人情報取扱事業者は、前項第一号に掲げる事項に変更があったとき又は同項の規定
@@ -66,7 +66,7 @@ findings:
     line: 298
     text: ８　仮名加工情報取扱事業者は、仮名加工情報を取り扱うに当たっては、電話をかけ、郵
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 298
     text: ８　仮名加工情報取扱事業者は、仮名加工情報を取り扱うに当たっては、電話をかけ、郵
@@ -142,7 +142,7 @@ findings:
     line: 800
     text: この場合において、第百十二条第二項中「次に」とあるのは「第一号及び第四号から第八
     message: 一文に読点が 8 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 829
     text: 第百二十三条　行政機関等は、匿名加工情報（行政機関等匿名加工情報を除く。以下この
@@ -192,7 +192,8 @@ findings:
     line: 954
     text: 第百四十八条　委員会は、個人情報取扱事業者が第十八条から第二十条まで、第二十一条
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the commas separate the articles cited, some as ranges (…まで); a list
   - rule: topic-predicate-distance
     line: 954
     text: 第百四十八条　委員会は、個人情報取扱事業者が第十八条から第二十条まで、第二十一条

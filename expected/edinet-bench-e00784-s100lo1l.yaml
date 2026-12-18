@@ -105,7 +105,7 @@ findings:
     line: 21
     text: すすめます。 (2）中期経営計画前中期経営計画は2020年３月期が最終年度で、通
     message: 「すすめる」と書いています（この文書はふつう「進める」と書く語です。6 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 21
     text: 出来る製品を提供し、既存事業のシェア維持と新規顧客開拓②無機合成技術、結晶性・構
@@ -116,17 +116,19 @@ findings:
     line: 21
     text: 様な状況のもと、2021年度を初年度とする新規中期経営計画（2021～2023）
     message: 「様」と書いています（この文書はふつう「よう」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 21
     text: また、生産効率化による収益拡大や差別化できる製品ラインアップの充実化を図ります。
     message: 「〜図ります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: every sentence after the first opens a numbered item of its own, so the endings belong to separate entries; the same shape is judged correct elsewhere
   - rule: repeated-sentence-ending
     line: 21
     text: 当社グループにおいては、シリカ製品と燐製品の一般工業用途が第２四半期で売上を落と
     message: 「〜しました」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: sentence-initial-conjunction-run
     line: 21
     text: また、シリカ製品に関しては、関連会社である関東珪曹硝子株式会社での珪酸ソーダガラ
@@ -202,12 +204,12 @@ findings:
     line: 25
     text: および信用の低下等により、当社グループの財政状態及び経営成績等に影響を及ぼす可能
     message: 「および」と書いています（この文書はふつう「及び」と書く語です。115 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 25
     text: および原料を購入している国又は地域で新型コロナウイルス等の感染症の拡大が長期化し
     message: 「および」と書いています（この文書はふつう「及び」と書く語です。115 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 25
     text: さまざまな有形固定資産及び無形固定資産を有しております。事業環境の急激な変化に伴
@@ -237,7 +239,7 @@ findings:
     line: 29
     text: 半導体製造設備向けの高性能ケミカルフィルターの開発を継続して行っております。その
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 29
     text: 当連結会計年度における研究開発活動は、電子・電池材料、高機能性無機・有機化学品な
@@ -382,7 +384,7 @@ findings:
     line: 121
     text: ４．会計方針に関する事項(1）重要な資産の評価基準及び評価方法①有価証券その他有
     message: 「〜おります」で終わる文が 5 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 121
     text: ヘッジ手段　金利スワップ、為替予約　ヘッジ対象　借入金の利息、外貨建金銭債務及び

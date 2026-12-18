@@ -107,12 +107,13 @@ findings:
     line: 69
     text: (3) レビュー情報の公開（Review information publish
     message: 一文に読点が 12 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the commas separate quoted names of options that each carry a bracketed note; a list
   - rule: orthographic-variant
     line: 69
     text: なにも公開しない）、 “Review summaries”（査読内容やプロセスの
     message: 「なに」と書いています（この文書はふつう「何」と書く語です。4 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 79
     text: オープンなやり取りや最終版へのコメント機能も、双方の定義に含まれているが、ロス=
@@ -153,7 +154,7 @@ findings:
     line: 119
     text: ボールドウィンの論考を踏まえて考えれば、もしNSFをめぐる議論がないままであれば
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: no-doubled-joshi
     line: 119
     text: の省力化の一つの方法として位置づけられるままであった可能性もあり、そうであればコ

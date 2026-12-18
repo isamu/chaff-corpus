@@ -60,7 +60,7 @@ findings:
     line: 66
     text: それ故、上告人が、本件判決に従つて任意にこのような意思を表示するのであれば問題は
     message: 一文に読点が 10 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 66
     text: 二、多数説は、原判決の是認した被上告人の本訴請求は、上告人をして、上告人がさきに
@@ -102,7 +102,8 @@ findings:
     line: 70
     text: わが民法七二三条の適用としても、本件のような謝罪広告を求める判決のほかに、（一）
     message: 一文に読点が 8 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the commas separate noun items numbered （一）（二）（三）; a list
   - rule: orthographic-variant
     line: 70
     text: または個人の人格を無視したことにはならず違憲の問題は生じないと思われる。しかし、
@@ -127,7 +128,7 @@ findings:
     line: 76
     text: 思うに、給付判決の請求と、強制執行の請求とは一応別個の事柄であり、従つて給付判決
     message: 一文に読点が 8 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 78
     text: のべたごとく、本件判決は強制執行を許さないものであるから、違憲の問題を生ずる余地
@@ -167,7 +168,7 @@ findings:
     line: 85
     text: 従前、わが国において、民法七二三条所定の名誉回復の方法として、訴訟の当事者に対し
     message: 一文に読点が 8 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 94
     text: 持つているかは知ることもできないし、調査すべき事柄でもない。本件謝罪広告を命ずる

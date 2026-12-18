@@ -41,7 +41,8 @@ findings:
     line: 37
     text: 「翻案物」 とは、著作権およびそれに類する権利の対象となり、ライセンス対象物につ
     message: 一文に読点が 9 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the commas separate a series of verbs in one form (翻訳され、改変され、…); a list, not a chain of phrases
   - rule: orthographic-variant
     line: 40
     text: 下で、正当な権限なしに回避されてはならないものとされる諸手段をいいます。
@@ -52,12 +53,12 @@ findings:
     line: 43
     text: 「ライセンスされた権利」 とは、本パブリック・ライセンスの条項に基づき、あなたに
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 70
     text: ただし、可能なかぎり、許諾者は、あなたがライセンスされた権利を行使するために必要
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: stray-space
     line: 105
     text: " は、ライセンスされた権利が他の著作権およびそれに類する権利を含む場合の本パブリ"
@@ -80,7 +81,8 @@ findings:
     line: 134
     text: 誤解を避けるために記すと、本パブリック・ライセンスは、本パブリック・ライセンスに
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the commas separate a series of verbs in one form (翻訳され、改変され、…); a list, not a chain of phrases
   - rule: max-sentence-length
     line: 141
     text: 本マテリアルがクリエイティブ・コモンズ・パブリック・ライセンスで共有されているこ

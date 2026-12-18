@@ -16,7 +16,8 @@ findings:
   - rule: orthographic-variant
     line: 137
     sha256: 7168b6650b283f0358aca535018d1faa7cd0d662f6a83ab3d178bff72dba6951
-    verdict: unjudged
+    verdict: false-positive
+    note: the word stands inside the title of a statute, which keeps its own spelling; the title carries no statute number or quotation marks that would show it
   - rule: hankaku-kana
     line: 154
     sha256: 68206f7bf644209bc2a1d65555af4de2940c37b54b8df8bc4b6f1a44d05f0c45
@@ -32,7 +33,7 @@ findings:
   - rule: orthographic-variant
     line: 214
     sha256: 65f0f9920afaffefefc8bb2db8baa7276fa413825cd2a75a3a23f710c692648c
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 245
     sha256: 63ad55a32ecdb7b52554c96722d4640f641637be56570a7a1f1137453fb8a239
@@ -52,7 +53,7 @@ findings:
   - rule: orthographic-variant
     line: 388
     sha256: 90d71a0317fdc8705b369a5e7945702aaadddf7e6e56969b2abaf189ffad1b63
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 536
     sha256: 4db32c6d2da175802a77fcf0badff05c1c488cd773dd6f8e35886d0d77a934c8
@@ -68,7 +69,7 @@ findings:
   - rule: orthographic-variant
     line: 670
     sha256: 6593fa976a5c18e303ea256310ac53aec80285a03b9847da5989c52b5285036c
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 670
     sha256: 6b257f9a8ee4c02897530691cb31cc0b4636002b6af73f90e5a3f02f7f759dc4

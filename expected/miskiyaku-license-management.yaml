@@ -5,7 +5,9 @@ findings:
     line: 4
     text: 物であればリアクションに使用される絵文字が挙げられますが、それだけでは無く、運営
     message: 「物」と書いています（この文書はふつう「もの」と書く語です。7 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 物 here is an object around the reader (身近な物), compared with the formal noun もの; whether a thing or the formal noun is meant takes reading
   - rule: ngram-repetition
     line: 6
     text: より良い環境を提供したいという思いにより、製作者のコンテンツに対する配慮が欠けな
@@ -49,7 +51,7 @@ findings:
     line: 67
     text: いただく必要がございます。
     message: 「いただく」と書いています（この文書はふつう「頂く」と書く語です。6 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 68
     text: 事が必要です。
@@ -65,7 +67,7 @@ findings:
     line: 84
     text: 事を控えて頂く記載と併せて、どこまでなら責任を負うのかといった部分も明確に記載し
     message: 「事」と書いています（この文書はふつう「こと」と書く語です。28 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 100
     text: 事が必要です。
@@ -75,7 +77,7 @@ findings:
     line: 106
     text: いただく必要がございます。
     message: 「いただく」と書いています（この文書はふつう「頂く」と書く語です。6 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 126
     text: なお、他のサーバーのライセンスで Misskey 上で問題されていないと判明して

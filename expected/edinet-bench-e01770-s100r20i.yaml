@@ -119,12 +119,14 @@ findings:
     line: 17
     text: ３　従業員数欄の〔外書〕は、臨時従業員の年間平均雇用人員であります。４　前連結会
     message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: repeated-sentence-ending
     line: 17
     text: ５ 【従業員の状況】（１）連結会社の状況2023年３月31日現在セグメントの名称
     message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: stray-space
     line: 17
     text: 　　　の差異  ① 提出会社2023年３月31日現在当事業年度補足説明管理職に占
@@ -336,7 +338,7 @@ findings:
     line: 49
     text: または登録認可金融商品取引業協会名内容普通株式62,844,25162,844,
     message: 「または」と書いています（この文書はふつう「又は」と書く語です。8 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 53
     text: （４）【発行済株式総数、資本金等の推移】 年月日発行済株式総数増減数(株)発行済
@@ -453,7 +455,7 @@ findings:
     line: 117
     text: または定率法によっております。建物(建物付属設備は除く)a 1998年３月31日
     message: 「または」と書いています（この文書はふつう「又は」と書く語です。8 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 117
     text: 手続を進めてまいりましたが、2022年12月13日に清算を結了いたしましたので、
@@ -464,22 +466,25 @@ findings:
     line: 117
     text: (ロ)ヘッジ手段とヘッジ対象ヘッジ手段……金利スワップ取引ヘッジ対象……借入金に
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: every sentence after the first opens a numbered item of its own, so the endings belong to separate entries; the same shape is judged correct elsewhere
   - rule: repeated-sentence-ending
     line: 117
     text: ４　会計方針に関する事項（１）重要な資産の評価基準および評価方法(イ)有価証券そ
     message: 「〜おります」で終わる文が 7 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a label closed by leader dots starts each item, and the run goes across the items
   - rule: repeated-sentence-ending
     line: 117
     text: 建物及び構築物  ３～50年その他          ２～20年　(ロ)無形固定
     message: 「〜おります」で終わる文が 8 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 117
     text: 当社グループは、信号システム事業においては鉄道信号システム、道路交通管制システム
     message: 「〜おります」で終わる文が 5 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 117
     text: ４　会計方針に関する事項（１）重要な資産の評価基準および評価方法(イ)有価証券そ

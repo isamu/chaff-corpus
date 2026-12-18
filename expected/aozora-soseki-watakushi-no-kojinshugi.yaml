@@ -70,7 +70,8 @@ findings:
     line: 11
     text: できかねますから、そのつもりでご辛防を願います。
     message: 「できる」と書いています（この文書はふつう「出来る」と書く語です。4 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: できかねる is the verb できる with a helper, compared with 出来上る (be finished), a compound verb of its own; two words
   - rule: adversative-ga-repeat
     line: 12
     text: この会はいつごろから始まって今日まで続いているのか存じませんが、そのつどあなたが
@@ -122,7 +123,7 @@ findings:
     line: 13
     text: そこで二人が顔を見合せて、どうも秋刀魚は目黒に限るねといったような変な言葉を発し
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 14
     text: この席におられる大森教授は私と同年かまたは前後して大学を出られた方ですが、その大
@@ -147,7 +148,7 @@ findings:
     line: 15
     text: もっとも私の主意はその時の大森君には通じていなかったかも知れませんから、この機会
     message: 一文に読点が 8 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 15
     text: もちろんこれは私や私の周囲のものを本位として述べるのでありますから、圏外にいたも
@@ -197,7 +198,7 @@ findings:
     line: 18
     text: しかし私の知人は私に向ってしきりに大丈夫らしい事をいうので、私の方でも、もう任命
     message: 「〜です」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 18
     text: その時分の私は卒業する間際まで何をして衣食の道を講じていいか知らなかったほどの迂
@@ -259,7 +260,8 @@ findings:
     line: 26
     text: 措いて第一文学とはどういうものだか、これではとうてい解るはずがありません。それな
     message: 「措く」と書いています（この文書はふつう「おく」と書く語です。4 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 措く (set aside) is compared with 置く written in kana (重きをおく); two words of one reading
   - rule: max-paragraph-length
     line: 27
     text: 私はそんなあやふやな態度で世の中へ出てとうとう教師になったというより教師にされて
@@ -305,7 +307,7 @@ findings:
     line: 28
     text: ところが不幸にしてどちらの方角を眺めてもぼんやりしているのです。ぼうっとしている
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 29
     text: 私はこうした不安を抱いて大学を卒業し、同じ不安を連れて松山から熊本へ引越し、また
@@ -320,7 +322,7 @@ findings:
     line: 30
     text: よし、とうていわが所有とも血とも肉とも云われない、よそよそしいものを我物顔にしゃ
     message: 「よい」と書いています（この文書はふつう「好い」と書く語です。14 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 30
     text: よし、また機械的の知識と云ってもよし、とうていわが所有とも血とも肉とも云われない
@@ -330,12 +332,12 @@ findings:
     line: 30
     text: こういう私が現にそれだったのです。たとえばある西洋人が甲という同じ西洋人の作物を
     message: 「〜です」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 30
     text: この時私は始めて文学とはどんなものであるか、その概念を根本的に自力で作り上げるよ
     message: 「〜です」で終わる文が 6 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 32
     text: 私が独立した一個の日本人であって、けっして英国人の奴婢でない以上はこれくらいの見
@@ -356,7 +358,7 @@ findings:
     line: 36
     text: そうして今のようにただ人の尻馬にばかり乗って空騒ぎをしているようでははなはだ心元
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 36
     text: そうして今のようにただ人の尻馬にばかり乗って空騒ぎをしているようでははなはだ心元
@@ -366,22 +368,24 @@ findings:
     line: 37
     text: 私は軽快な心をもって陰欝な倫敦を眺めたのです。比喩で申すと、私は多年の間懊悩した
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 39
     text: 私の著わした文学論はその記念というよりもむしろ失敗の亡骸です。しかも畸形児の亡骸
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a deliberate heightening of one comparison in three steps, not a monotone run
   - rule: clause-chain
     line: 41
     text: しかし私自身がそれがため、自信と安心をもっているからといって、同じ径路があなたが
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 41
     text: もしあなたがたのうちですでに自力で切り開いた道を持っている方は例外であり、また他
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 41
     text: 以上はただ私の経験だけをざっとお話ししたのでありますけれども、そのお話しを致した
@@ -417,7 +421,7 @@ findings:
     line: 41
     text: いけないというのは、もし掘りあてる事ができなかったなら、その人は生涯不愉快で、始
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 41
     text: もしあなたがたのうちですでに自力で切り開いた道を持っている方は例外であり、また他
@@ -427,7 +431,7 @@ findings:
     line: 42
     text: 腹の中の煮え切らない、徹底しない、ああでもありこうでもあるというような海鼠のよう
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 42
     text: それはとにかく、私の経験したような煩悶があなたがたの場合にもしばしば起るに違いな
@@ -442,12 +446,12 @@ findings:
     line: 42
     text: ――もっとも進んだってどう進んで好いか解らないのだから、何かにぶつかる所まで行く
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 43
     text: 前申した、仕事をして何かに掘りあてるまで進んで行くという事は、つまりあなた方の幸
     message: 一文に節が 8 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 43
     text: 今まで申し上げた事はこの講演の第一篇に相当するものですが、私はこれからその第二篇
@@ -472,7 +476,7 @@ findings:
     line: 43
     text: 前申した、仕事をして何かに掘りあてるまで進んで行くという事は、つまりあなた方の幸
     message: 「〜でしょう」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 43
     text: 前申した、仕事をして何かに掘りあてるまで進んで行くという事は、つまりあなた方の幸
@@ -482,7 +486,7 @@ findings:
     line: 46
     text: 弟はまたそれが不愉快でたまらないのだけれども、兄が高圧的に釣竿を担がしたり、魚籃
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 46
     text: してみると権力と金力とは自分の個性を貧乏人より余計に、他人の上に押し被せるとか、
@@ -507,7 +511,7 @@ findings:
     line: 46
     text: するとこの兄が自分の弟の引込思案でただ家にばかり引籠っているのを非常に忌まわしい
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 46
     text: 弟はまたそれが不愉快でたまらないのだけれども、兄が高圧的に釣竿を担がしたり、魚籃
@@ -522,7 +526,7 @@ findings:
     line: 48
     text: もっとも複雑な分子の寄って出来上った善悪とか邪正とかいう問題になると、少々込み入
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 48
     text: それで私は常からこう考えています。第一にあなたがたは自分の個性が発展できるような
@@ -542,7 +546,7 @@ findings:
     line: 50
     text: ただ私はお客である、あなたがたは主人である、だからおとなしくしなくてはならない、
     message: 一文に節が 10 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 50
     text: 元来をいうなら、義務の附着しておらない権力というものが世の中にあろうはずがないの
@@ -567,12 +571,12 @@ findings:
     line: 51
     text: たとえば今私がここで、相場をして十万円儲けたとすると、その十万円で家屋を立てる事
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 51
     text: 自分は今これだけの富の所有者であるが、それをこういう方面にこう使えば、こういう結
     message: 一文に節が 9 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: excessive-hedging
     line: 51
     text: かと思われます。思われるのですけれども、実際その通りに金が活動する以上は致し方が
@@ -592,7 +596,7 @@ findings:
     line: 53
     text: もし人格のないものがむやみに個性を発展しようとすると、他を妨害する、権力を用いよ
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 54
     text: 話が少し横へそれますが、ご存じの通り英吉利という国は大変自由を尊ぶ国であります。
@@ -607,17 +611,17 @@ findings:
     line: 55
     text: 黙って放っておくのです。その代り示威運動をやる方でもちゃんと心得ていて、むやみに
     message: 「〜です」で終わる文が 5 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 56
     text: 持っていない自由は本当の自由ではないと考えます。と云うものは、そうしたわがままな
     message: 「持つ」と書いています（この文書はふつう「もつ」と書く語です。17 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 57
     text: 時間が逼っているからなるべく単簡に説明致しますが、個人の自由は先刻お話した個性の
     message: 一文に節が 9 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: excessive-hedging
     line: 57
     text: かと考えられます。それがとりも直さず私のいう個人主義なのです。金力権力の点におい
@@ -639,7 +643,7 @@ findings:
     line: 57
     text: 時間が逼っているからなるべく単簡に説明致しますが、個人の自由は先刻お話した個性の
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 57
     text: 俺の好かないやつだから畳んでしまえとか、気に喰わない者だからやっつけてしまえとか
@@ -654,7 +658,7 @@ findings:
     line: 59
     text: 出たのはいつごろでしたか、私は担任者であったけれども病気をしたからあるいはその病
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 59
     text: もっと解りやすく云えば、党派心がなくって理非がある主義なのです。朋党を結び団隊を
@@ -684,12 +688,12 @@ findings:
     line: 59
     text: しかしそう考えた私はついに一種の淋しさを脱却する訳に行かなかったのです。私は意見
     message: 「〜です」で終わる文が 7 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 59
     text: もっと解りやすく云えば、党派心がなくって理非がある主義なのです。朋党を結び団隊を
     message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 59
     text: 当時私は私の作物をわるく評したものさえ、自分の担任している文芸欄へ載せたくらいで
@@ -741,7 +745,7 @@ findings:
     line: 61
     text: 個人の幸福の基礎となるべき個人主義は個人の自由がその内容になっているには相違あり
     message: 「〜です」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 62
     text: いったい国家というものが危くなれば誰だって国家の安否を考えないものは一人もない。
@@ -756,4 +760,4 @@ findings:
     line: 62
     text: 必竟ずるにこういう事は実際程度問題で、いよいよ戦争が起った時とか、危急存亡の場合
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct

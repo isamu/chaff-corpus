@@ -30,7 +30,8 @@ findings:
     line: 5
     text: ２．プライバシーマーク制度とは、日本産業規格「JIS Q 15001個人情報保護
     message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: each sentence opens a numbered note of its own (２．, ３．, ４．); the endings belong to separate notes
   - rule: unbalanced-bracket
     line: 5
     text: )に係る認証取得平成17年11月東京本社を東京都港区に移転平成19年８月高松出張
@@ -137,7 +138,7 @@ findings:
     line: 9
     text: 金融業（銀行・保険・証券）、産業・流通業、公共分野、医療分野、教育分野等の幅広い
     message: 「〜おります」で終わる文が 7 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 9
     text: ERPソリューションサービスは、SAPジャパン株式会社（注)からパッケージの提供
@@ -220,7 +221,8 @@ findings:
     line: 17
     text: (2）提出会社の状況   令和３年３月31日現在従業員数（人）平均年齢（歳）平均
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: unbalanced-bracket
     line: 17
     text: ）労働組合の状況当社グループの労働組合は結成されておりませんが、労使関係は安定し
@@ -255,7 +257,7 @@ findings:
     line: 21
     text: さらには日本を代表する企業となるため、社員一人ひとりが率先して経営を考えます。一
     message: 「さらに」と書いています（この文書はふつう「更に」と書く語です。5 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 21
     text: めざし、現状に甘えず、チャレンジしていく精神が人格を高め、良い商品を世に送り出す
@@ -266,12 +268,12 @@ findings:
     line: 21
     text: また、エンドユーザーへの売上比率は大手Sierと遜色ない関西圏に比べ、首都圏では
     message: 「〜おります」で終わる文が 5 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 21
     text: 従業員個々のプロジェクトマネジメント能力向上のため、当社グループではプロジェクト
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 21
     text: なお、新型コロナウイルス感染症の拡大による当社グループの業績への影響は、令和３年
@@ -356,17 +358,17 @@ findings:
     line: 25
     text: 当社グループは、従業員の定着率を向上させることが第一であると考えており、従業員満
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 25
     text: 当社グループは、知的財産管理規程に基づき、サービス等の提供前に管理部が事前に開発
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 25
     text: 当社グループは、自然災害等に備え、事業継続のためのインフラ・人員計画や対応策の優
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: tari-unpaired
     line: 25
     text: たり、損害賠償請求を受ける等、当社グループの業績や財政状態に影響を及ぼす可能性が
@@ -687,12 +689,13 @@ findings:
     line: 121
     text: ３．連結子会社の事業年度等に関する事項連結子会社の事業年度の末日は、連結決算日と
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 121
     text: 建物　　　　　　　　８年～15年工具、器具及び備品　３年～15年 ロ　無形固定資
     message: 「〜おります」で終わる文が 11 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: repeated-sentence-ending
     line: 121
     text: 退職給付に係る負債は、従業員の退職給付に備えるため、当連結会計年度末における退職

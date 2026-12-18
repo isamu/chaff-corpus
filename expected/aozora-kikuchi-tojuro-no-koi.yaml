@@ -5,7 +5,8 @@ findings:
     line: 47
     text: さればこそ前代未聞の密夫の狂言じゃ。傾城買にかけては日本無類の藤十郎様を、今度は
     message: 「〜じゃ」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the repeated ending is the author's choice in literary prose or dialogue"
   - rule: adversative-ga-repeat
     line: 130
     text: それを今日はぜひにも聴いてもらいたいのじゃ、思い出せば古いことじゃ、そなたが十六
@@ -15,7 +16,8 @@ findings:
     line: 130
     text: それを今日はぜひにも聴いてもらいたいのじゃ、思い出せば古いことじゃ、そなたが十六
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
   - rule: topic-predicate-distance
     line: 130
     text: それを今日はぜひにも聴いてもらいたいのじゃ、思い出せば古いことじゃ、そなたが十六
@@ -31,12 +33,14 @@ findings:
     line: 201
     text: おお一昨年のことじゃ、山下京右衛門が、江戸へ下る暇乞いに藤十郎どのの所へ来て、わ
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
   - rule: max-ten
     line: 245
     text: 昨日ちょっとある所で、聞いた噂じゃが、藤十郎どのは、今度の狂言の工夫に悩んだ揚げ
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
   - rule: adversative-ga-repeat
     line: 249
     text: 藤様が、蒼い顔して、息を切らせながら、酒宴の席へ帰って来られると、立てつづけに、
@@ -46,14 +50,17 @@ findings:
     line: 249
     text: 藤様が、蒼い顔して、息を切らせながら、酒宴の席へ帰って来られると、立てつづけに、
     message: 一文に節が 9 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "clause count is the author's choice in literary prose or dialogue"
   - rule: max-ten
     line: 249
     text: 藤様が、蒼い顔して、息を切らせながら、酒宴の席へ帰って来られると、立てつづけに、
     message: 一文に読点が 9 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
   - rule: repeated-sentence-ending
     line: 279
     text: 埒もない穿鑿じゃ。いつぞやも、わしが嵐三十郎の手負武者を介抱すると、あまり手際が
     message: 「〜じゃ」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "the repeated ending is the author's choice in literary prose or dialogue"

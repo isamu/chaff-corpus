@@ -57,7 +57,8 @@ findings:
     line: 9
     text: 運送業務……東北丸八運輸㈱は貨物自動車運送事業法に基づき営業している運送会社で、
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a label closed by leader dots starts each item, and the run goes across the items
   - rule: max-paragraph-length
     line: 13
     text: ４ 【関係会社の状況】　名称住所資本金(千円)主要な事業の内容議決権の所有割合(
@@ -67,12 +68,12 @@ findings:
     line: 13
     text: 行なっております。丸八クリエイト株式会社  (注) １　主要な事業の内容欄には、
     message: 「行なう」と書いています（この文書はふつう「行う」と書く語です。19 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 13
     text: 行なっております。当社より本社及び倉庫の建物等の賃貸を受けております。東北丸八運
     message: 「行なう」と書いています（この文書はふつう「行う」と書く語です。19 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 17
     text: 丸八倉庫労働組合と全日本建設交運一般労働組合とが併存しております。 (4) 管理
@@ -137,12 +138,12 @@ findings:
     line: 21
     text: このような経済情勢にあって、物流業界におきましては保管残高数量・金額ともに前年同
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 21
     text: この結果、各営業所の稼働率は高水準にて推移しております。不動産事業セグメントにお
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: stray-space
     line: 21
     text: " わが国経済は、個人消費の持ち直しや雇用・所得環境が改善しつつあり、各種政策の効"
@@ -194,7 +195,7 @@ findings:
     line: 25
     text: しかしながら、景気の変動や取引先の物流合理化ならびに他業態からの物流業への参画等
     message: 「〜あります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 37
     text: ２ 【主要な設備の状況】(1) 提出会社事業所名(所在地)セグメントの名称設備の
@@ -258,12 +259,12 @@ findings:
     line: 77
     text: 行なう方針であります。一方で企業体質強化並びに業容拡大に備えて内部留保の拡充にも
     message: 「行なう」と書いています（この文書はふつう「行う」と書く語です。19 箇所のうち 4 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 77
     text: 一方で企業体質強化並びに業容拡大に備えて内部留保の拡充にも努めております。内部留
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 93
     text: 当社は、金融商品取引法第193条の２第１項の規定に基づき、連結会計年度（2022
@@ -319,12 +320,13 @@ findings:
     line: 121
     text: または将来キャッシュ・フローが変動するリスクのある負債としております。③　ヘッジ
     message: 「または」と書いています（この文書はふつう「又は」と書く語です。8 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-sentence-ending
     line: 121
     text: ３　連結子会社の事業年度に関する事項連結子会社の事業年度の末日は、連結決算日と一
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: repeated-sentence-ending
     line: 121
     text: ヘッジ手段金利スワップ取引ヘッジ対象為替・金利等の市場価格の変動により時価または
@@ -334,7 +336,8 @@ findings:
     line: 121
     text: 建物及び構築物　   ７年～59年機械装置及び運搬具 ２年～17年その他
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: topic-predicate-distance
     line: 121
     text: (7) 連結キャッシュ・フロー計算書における資金の範囲資金に含めた現金同等物は、

@@ -32,7 +32,8 @@ findings:
   - rule: orthographic-variant
     line: 197
     sha256: d55698edf56db1006eb2c54f4f2eca0deff0f7fbcc1d5a9354ce9545bcc8ccd3
-    verdict: unjudged
+    verdict: false-positive
+    note: "one character inside an agency's short name is compared with the honorific of the same reading; two words"
   - rule: clause-chain
     line: 199
     sha256: 6a8f9f82041ed5a8422a685a0461ee54fe4f68a58794ff453abfae8081c1d347
@@ -40,7 +41,7 @@ findings:
   - rule: max-ten
     line: 199
     sha256: 6a8f9f82041ed5a8422a685a0461ee54fe4f68a58794ff453abfae8081c1d347
-    verdict: unjudged
+    verdict: correct
   - rule: tari-unpaired
     line: 199
     sha256: abbc449f66afbf0612a0fc8d86958bb6c055f82f538c233dffdb44809bd558c1
@@ -77,7 +78,9 @@ findings:
   - rule: orthographic-variant
     line: 223
     sha256: 3d7659751352630624be6f764d193779c914d1df8d7a2fe00ff891e3e3ca2759
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the main verb of going is compared with the helper verb of the same reading; after a て-form the two look the same
   - rule: clause-chain
     line: 225
     sha256: 3e1eaa4ebc7c2767b92e20fda911cdf94af67ab20d9246ed5fc91a8269baab44
@@ -85,7 +88,7 @@ findings:
   - rule: max-ten
     line: 225
     sha256: 3e1eaa4ebc7c2767b92e20fda911cdf94af67ab20d9246ed5fc91a8269baab44
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 225
     sha256: 3e1eaa4ebc7c2767b92e20fda911cdf94af67ab20d9246ed5fc91a8269baab44
@@ -113,7 +116,7 @@ findings:
   - rule: max-ten
     line: 241
     sha256: 02b95c328e4ddc48db15212ad2e30dae1af00e7b3b18484c59138638dbd3e770
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 243
     sha256: 3b9cbe6b510cc7a6521ab9c6027e194053bcb61420dbd2f807d28648992bf08f
@@ -129,7 +132,7 @@ findings:
   - rule: max-ten
     line: 243
     sha256: 9676f08f9db972cd237a17841d7692a2b47ca96f45f73d0b91119970c418c257
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 243
     sha256: 9676f08f9db972cd237a17841d7692a2b47ca96f45f73d0b91119970c418c257
@@ -138,7 +141,9 @@ findings:
   - rule: orthographic-variant
     line: 245
     sha256: efecda38c582ca9c0f9260bc4236b58f15253ed2a0eb8cd79e4df97b52f111c6
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the word is part of the name of a government programme, written as its name
   - rule: clause-chain
     line: 259
     sha256: 73de2446e46cc5a1a3dea0ded7d618b0c9f16e3faf685697b33c69c071585f61
@@ -150,4 +155,5 @@ findings:
   - rule: orthographic-variant
     line: 271
     sha256: c4eb8d18c75803e1651f6d622d15d88e271ad521d67a365fcdb759cd11ed1ee3
-    verdict: unjudged
+    verdict: false-positive
+    note: the particle phrase for by means of, not the verb for holding it is compared with
