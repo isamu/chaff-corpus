@@ -19,7 +19,8 @@ findings:
     line: 6
     sha256: 35e4d755ff15a12c5b743299e926ef17665588eba02e6d7a0af2b9782b544d6e
     verdict: false-positive
-    note: the の of のための counted toward a chain of possessive の; the phrase reads naturally
+    note: the の of のための counted toward a chain of possessive の; the phrase reads naturally; the の of のため/のための is judged both ways in the corpus, so only reading decides it
+    needs: reading
   - rule: max-paragraph-length
     line: 30
     sha256: f5ff90bf708eaa4dc2c57b239e163e31f1fba2ccce7283a66f04c596f1d47745
