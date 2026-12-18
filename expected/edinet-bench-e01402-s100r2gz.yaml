@@ -96,13 +96,6 @@ findings:
     text: " 製品区分の名称従業員数（人）自動車分野 　　材料関連製品110　　自動車関連製"
     message: 日本語と前の数字のあいだを空けています（この文書はふつう詰める。239 箇所のうち 10 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 17
-    text: 組合の名称　　　サンコール労働組合　　　組合員数 515名組織の状況　　　単一組
-    message: 「提出会社当事業年度補足説明管理職」は漢字が 16 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 17
     text: ２.「育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律」（平成
@@ -324,12 +317,6 @@ findings:
     verdict: unjudged
   - rule: repeated-sentence-ending
     line: 25
-    text: 対応策として、当社グループは、非常時の初期対応他災害発生の際に適切な対応が取れる
-    message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: a bracketed label at the head of a sentence starts a new item, and the run goes across it
-  - rule: repeated-sentence-ending
-    line: 25
     text: 当社グループ（委託先の関係者を含みます。）の故意・過失、または悪意を持った第三者
     message: 「〜あります」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
@@ -338,12 +325,6 @@ findings:
     text: 当社グループの事業活動を行う上で、各国の法令・規制・基準や社会通念が関係しており
     message: 「〜あります」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
-  - rule: repeated-sentence-ending
-    line: 25
-    text: 新型コロナウイルス感染から回復が一巡する一方で、今後世界各地、又は当社グル－プが
-    message: 「〜あります」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: each sentence opens its own bullet and label; the endings belong to separate items
   - rule: stray-space
     line: 25
     text: " 競合会社による競争力のある新製品の発売、価格競争の激化、低価格品などへの需要シ"
@@ -565,18 +546,6 @@ findings:
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
     verdict: correct
     note: three or more の nested in one phrase with no break; an editor would split it
-  - rule: max-kanji-continuous
-    line: 49
-    text: ②【発行済株式】種類事業年度末現在発行数（株）（2023年３月31日）提出日現在
-    message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
-  - rule: max-kanji-continuous
-    line: 53
-    text: （4）【発行済株式総数、資本金等の推移】年月日発行済株式総数増減数（株）発行済株
-    message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: bracket-width-consistency
     line: 57
     text: (株)議決権の数（個）内容無議決権株式 －－－議決権制限株式（自己株式等） －－
@@ -607,13 +576,6 @@ findings:
     text: (株)発行済株式総数に対する所有株式数の割合（％）サンコール株式会社京都市右京区
     message: 括弧を「(」と書いています（この文書はふつう「（」。445 箇所のうち 42 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 61
-    text: ②【自己株式等】    2023年３月31日現在所有者の氏名又は名称所有者の住所
-    message: 「株式会社京都市右京区梅津西浦町」は漢字が 15 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: fullwidth-alnum-consistency
     line: 69
     text: １０（注）　当期間における取得自己株式には、2023年６月１日からこの有価証券報
@@ -723,13 +685,6 @@ findings:
     text: 【連結包括利益計算書】  （単位：百万円） 前連結会計年度(自　2021年４月１
     message: この文は 261 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 113
-    text: ③【連結株主資本等変動計算書】前連結会計年度（自　2021年４月１日　至　202
-    message: 「資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 28 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: bracket-width-consistency
     line: 117
     text: (自　2021年４月１日　至　2022年３月31日)当連結会計年度(自　2022
@@ -823,12 +778,6 @@ findings:
     text: ヘッジ手段：　為替予約　ヘッジ対象：　外貨建金銭債権 ③ ヘッジ方針　為替リスク
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
-  - rule: repeated-sentence-ending
-    line: 121
-    text: 建物及び構築物　　　　15～38年　機械装置及び運搬具　　８～12年 ② 無形固
-    message: 「〜おります」で終わる文が 11 文続いています（2 文まで）
-    verdict: false-positive
-    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: repeated-sentence-ending
     line: 121
     text: 当社グループは、主として自動車分野、電子情報通信分野における製品等の製造及び販売

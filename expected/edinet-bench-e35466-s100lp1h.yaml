@@ -26,12 +26,6 @@ findings:
     text: ２．プライバシーマーク制度とは、日本産業規格「JIS Q 15001個人情報保護
     message: この文は 150 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: repeated-sentence-ending
-    line: 5
-    text: ２．プライバシーマーク制度とは、日本産業規格「JIS Q 15001個人情報保護
-    message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: each sentence opens a numbered note of its own (２．, ３．, ４．); the endings belong to separate notes
   - rule: unbalanced-bracket
     line: 5
     text: )に係る認証取得平成17年11月東京本社を東京都港区に移転平成19年８月高松出張
@@ -218,12 +212,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: 労働組合が無いという状態を言う
-  - rule: repeated-sentence-ending
-    line: 17
-    text: (2）提出会社の状況   令和３年３月31日現在従業員数（人）平均年齢（歳）平均
-    message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: unbalanced-bracket
     line: 17
     text: ）労働組合の状況当社グループの労働組合は結成されておりませんが、労使関係は安定し
@@ -493,13 +481,6 @@ findings:
     text: ）提出会社令和３年３月31日現在 事業所名(所在地)設備の内容帳簿価額（千円）従
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 41
-    text: (1）重要な設備の新設等 会社名事業所名所在地設備の内容投資予定金額資金調達方法
-    message: 「内容投資予定金額資金調達方法着手及」は漢字が 17 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 41
     text: (1）重要な設備の新設等 会社名事業所名所在地設備の内容投資予定金額資金調達方法
@@ -525,23 +506,11 @@ findings:
     text: ＪＡＳＤＡＱ（スタンダード）権利内容に何ら限定のない当社における標準となる株式で
     message: 全角の「ＪＡＳＤＡＱ」と書いています（この文書はふつう半角の「JASDAQ」。90 箇所のうち 3 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 49
-    text: ②【発行済株式】種類事業年度末現在発行数（株）（令和３年３月31日）提出日現在発
-    message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: fullwidth-alnum-consistency
     line: 53
     text: ＳＭＢＣ日興証券株式会社５．新株予約権の行使による増加であります。
     message: 全角の「ＳＭＢＣ」と書いています（この文書はふつう半角の「SMBC」。90 箇所のうち 3 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 53
-    text: （４）【発行済株式総数、資本金等の推移】年月日発行済株式総数増減数（株）発行済株
-    message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 53
     text: ３．有償一般募集（ブックビルディング方式による募集）発行価格　　　2,750円引
@@ -552,12 +521,6 @@ findings:
     text: " 1,015,400－－総株主の議決権 －10,140－（注）自己株式80株は、"
     message: 日本語と後ろの数字のあいだを空けています（この文書はふつう詰める。152 箇所のうち 1 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 61
-    text: ②【自己株式等】令和３年３月31日現在所有者の氏名又は名称所有者の住所自己名義所
-    message: 「住所自己名義所有株式数」は漢字が 11 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 73
     text: （４）【取得自己株式の処理状況及び保有状況】区分当事業年度当期間株式数（株）処分
@@ -619,13 +582,6 @@ findings:
     text: (自　平成31年４月１日　至　令和２年３月31日) 当連結会計年度(自　令和２年
     message: 括弧を「(」と書いています（この文書はふつう「（」。338 箇所のうち 39 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 113
-    text: ③【連結株主資本等変動計算書】前連結会計年度（自　平成31年４月１日　至　令和２
-    message: 「資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 28 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: bracket-width-consistency
     line: 117
     text: (自　令和２年４月１日　至　令和３年３月31日)営業活動によるキャッシュ・フロー
@@ -696,12 +652,6 @@ findings:
     text: ３．連結子会社の事業年度等に関する事項連結子会社の事業年度の末日は、連結決算日と
     message: 「〜おります」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
-  - rule: repeated-sentence-ending
-    line: 121
-    text: 建物　　　　　　　　８年～15年工具、器具及び備品　３年～15年 ロ　無形固定資
-    message: 「〜おります」で終わる文が 11 文続いています（2 文まで）
-    verdict: false-positive
-    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: repeated-sentence-ending
     line: 121
     text: 退職給付に係る負債は、従業員の退職給付に備えるため、当連結会計年度末における退職

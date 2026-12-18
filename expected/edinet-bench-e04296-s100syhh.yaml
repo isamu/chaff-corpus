@@ -8,12 +8,6 @@ findings:
     verdict: unjudged
   - rule: max-kanji-continuous
     line: 5
-    text: 1948年12月東京都江東区高橋営業所の戦災跡地に倉庫復興工事着手。1963年１
-    message: 「月東京都江東区高橋営業所」は漢字が 12 字続いています（10 字まで）
-    verdict: false-positive
-    note: a place and an office name, with the 月 of the date before it
-  - rule: max-kanji-continuous
-    line: 5
     text: 1981年６月仙台営業所鶴代倉庫開設。1981年11月東北丸八運輸株式会社(宮城
     message: 「月仙台営業所鶴代倉庫開設」は漢字が 12 字続いています（10 字まで）
     verdict: correct
@@ -54,12 +48,6 @@ findings:
     message: 「又」と書いています（この文書はふつう「また」と書く語です。9 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 又 beside また
-  - rule: repeated-sentence-ending
-    line: 9
-    text: 運送業務……東北丸八運輸㈱は貨物自動車運送事業法に基づき営業している運送会社で、
-    message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: false-positive
-    note: a label closed by leader dots starts each item, and the run goes across the items
   - rule: max-paragraph-length
     line: 13
     text: ４ 【関係会社の状況】　名称住所資本金(千円)主要な事業の内容議決権の所有割合(
@@ -75,12 +63,6 @@ findings:
     text: 行なっております。当社より本社及び倉庫の建物等の賃貸を受けております。東北丸八運
     message: 「行なう」と書いています（この文書はふつう「行う」と書く語です。19 箇所のうち 4 箇所が違う）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 17
-    text: 丸八倉庫労働組合と全日本建設交運一般労働組合とが併存しております。 (4) 管理
-    message: 「全日本建設交運一般労働組合」は漢字が 13 字続いています（10 字まで）
-    verdict: false-positive
-    note: a labour union's name
   - rule: max-paragraph-length
     line: 17
     text: ５ 【従業員の状況】(1) 連結会社の状況2023年11月30日現在セグメントの
@@ -162,12 +144,6 @@ findings:
     message: 「は」で出した主題から述語まで 183 字あります（80 字まで）
     verdict: correct
     note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
-  - rule: agentless-passive
-    line: 25
-    text: れます。このため各物件についての老朽化対策、防災対策等きめ細かい管理を行い逐次補
-    message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 書き手の会社が予想している
   - rule: max-paragraph-length
     line: 25
     text: ３ 【事業等のリスク】有価証券報告書に記載した事業の状況、経理の状況等に関する事
@@ -216,30 +192,11 @@ findings:
     verdict: false-positive
     needs: reading
     note: a run-in item heading joined to the following sentence (one-line extraction) adds its の to the count; the characters cannot delimit a run-in item heading, so only reading decides it
-  - rule: max-kanji-continuous
-    line: 49
-    text: ② 【発行済株式】 種類事業年度末現在発行数(株)(2023年11月30日)提出
-    message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
-  - rule: max-kanji-continuous
-    line: 53
-    text: (4) 【発行済株式総数、資本金等の推移】 年月日発行済株式総数増減数(株)発行
-    message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 57
     text: ① 【発行済株式】2023年11月30日現在区分株式数(株)議決権の数(個)内容
     message: この文は 256 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 61
-    text: ② 【自己株式等】2023年11月30日現在所有者の氏名又は名称所有者の住所自己
-    message: 「丸八倉庫株式会社東京都江東区富岡」は漢字が 16 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 73
     text: (4) 【取得自己株式の処理状況及び保有状況】区分当事業年度当期間株式数(株)処
@@ -276,13 +233,6 @@ findings:
     message: 「は」で出した主題から述語まで 133 字あります（80 字まで）
     verdict: correct
     note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
-  - rule: max-kanji-continuous
-    line: 113
-    text: ③【連結株主資本等変動計算書】  前連結会計年度(自 2021年12月１日　至
-    message: 「株主資本資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 32 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 117
     text: ④【連結キャッシュ・フロー計算書】           (単位：千円)
@@ -331,21 +281,9 @@ findings:
     verdict: correct
   - rule: repeated-sentence-ending
     line: 121
-    text: ３　連結子会社の事業年度に関する事項連結子会社の事業年度の末日は、連結決算日と一
-    message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: false-positive
-    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
-  - rule: repeated-sentence-ending
-    line: 121
     text: ヘッジ手段金利スワップ取引ヘッジ対象為替・金利等の市場価格の変動により時価または
     message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
     verdict: correct
-  - rule: repeated-sentence-ending
-    line: 121
-    text: 建物及び構築物　   ７年～59年機械装置及び運搬具 ２年～17年その他
-    message: 「〜おります」で終わる文が 4 文続いています（2 文まで）
-    verdict: false-positive
-    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: topic-predicate-distance
     line: 121
     text: (7) 連結キャッシュ・フロー計算書における資金の範囲資金に含めた現金同等物は、

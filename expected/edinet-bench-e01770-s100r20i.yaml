@@ -21,12 +21,6 @@ findings:
     text: －エレクトロニクス事業100―02なし信号保安装置の設計施工・委託加工なしKyo
     message: 「－」（U+FF0D）はダッシュの字です。カタカナの長音は「ー」と書きます
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 13
-    text: ５　安徽三聯京三智能科技有限公司は2022年12月13日に清算を結了いたしました
-    message: 「安徽三聯京三智能科技有限公司」は漢字が 14 字続いています（10 字まで）
-    verdict: false-positive
-    note: a company's registered name
   - rule: max-sentence-length
     line: 13
     text: ４ 【関係会社の状況】　名称住所資本金(百万円)主要な事業の内容議決権の所有(被
@@ -69,27 +63,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
-  - rule: max-kanji-continuous
-    line: 17
-    text: （４）管理職に占める女性労働者の割合、男性労働者の割合、男性労働者の育児休業取得
-    message: 「現在当事業年度補足説明管理職」は漢字が 14 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
-  - rule: max-kanji-continuous
-    line: 17
-    text: ② 連結子会社2023年３月31日現在 当事業年度補足説明名称管理職に占める女性
-    message: 「当事業年度補足説明名称管理職」は漢字が 14 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
-  - rule: max-kanji-continuous
-    line: 17
-    text: ③ 提出会社および国内連結子会社の合計2023年３月31日現在当事業年度補足説明
-    message: 「現在当事業年度補足説明管理職」は漢字が 14 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-paragraph-length
     line: 17
     text: ５ 【従業員の状況】（１）連結会社の状況2023年３月31日現在セグメントの名称
@@ -115,18 +88,6 @@ findings:
     text: ３　「育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律」（平成
     message: この文は 154 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: repeated-sentence-ending
-    line: 17
-    text: ３　従業員数欄の〔外書〕は、臨時従業員の年間平均雇用人員であります。４　前連結会
-    message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
-  - rule: repeated-sentence-ending
-    line: 17
-    text: ５ 【従業員の状況】（１）連結会社の状況2023年３月31日現在セグメントの名称
-    message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: one sentence of the run is a table run together into text; the prose around it has no run above the limit
   - rule: stray-space
     line: 17
     text: 　　　の差異  ① 提出会社2023年３月31日現在当事業年度補足説明管理職に占
@@ -325,47 +286,21 @@ findings:
     text: （２）国内子会社2023年３月31日現在会社名事業所名(所在地)セグメントの名称
     message: この文は 248 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 41
-    text: ３ 【設備の新設、除却等の計画】（１）重要な設備の新設等 会社名セグメントの名称
-    message: 「予定総額既支払額着手完了株式会社京三製作所信号」は漢字が 23 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 41
     text: ３ 【設備の新設、除却等の計画】（１）重要な設備の新設等 会社名セグメントの名称
     message: この文は 162 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 49
-    text: ② 【発行済株式】 種類事業年度末現在発行数(株)(2023年３月31日)提出日
-    message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: orthographic-variant
     line: 49
     text: または登録認可金融商品取引業協会名内容普通株式62,844,25162,844,
     message: 「または」と書いています（この文書はふつう「又は」と書く語です。8 箇所のうち 2 箇所が違う）
     verdict: correct
-  - rule: max-kanji-continuous
-    line: 53
-    text: （４）【発行済株式総数、資本金等の推移】 年月日発行済株式総数増減数(株)発行済
-    message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: false-positive
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 57
     text: ① 【発行済株式】   2023年３月31日現在区分株式数(株)議決権の数(個)
     message: この文は 297 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 61
-    text: ② 【自己株式等】    2023年３月31日現在所有者の氏名又は名称所有者の住
-    message: 「株式会社京三製作所横浜市鶴見区平安町二丁目」は漢字が 21 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 73
     text: （４）【取得自己株式の処理状況及び保有状況】 区分当事業年度当期間株式数(株)処
@@ -402,13 +337,6 @@ findings:
     text: 当社は、金融商品取引法第193条の２第１項の規定に基づき、連結会計年度(2022
     message: 「は」で出した主題から述語まで 131 字あります（80 字まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 109
-    text: ③【連結株主資本等変動計算書】  前連結会計年度(自 2021年４月１日　至 2
-    message: 「株主資本資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 32 字続いています（10 字まで）
-    verdict: false-positive
-    needs: reading
-    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 113
     text: ④【連結キャッシュ・フロー計算書】           (単位：百万円)
@@ -435,12 +363,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: a heading glued to the text under it by the conversion; the writer did not write this run
-  - rule: max-kanji-continuous
-    line: 117
-    text: 持分法適用会社である安徽三聯京三智能科技有限公司は、2021年10月27日開催の
-    message: 「安徽三聯京三智能科技有限公司」は漢字が 14 字続いています（10 字まで）
-    verdict: false-positive
-    note: a company's registered name
   - rule: max-paragraph-length
     line: 117
     text: (連結財務諸表作成のための基本となる重要な事項)１　連結の範囲に関する事項連結子
@@ -480,12 +402,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: every sentence after the first opens a numbered item of its own, so the endings belong to separate entries; the same shape is judged correct elsewhere
-  - rule: repeated-sentence-ending
-    line: 117
-    text: ４　会計方針に関する事項（１）重要な資産の評価基準および評価方法(イ)有価証券そ
-    message: 「〜おります」で終わる文が 7 文続いています（2 文まで）
-    verdict: false-positive
-    note: a label closed by leader dots starts each item, and the run goes across the items
   - rule: repeated-sentence-ending
     line: 117
     text: 建物及び構築物  ３～50年その他          ２～20年　(ロ)無形固定

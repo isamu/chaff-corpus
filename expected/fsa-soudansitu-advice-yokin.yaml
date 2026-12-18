@@ -1,12 +1,6 @@
 id: fsa-soudansitu-advice-yokin
 chaff: 0.36.0
 findings:
-  - rule: max-kanji-continuous
-    line: 13
-    text: 預金保険の対象金融機関は日本国内に本店のある銀行、信用金庫、信金中央金庫、信用組
-    message: 「全国信用協同組合連合会」は漢字が 11 字続いています（8 字まで）
-    verdict: false-positive
-    note: a federation's official name
   - rule: no-doubled-joshi
     line: 31
     text: のない外国の銀行の預金口座を開設したり、預金をしたりするには、「外国銀行代理銀行
@@ -71,12 +65,6 @@ findings:
     text: 満期日が延長されても、原則として中途解約ができないため、ご自身の資金計画等に不都
     message: 「予め」は ひらがなで書くのが読みやすいです
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 122
-    text: ＊　原則５年を満期としながら、満期を３年に繰り上げる場合には、満期繰上特約付定期
-    message: 「満期繰上特約付定期預金」は漢字が 11 字続いています（8 字まで）
-    verdict: false-positive
-    note: a product name the text itself calls a name (との名称)
   - rule: heading-numbering-mix
     line: 124
     text: "## 5.-2  円定期預金とセットでの投資信託販売に関する相談等"

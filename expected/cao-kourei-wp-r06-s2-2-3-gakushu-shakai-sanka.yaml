@@ -69,12 +69,6 @@ findings:
     message: 「関連」と「団体」は一語の漢字の複合語ですが、あいだに空白があります（94 箇所のうち 1 箇所が空いている）
     verdict: correct
     note: neither chaffjs 0.36.0 nor lab main reports it; found by chaffjs 0.46.0
-  - rule: agentless-passive
-    line: 81
-    text: れ、令和5年3月には、同法に基づく「消費者教育の推進に関する基本的な方針」の2回
-    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 法律の施行は、誰がしたかを問わない決まった言い方
   - rule: no-doubled-joshi
     line: 81
     text: の2回目の変更の閣議決定を行った。令和5年度には、高齢者を含む幅広い全世代に対す

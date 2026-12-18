@@ -33,27 +33,6 @@ findings:
     message: '"MR" is used without an expansion (13 such acronyms)'
     verdict: correct
     note: MR is never tied to its full name in the document
-  - rule: agentless-passive
-    line: 101
-    text: outlined in the [Job Levels](https://doc
-    message: This sentence is passive ("outlined") but never says who did it
-    verdict: false-positive
-    note: is outlined in says where to read something
-  - rule: agentless-passive
-    line: 107
-    text: outlined in the [Job Levels](https://doc
-    message: This sentence is passive ("outlined") but never says who did it
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 115
-    text: outlined in the [Job Levels](https://doc
-    message: This sentence is passive ("outlined") but never says who did it
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 143
-    text: outlined in the [Job Levels](https://doc
-    message: This sentence is passive ("outlined") but never says who did it
-    verdict: unjudged
   - rule: comparative-without-baseline
     line: 152
     text: faster
@@ -95,11 +74,6 @@ findings:
     line: 169
     text: made an offer.
     message: This sentence is passive ("made") but never says who did it
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 170
-    text: found on our [hiring page](/handbook/hir
-    message: This sentence is passive ("found") but never says who did it
     verdict: unjudged
   - rule: agentless-passive
     line: 176

@@ -43,13 +43,6 @@ findings:
     message: This sentence is passive ("known") but never says who did it
     verdict: unjudged
   - rule: undefined-acronym
-    line: 106
-    text: JPG, PDF or PNG
-    message: '"JPG" is used without an expansion (32 such acronyms)'
-    verdict: false-positive
-    needs: reading
-    note: an example in the guide's list of abbreviations that need no explanation (file types, like JPG); whether it is the lead line before (You also do not need to explain:) that makes the list one of abbreviations takes reading
-  - rule: undefined-acronym
     line: 108
     text: KC or OBE
     message: '"KC" is used without an expansion (32 such acronyms)'
@@ -172,11 +165,6 @@ findings:
     line: 421
     text: capitalised.
     message: This sentence is passive ("capitalised") but never says who did it
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 421
-    text: known as Bank Identifier Code, Bank Inte
-    message: This sentence is passive ("known") but never says who did it
     verdict: unjudged
   - rule: all-caps-shouting
     line: 449
@@ -550,11 +538,6 @@ findings:
     line: 2711
     text: recognised as an ethnic group. New age t
     message: This sentence is passive ("recognised") but never says who did it
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 2723
-    text: known as X.
-    message: This sentence is passive ("known") but never says who did it
     verdict: unjudged
   - rule: heading-echo
     line: 2733

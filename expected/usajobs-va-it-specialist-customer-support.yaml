@@ -1,12 +1,6 @@
 id: usajobs-va-it-specialist-customer-support
 chaff: 0.33.0
 findings:
-  - rule: name-variant
-    line: 7
-    text: Information & Technology (OIT) End User
-    message: '"Information & Technology" is written "Information Technology" elsewhere in the document (case, width or punctuation)'
-    verdict: false-positive
-    note: an office with "&" in its name against the field named with "and" left out; two different names
   - rule: agentless-passive
     line: 13
     text: located within the Department of Veteran
@@ -173,20 +167,10 @@ findings:
     text: filled.
     message: This sentence is passive ("filled") but never says who did it
     verdict: unjudged
-  - rule: agentless-passive
-    line: 219
-    text: "described in your resume:"
-    message: This sentence is passive ("described") but never says who did it
-    verdict: unjudged
   - rule: hyphen-as-dash
     line: 221
     text: " - Is thorough when performing work and"
     message: '"-" stands in for a dash'
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 222
-    text: committed to providing quality products
-    message: This sentence is passive ("committed") but never says who did it
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 222
@@ -307,11 +291,6 @@ findings:
     message: '"OSP" is used without an expansion (18 such acronyms)'
     verdict: false-positive
     note: the bracket pairs two names and two acronyms across a slash
-  - rule: agentless-passive
-    line: 303
-    text: committed to improving the efficiency of
-    message: This sentence is passive ("committed") but never says who did it
-    verdict: unjudged
   - rule: sentence-spacing-consistency
     line: 309
     text: "  Learn more about federal benefits."
@@ -394,12 +373,6 @@ findings:
     note: DOC is never tied to its full name in the document
   - rule: undefined-acronym
     line: 329
-    text: JPG, JPEG, PNG, RTF, TXT, PDF, ODT or Wo
-    message: '"JPG" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: the same file format as JPEG, which the rule counts as common
-  - rule: undefined-acronym
-    line: 329
     text: ODT or Word (DOC or DOCX). We do not acc
     message: '"ODT" is used without an expansion (18 such acronyms)'
     verdict: correct
@@ -446,11 +419,6 @@ findings:
     line: 370
     text: deemed ineligible if supporting document
     message: This sentence is passive ("deemed submitted") but never says who did it
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 376
-    text: "found at:"
-    message: This sentence is passive ("found") but never says who did it
     verdict: unjudged
   - rule: agentless-passive
     line: 383
@@ -606,11 +574,6 @@ findings:
     line: 473
     text: deemed ineligible if supporting document
     message: This sentence is passive ("deemed submitted") but never says who did it
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 479
-    text: "found at:"
-    message: This sentence is passive ("found") but never says who did it
     verdict: unjudged
   - rule: agentless-passive
     line: 486

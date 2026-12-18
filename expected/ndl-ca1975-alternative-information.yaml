@@ -7,12 +7,6 @@ findings:
     message: 見出し「オルタナティブな情報を保存する：統計不正問題からこれからの図書館を考える」の深さが 1 から 3 へ飛んでいます（2 のはず）
     verdict: correct
     note: the page's h1 is its own title for the article (number, title, author) and the next heading, the article title again, is h3, so the committed text goes from h1 to h3; the rule exempts only the first heading, not one after a page or site title, the same shape as bousai-wp-r07-* (h1 then h4) and kantei-214/221
-  - rule: max-kanji-continuous
-    line: 5
-    text: 東京大学大学院情報学環：福島幸宏（ふくしまゆきひろ）
-    message: 「東京大学大学院情報学環」は漢字が 11 字続いています（8 字まで）
-    verdict: false-positive
-    note: the author's affiliation in a byline (organisation, then the name and its reading)
   - rule: orthographic-variant
     line: 9
     text: かかわるだけに、大きな波紋があった。非常に多くの検証や報道がなされたなか、明治初
@@ -30,12 +24,6 @@ findings:
     message: 「は」で出した主題から述語まで 89 字あります（80 字まで）
     verdict: correct
     note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
-  - rule: max-kanji-continuous
-    line: 21
-    text: 例えば北海道では、「最近5年間出入船舶輸出入貨物噸数価額」の調査に際し、突然かつ
-    message: 「出入船舶輸出入貨物噸数価額」は漢字が 13 字続いています（8 字まで）
-    verdict: false-positive
-    note: a quoted title with a number in it, a name copied as it stands
   - rule: no-doubled-joshi
     line: 21
     text: の要のはずの海運の状況を直接把握するために作成される港湾統計が、1920（大正9

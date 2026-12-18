@@ -6,30 +6,6 @@ findings:
     text: "# 国の委託事業の委託先及び国庫補助事業の補助事業者となっている会社において、虚"
     message: 題「国の委託事業の委託先及び国庫補助事業の補助事業者となっている会社において、虚偽の業務日誌を作成して実際には委託事業等の業務に全く従事していない者を従事したこととするなどして人件費が算定されていたため、委託費の支払額及び国庫補助金の交付額が過大となっていたもの［内閣府本府、こども家庭庁、文化庁、厚生労働本省、農林水産本省、水産庁、経済産業本省、資源エネルギー庁、特許庁、中小企業庁、北海道経済産業局、東北経済産業局、近畿経済産業局、四国経済産業局、九州経済産業局、国土交通本省、観光庁、環境本省、北海道地方環境事務所］（1）（17）（57）（78）（163）（164）（178）―（186）（210）（211）（218）（219）」は 308 文字あります（50 文字まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 9
-    text: 一般会計　（組織）文化庁　（項）国際観光旅客税財源観光振興費
-    message: 「国際観光旅客税財源観光振興費」は漢字が 14 字続いています（10 字まで）
-    verdict: false-positive
-    note: a budget item or special account, quoted by its official name
-  - rule: max-kanji-continuous
-    line: 13
-    text: 一般会計　（組織）農林水産本省　（項）国産農産物消費拡大対策費　等
-    message: 「国産農産物消費拡大対策費」は漢字が 12 字続いています（10 字まで）
-    verdict: false-positive
-    note: a budget item or special account, quoted by its official name
-  - rule: max-kanji-continuous
-    line: 16
-    text: 一般会計　（組織）経済産業本省　（項）クールジャパン推進費　等
-    message: 「東日本大震災復興特別会計」は漢字が 12 字続いています（10 字まで）
-    verdict: false-positive
-    note: a budget item or special account, quoted by its official name
-  - rule: agentless-passive
-    line: 73
-    text: れている。
-    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 「〜こととされている」は、同じ文の契約書が決めている内容を言う
   - rule: max-sentence-length
     line: 75
     text: 16部局等は、委託事業の終了後、委託契約書に基づき会社から提出された委託事業の実
@@ -45,12 +21,6 @@ findings:
     text: (注)　経済産業省からの支出委任分を含む。
     message: 括弧を「(」と書いています（この文書はふつう「（」。134 箇所のうち 8 箇所が違う）
     verdict: unjudged
-  - rule: agentless-passive
-    line: 85
-    text: れている。
-    message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 「〜こととされている」は、同じ文の要綱が決めている内容を言う
   - rule: max-sentence-length
     line: 87
     text: 7部局等は、補助事業の終了後、補助金の交付要綱に基づき会社から提出された補助事業
@@ -114,12 +84,6 @@ findings:
     message: 「は」で出した主題から述語まで 177 字あります（80 字まで）
     verdict: correct
     note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
-  - rule: agentless-passive
-    line: 119
-    text: られた。
-    message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: max-sentence-length
     line: 121
     text: 会社は、83委託事業等に係る人件費について、延べ1,524人（委託事業延べ816

@@ -45,12 +45,6 @@ findings:
     verdict: correct
   - rule: agentless-passive
     line: 47
-    text: designed to be different. The creation o
-    message: This sentence is passive ("designed") but never says who did it
-    verdict: false-positive
-    note: is designed to states the purpose of the roadmap
-  - rule: agentless-passive
-    line: 47
     text: developed with government’s most senior
     message: This sentence is passive ("developed") but never says who did it
     verdict: unjudged
@@ -63,11 +57,6 @@ findings:
     line: 69
     text: However, in many areas, the UK governmen
     message: This paragraph runs 7 sentences (limit 5)
-    verdict: unjudged
-  - rule: agentless-passive
-    line: 73
-    text: committed to addressing these problems.
-    message: This sentence is passive ("committed") but never says who did it
     verdict: unjudged
   - rule: agentless-passive
     line: 73
@@ -128,11 +117,6 @@ findings:
     text: For example, the Home Office’s Product L
     message: This sentence runs 47 words (limit 45)
     verdict: unjudged
-  - rule: agentless-passive
-    line: 122
-    text: listed below under ‘What will it take?’.
-    message: This sentence is passive ("listed") but never says who did it
-    verdict: unjudged
   - rule: comparative-without-baseline
     line: 130
     text: more efficient, fit for the digital age,
@@ -170,11 +154,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: recognised in the private sector says who recognises it
-  - rule: agentless-passive
-    line: 157
-    text: detailed in the specific missions that a
-    message: This sentence is passive ("detailed") but never says who did it
-    verdict: unjudged
   - rule: hyphen-as-dash
     line: 163
     text: " - Transformed public services that achi"

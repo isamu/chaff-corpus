@@ -110,18 +110,6 @@ findings:
     note: the topic (は) carries to the final predicate of the sentence, past the limit
   - rule: topic-predicate-distance
     line: 1
-    text: 流動負債は47,713百万円で仕入債務が増加したことなどにより、前連結会計年度末
-    message: 「は」で出した主題から述語まで 94 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (増加となり、); a new topic (固定負債は) takes the rest
-  - rule: topic-predicate-distance
-    line: 1
-    text: 流動資産は70,830百万円で現金及び預金、売上債権及び棚卸資産が増加したことな
-    message: 「は」で出した主題から述語まで 140 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (増加となり、); a new topic (固定資産は) takes the rest
-  - rule: topic-predicate-distance
-    line: 1
     text: 経営方針・経営戦略、経営上の目標の達成状況を判断するための客観的な指標等につきま
     message: 「は」で出した主題から述語まで 114 字あります（80 字まで）
     verdict: correct

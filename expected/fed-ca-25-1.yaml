@@ -7,12 +7,6 @@ findings:
     message: The subject has 83 characters (up to 70)
     verdict: correct
     note: "the subject on the line after the SUBJECT: label runs 83 characters"
-  - rule: agentless-passive
-    line: 21
-    text: committed to assessing the efficiency an
-    message: This sentence is passive ("committed") but never says who did it
-    verdict: false-positive
-    note: is committed to assessing states the division's own intent; the division is the subject
   - rule: max-sentence-length
     line: 21
     text: Consistent with past practice, DCCA will

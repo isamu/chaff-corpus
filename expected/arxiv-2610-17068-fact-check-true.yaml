@@ -58,12 +58,6 @@ findings:
     message: '"”" closes nothing that was opened'
     verdict: correct
     note: "a stray closing quote after the parenthesised query string: it closes nothing"
-  - rule: undefined-acronym
-    line: 43
-    text: OR “fact-check this” OR “is it true” OR
-    message: '"OR" is used without an expansion (4 such acronyms)'
-    verdict: false-positive
-    note: a boolean operator between the terms of a search string
   - rule: orthographic-variant
     line: 49
     text: crowd-sourced queries and corrections.

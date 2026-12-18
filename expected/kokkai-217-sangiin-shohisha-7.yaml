@@ -11,11 +11,6 @@ findings:
     line: 77
     sha256: a2bc16956125b67394990195361ac5d3c17778d0bf42cc145f6163998fa35d7d
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 121
-    sha256: 50698b8f307f5bab66bdca4b2c0835897780a99f383d85fe3a4a9b5b6a1a97ef
-    verdict: false-positive
-    note: the topic is an adverbial of time that frames the first clause only; the clauses after it tell of later times
   - rule: clause-chain
     line: 123
     sha256: 201ea5bd5c1d35a9f5c8acf4fe7bcda0747b4d27f5751a5ae7fd361d006dcde4
@@ -54,11 +49,6 @@ findings:
     line: 133
     sha256: 848ada1850bf478bcb2cee523df2f8714c6268c966fb986c36f1e94aee9bf65b
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 133
-    sha256: 848ada1850bf478bcb2cee523df2f8714c6268c966fb986c36f1e94aee9bf65b
-    verdict: false-positive
-    note: the topic is asked about at once; the rest of the sentence is the answer
   - rule: clause-chain
     line: 135
     sha256: d4a608ae2f49f7fd2f0210276663d2274f5ddca4fca2dd8cd482012364795bae
@@ -163,10 +153,6 @@ findings:
     line: 171
     sha256: af9fd84e0f5ef9c589786652e7a6d9b6b42e4ca3aaa7cfa2956bf6b99eb311cd
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 171
-    sha256: 911b8ca311b7226e0080146b0e3e131c042e152f6efcc79bab650dff0154c6b5
-    verdict: unjudged
   - rule: topic-predicate-distance
     line: 171
     sha256: af9fd84e0f5ef9c589786652e7a6d9b6b42e4ca3aaa7cfa2956bf6b99eb311cd
@@ -194,15 +180,6 @@ findings:
     line: 223
     sha256: 63485f902bfdf616bb2870674902ede033fd8e0eabd17196497f3452644e8d7c
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 257
-    sha256: c8102f38917ff117eda646506a7074b9cec2956d2300e38627af37ac4752e7b8
-    verdict: unjudged
-  - rule: orthographic-variant
-    line: 261
-    sha256: 355d18fffab647ab9cac2788c85f7b034640188c5202579eaf46893c41710a78
-    verdict: false-positive
-    note: a set adverb meaning first of all, not the verb for holding it is compared with
   - rule: clause-chain
     line: 277
     sha256: 3fcedfe2c3713b106d1a20ca8b9d3c3be51c622ec432e3e361ea6bd0c1738a28
@@ -334,11 +311,6 @@ findings:
     sha256: 2454ad252d472b3c9a16a53591a64baa776cc461b86c598098a30e6d836a66f1
     verdict: false-positive
     note: the same topic is said again with は after a comma, so the first one's clause has ended well within the limit
-  - rule: topic-predicate-distance
-    line: 373
-    sha256: c6fe86210572f5cc3da4542712fc9e153c1fcbf9961f8312684b484e664f1476
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: orthographic-variant
     line: 397
     sha256: cc09d6552e00d0a8012fe11fe1738ac0091a72a4de10ba00ef96579fc009a280
@@ -351,11 +323,6 @@ findings:
     line: 413
     sha256: 2b647b78a1ccdcd136061e4556ec08144b370f28f9ab25adca6aed7bd4f71dd6
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 413
-    sha256: 2b647b78a1ccdcd136061e4556ec08144b370f28f9ab25adca6aed7bd4f71dd6
-    verdict: false-positive
-    note: the topic is asked about at once; the rest of the sentence is the answer
   - rule: clause-chain
     line: 415
     sha256: 70e88b09298c03dd4af3ae88a116f6a09e6e47119eaebe14e0a3e3e6667e159c
@@ -472,20 +439,10 @@ findings:
     verdict: false-positive
     needs: reading
     note: the topic is answered at once by a noun; the rest is about other things; clauses with no written subject continue the topic, so where its predicate is takes reading
-  - rule: topic-predicate-distance
-    line: 493
-    sha256: e5765ec07cdc57ad3fdb561758033300ad0d6a01acf9bbf80dae64ab5e25ae6f
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: teki-overuse
     line: 499
     sha256: 6fe4589e3cc7411300b6446a856705f7c783ac71124b4860a521c53b724a5741
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 499
-    sha256: 6fe4589e3cc7411300b6446a856705f7c783ac71124b4860a521c53b724a5741
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: clause-chain
     line: 533
     sha256: b221be7c56566378cf8226f15da23b8f435bc72173e9fdae475ba71721ab70a7
@@ -546,11 +503,6 @@ findings:
     line: 553
     sha256: f161d9273d13914a76109a7af4d2ec0bb61d792c1eba7544a292aec15a8d71bc
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 553
-    sha256: f161d9273d13914a76109a7af4d2ec0bb61d792c1eba7544a292aec15a8d71bc
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: max-ten
     line: 555
     sha256: aae4f0a56d165022db0d846e3c2998cd8d4c57d3c70252b6e0def8e5731e66ee
@@ -614,11 +566,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: the record writes the verb in kanji for a written document and in kana for a system or a body; a distinction kept throughout, not a slip
-  - rule: topic-predicate-distance
-    line: 603
-    sha256: c52581f71a0b3e5a98e0d957173fb95a9af243bf5ebed3438615e4bb3cde8f80
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: adversative-ga-repeat
     line: 611
     sha256: 25f095c09336e3d1cec8c2c925ed50161cd9fe292f831f5ab1b4b3505e8e1183
@@ -732,11 +679,6 @@ findings:
     line: 675
     sha256: 8a70eac7813d8e74441b00b28bf728a5862e3e392d1cdca8f290f0e79c5df6d8
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 675
-    sha256: 8a70eac7813d8e74441b00b28bf728a5862e3e392d1cdca8f290f0e79c5df6d8
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: max-ten
     line: 677
     sha256: 72aa8d2240eafde6a088a7edb1e9b754c9d94f0f559cdad5fffddb1d095d726d

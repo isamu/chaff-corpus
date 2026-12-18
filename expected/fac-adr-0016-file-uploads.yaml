@@ -12,6 +12,12 @@ findings:
     message: This sentence runs 46 words (limit 40)
     verdict: correct
   - rule: unknown-word
+    line: 30
+    text: wtih UX on this.)
+    message: '"wtih" is not in the dictionary; did you mean "with"?'
+    verdict: correct
+    note: a typo for with
+  - rule: unknown-word
     line: 41
     text: succcessful upload needs to be confirmed
     message: '"succcessful" is not in the dictionary; did you mean "successful"?'

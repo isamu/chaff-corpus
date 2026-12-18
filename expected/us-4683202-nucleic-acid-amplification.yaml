@@ -202,18 +202,6 @@ findings:
     text: fregment of E. coli DNA polymerase I and
     message: '"fregment" is not in the dictionary; did you mean "fragment"?'
     verdict: unjudged
-  - rule: article-sound
-    line: 553
-    text: an MstII digest of pBR328 containing a 1
-    message: '"an MstII" takes "a" before that sound'
-    verdict: false-positive
-    note: the name of an enzyme that opens with consonants no one can say, so it is read by its letters
-  - rule: article-sound
-    line: 561
-    text: an NruI digest of pBR322 was used as tem
-    message: '"an NruI" takes "a" before that sound'
-    verdict: false-positive
-    note: the name of an enzyme that opens with consonants no one can say, so it is read by its letters
   - rule: orthographic-variant
     line: 595
     text: singlestranded RNA.
@@ -283,12 +271,6 @@ findings:
     text: The contract with ATCC provides for perm
     message: This sentence runs 98 words (limit 60)
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 677
-    text: CRL#8756, The deposit of SC-1 was made p
-    message: '"CRL" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: part of an accession number
   - rule: undefined-acronym
     line: 677
     text: "CTCC #0082) was deposited on Mar. 19, 19"

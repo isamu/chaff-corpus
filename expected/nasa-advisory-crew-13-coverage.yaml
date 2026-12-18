@@ -19,12 +19,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: "an editor's note: the agency issuing the advisory updated it"
-  - rule: agentless-passive
-    line: 25
-    text: scheduled to launch at 11:10 a.m. EDT, T
-    message: This sentence is passive ("scheduled") but never says who did it
-    verdict: false-positive
-    note: is scheduled to launch states a plan; no actor is missing
   - rule: oxford-comma-consistency
     line: 57
     text: Julianna Scheiman, director, NASA Scienc
@@ -37,12 +31,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: "times that could be adjusted: the agency publishing the schedule adjusts it"
-  - rule: agentless-passive
-    line: 79
-    text: uninterrupted until the prelaunch broadc
-    message: This sentence is passive ("uninterrupted") but never says who did it
-    verdict: false-positive
-    note: uninterrupted is an adjective, not a passive
   - rule: undefined-acronym
     line: 85
     text: FM mode, heard within Brevard County on

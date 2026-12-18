@@ -94,12 +94,6 @@ findings:
     message: 「は」で出した主題から述語まで 124 字あります（80 字まで）
     verdict: correct
     note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
-  - rule: agentless-passive
-    line: 60
-    text: れる。
-    message: この文は「予想される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 書き手の審議会が予想している。予測の言い方
   - rule: empty-intensifier
     line: 61
     text: そこで，大学が優れた人材の養成と独創的な学術研究の推進といった，言わば「知の創造

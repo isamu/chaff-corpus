@@ -195,33 +195,3 @@ findings:
     text: In the 2023 to 2025 case, long-token rat
     message: This sentence runs 58 words (limit 50)
     verdict: unjudged
-  - rule: number-style-consistency
-    line: 479
-    text: 3 detectors (Pangram, GPTZero, LLM-assis
-    message: '"3" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: false-positive
-    note: a factor of a multiplication
-  - rule: number-style-consistency
-    line: 479
-    text: 4 variants × 3 detectors (Pangram, GPTZe
-    message: '"4" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: false-positive
-    note: a factor of a multiplication
-  - rule: number-style-consistency
-    line: 483
-    text: 4 variants × 1 Undetectable pass (paid c
-    message: '"4" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: false-positive
-    note: a factor of a multiplication
-  - rule: number-style-consistency
-    line: 487
-    text: 3 detectors (Pangram, GPTZero, and LLM-a
-    message: '"3" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: false-positive
-    note: a factor of a multiplication
-  - rule: number-style-consistency
-    line: 487
-    text: 4 variants × 3 detectors (Pangram, GPTZe
-    message: '"4" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: false-positive
-    note: a factor of a multiplication
