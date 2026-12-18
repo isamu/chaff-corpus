@@ -17,6 +17,11 @@ findings:
     message: 「補填」と書いています（この文書はふつう「補てん」と書く語です。4 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 補填 beside 補てん
+  - rule: humble-for-others
+    line: 39
+    what: 「ご参照してください」（「ご参照ください」）
+    verdict: missed
+    note: the form was not in the lexicon, and the rule does not run in technical
   - rule: one-sentence-paragraph-run
     line: 53
     text: 医療費の領収書から「医療費控除の明細書」または「セルフメディケーション税制の明細
@@ -57,6 +62,12 @@ findings:
     text: イ　社会保険診療報酬支払基金および国民健康保険団体連合会の医療保険者等の医療費の
     message: この文は 154 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: name-variant
+    line: 69
+    what: 「電子証明等に記録された」（同じ行と71行目は「電子証明書等」）
+    verdict: missed
+    needs: reading
+    note: "candidate pattern: a compound written once without one letter of the form used elsewhere; the rule compares names only"
   - rule: no-doubled-joshi
     line: 69
     text: の医療保険者等の医療費の額を通知する書類に記載すべき事項が記載された書類またはそ

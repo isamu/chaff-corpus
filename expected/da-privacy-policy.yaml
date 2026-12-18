@@ -1,3 +1,9 @@
 id: da-privacy-policy
 chaff: 0.33.0
-findings: []
+findings:
+  - rule: announced-count-mismatch
+    line: 43
+    what: 「以下のツールにおいて」と書いて、下にツールの一覧が無い
+    verdict: missed
+    needs: reading
+    note: the rule needs a number in the announcement; that nothing below is the list takes reading (the next paragraph starts with なお)

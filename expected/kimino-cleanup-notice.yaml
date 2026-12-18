@@ -1,6 +1,17 @@
 id: kimino-cleanup-notice
 chaff: 0.33.0
 findings:
+  - rule: agreement-slip
+    line: 17
+    what: 「ごみの処理ついて」（「処理に」の「に」が抜けている）
+    verdict: missed
+    note: no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it
+  - rule: name-variant
+    line: 42
+    what: 「中央公民館の北駐車場」と56・62行目の「北側駐車場」：同じ場所の名前が二通り
+    verdict: missed
+    needs: reading
+    note: whether the two names are one place takes reading; the rule compares names one letter apart, not a word inside a compound
   - rule: bracket-width-consistency
     line: 48
     text: )へご連絡をお願いします。
@@ -17,3 +28,9 @@ findings:
     text: ​​​​​​​
     message: ゼロ幅の字（U+200B）が 7 字あります。検索やコピーで語が切れます
     verdict: correct
+  - rule: orthographic-variant
+    line: 85
+    what: 「お問い合せ」と78行目の見出しの「お問い合わせ」
+    verdict: missed
+    needs: reading
+    note: each spelling is written once or as often as the other, and the rule stays quiet on a tie by design; a Japanese heading is also not compared

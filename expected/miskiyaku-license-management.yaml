@@ -18,6 +18,11 @@ findings:
     text: "## 収益の有無に問わずライセンスは検討する必要がある。"
     message: 見出し「収益の有無に問わずライセンスは検討する必要がある。」だけ「。」で終わっています（ほかの見出しは「絵文字登録時の注意点」など 6 個が「：」「。」なしで終わる）
     verdict: unjudged
+  - rule: idiom-misuse
+    line: 8
+    what: 「有無に問わず」（「有無を問わず」）
+    verdict: missed
+    note: the form was not in the lexicon, and the rule read no headings
   - rule: topic-predicate-distance
     line: 10
     text: 私の運営するサーバーは趣味用だから、特定のコミュニティー、ローカル向けだからとい
@@ -69,6 +74,11 @@ findings:
     text: 事を控えて頂く記載と併せて、どこまでなら責任を負うのかといった部分も明確に記載し
     message: 「事」と書いています（この文書はふつう「こと」と書く語です。28 箇所のうち 3 箇所が違う）
     verdict: correct
+  - rule: misconversion
+    line: 86
+    what: 「意義申し立て」（「異議申し立て」）
+    verdict: missed
+    note: the form is in the lexicon, but the rule read no headings
   - rule: orthographic-variant
     line: 100
     text: 事が必要です。
@@ -79,6 +89,16 @@ findings:
     text: いただく必要がございます。
     message: 「いただく」と書いています（この文書はふつう「頂く」と書く語です。6 箇所のうち 2 箇所が違う）
     verdict: correct
+  - rule: redundant-expression
+    line: 124
+    what: 「明確に明記」
+    verdict: missed
+    note: not in the lexicon
+  - rule: agreement-slip
+    line: 126
+    what: 「問題されていないと判明しても」（「問題とされていない」）
+    verdict: missed
+    note: "no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it: 問題 is not a noun used with する"
   - rule: orthographic-variant
     line: 126
     text: なお、他のサーバーのライセンスで Misskey 上で問題されていないと判明して

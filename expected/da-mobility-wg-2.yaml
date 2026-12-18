@@ -1,6 +1,11 @@
 id: da-mobility-wg-2
 chaff: 0.35.0
 findings:
+  - rule: orthographic-variant
+    line: 30
+    what: 「モビリティーワーキンググループ」（ほかは「モビリティワーキンググループ」）
+    verdict: missed
+    note: the other uses are in headings, whose Japanese words the rule did not count
   - rule: adversative-ga-repeat
     line: 44
     text: 自動運転の社会実装に向けては、様々な課題を同時に、かつ全体的に整合性を取りながら
@@ -16,6 +21,22 @@ findings:
     text: 自動運転の社会実装に向けては、様々な課題を同時に、かつ全体的に整合性を取りながら
     message: 「は」で出した主題から述語まで 87 字あります（80 字まで）
     verdict: correct
+  - rule: agreement-slip
+    line: 45
+    what: 「移動目的をより精度を上げて」（「を」が二つ、動詞は一つ）
+    verdict: missed
+    note: "no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it: two を before one verb"
+  - rule: agreement-slip
+    line: 45
+    what: 「需要の可視化する方法」（「需要を可視化する」）
+    verdict: missed
+    needs: reading
+    note: の before a noun used with する also marks the subject (委員会の決定したこと), so whether it is a slip takes reading
+  - rule: agreement-slip
+    line: 70
+    what: 「付加価値を創出ができるか」（「創出できるか」）
+    verdict: missed
+    note: "no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it: を, a noun used with する, then ができる"
   - rule: empty-intensifier
     line: 70
     text: ビジネスモデルの確立というのは非常に重要。初期投資を抑え、複合的なベネフィットや
@@ -52,11 +73,23 @@ findings:
     message: 「KPI」が説明なしで使われています（説明のない略語 4 個）
     verdict: correct
     note: KPI is never expanded and is not on chaff's common-acronym list; that business readers know it is the team's to say under names in chaff.yaml (the rule's how_to_fix)
+  - rule: name-variant
+    line: 155
+    what: 「社会受容性」（155・156行目）と148行目の見出しの「社会的受容性」
+    verdict: missed
+    needs: reading
+    note: a heading and two sentences; whether the two are one term takes reading
   - rule: teki-overuse
     line: 166
     text: 自動運転バスを導入しても、時間的、空間的移動手段の空白が出てしまうことについては
     message: 一文に「〜的」が 3 個あります（2 個まで）
     verdict: correct
+  - rule: agreement-slip
+    line: 167
+    what: 「良いサービス提供する」（「を」が抜けている）
+    verdict: missed
+    needs: reading
+    note: a missing particle leaves a string the parser still reads; only the sense shows it
   - rule: adversative-ga-repeat
     line: 168
     text: 自動運転車の安全性を審査する範囲や具体の審査方法は事業形態毎に明確化する必要があ
@@ -72,3 +105,9 @@ findings:
     text: 自動運転車の安全性を審査する範囲や具体の審査方法は事業形態毎に明確化する必要があ
     message: 「は」で出した主題から述語まで 156 字あります（80 字まで）
     verdict: correct
+  - rule: latin-spacing
+    line: 177
+    what: 見出しの中の会議の名前の「AI 時代」（17・27行目は「AI時代」）
+    verdict: missed
+    needs: reading
+    note: a name quoted in a heading; the rule leaves quotations alone
