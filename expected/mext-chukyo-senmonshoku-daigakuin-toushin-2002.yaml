@@ -70,7 +70,8 @@ findings:
     line: 53
     text: （8）本審議会は，その結果に基づき，更に総会及び大学分科会で審議を行い，高度専門
     message: 「は」で出した主題から述語まで 89 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: agentless-passive
     line: 59
     text: れる。
@@ -250,7 +251,8 @@ findings:
     line: 139
     text: （1）既存の大学院の課程の修了者については，「修士（○○）」，「博士（○○）」（
     message: 「は」で出した主題から述語まで 115 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the first は is inside a note in brackets (○○は…), not the sentence's topic; its predicate follows at once and a new topic takes the rest
   - rule: max-sentence-length
     line: 141
     text: その結果，「○○修士（専門職）」（例えば，経営管理修士（専門職））や「○○修士（

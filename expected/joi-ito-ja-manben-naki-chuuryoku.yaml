@@ -21,7 +21,8 @@ findings:
     text: この本に書かれている素晴らしい考えの一つに、目指したい行き先の大まかな方向は設定
     message: 「は」で出した主題から述語まで 129 字あります（80 字まで）
     verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause
+    needs: reading
+    note: the topic gets its own predicate in the first clause (設定すべきだが、), but no new topic or subject follows; form cannot tell this from a sentence that goes on about the same topic (〜だったが、…対象外になった)
   - rule: topic-predicate-distance
     line: 11
     text: 僕が経験した珠玉のミーティングの多くはセレンディピティ的であり、マーク・グラノヴ

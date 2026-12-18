@@ -15,7 +15,8 @@ findings:
     line: 10
     text: 政治家の大多数は常にそうであるけれども、少数の天才は管理や支配の方法に独創をもち
     message: 「は」で出した主題から述語まで 84 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (そうであるけれども、); a new topic (天才は) takes the rest
   - rule: topic-predicate-distance
     line: 11
     text: 天皇は時に自ら陰謀を起したこともあるけれども、概して何もしておらず、その陰謀は常
@@ -30,12 +31,14 @@ findings:
     line: 13
     text: 宮本武蔵は一乗寺下り松の果し場へ急ぐ途中、八幡様の前を通りかかって思わず拝みかけ
     message: 「は」で出した主題から述語まで 132 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (というが、); a new topic (教訓は) takes the rest
   - rule: topic-predicate-distance
     line: 13
     text: 我々は靖国神社の下を電車が曲るたびに頭を下げさせられる馬鹿らしさには閉口したが、
     message: 「は」で出した主題から述語まで 130 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (閉口したが、); the same topic is said again (我々は) for the last clause
   - rule: clause-chain
     line: 15
     text: 要するに天皇制というものも武士道と同種のもので、女心は変り易いから「節婦は二夫に

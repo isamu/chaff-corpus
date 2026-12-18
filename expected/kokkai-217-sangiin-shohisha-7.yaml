@@ -12,7 +12,8 @@ findings:
   - rule: topic-predicate-distance
     line: 121
     sha256: 50698b8f307f5bab66bdca4b2c0835897780a99f383d85fe3a4a9b5b6a1a97ef
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic is an adverbial of time that frames the first clause only; the clauses after it tell of later times
   - rule: clause-chain
     line: 123
     sha256: 201ea5bd5c1d35a9f5c8acf4fe7bcda0747b4d27f5751a5ae7fd361d006dcde4
@@ -52,7 +53,8 @@ findings:
   - rule: topic-predicate-distance
     line: 133
     sha256: 848ada1850bf478bcb2cee523df2f8714c6268c966fb986c36f1e94aee9bf65b
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic is asked about at once; the rest of the sentence is the answer
   - rule: clause-chain
     line: 135
     sha256: d4a608ae2f49f7fd2f0210276663d2274f5ddca4fca2dd8cd482012364795bae
@@ -304,7 +306,8 @@ findings:
   - rule: topic-predicate-distance
     line: 373
     sha256: c6fe86210572f5cc3da4542712fc9e153c1fcbf9961f8312684b484e664f1476
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: orthographic-variant
     line: 397
     sha256: cc09d6552e00d0a8012fe11fe1738ac0091a72a4de10ba00ef96579fc009a280
@@ -320,7 +323,8 @@ findings:
   - rule: topic-predicate-distance
     line: 413
     sha256: 2b647b78a1ccdcd136061e4556ec08144b370f28f9ab25adca6aed7bd4f71dd6
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic is asked about at once; the rest of the sentence is the answer
   - rule: clause-chain
     line: 415
     sha256: 70e88b09298c03dd4af3ae88a116f6a09e6e47119eaebe14e0a3e3e6667e159c
@@ -428,7 +432,8 @@ findings:
   - rule: topic-predicate-distance
     line: 493
     sha256: e5765ec07cdc57ad3fdb561758033300ad0d6a01acf9bbf80dae64ab5e25ae6f
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: teki-overuse
     line: 499
     sha256: 6fe4589e3cc7411300b6446a856705f7c783ac71124b4860a521c53b724a5741
@@ -436,7 +441,8 @@ findings:
   - rule: topic-predicate-distance
     line: 499
     sha256: 6fe4589e3cc7411300b6446a856705f7c783ac71124b4860a521c53b724a5741
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: clause-chain
     line: 533
     sha256: b221be7c56566378cf8226f15da23b8f435bc72173e9fdae475ba71721ab70a7
@@ -496,7 +502,8 @@ findings:
   - rule: topic-predicate-distance
     line: 553
     sha256: f161d9273d13914a76109a7af4d2ec0bb61d792c1eba7544a292aec15a8d71bc
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: max-ten
     line: 555
     sha256: aae4f0a56d165022db0d846e3c2998cd8d4c57d3c70252b6e0def8e5731e66ee
@@ -556,7 +563,8 @@ findings:
   - rule: topic-predicate-distance
     line: 603
     sha256: c52581f71a0b3e5a98e0d957173fb95a9af243bf5ebed3438615e4bb3cde8f80
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: adversative-ga-repeat
     line: 611
     sha256: 25f095c09336e3d1cec8c2c925ed50161cd9fe292f831f5ab1b4b3505e8e1183
@@ -580,7 +588,9 @@ findings:
   - rule: topic-predicate-distance
     line: 613
     sha256: fc24707f96b9ef183a1d26c68fc28c63fea21a196d78d7fafea81ec7b68e08cc
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in a reason clause; the rest is the speaker's request; form cannot tell whether a topic runs on past a reason clause
   - rule: topic-predicate-distance
     line: 627
     sha256: 06b78ee4d8461fa5f8af3df4e5f355456f110b5f9f6c003681a808d7206e82dc
@@ -648,7 +658,9 @@ findings:
   - rule: topic-predicate-distance
     line: 661
     sha256: 1717fa841b52c02c2fb239dd447071cc8578745599fb55f2cf9bc099ce29a4db
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in a reason clause; a new subject takes the rest; form cannot tell whether a topic runs on past a reason clause
   - rule: clause-chain
     line: 675
     sha256: 8a70eac7813d8e74441b00b28bf728a5862e3e392d1cdca8f290f0e79c5df6d8
@@ -660,7 +672,8 @@ findings:
   - rule: topic-predicate-distance
     line: 675
     sha256: 8a70eac7813d8e74441b00b28bf728a5862e3e392d1cdca8f290f0e79c5df6d8
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: max-ten
     line: 677
     sha256: 72aa8d2240eafde6a088a7edb1e9b754c9d94f0f559cdad5fffddb1d095d726d

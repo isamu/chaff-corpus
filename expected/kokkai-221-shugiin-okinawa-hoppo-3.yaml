@@ -52,7 +52,8 @@ findings:
   - rule: topic-predicate-distance
     line: 201
     sha256: f19b64423ed401e59819f0e499644faa06c180e168e292e9a59934f74ab6637c
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: clause-chain
     line: 205
     sha256: 67786b4927ee37b0830683488982b764f3d40e3239d3dbcd7d59a228c8b9ff3b
@@ -132,7 +133,8 @@ findings:
   - rule: topic-predicate-distance
     line: 243
     sha256: 9676f08f9db972cd237a17841d7692a2b47ca96f45f73d0b91119970c418c257
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: orthographic-variant
     line: 245
     sha256: efecda38c582ca9c0f9260bc4236b58f15253ed2a0eb8cd79e4df97b52f111c6

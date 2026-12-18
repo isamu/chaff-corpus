@@ -71,7 +71,8 @@ findings:
     line: 148
     text: ――
     message: 「は」で出した主題から述語まで 323 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a remark in 「」 that runs over several paragraphs, each opened again by 「, is read as one sentence; the topic's own sentence is short
   - rule: topic-predicate-distance
     line: 158
     text: 私はすべての人間を、毎日毎日恥を掻くために生れてきたものだとさえ考える事もあるの
@@ -171,7 +172,8 @@ findings:
     line: 537
     text: 〔この稿が新聞に出た二三日あとで、私は高等工業の学生から四五通の手紙を受取った。
     message: 「は」で出した主題から述語まで 214 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: several sentences inside 〔〕 are read as one; the topic's own sentence is short
   - rule: clause-chain
     line: 545
     text: 私はその頃この習慣を珍らしいもののように興がって眺めていたが、今となって見ると、

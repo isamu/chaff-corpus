@@ -202,7 +202,8 @@ findings:
     line: 18
     text: その時分の私は卒業する間際まで何をして衣食の道を講じていいか知らなかったほどの迂
     message: 「は」で出した主題から述語まで 155 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic is also the subject of the final predicate (運動を開始した), past the limit
   - rule: clause-chain
     line: 20
     text: するとある日当時の高等学校長、今ではたしか京都の理科大学長をしている久原さんから
@@ -344,7 +345,8 @@ findings:
     line: 32
     text: たとえば西洋人がこれは立派な詩だとか、口調が大変好いとか云っても、それはその西洋
     message: 「は」で出した主題から述語まで 86 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (立派な詩だとか、); that clause is quoted words, and a new topic (それは) takes the rest
   - rule: max-paragraph-length
     line: 33
     text: しかし私は英文学を専攻する。その本場の批評家のいうところと私の考と矛盾してはどう
@@ -697,7 +699,8 @@ findings:
     line: 59
     text: 私は意見の相違はいかに親しい間柄でもどうする事もできないと思っていましたから、私
     message: 「は」で出した主題から述語まで 107 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: adversative-ga-repeat
     line: 60
     text: それからもう一つ誤解を防ぐために一言しておきたいのですが、何だか個人主義というと

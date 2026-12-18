@@ -36,7 +36,9 @@ findings:
     line: 27
     text: 投資信託をはじめとする投資商品は、取引によって損失を被ったとしても、投資家自らの
     message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (負担することになりますので、); the rest is the writer's advice; form cannot tell whether a topic runs on past a reason clause
   - rule: bracket-width-consistency
     line: 37
     text: (注)
