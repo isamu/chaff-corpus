@@ -5,7 +5,9 @@ findings:
     line: 29
     text: のための生成AIの調達・利活用に係るガイドライン充実に向けた論点候補
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: のための is one compound particle; counting its の makes a natural phrase read as a chain; the の of のため/のための is judged both ways in the corpus, so only reading decides it
   - rule: max-paragraph-length
     line: 49
     text: 生田目構成員： 正確な分析に感謝する。意見が2点あり、1点目について、利用人数や
@@ -15,7 +17,8 @@ findings:
     line: 49
     text: のAIの活用の方向感が明確になっていくと考える。ご紹介いただいた一例として、法令
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: taigen-dome-in-prose
     line: 51
     text: 拾った情報がどこまでクリティカルに違反事例にヒットするか等の目標設定を有効なもの
@@ -198,7 +201,8 @@ findings:
     line: 119
     text: AIは地理的な境界を持たないという中で、越境規制の困難さを見ると、王室認可英国品
     message: 「は」で出した主題から述語まで 103 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic is said within the clause という makes a noun's content (持たないという中で、); the rest is about something else
   - rule: orthographic-variant
     line: 123
     text: よいか等、日本政府としてのデータに関する指針を示すことは重要。行政では思想のバイ

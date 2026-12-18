@@ -16,17 +16,21 @@ findings:
     line: 68
     text: しかし、これらのデータは分野・自治体ごとに異なる形式で保有されているため、せっか
     message: 「は」で出した主題から述語まで 82 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (保有されているため、); a new subject (整備したデータが) takes the rest; form cannot tell whether a topic runs on past a reason clause
   - rule: topic-predicate-distance
     line: 78
     text: 本ガイドブックは、地域で利用頻度の高い分野を対象に、データの相互運用性やサービス
     message: 「は」で出した主題から述語まで 83 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 78
     text: 記載対象は、防災分野、行政サービス分野、住民サービス分野、観光・地域活性化分野、
     message: 「は」で出した主題から述語まで 126 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 80
     text: 各分野のデータモデルは、サービス側とデータアセット側の双方の視点から整理しており

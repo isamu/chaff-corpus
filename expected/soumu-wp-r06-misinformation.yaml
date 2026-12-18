@@ -35,7 +35,8 @@ findings:
   - rule: no-doubled-joshi
     line: 17
     sha256: b9d78d515f57273a5334a7502b0e60a9213747774ee49f426a3caadfbddc0aa8
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: undefined-acronym
     line: 23
     sha256: 531baaaa7c9ecf4b23061548976b863af197c67518d4fe55c5dbea0c01793bb5
@@ -47,7 +48,8 @@ findings:
   - rule: topic-predicate-distance
     line: 27
     sha256: 0586ab0b45659848486664e6d06482f5819fd1849c315cb3d387f4eb7900dd83
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: agentless-passive
     line: 35
     sha256: 37da67cc77ca4a194e11bf4c181fb6dffab4e44cc85b3a13a9aa44ee3641594e
@@ -73,7 +75,8 @@ findings:
   - rule: no-doubled-joshi
     line: 35
     sha256: 166d3777a43e3105ec85d3b4ac000d509e7017ee6a61bd09f47c8e4f0f30d19e
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: orthographic-variant
     line: 39
     sha256: 13d357eb6afa2e0505b65d0c53c135dce3a042e195421cf799413d9877e1b60b
@@ -99,7 +102,8 @@ findings:
   - rule: topic-predicate-distance
     line: 43
     sha256: be5b93dea5df532aa25d01cb0da3370014feef6d3579ed50a9d91cc74ab5dd92
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause; a new topic takes the rest
   - rule: undefined-acronym
     line: 43
     sha256: 0b13afa06886f65849fde19af03b87b6441aba636944f3591ae0327381a2f647

@@ -26,11 +26,13 @@ findings:
   - rule: no-doubled-joshi
     line: 56
     sha256: 30a1f2ce0dd27f7c190750d84864eec513764f7f547121e5196ea3b4e4f73e0d
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: topic-predicate-distance
     line: 56
     sha256: b121bd29a2280d04b79da11d24ec6948dbb7c0988b04c106b01a21e97f23e228
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: orthographic-variant
     line: 64
     sha256: 1069645e5b0dfa38746f4155ba5968940ec19762bb6935caa687a4f7b4ad9103
@@ -70,7 +72,8 @@ findings:
   - rule: topic-predicate-distance
     line: 88
     sha256: 04046926bf4ca5c50b66c0a8240771989f20c3ad2a0ed54ef688c4190af8b788
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: bracket-width-consistency
     line: 89
     sha256: 6b9658e32ffcd8024911b0d290890c62f1c436246565184b2842734667e6a4ec

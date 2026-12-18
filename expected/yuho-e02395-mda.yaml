@@ -69,7 +69,8 @@ findings:
     line: 1
     text: このような経営環境の中で、当社グループは2022年11月21日より、暮らしの課題
     message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 1
     text: これは主に、定期預金の預入による支出4,061百万円、有形固定資産の取得による支
@@ -79,7 +80,8 @@ findings:
     line: 1
     text: これは主に、税金等調整前当期純利益6,442百万円、減価償却費2,258百万円、
     message: 「は」で出した主題から述語まで 118 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 1
     text: これらの判断は、将来の利益計画に基づく課税所得、一時差異等の解消見込年度等の見積
@@ -101,7 +103,8 @@ findings:
     line: 1
     text: 流動資産1,315百万円の減少は主に、原材料及び貯蔵品407百万円が増加した一方
     message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 1
     text: 純資産4,020百万円の増加は主に、親会社株主に帰属する当期純利益の計上4,44
@@ -111,7 +114,8 @@ findings:
     line: 1
     text: 経常利益は6,496百万円（同11.7％増）となり、グループ内の各社の利益構成比
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (6,496百万円となり、); a new topic (当期純利益は) takes the rest
   - rule: unbalanced-bracket
     line: 1
     text: )は、前連結会計年度末と比較して134百万円増加し、31,211百万円となりまし

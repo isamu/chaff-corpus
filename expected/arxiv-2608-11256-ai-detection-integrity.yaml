@@ -11,7 +11,8 @@ findings:
     line: 11
     text: LLM drafts and may treat both as miscond
     message: '"LLM" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: LLM is never tied to its full name in the document
   - rule: undefined-acronym
     line: 25
     text: FPR at τ=0.50 (Table 2). On 2023–2025 or
@@ -32,7 +33,8 @@ findings:
     line: 63
     text: FDR within each collection and domain-ce
     message: '"FDR" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FDR is never tied to its full name in the document
   - rule: number-style-consistency
     line: 69
     text: 30.5 percent for the baseline.
@@ -106,7 +108,8 @@ findings:
     line: 115
     text: FERPA/GDPR guidelines must be followed b
     message: '"FERPA" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FERPA is never tied to its full name in the document
   - rule: undefined-acronym
     line: 115
     text: GDPR guidelines must be followed before
@@ -173,7 +176,8 @@ findings:
     line: 353
     text: IQR fences (same rule as boxplot fliers)
     message: '"IQR" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IQR is never tied to its full name in the document
   - rule: hyphen-as-dash
     line: 389
     text: " - the pattern behind proxy false-positi"

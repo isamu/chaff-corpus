@@ -31,12 +31,15 @@ findings:
     line: 63
     text: のすべての事項の記載があるもの（後期高齢者医療広域連合から発行された書類の場合は
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: two words that only pick out which ones (次の, すべての) stand before the noun; the phrase reads naturally; the same words in a chain are judged correct elsewhere, so only reading decides it
   - rule: topic-predicate-distance
     line: 63
     text: （注2）医療費通知とは、医療保険者が発行する医療費の額等を通知する書類で、次のす
     message: 「は」で出した主題から述語まで 82 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the first は is inside a note in brackets (…場合は3を除く。), whose predicate follows at once; the sentence goes on outside the brackets
   - rule: max-kanji-continuous
     line: 69
     text: イ　社会保険診療報酬支払基金および国民健康保険団体連合会の医療保険者等の医療費の
@@ -52,7 +55,8 @@ findings:
     line: 69
     text: の医療保険者等の医療費の額を通知する書類に記載すべき事項が記載された書類またはそ
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: max-kanji-continuous
     line: 71
     text: ロ　医療保険者等の医療費の額を通知する書類に記載すべき事項を記録した電子証明書等
@@ -74,4 +78,6 @@ findings:
     line: 140
     text: の改善のための参考とさせていただくため、
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: のための is one compound particle; counting its の makes a natural phrase read as a chain; the の of のため/のための is judged both ways in the corpus, so only reading decides it

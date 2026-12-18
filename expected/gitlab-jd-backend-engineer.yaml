@@ -86,7 +86,8 @@ findings:
     line: 183
     text: RHEL based systems
     message: '"RHEL" is used without an expansion (13 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: RHEL is never tied to its full name in the document
   - rule: undefined-acronym
     line: 192
     text: CVE patches
@@ -102,7 +103,8 @@ findings:
     line: 235
     text: APT and similar. Additionally, the Packa
     message: '"APT" is used without an expansion (13 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: APT is never tied to its full name in the document
   - rule: undefined-acronym
     line: 253
     text: OSI network model and common network pro
@@ -128,7 +130,8 @@ findings:
     line: 300
     text: PM team to execute on the roadmap.
     message: '"PM" is used without an expansion (13 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: PM is never tied to its full name in the document
   - rule: agentless-passive
     line: 330
     text: tasked with improving the Continuous Int
@@ -159,7 +162,8 @@ findings:
     line: 429
     text: DB principles and optimization mechanism
     message: '"DB" is used without an expansion (13 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DB is never tied to its full name in the document
   - rule: hyphen-as-dash
     line: 430
     text: " - For reference and apply with due dili"

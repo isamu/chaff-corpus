@@ -76,7 +76,9 @@ findings:
   - rule: no-doubled-joshi
     line: 71
     sha256: 657e1da34475486aace5f5c202e0ec15822ae8688612c0edd561b5b88e37ab88
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the の of a closing のため/のために counted toward a chain of two; the phrase reads naturally; the の of のため/のための is judged both ways in the corpus, so only reading decides it
   - rule: comparative-without-baseline
     line: 73
     sha256: 196bd43ed86f857693839f01b4ecbc6d035c514fa756203c00ed2d24b54c16df

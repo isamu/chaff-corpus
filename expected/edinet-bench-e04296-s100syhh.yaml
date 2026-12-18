@@ -40,7 +40,8 @@ findings:
     line: 9
     text: の保管貨物の一部の配送を請負っております。(2) 不動産事業不動産業務……不動産
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: orthographic-variant
     line: 9
     text: 又当社の保管貨物の一部の配送を請負っております。(2) 不動産事業不動産業務……
@@ -115,7 +116,8 @@ findings:
     line: 21
     text: の際の借入金利の固定化による金利上昇リスク抑制今後、2022年に策定した新中期経
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: repeated-sentence-ending
     line: 21
     text: このような経済情勢にあって、物流業界におきましては保管残高数量・金額ともに前年同
@@ -140,7 +142,8 @@ findings:
     line: 21
     text: (1) 経営方針ならびに経営戦略について当社は、新型コロナウイルス感染症拡大の影
     message: 「は」で出した主題から述語まで 183 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-paragraph-length
     line: 25
     text: ３ 【事業等のリスク】有価証券報告書に記載した事業の状況、経理の状況等に関する事
@@ -186,7 +189,9 @@ findings:
     line: 41
     text: の除却等経済的な設備の更新のための除却を除き、重要な設備の除却等の計画はありませ
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a run-in item heading joined to the following sentence (one-line extraction) adds its の to the count; the characters cannot delimit a run-in item heading, so only reading decides it
   - rule: max-sentence-length
     line: 57
     text: ① 【発行済株式】2023年11月30日現在区分株式数(株)議決権の数(個)内容
@@ -226,7 +231,8 @@ findings:
     line: 93
     text: 当社は、金融商品取引法第193条の２第１項の規定に基づき、連結会計年度（2022
     message: 「は」で出した主題から述語まで 133 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 117
     text: ④【連結キャッシュ・フロー計算書】           (単位：千円)
@@ -265,7 +271,9 @@ findings:
     line: 121
     text: の減価償却の方法①　有形固定資産次の償却方法を採用しております。建物　　　　 定
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a run-in item heading joined to the following sentence (one-line extraction) adds its の to the count; the characters cannot delimit a run-in item heading, so only reading decides it
   - rule: orthographic-variant
     line: 121
     text: または将来キャッシュ・フローが変動するリスクのある負債としております。③　ヘッジ
@@ -285,9 +293,11 @@ findings:
     line: 121
     text: ①　物流事業倉庫業務主な履行義務は、寄託を受けた貨物の保管及び入出庫荷役業務を行
     message: 「は」で出した主題から述語まで 112 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (行うことであり、); new topics (保管業務では、入出庫荷役業務では) take the rest
   - rule: topic-predicate-distance
     line: 121
     text: ４　会計方針に関する事項(1) 重要な資産の評価基準及び評価方法有価証券満期保有
     message: 「は」で出した主題から述語まで 93 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the first は is inside a note in brackets (評価差額は…処理し、), whose predicate follows at once; the sentence outside the brackets is another

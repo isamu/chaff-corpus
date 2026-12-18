@@ -70,15 +70,18 @@ findings:
   - rule: undefined-acronym
     line: 463
     sha256: c040f0ec836927e0d64d5677180385a48cbd647e599852292f84f57e87eadf89
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 495
     sha256: 85e32934cd07c40c8235874fd2d3d4291839ab70cfadcbefd37034f94be9899f
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 507
     sha256: 6308194c94b8c714a78f2d901adf0121913716b9912d036ecd927e298acc2b90
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 569
     sha256: 268dd24054eaab143d00ae52f9fb68e8bce965da87a3b39d4efec928c48192e6
@@ -122,7 +125,8 @@ findings:
   - rule: undefined-acronym
     line: 771
     sha256: 8d7d1e55db045ff49df93930c9ee1a9d31b075cb825b76a77e0855ffdebe2dc9
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: number-style-consistency
     line: 836
     sha256: 8a9e7b085886bb80e96add5ff6d1a1bfe213452d00bd46021f54a62eb4a88dc1
@@ -131,7 +135,8 @@ findings:
   - rule: undefined-acronym
     line: 848
     sha256: 87587cd204ea5d38bea5ab97928b9004409cf6800d6fedab7a13e1b21afc8aea
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: preamble-length
     line: 876
     sha256: 903ea500e7ccf842c1312b6c2f964e3e98ff146456cecec717e9a0e122bf735f
@@ -139,11 +144,15 @@ findings:
   - rule: undefined-acronym
     line: 885
     sha256: 6ef701ca7d9ce272e665c4eeb087eab7eb13354026576baf7b2a08a373bf6e7a
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a product's name written in capitals, not an acronym
   - rule: undefined-acronym
     line: 903
     sha256: a4c381aaab06b02107c7c293f978954a6047bcc37709f19fe10e70b57e188df1
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a product's name written in capitals, not an acronym
   - rule: quote-style-consistency
     line: 922
     sha256: 7e81356969fac479c7b88129855be0d1b082d94f516812fff34f015485e6aa03
@@ -156,39 +165,49 @@ findings:
   - rule: undefined-acronym
     line: 960
     sha256: af6152f83ecbeebe610fca49003ac35e1f737326d3a0477ed0edffc3a267f414
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 961
     sha256: aca9847437c01bbab960b55b1b7ec3f6ee00430a89e3f2794b0ed66c168110f7
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 980
     sha256: 0f4b81450dc45ee08fb941ec4b888813dd17fac4f20f479839c09ebb84bfa7fb
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a person's initials in place of the name
   - rule: undefined-acronym
     line: 982
     sha256: 5038d3061a22f95db49e984c78ae3be4798297f343b7e3caca0c609ec496d96c
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1008
     sha256: 062ffb745864fe5943436d791bbe4f35627c58d4636ba34b0fafd5cf6eb9a8b7
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1012
     sha256: 5202c790705890268b544ddf29c59e866cb34c7dba730b12605c7573f9d5bd9f
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1043
     sha256: 73813fc083db89727994d8e5de0439d88b55a4cb76ad68f456cb5a27cdad8816
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1044
     sha256: c20e66cd2bf13c89e9cd16cc194468bbb704d568ca2e52e32d5c60c10ec70eb3
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1046
     sha256: 3301e939422c0dfcedb60852efa98ff059d43c8f8efcb6745d12cfa776479b8a
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: orthographic-variant
     line: 1047
     sha256: 6688c847de05e01f698f0c3553819797130b2041f1167246d040646bd0e990a8
@@ -196,7 +215,8 @@ findings:
   - rule: undefined-acronym
     line: 1052
     sha256: 9f545756289c0fff6862c2c7e88c5f666db5376ccdcd4532c2821a83d92ffd1a
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: latin-abbreviation-form
     line: 1053
     sha256: 5de3c22569756f6cfee5af5b19a94e6e9ddcf3035058267d11e433a2afdf4082
@@ -204,7 +224,8 @@ findings:
   - rule: undefined-acronym
     line: 1053
     sha256: 07bc76de91282bc4f09fefd3aad6273ff51bba667d4d87efa16e949e9600734f
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: name-variant
     line: 1060
     sha256: 1f3b8fe16ae20452a7f56a833efc034fe125ab2275ab44391bd731bf23470de9
@@ -213,7 +234,8 @@ findings:
   - rule: undefined-acronym
     line: 1068
     sha256: 4f2c80dd038be9eb9ace6b0e9665c67638b2c08d66434d5548d4a74075d79613
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 1081
     sha256: f12b1c94f25f02088dfc493de7c5c2c59473b718ab8632ade8fa34f2309ada15
@@ -221,11 +243,13 @@ findings:
   - rule: undefined-acronym
     line: 1097
     sha256: 7b8d4ed22672a6250a8b288498426c0a96292d0401d9e4b5443bad8256409141
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1144
     sha256: 8f6fb2f2b6bd89250076e5842aeb3d465ce7de502ef0ccb845741cf193660b8b
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1187
     sha256: 08827296832c22e32ec84068de34c242754921f13ed202254b314f3e974c9a67
@@ -234,27 +258,33 @@ findings:
   - rule: undefined-acronym
     line: 1188
     sha256: 0aa3f0134a5869789440901c3265fe5403af996df3ad1e0686eee588444dde61
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1190
     sha256: 7efc0405efcd81c8e9a3fb014599c0a11cbdbe1942d43c409d54625c53db375a
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1192
     sha256: 418e8c9a4a3990d1102a7943473c77dd296333769148fac0d1908bf0b4534e0f
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1195
     sha256: 09180987929abcc7378895ddf8cb9827fc49db4ee21853ac90275a91d4542f2f
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1195
     sha256: 0c6315aa6c103e2df21404096299d790d208db9f33c05b843e13b8484c6bbc98
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1195
     sha256: 814f46b53f3e2cf0ba6b0b3ffdf22b5af7ff661da0c2deea5272873b66a42c31
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: hyphen-as-dash
     line: 1265
     sha256: 991f26ce68a06844e7d36ab06b4f417357f70063d5baef1b4c1666b384763a71
@@ -294,7 +324,8 @@ findings:
   - rule: undefined-acronym
     line: 1285
     sha256: fe8ee15bb86d27a77f2a62bd71bc65936156c99fe5b58537b347cbad1761fd95
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: name-variant
     line: 1292
     sha256: 15f8849e1db005efbdc067c30b28aa3e2bff502fe23a9228686f9a97ed98a624
@@ -418,7 +449,8 @@ findings:
   - rule: undefined-acronym
     line: 1543
     sha256: 761aa6f2712978a6285b026f19490ef9aed982bcd6f1ac4391a01a264161938d
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 1574
     sha256: 3f925a2ae82db79a319429e59a9db6fe62dff513ad317afe3f1b9eda48f2444b
@@ -471,7 +503,8 @@ findings:
   - rule: undefined-acronym
     line: 1763
     sha256: 746e1d57c0c661adea5c319f7309346e3864762a182b4d5a8d24015aae32da5b
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: contraction-consistency
     line: 1860
     sha256: 68bd0e127fdf0ae57ac65c41a7ecd70012f2c8f29b9c2c3a0fce894de6b58ce1
@@ -479,7 +512,8 @@ findings:
   - rule: undefined-acronym
     line: 1860
     sha256: c0631f83a0bc515e46f546e3abae829b77391a825ab4a5541a36989712730cad
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: name-variant
     line: 1870
     sha256: 58f02b72a7c80070d4370f152370c4de8bb0b13216cbfbae390efbd2208b5a55
@@ -510,7 +544,8 @@ findings:
   - rule: undefined-acronym
     line: 1931
     sha256: 046507f9416b5e21d6fd600ab657c7a9fb4dd57da9328a61e094651a2e44edb1
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 1961
     sha256: 69c905642e4ad5d2d6706d2a1b692c10a58a45d73adb77cddce3d241dc88e70e
@@ -621,7 +656,8 @@ findings:
   - rule: undefined-acronym
     line: 2246
     sha256: 2aa6875075bfda96f32b39f83f21304f39933ad8e16cc3b245927a9125440e1d
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: date-format-consistency
     line: 2283
     sha256: 88ae3fbe98f46f9a932962110ab08f915773ea7cae555d95a210027172d4d4eb
@@ -662,11 +698,13 @@ findings:
   - rule: undefined-acronym
     line: 2388
     sha256: ef6388ce5dc60dc966872a8b4fc01d2ca65d6645efca5ef4aec8db23d4ea1a3e
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 2389
     sha256: ac9fcf33fe39a8af447d412645a0ad79abe73b472cbba14e29318c9795e82a5c
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 2394
     sha256: 3f925a2ae82db79a319429e59a9db6fe62dff513ad317afe3f1b9eda48f2444b
@@ -710,7 +748,8 @@ findings:
   - rule: undefined-acronym
     line: 2644
     sha256: 94c5ab65c2f8cddfa144cd49ee866bda0605982b451bbdce677adec100d46083
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 2655
     sha256: 48a670b8c8986ef05fc839875df4037533612025449ec06be4d2bbb4ed1db98a
@@ -742,11 +781,13 @@ findings:
   - rule: undefined-acronym
     line: 2691
     sha256: 3aae97d84b91add1dbe6aadea8a0487909623240a4d56dcf33c7ce323df3fac2
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 2749
     sha256: 34e1013e88172603f050c1f759d077f9420e45735c2193ac94723b762bd6ff54
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: date-format-consistency
     line: 2778
     sha256: bb59de99a0129fb1aa16009ac5067b67380ae46b72faf08075f3da179bcf9be7
@@ -783,7 +824,8 @@ findings:
   - rule: undefined-acronym
     line: 3000
     sha256: eebf7d8b8f1df9b75a29afce71717c44df2f71e090b73e318747dd1c6caa129d
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: quote-style-consistency
     line: 3001
     sha256: 30a22606e73f9fd2639ab6a763653c1d16c76c601e90dc9762c3287b18a8227e
@@ -799,7 +841,8 @@ findings:
   - rule: undefined-acronym
     line: 3044
     sha256: 2392e7a83da9fc179f89220442b0b71122789e12e6344bb0b36fa49d04c17fd7
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: date-order
     line: 3075
     sha256: dbec8e4f2baa8c2b9c4f3d45ff7a39ec26fd3dd0a499bbdf54f824e97220e584
@@ -807,7 +850,8 @@ findings:
   - rule: undefined-acronym
     line: 3091
     sha256: efb0278a2ad8f64fbcea9645ebc20335169ad0d2626b4de5ddd3c54a27f00273
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-paragraph-length
     line: 3111
     sha256: b724cf3164000c4853ef623e6ef73f58eb22acd79f78eda6dcf5b836fa95f985
@@ -819,23 +863,28 @@ findings:
   - rule: undefined-acronym
     line: 3119
     sha256: 10e1166cab2c2abb2f28e6044b5c34949cecdbd6631c9657de073b3068167ab7
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 3153
     sha256: d0ded3ac99d80ac3dae2547d48b333fdd9b37ebc81e7619bd936362af58952aa
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 3197
     sha256: 9abc9edad153c6ab12759feb8ca3cdeb8ac7d3555a428aadb8e4549318ed4e4a
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 3223
     sha256: fdf9b19e7fb6ae4801e997e154905f32a95e85200ad65d3bc81830eb10b2039c
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 3262
     sha256: 33dcec942c126ffc81d7eb92da56391050a5949ea5800924d2ed0f509b80abaf
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: agreement-slip
     line: 3299
     sha256: 02eee18b773ce723df65f13ab8d8289b852f4b83820a378b5b97ed6b81e11063
@@ -855,7 +904,8 @@ findings:
   - rule: undefined-acronym
     line: 3413
     sha256: 5f6e497e6aea47e18eeada29641d44ad775cc16faadbb078620819cf50678771
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: orthographic-variant
     line: 3415
     sha256: ba7b2252607be5d5627c015a882cbc862facc1ff71449d9e7da5ed09ed2ab808
@@ -885,7 +935,9 @@ findings:
   - rule: undefined-acronym
     line: 3566
     sha256: a2232ab473881122e36e921157a87647d84b214e8b5d2d33008b020c36e965f8
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: an ordinary word written in capitals, not an acronym
   - rule: undefined-acronym
     line: 3575
     sha256: 1cbc18314e8ab33c4af7fd912f41c61f7531486e31e7bebe9b16072d68b1658b
@@ -898,11 +950,14 @@ findings:
   - rule: undefined-acronym
     line: 3619
     sha256: 517e5ed63cc7013c30ac1d39eef7b3b1b24c52c3d3a164a488aa8900c9fbedc7
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 3634
     sha256: d651e0156389f7162e3095d61c6f59e99dbd97632d1550390fb6fc0b4cb6dc7d
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the name of a file every project of the group ships, not an acronym
   - rule: version-notation-variant
     line: 3648
     sha256: f3e5edf2ed25ad03cda2621754f9a12af0ddd52880d74aa2500b18c768a9d8ba
@@ -919,15 +974,18 @@ findings:
   - rule: undefined-acronym
     line: 3861
     sha256: 7c0a09b3234830902fbad1f17e17ec0a3a21c1ddd7af286152beca76aabb3686
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 3872
     sha256: 187af304bbcca8d704c7a8554590b8a87bb3e4f830b72aa7f3fd04bbae6247d4
-    verdict: unjudged
+    verdict: false-positive
+    note: the full name stands right before a bracket that opens with the letters and goes on after a comma
   - rule: undefined-acronym
     line: 3872
     sha256: e04805c9f8a6ae66339466418943ac0de71e2742cbcaf3b26ffb81293706e60a
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 3887
     sha256: 3f925a2ae82db79a319429e59a9db6fe62dff513ad317afe3f1b9eda48f2444b
@@ -947,7 +1005,8 @@ findings:
   - rule: undefined-acronym
     line: 4108
     sha256: b88a3459a9cb394f95d10cd7412ff4ada091fe2e70899a89091eb4f2eb2e3947
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 4149
     sha256: 534b0e3e49a5f7251465de39464afdf690a7d35e54aa83798671af8848b0caa9
@@ -955,15 +1014,18 @@ findings:
   - rule: undefined-acronym
     line: 4156
     sha256: aa2a767e71960b4f8b1e7cd0d0c2adeaeea4d214c04ee92957f658a88a40450b
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 4169
     sha256: bf6aaea2ae8551dc0e495909e612101583917e9c7c4500b16ae5682461309790
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 4189
     sha256: 7eff3683f651a689a3414138dbc691cb99b05f767a3c0b3a5b1258938eb9ca7d
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 4221
     sha256: d84b1fba43a941505bfa17a310bedc27b9ff233e5b7559bd6b2adf3bb9ea9871
@@ -975,19 +1037,23 @@ findings:
   - rule: undefined-acronym
     line: 4289
     sha256: 0165cd7144c58af52875e34c4d851e08610b1fd1ae7403e9aaecd8b9869b1caf
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 4289
     sha256: a48b5aae37177e7d99d57f7cea344e5238806a9980a1010df10c336e22d2c99a
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 4292
     sha256: db193e0b775f0cc2179a8597863b20356de4a6de47c6d45d7fd4e887d78aa9fc
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 4294
     sha256: f992b22818f54381ed47366d1c059880017ee1fc6081372412835c6d36665ef1
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: orthographic-variant
     line: 4300
     sha256: ae94aa52142b67562f1abaac86f2d052002351b348b8bd90141399cac6f818a4
@@ -1007,7 +1073,8 @@ findings:
   - rule: undefined-acronym
     line: 4359
     sha256: 5e07d6aa3399a41c727fdd49933fdc2e5e3e990aa1ced15d9996a32e60bc80fe
-    verdict: unjudged
+    verdict: false-positive
+    note: the bracket pairs two names and two acronyms across a slash
   - rule: contraction-consistency
     line: 4383
     sha256: b8dabb5d11b1cf834c26bc7feedf36a802104885d27d3f9b3913c27b04c595ee
@@ -1024,11 +1091,13 @@ findings:
   - rule: undefined-acronym
     line: 4485
     sha256: 10623575e7694d058c267aafb8c3d1cc3fe22ab1455ed6f1c45f77035bcce888
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 4487
     sha256: 1ab2f779d22f8f95b0741794284c702bb4c4ddd7afbb10c62274f175075b6312
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 4490
     sha256: 3f925a2ae82db79a319429e59a9db6fe62dff513ad317afe3f1b9eda48f2444b
@@ -1036,7 +1105,8 @@ findings:
   - rule: undefined-acronym
     line: 4493
     sha256: 0c8533ac2a430ddc09fa49b58b3fab11447ae4760c6c807ea32e2aa1c4d67474
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 4547
     sha256: 8243c4346b6c88eeb2ceaf58d8e5f7695175aeab07ccf0fad54dae30334e3c3d
@@ -1049,7 +1119,8 @@ findings:
   - rule: undefined-acronym
     line: 4592
     sha256: 64b1591cde048d6e8500774b378a29f84660c542cbfe4fb22604b855c7ca4456
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: orthographic-variant
     line: 4604
     sha256: c8017c08654bf6845a19996662807e56c9818a3bbfd9f092a1c65e65cbf8c0cc
@@ -1065,7 +1136,8 @@ findings:
   - rule: undefined-acronym
     line: 4654
     sha256: 76610a265617c7036494198faf1659769cd6dd6e61b8a1a3a72cf7bba2034207
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: expletive-construction
     line: 4672
     sha256: 2511ee18a9341d74fccb12ac78df5b66746266c593dc9fd797e195ebc4ef3e11
@@ -1118,7 +1190,8 @@ findings:
   - rule: undefined-acronym
     line: 4721
     sha256: b14d4062e6e85aea1a9953618b5484c578015c173c3accccb637c77e01a7f682
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: orthographic-variant
     line: 4739
     sha256: faebbbe6cfd2a247ef378f2dcb8ff5fd5483cce2e80809a34c58c510dbbc371d
@@ -1396,7 +1469,8 @@ findings:
   - rule: undefined-acronym
     line: 5538
     sha256: f437f79f81b0c453ce379d196f510ef7f14a1d354558e4e0acd297f103cb1214
-    verdict: unjudged
+    verdict: correct
+    note: the letters are never tied to a name and look like a slip for another acronym
   - rule: sentence-spacing-consistency
     line: 5563
     sha256: c436a6e5d83c4aafd5ebdcec11b9f257d1547d9019d22f94f8666f52e43a6c56

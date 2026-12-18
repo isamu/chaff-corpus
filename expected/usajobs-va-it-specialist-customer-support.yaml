@@ -25,7 +25,8 @@ findings:
     line: 53
     text: GS 11 - 12
     message: '"GS" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GS is never tied to its full name in the document
   - rule: agentless-passive
     line: 69
     text: expected to travel for this position.
@@ -86,7 +87,8 @@ findings:
     line: 169
     text: "PD#: IT Specialist (System Analyst/Custo"
     message: '"PD" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the full name stands right before the slash and the letters
   - rule: agentless-passive
     line: 174
     text: required as needed for this position.
@@ -287,7 +289,8 @@ findings:
     line: 301
     text: OSP) at The Fair Chance Act.
     message: '"OSP" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the bracket pairs two names and two acronyms across a slash
   - rule: sentence-spacing-consistency
     line: 309
     text: "  Learn more about federal benefits."
@@ -366,12 +369,14 @@ findings:
     line: 329
     text: DOC or DOCX). We do not accept PDF portf
     message: '"DOC" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DOC is never tied to its full name in the document
   - rule: undefined-acronym
     line: 329
     text: ODT or Word (DOC or DOCX). We do not acc
     message: '"ODT" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ODT is never tied to its full name in the document
   - rule: undefined-acronym
     line: 329
     text: RTF, TXT, PDF, ODT or Word (DOC or DOCX)
@@ -382,7 +387,8 @@ findings:
     line: 329
     text: TXT, PDF, ODT or Word (DOC or DOCX). We
     message: '"TXT" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: TXT is never tied to its full name in the document
   - rule: agentless-passive
     line: 335
     text: given full consideration for this positi
@@ -527,7 +533,8 @@ findings:
     line: 432
     text: NW
     message: '"NW" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the compass point of a street in a postal address
   - rule: agentless-passive
     line: 438
     text: made.

@@ -4,7 +4,8 @@ findings:
   - rule: undefined-acronym
     line: 6
     sha256: a881d1efb68cc60e02c1c12e1bac3ca5bfad65a6c4a8685d4c93572c5f8ffce8
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-paragraph-length
     line: 19
     sha256: edafe5c2139d9c8efd28d20b747a63cb8f79e6214b93418d26d34543bd558627
@@ -16,7 +17,8 @@ findings:
   - rule: undefined-acronym
     line: 101
     sha256: 9c0b39aff189ebfeb08d6277cab9f158adc6ff7e6e23b42f1551108ec2d4c539
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 126
     sha256: b21b90cc5f00ccc3d1913fed6e0a32ac3f8c34166e4075094bbfd0300e5b7b28
@@ -45,19 +47,23 @@ findings:
   - rule: undefined-acronym
     line: 235
     sha256: a410d72bf6b63068412427e79d5cf88dee5f64c8a462ce7f31daee26f671e54d
-    verdict: unjudged
+    verdict: false-positive
+    note: a label the sentence itself introduces in quotation marks
   - rule: undefined-acronym
     line: 236
     sha256: 964d305b71c5a446f1e988324ec870487585d93443b7426f42528ebaa631735c
-    verdict: unjudged
+    verdict: false-positive
+    note: a label the sentence itself introduces in quotation marks
   - rule: undefined-acronym
     line: 356
     sha256: 917da57cbedcec44d57c71a9314931724e58c7bedbc0b06086173950f344ec52
-    verdict: unjudged
+    verdict: false-positive
+    note: an entry of the list right after it explains what it stands for
   - rule: undefined-acronym
     line: 356
     sha256: bff3928c007c5dc0f1c96e1c693871d491a61715330875216eabfdec41232c68
-    verdict: unjudged
+    verdict: false-positive
+    note: an entry of the list right after it explains what it stands for
   - rule: undefined-acronym
     line: 356
     sha256: d3dc2a941bf7e13033dd90c68512d21aaf2ebcae6ba01c8c8c9e858a58fcd02c
@@ -66,11 +72,13 @@ findings:
   - rule: undefined-acronym
     line: 357
     sha256: e3a0a7367c4f3ac1f49649dfe15c56046a380d8d2f96dadb9d294450af6b811d
-    verdict: unjudged
+    verdict: false-positive
+    note: an entry of the list right after it explains what it stands for
   - rule: undefined-acronym
     line: 357
     sha256: eff164d55e5d42c4797640a791c7e70b3efa98f5444c14cd32b6e191696fc64f
-    verdict: unjudged
+    verdict: false-positive
+    note: an entry of the list right after it explains what it stands for
   - rule: max-sentence-length
     line: 629
     sha256: 77fbe8176c047b5a384154bd8fa65380ae84e38858dd587f67c70117ba3f3cfd
@@ -78,11 +86,13 @@ findings:
   - rule: undefined-acronym
     line: 726
     sha256: 29553d4259802571d59da4e98076fafbaca640a7426fd0b51cfd8e9080fc145a
-    verdict: unjudged
+    verdict: false-positive
+    note: an entry of the list right after it explains what it stands for
   - rule: undefined-acronym
     line: 727
     sha256: df9d4e4993879ed86efffba38002aae54f95d697ba69023e7d735dfc202890b3
-    verdict: unjudged
+    verdict: false-positive
+    note: an entry of the list right after it explains what it stands for
   - rule: max-sentence-length
     line: 759
     sha256: 4bc621f5ba8e5b4c09c1c8adbfc93a200952dde25b7debebcf85da21fa1a63d4
@@ -190,7 +200,8 @@ findings:
   - rule: undefined-acronym
     line: 1346
     sha256: d3a7e49d590ab8acfc2bfe41d8c485c820872e8b36ec6e1bd5ba0dd53eceb17d
-    verdict: unjudged
+    verdict: false-positive
+    note: the name of a field of a segment, which the document's table of variables explains
   - rule: max-sentence-length
     line: 1355
     sha256: 4c8680b91282c3bd22c666cb53f9732d2cf6eb153a32f5b6aa47d2d5ee72fd0f
@@ -246,11 +257,13 @@ findings:
   - rule: undefined-acronym
     line: 1684
     sha256: e9265b3b6d9ce32993e8ed40b006b336ff3582832e4539de65aeb147c744509e
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1716
     sha256: 47ab2511fb854fd117a169d37fbbd3e366af3cf448228659b67f1cf0321b83ff
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: wordy-phrase
     line: 1718
     sha256: d04fe4cb9344dff709de5daefa464e4d3e37bc3139c87fbed05160d2159b25ca
@@ -303,7 +316,8 @@ findings:
   - rule: undefined-acronym
     line: 1930
     sha256: 20fbbd8c4e5f0df79315bcef31bb505d5589305dd7ee25ddf0931db377d5d39d
-    verdict: unjudged
+    verdict: correct
+    note: the series is cited by number, and its name is never tied to the letters
   - rule: max-sentence-length
     line: 1934
     sha256: d6059bd8787869bbaf9703cb5cbee199af660691d0dc387462696cabf9cdb1d9
@@ -339,7 +353,8 @@ findings:
   - rule: undefined-acronym
     line: 2329
     sha256: d6229796bb8f29d3cfe652065fa9ef212b98f52746eaa30d3ee298ea98591773
-    verdict: unjudged
+    verdict: false-positive
+    note: the same sentence explains it in brackets (where … is …)
   - rule: max-sentence-length
     line: 2333
     sha256: e381994c8f3e3495396f6f3fbd59b804359669f716fae5f9b402e5a1c516a7bd
@@ -391,7 +406,9 @@ findings:
   - rule: undefined-acronym
     line: 2971
     sha256: d73fb909585612a5df0a37edec1bdccefc117acfa85f9b51d8bf9c8ff6cba36d
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a field name in the notation the document defines for its segments
   - rule: one-sentence-paragraph-run
     line: 3953
     sha256: a2f1a6d79bfb0fe6d2fe2f0f08c2f32ce53cc935520e9d8a9f8daa051b4f239b
@@ -423,7 +440,9 @@ findings:
   - rule: undefined-acronym
     line: 4412
     sha256: 4356877cb638da4bd6f8538c0f0e1a288243d7ed91cd73e69f837dcdc851f4b3
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the protocol's name, which stands for nothing
   - rule: max-sentence-length
     line: 4413
     sha256: 307669e5eb41d95b3c370d28caa8f4b413f87bf5a4ba28e3d83c1c7961ff88dc
@@ -452,7 +471,8 @@ findings:
   - rule: undefined-acronym
     line: 4922
     sha256: f329d8683f7ebd824a612f916fe3606d5153b07167ade9213eb999e2742a194d
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: fact-conflict
     line: 5156
     sha256: 34ee767e64f8f421126fa47730eedd007990fd3b7a71b2f23965123a59d6cd35
@@ -464,7 +484,8 @@ findings:
   - rule: undefined-acronym
     line: 5533
     sha256: 684ca81cd1a451660877f8669cb64f75dbb2f8caa2ac91d13a1266e6424f0b4c
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 5548
     sha256: 0695a14dda7276589b8125f3153c51122fe78f342dba546d4f95dc2637a5b9ab

@@ -110,7 +110,8 @@ findings:
     line: 115
     text: の3点の改善の余地がある。
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: latin-spacing
     line: 121
     text: " リサーチのあたりに記載すべき内容ではないか。"
@@ -151,7 +152,8 @@ findings:
     line: 147
     text: 行政において悪意を持ったダークパターンが入ることは前提としていないと思うが、意図
     message: 「は」で出した主題から述語まで 97 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate at once (前提としていないと思うが、); a new subject takes the rest
   - rule: orthographic-variant
     line: 174
     text: よいかが分かりづらいと感じた。なぜ困っているか等の具体例をもう少し説明した方が良
@@ -171,7 +173,8 @@ findings:
     line: 189
     text: これはアクセシビリティと地続きの話で、普段スクリーンリーダーや拡張機能を入れてウ
     message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (地続きの話で、); the rest is the speaker's request
   - rule: orthographic-variant
     line: 190
     text: 過ぎてしまい全部読まれない、どこに情報があるか発見できなくなってしまうという問題

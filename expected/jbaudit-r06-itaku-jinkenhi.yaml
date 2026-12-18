@@ -30,7 +30,8 @@ findings:
     line: 87
     text: 7部局等は、補助事業の終了後、補助金の交付要綱に基づき会社から提出された補助事業
     message: 「は」で出した主題から述語まで 148 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: bracket-width-consistency
     line: 95
     text: (1)及び(2)のとおり、16部局等から委託を受けて54委託事業を、また、7部局
@@ -65,7 +66,8 @@ findings:
     line: 97
     text: 19部局等は、83委託事業等に係る委託費の支払額又は国庫補助金の交付額の確定に当
     message: 「は」で出した主題から述語まで 87 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 111
     text: 本院は、合規性等の観点から、委託事業等に係る人件費の算定が社員の実際の従事状況に
@@ -126,7 +128,8 @@ findings:
     line: 131
     text: 会社は、委託事業等に係る人件費の算定に当たり、83委託事業等のうち、防災インフラ
     message: 「は」で出した主題から述語まで 183 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 133
     text: 会社によると、想定人件費一覧表に記載された各社員の従事時間数は、各委託事業等の委
@@ -182,7 +185,8 @@ findings:
     line: 151
     text: このため、委託事業等の業務に従事していたことが確認できた社員延べ371人（345
     message: 「は」で出した主題から述語まで 111 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic's figure follows at once, and a parallel topic (補助事業分は) and then others take the rest
   - rule: max-sentence-length
     line: 153
     text: このような事態が生じていたのは、会社において人件費の算定は社員の実際の従事状況の
@@ -192,7 +196,8 @@ findings:
     line: 153
     text: の実際の従事状況の事実に基づき適正に行う必要があるという基本的な認識が著しく欠け
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: topic-predicate-distance
     line: 153
     text: このような事態が生じていたのは、会社において人件費の算定は社員の実際の従事状況の

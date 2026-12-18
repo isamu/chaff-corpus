@@ -15,7 +15,9 @@ findings:
     line: 38
     text: の問題の解決のためには，今まで以上に多様な経験や国際的視野を持ち，高度で専門的な
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the の of a closing のため/のために counted toward a chain of two; the phrase reads naturally; the の of のため/のための is judged both ways in the corpus, so only reading decides it
   - rule: topic-predicate-distance
     line: 38
     text: 21世紀は「知」の時代とも言われるが，複雑化・高度化したこれらの問題の解決のため
@@ -25,7 +27,8 @@ findings:
     line: 38
     text: それらの人材は，社会経済の各分野において指導的役割を果たすとともに，国際的にも活
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (期待され，); a new subject (養成が) takes the rest
   - rule: agentless-passive
     line: 40
     text: れた。
@@ -57,7 +60,8 @@ findings:
     line: 47
     text: の大学院の整備の在り方についても検討することが求められている。
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: max-sentence-length
     line: 49
     text: （6）本審議会では，以上のような状況を踏まえ，近年の各般における社会の変化やグロ
@@ -151,7 +155,8 @@ findings:
     line: 79
     text: の研究の成果の審査に合格することを制度上課し，これについて個別の課題についての研
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: orthographic-variant
     line: 79
     text: さらに，様々な分野でその求められる能力に適した高度な専門職業人を養成するための実
@@ -181,7 +186,8 @@ findings:
     line: 102
     text: （4）専門職大学院は，現在の専門大学院の役割を発展させ，修業年限や教育方法，修了
     message: 「は」で出した主題から述語まで 112 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 107
     text: 専門職大学院は，修業年限，教育方法，修了要件，教員組織等が既存の大学院の課程とは
@@ -218,7 +224,8 @@ findings:
     line: 123
     text: （1）各専攻分野における「高度で専門的な職業能力を有する人材の養成」という目的・
     message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: clause-chain
     line: 125
     text: このため，教育方法については，専門職大学院の目的を踏まえ，設置基準上は個別の研究
@@ -253,7 +260,8 @@ findings:
     line: 139
     text: の大学院の課程の修了者については，「修士（○○）」，「博士（○○）」（○○は専攻
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: max-sentence-length
     line: 141
     text: その結果，「○○修士（専門職）」（例えば，経営管理修士（専門職））や「○○修士（
@@ -278,7 +286,8 @@ findings:
     line: 145
     text: （1）本審議会は，別途，大学の質の保証に係るシステム全体の在り方について検討し，
     message: 「は」で出した主題から述語まで 218 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 147
     text: 専門職大学院についてもその目的にかんがみ，外部の客観性のある評価を受け，その質の

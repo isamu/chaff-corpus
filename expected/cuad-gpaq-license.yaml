@@ -46,7 +46,8 @@ findings:
     line: 9
     text: GPAQ Acquisition Holdings, Inc., a Delaw
     message: '"GPAQ" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GPAQ is never tied to its full name in the document
   - rule: undefined-acronym
     line: 9
     text: IVOD, pay per view, OTT, theatrical prof
@@ -370,7 +371,8 @@ findings:
     line: 129
     text: NW Canton, Ohio 44708 HOF VILLAGE MEDIA
     message: '"NW" is used without an expansion (8 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the compass point of a street in a postal address
   - rule: dangling-reference
     line: 137
     text: "Section 4.5: HOF VILLAGE, LLC By: Name:"

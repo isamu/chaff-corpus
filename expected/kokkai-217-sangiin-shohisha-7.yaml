@@ -4,7 +4,9 @@ findings:
   - rule: topic-predicate-distance
     line: 59
     sha256: 51823155bad35d6befac9c20f68e3c53649bdbef8efb98d07f1bf0ef4a005dd7
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in a reason clause; the rest is what the speaker's side did; form cannot tell whether a topic runs on past a reason clause
   - rule: orthographic-variant
     line: 77
     sha256: a2bc16956125b67394990195361ac5d3c17778d0bf42cc145f6163998fa35d7d
@@ -20,7 +22,9 @@ findings:
   - rule: topic-predicate-distance
     line: 123
     sha256: 201ea5bd5c1d35a9f5c8acf4fe7bcda0747b4d27f5751a5ae7fd361d006dcde4
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate at once; the rest is about other things; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 127
     sha256: 2fe6b583e5450c63e7aeff15d61f90ecdcd94630471920983d26055545333e3c
@@ -100,7 +104,8 @@ findings:
   - rule: topic-predicate-distance
     line: 143
     sha256: 7e6f5baa0cb77727bde89c9402492dbbd9a57b8dc18abe4bea30fb3b52893dd1
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic is asked about at once; the rest of the sentence is the answer
   - rule: clause-chain
     line: 149
     sha256: 35de357b3066d9f6e6841014df9546f62964237ee32fdad76192b2c787942b24
@@ -124,7 +129,8 @@ findings:
   - rule: topic-predicate-distance
     line: 159
     sha256: 54c8728f81421b72e96b73e2023648b0299a64206bf29ff8034e92111cdfa1eb
-    verdict: unjudged
+    verdict: correct
+    note: the topic waits past the limit for a predicate, through asides and changes of construction
   - rule: clause-chain
     line: 163
     sha256: e94d014b0add8ab811fa956e316cf10467e2030bf1cfd11b1b3878ae547f111a
@@ -136,7 +142,9 @@ findings:
   - rule: topic-predicate-distance
     line: 165
     sha256: b8a7b043b3dccc5d626316e3c8098a19b037ab11d8b02bfec70a4b582ef646c0
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; the rest is about other things; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 167
     sha256: 8a43895ee773cf4b929e8576803ca1106a903fb20250ab6a8bb8c55f364440a5
@@ -148,7 +156,8 @@ findings:
   - rule: topic-predicate-distance
     line: 171
     sha256: af9fd84e0f5ef9c589786652e7a6d9b6b42e4ca3aaa7cfa2956bf6b99eb311cd
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on through asides to the final predicate, past the limit
   - rule: max-ten
     line: 189
     sha256: cbed3a7c239abca096759e87ecc7745650c2a24b6c49df2af1362d7456a9580a
@@ -164,7 +173,9 @@ findings:
   - rule: topic-predicate-distance
     line: 213
     sha256: 4eab359c005c83c6064bd1617ebe1fe5e89c53ddc884e6be4a8b5751db0ace91
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in a reason clause; a new subject takes the rest; form cannot tell whether a topic runs on past a reason clause
   - rule: teki-overuse
     line: 223
     sha256: 63485f902bfdf616bb2870674902ede033fd8e0eabd17196497f3452644e8d7c
@@ -188,7 +199,9 @@ findings:
   - rule: topic-predicate-distance
     line: 281
     sha256: 464271f1d067d130e65e5cab4ff33ad541791e12c090c229afd46b3bd5a99bb9
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in an aside at once; the rest is about other things; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 283
     sha256: d4d45f7e288f80b9d8195d1ea3dad5f042585039d0f87f3cdbdbf166c6ade1c8
@@ -200,7 +213,9 @@ findings:
   - rule: topic-predicate-distance
     line: 283
     sha256: d4d45f7e288f80b9d8195d1ea3dad5f042585039d0f87f3cdbdbf166c6ade1c8
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic, a name, is explained at once; the rest is what the speaker did; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 285
     sha256: f985b40ccdf2f0b733d88662de8a2c14457e1f43d2d35b504a21eacbdcfd230d
@@ -220,11 +235,14 @@ findings:
   - rule: topic-predicate-distance
     line: 293
     sha256: 0e796d22ae198a9d209df280d54cfa68ec77ae4c2f8825e7dcf3651dc349967d
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; a new subject takes the rest; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: topic-predicate-distance
     line: 297
     sha256: 991c1607a6d89afeaf3621e6791a891fdb300602c5643289189b2037cf591478
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: repeated-sentence-ending
     line: 303
     sha256: 205202485a1cde37d3a0ac4d442eb32e7802790f69fd10bd97e60c89684cc94d
@@ -236,11 +254,14 @@ findings:
   - rule: topic-predicate-distance
     line: 307
     sha256: 67f5a97de345c9c057221f76f3ad90b0bbc2b05890a3ebe2d6d5cc2714771743
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause; a new topic takes the rest
   - rule: topic-predicate-distance
     line: 307
     sha256: 8e6e7f5b5c8632ec311f897c1aaf2ba31e1b75f59bb236b916a114a50d3857cb
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the time the topic sets frames the first clause; the rest is about something else; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: adversative-ga-repeat
     line: 327
     sha256: 8968996ba99761dcaf8705c03ea2d9dbaab54d9cb257d0eb9e1f5cd5b3154cb4
@@ -252,15 +273,21 @@ findings:
   - rule: topic-predicate-distance
     line: 333
     sha256: 88a059ed519ebbdc05ddbf256600b8a1664b3c3883ac1d1c36b66952ecfbf495
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic only opens a list of points; the topic of the point itself, right after it, has the predicate; which is the sentence's own takes reading
   - rule: topic-predicate-distance
     line: 335
     sha256: 2df276fc491646e9bad5a82a0ad0183e85eaa9fbe45a27cb111b056bb2d7bd71
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; a new topic takes the rest; another topic stands between, so whose predicate it is takes reading
   - rule: topic-predicate-distance
     line: 337
     sha256: 707760f6fb47002efb0de2b56685fde9b5e3efad501e0abf921403e59f8a3ceb
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; the rest has subjects of its own; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: adversative-ga-repeat
     line: 353
     sha256: a33a7ae3da47af270de94a3b53539854edb6cd7d78cc5767fd7d9c8957c6bc51
@@ -268,7 +295,9 @@ findings:
   - rule: topic-predicate-distance
     line: 361
     sha256: c1ac2132d84dc769691ed3f0eafe43e0145ed5e622b012e52ec86afa82319d0e
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; the rest has a subject of its own; another topic stands between, so whose predicate it is takes reading
   - rule: clause-chain
     line: 367
     sha256: 402ee3f22f7df664604024270ba25d7b2a07b59f4ad0b16160c40badc9c58804
@@ -280,7 +309,8 @@ findings:
   - rule: topic-predicate-distance
     line: 369
     sha256: 2454ad252d472b3c9a16a53591a64baa776cc461b86c598098a30e6d836a66f1
-    verdict: unjudged
+    verdict: false-positive
+    note: the same topic is said again with は after a comma, so the first one's clause has ended well within the limit
   - rule: orthographic-variant
     line: 397
     sha256: cc09d6552e00d0a8012fe11fe1738ac0091a72a4de10ba00ef96579fc009a280
@@ -316,7 +346,9 @@ findings:
   - rule: topic-predicate-distance
     line: 443
     sha256: 427b7cb1eb3ee8a1b8e28dbc76ad638c10c02a999678e8c6e29f8efb4fddda8c
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in a reason clause; new subjects take the rest; form cannot tell whether a topic runs on past a reason clause
   - rule: max-ten
     line: 457
     sha256: 8d4a1652c3756b9c7a0852aedeb533d73dc7994a0c39fad56e707fc844ed8369
@@ -324,7 +356,9 @@ findings:
   - rule: topic-predicate-distance
     line: 467
     sha256: 7381b7913a3a3fb08a77836759cd5981156f65b5c77cc3f3411672b312f5947b
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; new subjects take the rest; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 469
     sha256: e91c9026b94eccd6006b1e5d0146d2a9f9f18f7d83094dba786c8d16e187d3da
@@ -344,7 +378,8 @@ findings:
   - rule: topic-predicate-distance
     line: 469
     sha256: e91c9026b94eccd6006b1e5d0146d2a9f9f18f7d83094dba786c8d16e187d3da
-    verdict: unjudged
+    verdict: correct
+    note: the topic waits past the limit for a predicate, through asides and changes of construction
   - rule: clause-chain
     line: 471
     sha256: b24aa2e485b994dc991336e395bae16e9b06a4c61678f70dc6e51356f65c94b2
@@ -356,7 +391,9 @@ findings:
   - rule: topic-predicate-distance
     line: 471
     sha256: b24aa2e485b994dc991336e395bae16e9b06a4c61678f70dc6e51356f65c94b2
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate at once; the rest has topics of its own; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 473
     sha256: 40df0b82fe8f6cee872ce377c9228936f4081ea015ece500789c2f62e056d857
@@ -368,7 +405,8 @@ findings:
   - rule: topic-predicate-distance
     line: 473
     sha256: 40df0b82fe8f6cee872ce377c9228936f4081ea015ece500789c2f62e056d857
-    verdict: unjudged
+    verdict: correct
+    note: the topic waits past the limit for a predicate, through asides and changes of construction
   - rule: orthographic-variant
     line: 475
     sha256: 219abdcafe674318c8e2bb0610b52de0f7154be89853163620554ec2e2d29253
@@ -398,7 +436,9 @@ findings:
   - rule: topic-predicate-distance
     line: 487
     sha256: 856e6bbf2dc02eb45c9640854bc6eca558726bc15dc335b1cbdf9770dffeecf3
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic is answered at once by a noun; the rest is about other things; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: teki-overuse
     line: 499
     sha256: 6fe4589e3cc7411300b6446a856705f7c783ac71124b4860a521c53b724a5741
@@ -426,7 +466,9 @@ findings:
   - rule: topic-predicate-distance
     line: 535
     sha256: 0793aaaa9f4dc9998ac0e0ca395ae7bec2417da16928fdf3b5b13c06d524fae1
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; a new topic takes the rest; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: orthographic-variant
     line: 537
     sha256: 6dc47f4dfe5ff2f4956e292c472ebf9e91badfb365aa6ba10920d514b3caebea
@@ -434,7 +476,8 @@ findings:
   - rule: topic-predicate-distance
     line: 537
     sha256: d26131a9ec2c523fac2a147af551282e7281edbfbe9481360593542faebb1797
-    verdict: unjudged
+    verdict: correct
+    note: the topic waits past the limit for a predicate, through asides and changes of construction
   - rule: adversative-ga-repeat
     line: 539
     sha256: 9bb2ab4eeb949afdb94a6f13302462b524e95f35e9ea8cbd2251677246dc355b
@@ -454,7 +497,8 @@ findings:
   - rule: topic-predicate-distance
     line: 539
     sha256: f32a741083610be20c5d18463d180c9cca5305faa4429b0d492ab7807ad06329
-    verdict: unjudged
+    verdict: correct
+    note: the topic waits past the limit for a predicate, through asides and changes of construction
   - rule: max-ten
     line: 553
     sha256: f161d9273d13914a76109a7af4d2ec0bb61d792c1eba7544a292aec15a8d71bc
@@ -466,7 +510,9 @@ findings:
   - rule: topic-predicate-distance
     line: 555
     sha256: aae4f0a56d165022db0d846e3c2998cd8d4c57d3c70252b6e0def8e5731e66ee
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; the rest is about other people; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: max-ten
     line: 557
     sha256: e07c9ea198d6eed4939e24590ff8508ab2f8a285606c7063e7d9d650d72a2343
@@ -474,7 +520,9 @@ findings:
   - rule: topic-predicate-distance
     line: 557
     sha256: e07c9ea198d6eed4939e24590ff8508ab2f8a285606c7063e7d9d650d72a2343
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic is answered at once by a noun; the rest is about other things; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: demonstrative-opener-run
     line: 567
     sha256: c6958a8e72f643d28a8a49e1d4a79c7ed09c1c644200a1633f0d6273b2f032f3
@@ -506,7 +554,8 @@ findings:
   - rule: topic-predicate-distance
     line: 595
     sha256: db9dd27c78de60f43c0026ff6066308d8e81ed24e792ceaadaee5b49bebf7eb0
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic is inside a question made a noun's content, which ends at once; the rest is the speaker's request
   - rule: max-ten
     line: 603
     sha256: c52581f71a0b3e5a98e0d957173fb95a9af243bf5ebed3438615e4bb3cde8f80
@@ -532,7 +581,8 @@ findings:
   - rule: topic-predicate-distance
     line: 611
     sha256: 25f095c09336e3d1cec8c2c925ed50161cd9fe292f831f5ab1b4b3505e8e1183
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: clause-chain
     line: 613
     sha256: fc24707f96b9ef183a1d26c68fc28c63fea21a196d78d7fafea81ec7b68e08cc
@@ -546,7 +596,9 @@ findings:
   - rule: topic-predicate-distance
     line: 627
     sha256: 06b78ee4d8461fa5f8af3df4e5f355456f110b5f9f6c003681a808d7206e82dc
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic is said within a reported clause that ends at once; the rest is what the speaker thinks; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 633
     sha256: e1a56621a7416c635828d4abd997d7c37ef41886e5982693d102c1eec4faadd0
@@ -558,7 +610,8 @@ findings:
   - rule: topic-predicate-distance
     line: 637
     sha256: d9f9f223bfee898787a68dde9dda566aa62f70fa95aee841a7864ccbab2c717e
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: clause-chain
     line: 643
     sha256: a1b29991bb43121de3ed740a6645d7c086b321a6fbd40add89f0c25a438eb087
@@ -570,7 +623,8 @@ findings:
   - rule: topic-predicate-distance
     line: 643
     sha256: a1b29991bb43121de3ed740a6645d7c086b321a6fbd40add89f0c25a438eb087
-    verdict: unjudged
+    verdict: false-positive
+    note: は on a word that stands as an adverb is not a topic waiting for a predicate
   - rule: orthographic-variant
     line: 645
     sha256: 160233dbebfae434b155a9c88fa8e4c13177860eef049223b3c498ddd4831fa5
@@ -586,7 +640,9 @@ findings:
   - rule: topic-predicate-distance
     line: 651
     sha256: 0f1bc4d28e406834b106f211a619ddc15b3f5e9d63ba09bb768799167cbc7365
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in a reason clause; the rest is about other things; form cannot tell whether a topic runs on past a reason clause
   - rule: clause-chain
     line: 655
     sha256: 5987a0d991491453be794eb0449f0f438a78c86f2e480aab5dc1c4c110521310
@@ -598,7 +654,9 @@ findings:
   - rule: topic-predicate-distance
     line: 655
     sha256: 5987a0d991491453be794eb0449f0f438a78c86f2e480aab5dc1c4c110521310
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; new subjects and the speaker's request take the rest; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 661
     sha256: 1717fa841b52c02c2fb239dd447071cc8578745599fb55f2cf9bc099ce29a4db
@@ -640,7 +698,8 @@ findings:
   - rule: topic-predicate-distance
     line: 709
     sha256: 6953f32c8b82d88f2a5925279ba0f07f82b35680ae24580ee31f63f8c474ad49
-    verdict: unjudged
+    verdict: correct
+    note: the topic waits past the limit for a predicate, through asides and changes of construction
   - rule: clause-chain
     line: 715
     sha256: 1644dbab20433ac89eef039cc675048d0940c7ec5b340aff109cdcf78067137a
@@ -652,7 +711,9 @@ findings:
   - rule: topic-predicate-distance
     line: 715
     sha256: 1644dbab20433ac89eef039cc675048d0940c7ec5b340aff109cdcf78067137a
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; new subjects take the rest; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: clause-chain
     line: 717
     sha256: 97d18c85c28bb1425645e2e28353f2854799aa9247aeeef22f8bbfab8e1b4003

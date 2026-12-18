@@ -4,7 +4,8 @@ findings:
   - rule: undefined-acronym
     line: 96
     sha256: 827665ec5e8d3750dc491ef02b8d1c0d208fcad241996c485911d50297d3698e
-    verdict: unjudged
+    verdict: false-positive
+    note: a row of the document's own list of abbreviations spells it out
   - rule: undefined-acronym
     line: 97
     sha256: b21b90cc5f00ccc3d1913fed6e0a32ac3f8c34166e4075094bbfd0300e5b7b28
@@ -17,7 +18,8 @@ findings:
   - rule: undefined-acronym
     line: 135
     sha256: c186fcb93150391fcfdc8a24798a20ee4ed3de3f6de78fcbeadebaf6321debb6
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 164
     sha256: 87ff7c5e33c985481528b7a8079ff83d5427dbf07542052e472c1cbb0667aa1a
@@ -33,11 +35,13 @@ findings:
   - rule: undefined-acronym
     line: 292
     sha256: dee585a56dd16918919d18b60e078b506013bc74d26a03e828c1bc3c33ba0a1a
-    verdict: unjudged
+    verdict: false-positive
+    note: a row of the document's own list of abbreviations spells it out
   - rule: undefined-acronym
     line: 308
     sha256: a7195e263fa05123c28ab5897b8d1079bb3150185d101421535d4c5bb9eaf667
-    verdict: unjudged
+    verdict: false-positive
+    note: a row of the document's own list of abbreviations spells it out
   - rule: undefined-acronym
     line: 326
     sha256: e9cd3cb6053c6d0739e6380db3598d38073ce6a0b93136122aae0e21e937f211
@@ -71,7 +75,8 @@ findings:
   - rule: undefined-acronym
     line: 860
     sha256: 5fcdea94c54239ac850a25e63fff8aa52cdacdad7e67add08b7f8f4738fdcc5f
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 867
     sha256: 252541c76ca7aef3a655db2d3fb753867f2c6144f9deba4ecebf2c1703a940cc
@@ -204,7 +209,8 @@ findings:
   - rule: undefined-acronym
     line: 2145
     sha256: b0952f9b6e392eee124789883e5d76b14515acdd695efffbd0a14cb7207bd6f7
-    verdict: unjudged
+    verdict: false-positive
+    note: the afternoon mark after a time with fractions of a second
   - rule: max-sentence-length
     line: 2359
     sha256: 3b476c39032550e6ffa7576da34519cd677be1afd3b81bc2d938dea967a9ee38

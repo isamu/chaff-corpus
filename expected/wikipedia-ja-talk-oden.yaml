@@ -34,7 +34,8 @@ findings:
   - rule: no-doubled-joshi
     line: 31
     sha256: c66fa4ae74c70469a53065b330f97d2d04847b6cb3d1e81f401675088d15eb98
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: date-without-year
     line: 32
     sha256: 2f3611fb952fd5fb4c934bc29094b38eaf5f8f47d0df6d64dfe5f7fd386b2ca9
@@ -68,7 +69,8 @@ findings:
   - rule: topic-predicate-distance
     line: 38
     sha256: 1eb4a2a782c194c417904a4e9249e847f813bc17386ee46645800de36d76be21
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-paragraph-length
     line: 40
     sha256: a495dc90deefd62e9164ba2a283350b01a1a9b9143b64505e1283d676e78dab1
@@ -80,11 +82,13 @@ findings:
   - rule: no-doubled-joshi
     line: 44
     sha256: 3354593f21a2ad57248f01af0f9b6b32a1b0fb721696f1f2f03e82a9935d0038
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: topic-predicate-distance
     line: 46
     sha256: d96e61a49cb821710cd0411e8b1dfaaf317bf874b370d8b07283220b2239edee
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: orthographic-variant
     line: 48
     sha256: 42a453f8e1edf82df3249885890d0d0635a84be82237d7a1f14da62e489a9353
@@ -104,7 +108,9 @@ findings:
   - rule: no-doubled-joshi
     line: 51
     sha256: fd0339c25112da9aeb444812ba88463587db768863d6d5c8fc39f92db2d21b15
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: の間の after 〜と〜 says the relation of two things, and the phrase reads naturally; a の間の is judged correct elsewhere, so only reading decides it
   - rule: orthographic-variant
     line: 51
     sha256: 17bccbcc2dac69d452abc20796340e6f8c16857621e1e8dd685cbff93a64578f

@@ -76,7 +76,9 @@ findings:
   - rule: no-doubled-joshi
     line: 65
     sha256: 1eedcb71d8a3c914b2f1b16645da0a931eb61c1a4f06c2424b03e4156970c97c
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: one の marks the subject of a short clause before the chain, which holds two; the same shape is judged correct elsewhere, so only reading decides it
   - rule: repeated-sentence-ending
     line: 65
     sha256: a7b789a1bc7481ca0af7555cff386924ad1cc3f2a9b8e85c4179608f581cbbe9
@@ -84,7 +86,8 @@ findings:
   - rule: topic-predicate-distance
     line: 65
     sha256: 7c11e1720fbb98a385d2e94fff1bb3ecf4349320b87924347a2ca38f6e0c3d3f
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-paragraph-length
     line: 69
     sha256: 55d13cc7292679009b6888945108f582348141cc33693c2a63a3631bd1ba427a

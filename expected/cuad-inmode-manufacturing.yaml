@@ -256,7 +256,8 @@ findings:
     line: 131
     text: AC Filter Card Assy
     message: '"AC" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: AC is never tied to its full name in the document
   - rule: undefined-acronym
     line: 131
     text: DLP Controller Card Assy Distribution Ca
@@ -267,17 +268,20 @@ findings:
     line: 131
     text: HP Fractora Firm Harness Harness for Der
     message: '"HP" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: HP is never tied to its full name in the document
   - rule: undefined-acronym
     line: 131
     text: IPL Card Reworked FootSwitch Preliminary
     message: '"IPL" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IPL is never tied to its full name in the document
   - rule: undefined-acronym
     line: 131
     text: LCD Adaptor Card AC Filter Card Assy
     message: '"LCD" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: LCD is never tied to its full name in the document
   - rule: undefined-acronym
     line: 131
     text: PCB Card A InMode RF HPS Set InMode Lase
@@ -288,12 +292,14 @@ findings:
     line: 131
     text: PS Shelf Assy Pump Assy Heat Exchanger A
     message: '"PS" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: PS is never tied to its full name in the document
   - rule: undefined-acronym
     line: 131
     text: RF Connector Assy Touch Screen Assy Touc
     message: '"RF" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: RF is never tied to its full name in the document
   - rule: undefined-acronym
     line: 139
     text: PRO InMode System 2 Color 2 Triton Fract
@@ -304,12 +310,14 @@ findings:
     line: 139
     text: PSU Card Assy. Gear Pump Assy. Heat Exch
     message: '"PSU" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: PSU is never tied to its full name in the document
   - rule: undefined-acronym
     line: 139
     text: RFAL Grey Platform BodyTite II Controlle
     message: '"RFAL" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: RFAL is never tied to its full name in the document
   - rule: undefined-acronym
     line: 147
     text: FX Programmer Tite FX TESTER Hi-POT CLIP
@@ -320,17 +328,22 @@ findings:
     line: 147
     text: LOGO Placement Jig Side Label Placement
     message: '"LOGO" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: an ordinary word in capitals in a list of parts, not an acronym
   - rule: undefined-acronym
     line: 147
     text: MAG tos5052(Hi-POT) Load RF Load Burn-in
     message: '"MAG" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: MAG is never tied to its full name in the document
   - rule: undefined-acronym
     line: 147
     text: POT) Load RF Load Burn-in Test Barcode r
     message: '"POT" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a shortened word in capitals in the name of a tester, not an acronym
   - rule: undefined-acronym
     line: 147
     text: TEK P5000100(PROB_) PP016 ADAPTOR Cable
@@ -341,7 +354,9 @@ findings:
     line: 147
     text: TORC-GEDORE In Mode TESTER Laboratory DC
     message: '"TORC-GEDORE" is used without an expansion (36 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a maker's name in capitals, not an acronym
   - rule: unknown-word
     line: 147
     text: clening FRACTORA TIPS Thermistor tester(
