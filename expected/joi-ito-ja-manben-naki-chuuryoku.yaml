@@ -1,0 +1,69 @@
+id: joi-ito-ja-manben-naki-chuuryoku
+chaff: 1.5.2
+findings:
+  - rule: max-ten
+    line: 5
+    text: 従来のように、リソースや情報をストックしたり、すべてを制御し計画したり、通達や命
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: correct
+  - rule: clause-chain
+    line: 7
+    text: この本に書かれている素晴らしい考えの一つに、目指したい行き先の大まかな方向は設定
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: correct
+  - rule: max-ten
+    line: 7
+    text: この本に書かれている素晴らしい考えの一つに、目指したい行き先の大まかな方向は設定
+    message: 一文に読点が 7 個あります（6 個まで）
+    verdict: correct
+  - rule: topic-predicate-distance
+    line: 7
+    text: この本に書かれている素晴らしい考えの一つに、目指したい行き先の大まかな方向は設定
+    message: 「は」で出した主題から述語まで 129 字あります（80 字まで）
+    verdict: false-positive
+    note: "the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause"
+  - rule: topic-predicate-distance
+    line: 11
+    text: 僕が経験した珠玉のミーティングの多くはセレンディピティ的であり、マーク・グラノヴ
+    message: 「は」で出した主題から述語まで 93 字あります（80 字まで）
+    verdict: false-positive
+    note: "the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause"
+  - rule: unqualified-superlative
+    line: 11
+    text: 僕が経験した珠玉のミーティングの多くはセレンディピティ的であり、マーク・グラノヴ
+    message: 「最も」に比べる相手がありません（そういう言い方が 2 箇所）
+    verdict: correct
+  - rule: clause-chain
+    line: 13
+    text: つまり、僕の人生は完全に混沌としていてまとまりが無いように見えるかもしれないけれ
+    message: 一文に節が 7 つつながっています（5 つまで）
+    verdict: correct
+  - rule: clause-chain
+    line: 13
+    text: 移動が多いので疲れるし、安定性を欠いているために若干の混乱を伴うものの、僕は愛情
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: correct
+  - rule: orthographic-variant
+    line: 13
+    text: なく、「よし！　今とてもいいことをしたぞ！」という実感を味わうことができている。
+    message: 「ない」と書いています（この文書はふつう「無い」と書く語です。3 箇所のうち 1 箇所が違う）
+    verdict: false-positive
+    note: "ことなく is a set adverbial ending, written in kana; the document's 無い is the adjective (効果の無い)"
+  - rule: topic-predicate-distance
+    line: 13
+    text: つまり、僕の人生は完全に混沌としていてまとまりが無いように見えるかもしれないけれ
+    message: 「は」で出した主題から述語まで 135 字あります（80 字まで）
+    verdict: false-positive
+    note: "the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause"
+  - rule: unqualified-superlative
+    line: 13
+    text: 移動が多いので疲れるし、安定性を欠いているために若干の混乱を伴うものの、僕は愛情
+    message: 「最も」に比べる相手がありません（そういう言い方が 2 箇所）
+    verdict: false-positive
+    note: "これまでの人生で gives the range the superlative is taken over"
+  - rule: topic-predicate-distance
+    line: 15
+    text: 僕の夢は今でも仏陀的な意味で精神の平穏と幸福を得ることだけど、そこに到達する経路
+    message: 「は」で出した主題から述語まで 118 字あります（80 字まで）
+    verdict: false-positive
+    note: "the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause"

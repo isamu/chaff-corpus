@@ -1,0 +1,33 @@
+id: pavlina-is-passive-income-fair
+chaff: 1.5.2
+findings:
+  - rule: adverb-overuse
+    line: 7
+    text: socially conditioned to choose this stra
+    message: 18 -ly adverbs per 1000 words (limit 15)
+    verdict: correct
+  - rule: over-general-claim
+    line: 7
+    text: Most people choose active income. Why? I
+    message: '"most people" and other sweeping claims: 4.2 per 1000 words (limit 3)'
+    verdict: correct
+  - rule: over-general-claim
+    line: 7
+    text: Schooling, parents, and peers help train
+    message: '"most people" and other sweeping claims: 4.2 per 1000 words (limit 3)'
+    verdict: correct
+  - rule: max-sentence-length
+    line: 19
+    text: If you license your book to a book publi
+    message: This sentence runs 49 words (limit 45)
+    verdict: correct
+  - rule: over-general-claim
+    line: 23
+    text: I don’t personally want a regular job, b
+    message: '"many people" and other sweeping claims: 4.2 per 1000 words (limit 3)'
+    verdict: correct
+  - rule: double-negative
+    line: 27
+    text: It’s not uncommon for active income earn
+    message: '"not uncommon" is a double negative'
+    verdict: correct

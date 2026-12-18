@@ -1,0 +1,20 @@
+id: pavlina-comfort-or-growth
+chaff: 1.5.2
+findings:
+  - rule: adverb-overuse
+    line: 9
+    text: reasonably satisfying and cutting it out
+    message: 16 -ly adverbs per 1000 words (limit 15)
+    verdict: correct
+  - rule: comparative-without-baseline
+    line: 21
+    text: more difficult. The longer you stay stil
+    message: '"more difficult" does not say what it is compared with'
+    verdict: false-positive
+    needs: reading
+    note: "compared with changing earlier, which the paragraph (the longer you stay still) says"
+  - rule: max-paragraph-length
+    line: 21
+    text: When you stay relatively still for long
+    message: This paragraph runs 8 sentences (limit 5)
+    verdict: correct

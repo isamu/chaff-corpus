@@ -1,0 +1,24 @@
+id: cogdog-the-past-and-the-past
+chaff: 1.5.2
+findings:
+  - rule: heading-level-skip
+    line: 3
+    text: "### Inside the Photo"
+    message: Heading "Inside the Photo" goes from level 1 to level 3 (expected 2)
+    verdict: correct
+  - rule: doubled-word
+    line: 13
+    text: a short life span, and here it is lying
+    message: '"its a" doubles a word; one of the two is left over'
+    verdict: false-positive
+    note: "its is a slip for it's, not a doubled determiner; homophone-slip reports the same words for what they are"
+  - rule: homophone-slip
+    line: 13
+    text: This flower maybe have lasted 2 weeks, m
+    message: '"its a" has one homophone typed for another'
+    verdict: correct
+  - rule: max-sentence-length
+    line: 19
+    text: It is slightly off center, maybe not a t
+    message: This sentence runs 55 words (limit 45)
+    verdict: correct

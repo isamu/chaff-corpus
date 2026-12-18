@@ -1,0 +1,24 @@
+id: zenhabits-creating-the-new-normal
+chaff: 1.5.2
+findings:
+  - rule: heading-level-skip
+    line: 3
+    text: "###### By Leo Babauta"
+    message: Heading "By Leo Babauta" goes from level 1 to level 6 (expected 2)
+    verdict: correct
+  - rule: adverb-overuse
+    line: 5
+    text: simply a process of changing what’s norm
+    message: 23 -ly adverbs per 1000 words (limit 15)
+    verdict: correct
+  - rule: unknown-word
+    line: 7
+    text: "gajillion times over the last 7-8 years:"
+    message: '"gajillion" is not in the dictionary; did you mean "gazillion"?'
+    verdict: false-positive
+    note: "an informal number word written on purpose, not a misspelling"
+  - rule: max-paragraph-length
+    line: 41
+    text: "Let’s take an example: I used to drink c"
+    message: This paragraph runs 6 sentences (limit 5)
+    verdict: correct

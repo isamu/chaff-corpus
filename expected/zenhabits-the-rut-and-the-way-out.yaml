@@ -1,0 +1,39 @@
+id: zenhabits-the-rut-and-the-way-out
+chaff: 1.5.2
+findings:
+  - rule: heading-level-skip
+    line: 3
+    text: "###### Post written by Leo Babauta."
+    message: Heading "Post written by Leo Babauta." goes from level 1 to level 6 (expected 2)
+    verdict: correct
+  - rule: padded-intro
+    line: 9
+    text: Any of these sound familiar?
+    message: '"sound familiar" is an opening that fits any article'
+    verdict: correct
+  - rule: max-paragraph-length
+    line: 23
+    text: What if you took on a challenge? What if
+    message: This paragraph runs 17 sentences (limit 5)
+    verdict: correct
+  - rule: repeated-sentence-head
+    line: 23
+    text: What if you could change someone else’s
+    message: 6 sentences in a row open with "What if you" (limit 3)
+    verdict: false-positive
+    needs: reading
+    note: "a deliberate run of What if questions, the paragraph's whole point"
+  - rule: repeated-sentence-head
+    line: 23
+    text: What if you took on a challenge? What if
+    message: 10 sentences in a row open with "What if you" (limit 3)
+    verdict: false-positive
+    needs: reading
+    note: "a deliberate run of What if questions, the paragraph's whole point"
+  - rule: comparative-without-baseline
+    line: 27
+    text: better. Once your foot touches ground, y
+    message: '"better" does not say what it is compared with'
+    verdict: false-positive
+    needs: reading
+    note: "compared with being in the rut, which the essay is about"

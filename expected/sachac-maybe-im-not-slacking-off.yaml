@@ -1,0 +1,20 @@
+id: sachac-maybe-im-not-slacking-off
+chaff: 1.5.2
+findings:
+  - rule: no-em-dash
+    line: 11
+    text: – this works out to 8.3-8.8 hours a day.
+    message: 18 dashes per 1000 words (limit 8)
+    verdict: correct
+  - rule: comparative-without-baseline
+    line: 33
+    text: more selective?
+    message: '"more selective" does not say what it is compared with'
+    verdict: false-positive
+    needs: reading
+    note: "compared with earlier years, whose share is given on the same line"
+  - rule: max-paragraph-length
+    line: 37
+    text: I'll continue to focus on gardening for
+    message: This paragraph runs 7 sentences (limit 5)
+    verdict: correct
