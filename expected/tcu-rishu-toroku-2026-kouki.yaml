@@ -62,7 +62,7 @@ findings:
   - rule: max-kanji-continuous
     line: 88
     sha256: 04046926bf4ca5c50b66c0a8240771989f20c3ad2a0ed54ef688c4190af8b788
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 88
     sha256: 68f78cb5fd218fca715c920f30d0dd0bd59ec0c572b39869fa2d8b8452abc692
@@ -78,7 +78,7 @@ findings:
   - rule: heading-level-skip
     line: 108
     sha256: 397b7449cf84c51d3a6d7d38934ec3f1cc9f6b42b0f7962ec962a583cd624467
-    verdict: unjudged
+    verdict: correct
   - rule: bracket-width-consistency
     line: 154
     sha256: 701e8fc08364025eac696a7d79c60bc0f4b40d8bd278a941dd3d1427a40b203d
@@ -98,7 +98,8 @@ findings:
   - rule: max-kanji-continuous
     line: 194
     sha256: b9d09d2f0ade9317805f8f1d307738d571813703a1bf95b31d824e7670ec5ee0
-    verdict: unjudged
+    verdict: false-positive
+    note: a graduate programme's name
   - rule: heading-echo
     line: 204
     sha256: de81b643e90f9c8fcb37c63ea285fd0653faa479ca75ee78f9ab491ed3a53db3

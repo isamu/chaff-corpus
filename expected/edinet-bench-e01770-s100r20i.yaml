@@ -25,7 +25,8 @@ findings:
     line: 13
     text: ５　安徽三聯京三智能科技有限公司は2022年12月13日に清算を結了いたしました
     message: 「安徽三聯京三智能科技有限公司」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a company's registered name
   - rule: max-sentence-length
     line: 13
     text: ４ 【関係会社の状況】　名称住所資本金(百万円)主要な事業の内容議決権の所有(被
@@ -65,22 +66,30 @@ findings:
     line: 17
     text: （２）提出会社の状況2023年３月31日現在従業員数(名)平均年齢平均勤続年数平
     message: 「平均年齢平均勤続年数平均年間給与」は漢字が 16 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-kanji-continuous
     line: 17
     text: （４）管理職に占める女性労働者の割合、男性労働者の割合、男性労働者の育児休業取得
     message: 「現在当事業年度補足説明管理職」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-kanji-continuous
     line: 17
     text: ② 連結子会社2023年３月31日現在 当事業年度補足説明名称管理職に占める女性
     message: 「当事業年度補足説明名称管理職」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-kanji-continuous
     line: 17
     text: ③ 提出会社および国内連結子会社の合計2023年３月31日現在当事業年度補足説明
     message: 「現在当事業年度補足説明管理職」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-paragraph-length
     line: 17
     text: ５ 【従業員の状況】（１）連結会社の状況2023年３月31日現在セグメントの名称
@@ -264,7 +273,7 @@ findings:
     line: 25
     text: )のフレームワークをもとに、様々なリスクと機会の把握に努めると共に、「脱炭素社会
     message: 「（」を「)」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: undefined-acronym
     line: 25
     text: TCFD：Task Force on Climate-relatedFinanc
@@ -274,7 +283,7 @@ findings:
     line: 33
     text: その主なものは経常的な更新、現在の経済環境に対応する省力化・合理化投資および本社
     message: 「本社工場生産拠点再構築」は漢字が 11 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: bracket-width-consistency
     line: 37
     text: "[外書]は、臨時従業員数であります。"
@@ -309,7 +318,9 @@ findings:
     line: 41
     text: ３ 【設備の新設、除却等の計画】（１）重要な設備の新設等 会社名セグメントの名称
     message: 「予定総額既支払額着手完了株式会社京三製作所信号」は漢字が 23 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 41
     text: ３ 【設備の新設、除却等の計画】（１）重要な設備の新設等 会社名セグメントの名称
@@ -319,7 +330,8 @@ findings:
     line: 49
     text: ② 【発行済株式】 種類事業年度末現在発行数(株)(2023年３月31日)提出日
     message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: orthographic-variant
     line: 49
     text: または登録認可金融商品取引業協会名内容普通株式62,844,25162,844,
@@ -329,7 +341,8 @@ findings:
     line: 53
     text: （４）【発行済株式総数、資本金等の推移】 年月日発行済株式総数増減数(株)発行済
     message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 57
     text: ① 【発行済株式】   2023年３月31日現在区分株式数(株)議決権の数(個)
@@ -339,7 +352,9 @@ findings:
     line: 61
     text: ② 【自己株式等】    2023年３月31日現在所有者の氏名又は名称所有者の住
     message: 「株式会社京三製作所横浜市鶴見区平安町二丁目」は漢字が 21 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 73
     text: （４）【取得自己株式の処理状況及び保有状況】 区分当事業年度当期間株式数(株)処
@@ -379,7 +394,9 @@ findings:
     line: 109
     text: ③【連結株主資本等変動計算書】  前連結会計年度(自 2021年４月１日　至 2
     message: 「株主資本資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 32 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 113
     text: ④【連結キャッシュ・フロー計算書】           (単位：百万円)
@@ -396,17 +413,22 @@ findings:
     line: 117
     text: (ハ)受注損失引当金受注契約に係る損失に備えるため、当連結会計年度末において将来
     message: 「受注損失引当金受注契約」は漢字が 11 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a heading glued to the text under it by the conversion; the writer did not write this run
   - rule: max-kanji-continuous
     line: 117
     text: ２　持分法の適用に関する事項持分法適用関連会社数は2社であります。非連結子会社の
     message: 「事項持分法適用関連会社数」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a heading glued to the text under it by the conversion; the writer did not write this run
   - rule: max-kanji-continuous
     line: 117
     text: 持分法適用会社である安徽三聯京三智能科技有限公司は、2021年10月27日開催の
     message: 「安徽三聯京三智能科技有限公司」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a company's registered name
   - rule: max-paragraph-length
     line: 117
     text: (連結財務諸表作成のための基本となる重要な事項)１　連結の範囲に関する事項連結子

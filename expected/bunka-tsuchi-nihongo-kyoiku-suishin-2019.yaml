@@ -5,7 +5,7 @@ findings:
     line: 29
     text: 文部科学省関係各独立行政法人の長
     message: 「文部科学省関係各独立行政法人」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: agentless-passive
     line: 38
     text: れました。
@@ -116,7 +116,7 @@ findings:
     line: 83
     text: "[1]国及び地方公共団体は，国内における日本語教育が適切に行われるよう，関係省庁"
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 83
     text: "[1]国及び地方公共団体は，国内における日本語教育が適切に行われるよう，関係省庁"
@@ -484,7 +484,8 @@ findings:
     line: 196
     text: "[2]関係行政機関は，日本語教育に関し専門的知識を有する者，日本語教育に従事する"
     message: 「日本語教育推進関係者会議」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the name the notice gives to a meeting body
   - rule: max-sentence-length
     line: 196
     text: "[2]関係行政機関は，日本語教育に関し専門的知識を有する者，日本語教育に従事する"

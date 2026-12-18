@@ -45,7 +45,7 @@ findings:
     line: 9
     text: ［自動車関連製品］（日本、北米、アジア）　自動車エンジン用弁ばね、ＡＴ部品、自動
     message: 「自動車用安全装置機能部品」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 9
     text: ［自動車関連製品］（日本、北米、アジア）　自動車エンジン用弁ばね、ＡＴ部品、自動
@@ -100,7 +100,9 @@ findings:
     line: 17
     text: 組合の名称　　　サンコール労働組合　　　組合員数 515名組織の状況　　　単一組
     message: 「提出会社当事業年度補足説明管理職」は漢字が 16 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 17
     text: ２.「育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律」（平成
@@ -379,7 +381,7 @@ findings:
     line: 29
     text: 自動車の電動化が加速し、電子化製品の需要増加と素材転換が進む中、当社は得意とする
     message: 「電子情報通信部品製造技術」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 29
     text: (3) 通信関連◎光通信用コネクター　発展する情報通信分野における送受信情報トラ
@@ -539,7 +541,9 @@ findings:
     line: 41
     text: (1) 重要な設備の新設会社名所在地セグメントの名称製品区分の名称設備の内容投資
     message: 「内容投資予定額資金調達方法着手年月完了予定年月完成後」は漢字が 26 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-sentence-length
     line: 41
     text: (1) 重要な設備の新設会社名所在地セグメントの名称製品区分の名称設備の内容投資
@@ -559,12 +563,14 @@ findings:
     line: 49
     text: ②【発行済株式】種類事業年度末現在発行数（株）（2023年３月31日）提出日現在
     message: 「登録認可金融商品取引業協会名内容普通株式」は漢字が 20 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: max-kanji-continuous
     line: 53
     text: （4）【発行済株式総数、資本金等の推移】年月日発行済株式総数増減数（株）発行済株
     message: 「年月日発行済株式総数増減数」は漢字が 13 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: bracket-width-consistency
     line: 57
     text: (株)議決権の数（個）内容無議決権株式 －－－議決権制限株式（自己株式等） －－
@@ -599,7 +605,9 @@ findings:
     line: 61
     text: ②【自己株式等】    2023年３月31日現在所有者の氏名又は名称所有者の住所
     message: 「株式会社京都市右京区梅津西浦町」は漢字が 15 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: fullwidth-alnum-consistency
     line: 69
     text: １０（注）　当期間における取得自己株式には、2023年６月１日からこの有価証券報
@@ -711,7 +719,9 @@ findings:
     line: 113
     text: ③【連結株主資本等変動計算書】前連結会計年度（自　2021年４月１日　至　202
     message: 「資本金資本剰余金利益剰余金自己株式株主資本合計当期首残高」は漢字が 28 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: flattened table cells joined into one kanji run; the conversion lost the cell boundaries, so the writer did not write this run
   - rule: bracket-width-consistency
     line: 117
     text: (自　2021年４月１日　至　2022年３月31日)当連結会計年度(自　2022

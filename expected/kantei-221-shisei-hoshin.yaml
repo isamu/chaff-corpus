@@ -37,7 +37,7 @@ findings:
     line: 79
     text: 再生可能エネルギーについては、同盟国・同志国と連携しつつ、ペロブスカイト太陽電池
     message: 「次世代型地熱発電設備」は漢字が 10 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 80
     text: 特に、太陽光発電については、設置に当たっての安全性確認規制や環境アセスメントの強
@@ -88,7 +88,8 @@ findings:
     line: 155
     text: データ基盤や重要物資のサプライチェーン強靱化といった経済基盤の強化、官民一体での
     message: 「政府安全保障能力強化支援」は漢字が 12 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a programme name the text gives an abbreviation for
   - rule: max-sentence-length
     line: 155
     text: データ基盤や重要物資のサプライチェーン強靱化といった経済基盤の強化、官民一体での

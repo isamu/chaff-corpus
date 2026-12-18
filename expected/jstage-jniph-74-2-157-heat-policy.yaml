@@ -56,11 +56,12 @@ findings:
   - rule: unbalanced-bracket
     line: 67
     sha256: fe0a4845bc6181a3c70135258721814013f694e57e957970e76f0f96e9c88ef4
-    verdict: unjudged
+    verdict: correct
   - rule: max-kanji-continuous
     line: 85
     sha256: 68908157715f25fd03c69ec6f1b69ea9e14071689405d174c872504766b283df
-    verdict: unjudged
+    verdict: false-positive
+    note: a title in an entry of the reference list, copied from the source
   - rule: name-variant
     line: 111
     sha256: a0999341f15d66e430338dc0d2ca036bdde73ab2b148567c7055003c6499c977
@@ -72,8 +73,9 @@ findings:
   - rule: max-kanji-continuous
     line: 171
     sha256: 9a0e68682bc810be44b4347c9e5fd98658d8e0b8eed2922e640ec5536f9ac283
-    verdict: unjudged
+    verdict: false-positive
+    note: a title in an entry of the reference list, copied from the source
   - rule: unbalanced-bracket
     line: 173
     sha256: d86fc53e11eccd3ab133b580c7bf57fb0daf9657006346ccc8fb672b81878c8f
-    verdict: unjudged
+    verdict: correct

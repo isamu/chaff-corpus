@@ -20,7 +20,8 @@ findings:
   - rule: unbalanced-bracket
     line: 14
     sha256: e2cc7f810392cbdc9661e2f5235a348c4a921dec5b2ae70b8b0b5da6e5f5722e
-    verdict: unjudged
+    verdict: false-positive
+    note: an emoticon written without its closing bracket; it opens nothing
   - rule: exclamation-width-consistency
     line: 17
     sha256: 05b165dc6382dd73db36f0f13c168355ec05e7470fa81b99fd4363e8bd69c425
@@ -92,7 +93,7 @@ findings:
   - rule: bracket-nesting
     line: 51
     sha256: e25eaba90e65cd21339afd5f53ba0b0f76ee64c5e3d5ddad27ad08ad0f8692b2
-    verdict: unjudged
+    verdict: correct
   - rule: clause-chain
     line: 51
     sha256: fb13c22de4990b75dbea8e7ae9e7e0d375f139c9c9c7b2a4cd6c1b4cf7bc6c33

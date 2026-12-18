@@ -40,7 +40,7 @@ findings:
     line: 155
     text: 一方、「努めなければならない」、「望ましい」等と記述している事項については、これ
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 159
     text: なお、認定個人情報保護団体（※３）が個人情報保護指針を作成又は変更し、また、事業
@@ -70,7 +70,7 @@ findings:
     line: 202
     text: 委員会は、行政機関等の事務及び事業の適正かつ円滑な運営を図り、並びに個人情報の適
     message: 括弧が 4 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 202
     text: 委員会は、行政機関等の事務及び事業の適正かつ円滑な運営を図り、並びに個人情報の適
@@ -86,12 +86,12 @@ findings:
     line: 216
     text: （1）当該情報に含まれる氏名、生年月日その他の記述等（文書、図画若しくは電磁的記
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: bracket-nesting
     line: 219
     text: 「個人情報」（※1）とは、生存する「個人に関する情報」（※2）（※3）であって、
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 233
     text: （※1）法は、「個人情報」、「要配慮個人情報」（2-3（要配慮個人情報）参照）、
@@ -131,7 +131,8 @@ findings:
     line: 294
     text: 「個人識別符号」とは、当該情報単体から特定の個人を識別できるものとして政令に定め
     message: 「個人識別符号」は 243 行目でも定義されています
-    verdict: unjudged
+    verdict: false-positive
+    note: the first definition is the Act's own text, quoted; the second is the guideline's explanation of it
   - rule: orthographic-variant
     line: 330
     text: 組合せ
@@ -141,7 +142,8 @@ findings:
     line: 361
     text: 「要配慮個人情報」とは、不当な差別や偏見その他の不利益が生じないようにその取扱い
     message: 「要配慮個人情報」は 340 行目でも定義されています
-    verdict: unjudged
+    verdict: false-positive
+    note: the first definition is the Act's own text, quoted; the second is the guideline's explanation of it
   - rule: use-before-definition
     line: 363
     text: 漏えい等が発生し、又は発生したおそれがある事態が生じた場合には、個人情報保護委員
@@ -156,7 +158,7 @@ findings:
     line: 406
     text: ③ 「精神保健及び精神障害者福祉に関する法律（昭和25年法律第123号）にいう精
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 580
     text: （※1）法は、「個人情報」（2-1（個人情報）参照）、「要配慮個人情報」（2-3
@@ -166,17 +168,18 @@ findings:
     line: 591
     text: 「個人に関する情報」とは、ある個人の身体、財産、職種、肩書等の属性に関して、事実
     message: 「個人に関する情報」は 221 行目でも定義されています
-    verdict: unjudged
+    verdict: correct
   - rule: duplicate-definition
     line: 615
     text: 「個人関連情報取扱事業者」とは、個人関連情報データベース等を事業の用に供している
     message: 「個人関連情報取扱事業者」は 609 行目でも定義されています
-    verdict: unjudged
+    verdict: false-positive
+    note: the first definition is the Act's own text, quoted; the second is the guideline's explanation of it
   - rule: duplicate-definition
     line: 619
     text: 「事業」とは、一定の目的をもって反復継続して遂行される同種の行為であって、かつ社
     message: 「事業」は 515 行目でも定義されています
-    verdict: unjudged
+    verdict: correct
   - rule: use-before-definition
     line: 679
     text: 利用目的を公表している場合を除き、速やかに、その利用目的を、本人に通知し、又は公
@@ -206,7 +209,8 @@ findings:
     line: 786
     text: 「保有個人データ」とは、個人情報取扱事業者が、開示、内容の訂正、追加又は削除、利
     message: 「保有個人データ」は 544 行目でも定義されています
-    verdict: unjudged
+    verdict: false-positive
+    note: the Act's text quoted again, its definition with it
   - rule: max-ten
     line: 875
     text: 個人情報取扱事業者は、個人情報を取り扱うに当たっては、利用目的をできる限り具体的
@@ -297,7 +301,7 @@ findings:
     line: 1324
     text: 委託先の選定に当たっては、委託先の安全管理措置が、少なくとも法第23条及び本ガイ
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 1334
     text: また、委託先が再委託を行おうとする場合は、委託を行う場合と同様、委託元は、委託先
@@ -317,7 +321,7 @@ findings:
     line: 1508
     text: ただし、規則第7条第3号に定める事態について漏えい等報告の義務を負う主体は、漏え
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: fullwidth-alnum-consistency
     line: 1512
     text: Ａ）の取扱いを委託している場合であって、別の個人データ（個人データＢ）の取扱いを
@@ -337,7 +341,7 @@ findings:
     line: 1613
     text: ただし、規則第7条第3号に定める事態について本人への通知の義務を負う主体は、漏え
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-conjunction
     line: 1689
     text: なお、あらかじめ、個人情報を第三者に提供することを想定している場合には、利用目的
@@ -443,7 +447,7 @@ findings:
     line: 2032
     text: １　個人情報取扱事業者は、外国（本邦の域外にある国又は地域をいう。以下この条及び
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 2032
     text: １　個人情報取扱事業者は、外国（本邦の域外にある国又は地域をいう。以下この条及び
@@ -458,17 +462,19 @@ findings:
     line: 2203
     text: 「個人関連情報」とは、生存する個人に関する情報であって、個人情報、仮名加工情報及
     message: 「個人関連情報」は 587 行目でも定義されています
-    verdict: unjudged
+    verdict: false-positive
+    note: the Act's text quoted again, its definition with it
   - rule: duplicate-definition
     line: 2211
     text: 「個人関連情報取扱事業者」とは、個人関連情報を含む情報の集合物であって、特定の個
     message: 「個人関連情報取扱事業者」は 609 行目でも定義されています
-    verdict: unjudged
+    verdict: false-positive
+    note: the Act's text quoted again, its definition with it
   - rule: bracket-nesting
     line: 2233
     text: 「想定される」とは、提供元の個人関連情報取扱事業者において、提供先の第三者が「個
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-conjunction
     line: 2264
     text: また、本人の同意は、必ずしも第三者提供のたびに取得しなければならないものではなく
@@ -519,12 +525,12 @@ findings:
     line: 2893
     text: ）「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」とは、
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 2903
     text: ）個人情報取扱事業者が外国に所在する場合は、当該外国（本邦の域外にある国又は地域
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: bracket-width-consistency
     line: 2904
     text: )利用目的に第三者提供が含まれる場合は、その旨も明らかにしなければならない。
@@ -559,7 +565,7 @@ findings:
     line: 2942
     text: ）「本人に通知」については、2-14（本人に通知）を参照のこと。
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 2962
     text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データの開示（存在し
@@ -609,22 +615,22 @@ findings:
     line: 3010
     text: ）開示の請求を行った者から開示の方法について特に指定がなく、個人情報取扱事業者が
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3011
     text: ）本人が請求する方法による開示が困難な場合に、直ちに書面の交付による開示を行うの
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3012
     text: ）消費者等、本人の権利利益保護の観点からは、事業活動の特性、規模及び実態を考慮し
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3013
     text: ）「本人に通知」については、2-14（本人に通知）を参照のこと。
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 3068
     text: 個人情報取扱事業者は、本人から、当該本人が識別される個人データに係る第三者提供記
@@ -679,7 +685,7 @@ findings:
     line: 3252
     text: ）「本人に通知」については、2-14（本人に通知）を参照のこと。
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: repeated-conjunction
     line: 3292
     text: ただし、開示等の請求等を受け付ける方法を定めるに当たっては、当該手続が、事業の性
@@ -689,7 +695,7 @@ findings:
     line: 3294
     text: 「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」とは、本
     message: 「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」は 2893 行目でも定義されています
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 3294
     text: 「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」とは、本
@@ -699,17 +705,17 @@ findings:
     line: 3302
     text: 「開示等の請求等」とは、保有個人データの利用目的の通知の求め（3-8-1（保有個
     message: 「開示等の請求等」は 3250 行目でも定義されています
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3302
     text: ）「開示等の請求等」とは、保有個人データの利用目的の通知の求め（3-8-1（保有
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3303
     text: ）確認の方法としては、次のような事例が考えられるが、事業の性質、保有個人データの
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 3305
     text: なお、代理人による来所や送付等の場合にあっては、確認書類として、本人及び代理人に
@@ -719,12 +725,12 @@ findings:
     line: 3312
     text: ）開示等の請求等を受け付ける方法を定めない場合には、自由な申請を認めることとなる
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3327
     text: ）「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」につい
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 3333
     text: １　本人は、第33条第1項、第34条第1項又は第35条第1項、第3項若しくは第5
@@ -734,42 +740,42 @@ findings:
     line: 3341
     text: ）保有個人データの開示については、3-8-2（保有個人データの開示）を参照のこと
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3342
     text: ）保有個人データの訂正等とは、保有個人データの訂正、追加又は削除のことをいう（3
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3343
     text: ）保有個人データの利用停止等とは、保有個人データの利用の停止又は消去のことをいう
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3344
     text: ）保有個人データの第三者提供の停止については、3-8-5（保有個人データの利用停
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3345
     text: ）第三者提供記録の開示については、3-8-3（第三者提供記録の開示）を参照のこと
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3346
     text: ）例えば、本人から個人情報取扱事業者に対する保有個人データの開示請求が4月1日に
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3347
     text: ）自己が識別される保有個人データの開示、訂正等、利用停止等若しくは第三者提供の停
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3348
     text: ）「当該裁判外の請求を拒んだとき」とは、法第33条第3項（同条第5項において準用
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 3363
     text: 見やすい場所への掲示等により公表し、あらかじめ、対外的に分かりやすく説明すること
@@ -779,12 +785,12 @@ findings:
     line: 3363
     text: ）消費者等本人との信頼関係を構築し事業活動に対する社会の信頼を確保するためには、
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3364
     text: ）「本人の知り得る状態（本人の求めに応じて遅滞なく回答する場合を含む。）」につい
     message: 「(」を「）」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3386
     text: )】
@@ -856,12 +862,13 @@ findings:
     line: 3605
     text: 「これに付随する活動」とは、労働運動の支援等、それ自体が政治活動とはいえないもの
     message: 「これに付随する活動」は 3601 行目でも定義されています
-    verdict: unjudged
+    verdict: false-positive
+    note: the term starts with これ and means a different thing in each note
   - rule: bracket-nesting
     line: 3625
     text: １　第58条第2項各号に掲げる者が行う当該各号に定める業務における個人情報、仮名
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 3645
     text: また、地方独立行政法人のうち試験研究等を主たる目的とするもの又は大学等の設置及び

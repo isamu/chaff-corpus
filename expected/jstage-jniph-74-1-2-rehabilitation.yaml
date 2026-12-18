@@ -88,11 +88,13 @@ findings:
   - rule: max-kanji-continuous
     line: 157
     sha256: 350e9e1315383bc96ff8e7b4d1a87b596d143fad5278be92230c3f23240a8642
-    verdict: unjudged
+    verdict: false-positive
+    note: a title in an entry of the reference list, copied from the source
   - rule: max-kanji-continuous
     line: 169
     sha256: 2e18ab3418ac47a1e9a6994e7eb17b4217e4dc5aaf7cf3e97762ccf246d97c3a
-    verdict: unjudged
+    verdict: false-positive
+    note: a title in an entry of the reference list, copied from the source
   - rule: max-sentence-length
     line: 171
     sha256: 06c59001e5215a19580120bf1c9d13ce425b23e81e3658e0d9bce47166c3d548
@@ -100,7 +102,8 @@ findings:
   - rule: max-kanji-continuous
     line: 207
     sha256: d22c3ca115c6d25efc824325c4eaf03d723d2aff8795ae9e9332dfa55622e5d7
-    verdict: unjudged
+    verdict: false-positive
+    note: a title in an entry of the reference list, copied from the source
   - rule: max-sentence-length
     line: 207
     sha256: 434fc632d84e927660d8b8ddb4c1022440f008c8d47d14df1e3ed04845b7b4a8

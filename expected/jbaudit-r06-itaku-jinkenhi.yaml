@@ -10,17 +10,20 @@ findings:
     line: 9
     text: 一般会計　（組織）文化庁　（項）国際観光旅客税財源観光振興費
     message: 「国際観光旅客税財源観光振興費」は漢字が 14 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a budget item or special account, quoted by its official name
   - rule: max-kanji-continuous
     line: 13
     text: 一般会計　（組織）農林水産本省　（項）国産農産物消費拡大対策費　等
     message: 「国産農産物消費拡大対策費」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a budget item or special account, quoted by its official name
   - rule: max-kanji-continuous
     line: 16
     text: 一般会計　（組織）経済産業本省　（項）クールジャパン推進費　等
     message: 「東日本大震災復興特別会計」は漢字が 12 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a budget item or special account, quoted by its official name
   - rule: agentless-passive
     line: 73
     text: れている。

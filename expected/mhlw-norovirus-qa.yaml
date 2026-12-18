@@ -20,7 +20,7 @@ findings:
     line: 41
     text: その後、非細菌性急性胃腸炎の患者からノーウォークウイルスに似た小型球形ウイルスが
     message: 「非細菌性急性胃腸炎」は漢字が 9 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: fullwidth-alnum-consistency
     line: 43
     text: 2種類あることが分かりました。ほとんどが、ノーウォークウイルスまたはノーウォーク
@@ -35,7 +35,7 @@ findings:
     line: 43
     text: ウイルスの遺伝子が詳しく調べられると、非細菌性急性胃腸炎をおこす「小型球形ウイル
     message: 「非細菌性急性胃腸炎」は漢字が 9 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 43
     text: おこす「小型球形ウイルス」には2種類あることが分かりました。ほとんどが、ノーウォ
@@ -181,12 +181,12 @@ findings:
     line: 201
     text: )が設立した、食品の国際基準を作る国際機関であるコーデックス委員会が2012年に
     message: 「（」を「)」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 201
     text: )と世界保健機関（WHO)が設立した、食品の国際基準を作る国際機関であるコーデッ
     message: 「（」を「)」で閉じています（全角と半角が違います）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 207
     text: オムツ交換等を行った後（手袋をして直接触れないようにしていても）には必ず行いまし
@@ -265,7 +265,7 @@ findings:
     line: 257
     text: （この際、ビニール袋に廃棄物が充分に浸る量の次亜塩素酸ナトリウム※（塩素濃度約1
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: no-mixed-desumasu
     line: 257
     text: （この際、ビニール袋に廃棄物が充分に浸る量の次亜塩素酸ナトリウム※（塩素濃度約1
@@ -320,7 +320,8 @@ findings:
     line: 299
     text: 社会福祉施設等においては、「社会福祉施設等における感染症発生時に係る報告について
     message: 「付厚生労働省健康局長」は漢字が 10 字続いています（8 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a ministry's bureau chief, with the 付 of the date before it glued on
   - rule: orthographic-variant
     line: 299
     text: 下さい。

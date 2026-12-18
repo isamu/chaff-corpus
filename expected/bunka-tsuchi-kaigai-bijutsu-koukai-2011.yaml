@@ -5,7 +5,8 @@ findings:
     line: 6
     text: 各都道府県教育委員会教育長
     message: 「独立行政法人国立文化財機構理事長」は漢字が 16 字続いています（10 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: an addressee's organisation and post
   - rule: max-sentence-length
     line: 6
     text: 各都道府県教育委員会教育長
@@ -15,7 +16,7 @@ findings:
     line: 26
     text: このたび，第177回国会（常会）において成立した「海外の美術品等の我が国における
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 26
     text: このたび，第177回国会（常会）において成立した「海外の美術品等の我が国における
@@ -37,7 +38,7 @@ findings:
     line: 28
     text: また，法の施行に伴い，「海外の美術品等の我が国における公開の促進に関する法律施行
     message: 括弧が 3 重になっています（2 重まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 28
     text: また，法の施行に伴い，「海外の美術品等の我が国における公開の促進に関する法律施行
@@ -160,7 +161,8 @@ findings:
     line: 129
     text: 以下「指定美術品等」という。）の名称並びに所有者の氏名又は名称及び法人にあっては
     message: 「指定美術品等」は 96 行目でも定義されています
-    verdict: unjudged
+    verdict: correct
+    note: the same term is defined in the summaries of two regulations with different wording
   - rule: max-sentence-length
     line: 158
     text: 第二の2の[2]のとおり，申請者から提出された指定を受けようとする海外の美術品等
