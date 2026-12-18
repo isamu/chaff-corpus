@@ -17,7 +17,8 @@ findings:
     line: 64
     text: 最初のうちは先輩に画面を見てもらいながら、一度経験してみてください。
     message: 生成文の特徴が 2 種、同じ文書にそろっています（2 種から）。3 項目の箇条書きばかり、結びで励ます・請け合う文が重なる
-    verdict: unjudged
+    verdict: false-positive
+    note: one of its two inputs, rule-of-three, is judged false-positive here (two lists do not show a habit), so only one real signal stands
   - rule: closing-exhortation
     line: 64
     text: 最初のうちは先輩に画面を見てもらいながら、一度経験してみてください。
