@@ -5,12 +5,14 @@ findings:
     line: 3
     text: UNSW Sydney, Australia Belinda Middlewee
     message: '"UNSW" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: UNSW is never tied to its full name in the document
   - rule: undefined-acronym
     line: 13
     text: LLM software—rises to the level of intim
     message: '"LLM" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: LLM is never tied to its full name in the document
   - rule: citation-style-mix
     line: 33
     text: Parks and Floyd’s (1996) definition of i
@@ -27,7 +29,8 @@ findings:
     line: 39
     text: GPT models available today. Although the
     message: '"GPT" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: GPT is spelled out earlier before "(GPT3)"
   - rule: quote-style-consistency
     line: 49
     text: '"LOL"), and slang (e.g., "meh") to emoti'
@@ -38,7 +41,9 @@ findings:
     line: 49
     text: LOL"), and slang (e.g., "meh") to emotio
     message: '"LOL" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a quoted example of slang, not an acronym the paper uses
   - rule: wordy-phrase
     line: 49
     text: In order to analyse the data we made use

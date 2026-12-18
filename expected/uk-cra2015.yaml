@@ -15,7 +15,8 @@ findings:
     line: 134
     text: SI 2013/3134) (main characteristics of g
     message: '"SI" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the series of a statutory instrument cited with its year and number
   - rule: reference-topic-missing
     line: 163
     text: section 19 for the effect of goods not c
@@ -75,12 +76,14 @@ findings:
     line: 972
     text: SR 2011/331), Schedule 5 (application to
     message: '"SR" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the series of a statutory instrument cited with its year and number
   - rule: undefined-acronym
     line: 986
     text: OFCOM of conditions under section 120) i
     message: '"OFCOM" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: OFCOM is never tied to its full name in the document
   - rule: max-sentence-length
     line: 1104
     text: (1) In this Chapter—

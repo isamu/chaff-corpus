@@ -5,7 +5,8 @@ findings:
     line: 11
     text: FNR >96%). Honest AI-editing results in
     message: '"FNR" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FNR is never tied to its full name in the document
   - rule: undefined-acronym
     line: 11
     text: LLM drafts and may treat both as miscond
@@ -15,7 +16,8 @@ findings:
     line: 25
     text: FPR at τ=0.50 (Table 2). On 2023–2025 or
     message: '"FPR" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FPR is never tied to its full name in the document
   - rule: figure-reference-order
     line: 53
     text: Table 1 lists retained abstracts per dom
@@ -57,27 +59,32 @@ findings:
     line: 73
     text: 48.5 percent for GPTZero between the ear
     message: The percentage "48.5 percent" here, where the document usually writes "80%" (6 of 94)
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: number-style-consistency
     line: 73
     text: 80.1 percent for Pangram and from 37.6 t
     message: The percentage "80.1 percent" here, where the document usually writes "80%" (6 of 94)
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: number-style-consistency
     line: 77
     text: 15.7 percent for GPTZero.
     message: The percentage "15.7 percent" here, where the document usually writes "80%" (6 of 94)
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: number-style-consistency
     line: 77
     text: 2.7 percent for Pangram and 14.9–15.7 pe
     message: The percentage "2.7 percent" here, where the document usually writes "80%" (6 of 94)
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: undefined-acronym
     line: 81
     text: AUC-ROC 0.98 versus GPTZero 0.92; at τ=0
     message: '"AUC-ROC" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: AUC-ROC is never tied to its full name in the document
   - rule: quote-style-consistency
     line: 103
     text: "'s kappa compare Pangram with GPTZero be"
@@ -104,7 +111,8 @@ findings:
     line: 115
     text: GDPR guidelines must be followed before
     message: '"GDPR" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GDPR is never tied to its full name in the document
   - rule: heading-end-punctuation-mix
     line: 117
     text: "#### Limitations"
@@ -176,7 +184,8 @@ findings:
     line: 403
     text: AUC-PR ≈0.96 because new (article only)
     message: '"AUC-PR" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: AUC-PR is never tied to its full name in the document
   - rule: max-sentence-length
     line: 451
     text: In the 2023 to 2025 case, long-token rat
@@ -186,24 +195,29 @@ findings:
     line: 479
     text: 3 detectors (Pangram, GPTZero, LLM-assis
     message: '"3" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: unjudged
+    verdict: false-positive
+    note: a factor of a multiplication
   - rule: number-style-consistency
     line: 479
     text: 4 variants × 3 detectors (Pangram, GPTZe
     message: '"4" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: unjudged
+    verdict: false-positive
+    note: a factor of a multiplication
   - rule: number-style-consistency
     line: 483
     text: 4 variants × 1 Undetectable pass (paid c
     message: '"4" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: unjudged
+    verdict: false-positive
+    note: a factor of a multiplication
   - rule: number-style-consistency
     line: 487
     text: 3 detectors (Pangram, GPTZero, and LLM-a
     message: '"3" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: unjudged
+    verdict: false-positive
+    note: a factor of a multiplication
   - rule: number-style-consistency
     line: 487
     text: 4 variants × 3 detectors (Pangram, GPTZe
     message: '"4" here, where the document usually writes numbers below ten like "four" (5 of 23)'
-    verdict: unjudged
+    verdict: false-positive
+    note: a factor of a multiplication

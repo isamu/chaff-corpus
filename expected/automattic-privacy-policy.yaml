@@ -4,7 +4,8 @@ findings:
   - rule: undefined-acronym
     line: 22
     sha256: 526f172a02ef2638bfdbc91406c2c58a483c36fce9de2708c669d50132256f69
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: unrendered-emphasis
     line: 47
     sha256: f0d59b5622b4fb7da0f3151fd6f3a6a12bb234adeb05e51a01b62cc766a0559a
@@ -48,7 +49,8 @@ findings:
   - rule: undefined-acronym
     line: 52
     sha256: 29e50418e83d0b1619d6068fb44b7bb25ba3eaa776a4b818ddf749d47489b4a4
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: unrendered-emphasis
     line: 52
     sha256: 92c876c5a97485e227c02ca916b972b8d6fd363ccc71848c2e898281db2fb612
@@ -72,7 +74,8 @@ findings:
   - rule: undefined-acronym
     line: 62
     sha256: 8d706c1066104ee67f8f0a8b5129a896ca6d719d6b03b6fb4a8a203fdafca799
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: unrendered-emphasis
     line: 73
     sha256: 9db94195cde967908db78a9599d1cc50c211d6a00ea955e83d107464bb7c85ff
@@ -118,7 +121,9 @@ findings:
   - rule: undefined-acronym
     line: 119
     sha256: 641b99938b675f83464fb92c3f4b0c3c5fa65b2136e222aba84cae8c083eeac9
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the name of a protocol that is words set in capitals, not an initialism
   - rule: unrendered-emphasis
     line: 124
     sha256: 09b23682bed1e793065ef1f8e417bf95a511cdf9eeaee0f0a61173640b1c239f
@@ -151,7 +156,8 @@ findings:
   - rule: undefined-acronym
     line: 257
     sha256: 81fec3d9b535c100f7b5a28937192f1edd0456cf4d6a62299dfe60e9596c8a6d
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 261
     sha256: 59e67468f1d1c0a6ea60a016a95ba8304242411ebc30ab9f46d8a92bb5cea961
@@ -159,7 +165,9 @@ findings:
   - rule: name-variant
     line: 264
     sha256: dce7ca88ba0f2187862d8d9ad1885840e56d914dcbadebe3b713690db1cae669
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the registered name of another company, which the writer cannot change
   - rule: max-sentence-length
     line: 274
     sha256: 59e67468f1d1c0a6ea60a016a95ba8304242411ebc30ab9f46d8a92bb5cea961

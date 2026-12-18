@@ -28,7 +28,8 @@ findings:
     line: 33
     text: LLM judgments with professional fact-che
     message: '"LLM" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: LLM is never tied to its full name in the document
   - rule: max-sentence-length
     line: 37
     text: Displayed notes appear beneath the targe
@@ -61,7 +62,8 @@ findings:
     line: 43
     text: OR “fact-check this” OR “is it true” OR
     message: '"OR" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: a boolean operator between the terms of a search string
   - rule: orthographic-variant
     line: 49
     text: crowd-sourced queries and corrections.
@@ -99,7 +101,8 @@ findings:
     line: 73
     text: APSA omnibus survey, which was assigned
     message: '"APSA" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: APSA is never tied to its full name in the document
   - rule: max-paragraph-length
     line: 91
     text: Every post in the final sample was quest
@@ -110,7 +113,8 @@ findings:
     line: 91
     text: CN contributors and regular users were r
     message: '"CN" is used without an expansion (4 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CN is never tied to its full name in the document
   - rule: max-paragraph-length
     line: 109
     text: Grok judged 51.4% of the queried posts t

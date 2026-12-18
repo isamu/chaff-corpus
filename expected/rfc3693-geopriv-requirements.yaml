@@ -32,7 +32,8 @@ findings:
   - rule: undefined-acronym
     line: 355
     sha256: becd1c3a16248a33333396d0c6edd3e153d97a27cfeab7b70c4836cd5ba40394
-    verdict: unjudged
+    verdict: false-positive
+    note: the full term stands right before the letters in brackets, earlier in the document
   - rule: undefined-acronym
     line: 358
     sha256: a56018ecceef05991abda60efbde52fdbc8562dc7a3f4f0b431f565816ddfd18
@@ -52,7 +53,8 @@ findings:
   - rule: undefined-acronym
     line: 414
     sha256: 455f7fc5b225bd2f510894611416e4045b311afec12404cfe0c88014b9819c11
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: orthographic-variant
     line: 419
     sha256: 8f2d5b1d9e4584c21f1455fc5174d1ded72eda2ecb748df45bbd91abf7f52e1e
@@ -80,7 +82,8 @@ findings:
   - rule: article-sound
     line: 1026
     sha256: ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb
-    verdict: unjudged
+    verdict: correct
+    note: the article does not fit the initialism read by its letters; the document writes the other article elsewhere
   - rule: max-sentence-length
     line: 1195
     sha256: 199ba83558b8c09ebeb16e93f466f3ab0e0a54e80e95b9c298b457f6b7b1a438
@@ -120,7 +123,8 @@ findings:
   - rule: undefined-acronym
     line: 1521
     sha256: f0258e8716a041fb56542ee4c6f2647edab6b8a1e817fe79e444ee79dc301944
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 1531
     sha256: 929821829f4eac118e885318aad6cf96828c4545836189925659b73306e80d21
@@ -128,7 +132,8 @@ findings:
   - rule: undefined-acronym
     line: 1580
     sha256: 3230c519ff2f97d00bc4c023ac8b503aba7e38f19cd11155f4f18237a069e7ea
-    verdict: unjudged
+    verdict: false-positive
+    note: part of a postal address
   - rule: undefined-acronym
     line: 1580
     sha256: 65460597668e7953e724a6b79c83557065071cd9a9173379d870142977767dd0
@@ -136,7 +141,8 @@ findings:
   - rule: undefined-acronym
     line: 1589
     sha256: 6e7255e0950edebdded543e7ba5c505326bfea2b54fb4a4490cf98abfe3d2d42
-    verdict: unjudged
+    verdict: false-positive
+    note: part of a postal address
   - rule: max-sentence-length
     line: 1637
     sha256: 28e914e818f004ee495aeb61bf3e6491f323537a3ff3579cf6eaa35d02bad28b
@@ -144,27 +150,33 @@ findings:
   - rule: all-caps-shouting
     line: 1638
     sha256: 7c608857864835871c36e7a990549d9fd34841bc4130f6debdfcba366d3f20da
-    verdict: unjudged
+    verdict: false-positive
+    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
   - rule: all-caps-shouting
     line: 1639
     sha256: 48a09c4419f116f0399de36ec0190198251a9ce8e404eba75ef7d0d5971d3532
-    verdict: unjudged
+    verdict: false-positive
+    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
   - rule: all-caps-shouting
     line: 1639
     sha256: 53e63e3b601e55bf870bbb8a94c77dec39ead0d0d0bb64a9e52bb0eb1d023718
-    verdict: unjudged
+    verdict: false-positive
+    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
   - rule: all-caps-shouting
     line: 1641
     sha256: 0967630b4695a0253a0e068b8be22be0060dd4aff416e26a067d14ab45a2fb20
-    verdict: unjudged
+    verdict: false-positive
+    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
   - rule: all-caps-shouting
     line: 1642
     sha256: 4b2884676078ee11a86b64a5d0f419c9c719cd6b22f85ab03a1bce4461771dff
-    verdict: unjudged
+    verdict: false-positive
+    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
   - rule: all-caps-shouting
     line: 1643
     sha256: e39aca566b2037404e67ba933f6006bbda62239d07d5dc0e936b075e94999296
-    verdict: unjudged
+    verdict: false-positive
+    note: a disclaimer of warranty, set in capitals so that it is conspicuous as the law asks; the same reason that turns the rule off for contracts
   - rule: max-sentence-length
     line: 1647
     sha256: 3218e55a4ac34d4536058a15c36b59ae72a78ad357d54d5522cd62c210a7fa2d

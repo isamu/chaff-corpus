@@ -15,7 +15,8 @@ findings:
     line: 26
     text: Stripe that a Sponsored Developer establ
     message: '"Stripe" is used here, before it is defined on line 42'
-    verdict: unjudged
+    verdict: correct
+    note: the term is used before the clause that defines it, and nothing before the use says where it is defined
   - rule: undefined-term
     line: 28
     text: User-Generated Content and Your Content;
@@ -78,7 +79,8 @@ findings:
     line: 172
     text: IRS Forms W-8, W-9, or other information
     message: '"IRS" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IRS is never tied to its full name in the document
   - rule: which-that-consistency
     line: 172
     text: which are subject to tax information rep
@@ -105,7 +107,8 @@ findings:
     line: 188
     text: SOSS Fund or similar pooled funding mech
     message: '"SOSS" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SOSS is never tied to its full name in the document
   - rule: undefined-acronym
     line: 194
     text: SEPA or wire to an account that you spec

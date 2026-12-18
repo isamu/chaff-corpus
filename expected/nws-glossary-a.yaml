@@ -5,7 +5,8 @@ findings:
     line: 5
     text: Abbrevation for hail in weather observat
     message: '"Abbrevation" is one letter away from "Abbreviation", which the document uses more than once'
-    verdict: unjudged
+    verdict: correct
+    note: the same name is written two ways in the document
   - rule: undefined-acronym
     line: 7
     text: CPC to indicate areas that are likely to
@@ -16,17 +17,20 @@ findings:
     line: 9
     text: A AMS
     message: '"A AMS" takes "An" before that sound'
-    verdict: unjudged
+    verdict: false-positive
+    note: the letter A as the name of the index page or as a headword, not an article
   - rule: article-sound
     line: 13
     text: A Index
     message: '"A Index" takes "An" before that sound'
-    verdict: unjudged
+    verdict: false-positive
+    note: the letter A as the name of the index page or as a headword, not an article
   - rule: article-sound
     line: 15
     text: a indices.
     message: '"a indices" takes "an" before that sound'
-    verdict: unjudged
+    verdict: false-positive
+    note: the letter A as the name of the index page or as a headword, not an article
   - rule: hyphen-as-dash
     line: 63
     text: " - a cloud of a class characterized by g"
@@ -88,7 +92,8 @@ findings:
     line: 471
     text: 8000 to 20,000 ft (2400-6100 m).
     message: '"8000" here, where the document usually writes large numbers like "326,851" (2 of 6)'
-    verdict: unjudged
+    verdict: false-positive
+    note: "four-digit numbers are all written plain and longer ones grouped: one consistent style"
   - rule: hyphen-as-dash
     line: 495
     text: " - a body of air covering a relatively w"
@@ -98,7 +103,8 @@ findings:
     line: 509
     text: VOS reports as part of a cooperative eff
     message: '"VOS" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: VOS is never tied to its full name in the document
   - rule: unknown-word
     line: 531
     text: frazil ice attached or anchored to the r
@@ -113,7 +119,8 @@ findings:
     line: 615
     text: MCS.
     message: '"MCS" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: MCS is never tied to its full name in the document
   - rule: hyphen-as-dash
     line: 631
     text: " - the Arctic Oscillation is a pattern i"
@@ -159,7 +166,8 @@ findings:
     line: 805
     text: 8000 to 20,000 ft (2400-6100 m).
     message: '"8000" here, where the document usually writes large numbers like "326,851" (2 of 6)'
-    verdict: unjudged
+    verdict: false-positive
+    note: "four-digit numbers are all written plain and longer ones grouped: one consistent style"
   - rule: doubled-word
     line: 839
     text: a four character identifier assigned to
@@ -189,7 +197,8 @@ findings:
     line: 927
     text: IFLOWS pressure transducer type gages ca
     message: '"IFLOWS" is used without an expansion (10 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IFLOWS is never tied to its full name in the document
   - rule: undefined-acronym
     line: 971
     text: GFS model.

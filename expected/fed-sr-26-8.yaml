@@ -51,7 +51,8 @@ findings:
     line: 35
     text: a SMB may be eligible for an 18‑month ex
     message: '"a SMB" takes "an" before that sound'
-    verdict: unjudged
+    verdict: correct
+    note: the article does not fit the sound of the next word
   - rule: agentless-passive
     line: 38
     text: capitalized;
@@ -72,7 +73,8 @@ findings:
     line: 41
     text: CAMELS) and
     message: '"CAMELS" is used without an expansion (5 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the full name stands right before "(commonly referred to as …)"
   - rule: max-sentence-length
     line: 44
     text: The SMB is currently not subject to a fo
@@ -156,7 +158,8 @@ findings:
     line: 61
     text: a SMB or U.S. branch or agency of a fore
     message: '"a SMB" takes "an" before that sound'
-    verdict: unjudged
+    verdict: correct
+    note: the article does not fit the sound of the next word
   - rule: max-sentence-length
     line: 61
     text: Reserve Banks should conduct a BSA/AML c

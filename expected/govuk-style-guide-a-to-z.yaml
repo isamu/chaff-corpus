@@ -100,7 +100,8 @@ findings:
     line: 177
     text: HMRC by phone and email’ or ‘Pay your ca
     message: '"HMRC" is used without an expansion (32 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: HMRC is never tied to its full name in the document
   - rule: heading-echo
     line: 187
     text: For example, special adviser. Not adviso
@@ -181,12 +182,16 @@ findings:
     line: 449
     text: DO NOT USE BLOCK CAPITALS FOR LARGE AMOU
     message: '"DO NOT USE BLOCK CAPITALS FOR LARGE AMOUNTS OF TEXT AS IT" is written in capitals'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence is written in capitals to show how hard capitals are to read
   - rule: all-caps-shouting
     line: 449
     text: S QUITE HARD TO READ.
     message: '"S QUITE HARD TO READ" is written in capitals'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence is written in capitals to show how hard capitals are to read
   - rule: hyphen-as-dash
     line: 453
     text: " - see below)"
@@ -523,7 +528,8 @@ findings:
     line: 2510
     text: ONS to find out how to write about stati
     message: '"ONS" is used without an expansion (32 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: part of the dotted name of a website
   - rule: comparative-without-baseline
     line: 2601
     text: better.
@@ -533,7 +539,8 @@ findings:
     line: 2670
     text: two ways (the end of Monday 13, or end o
     message: '"two" here, where the document usually writes numbers below ten like "2" (1 of 4)'
-    verdict: unjudged
+    verdict: correct
+    note: the same kind of number is written the other way in the rest of the document
   - rule: hyphen-as-dash
     line: 2693
     text: " - so tablet not iPAD."

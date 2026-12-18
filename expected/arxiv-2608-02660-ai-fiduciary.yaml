@@ -10,7 +10,8 @@ findings:
     line: 24
     text: RLHF-trained commercial assistants can s
     message: '"RLHF" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: RLHF is never tied to its full name in the document
   - rule: citation-reference-mismatch
     line: 60
     text: (Smith 2002; Frankel 2011; Sitkoff 2011;
@@ -160,12 +161,14 @@ findings:
     line: 226
     text: IRB review. The framework draws on busin
     message: '"IRB" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IRB is never tied to its full name in the document
   - rule: undefined-acronym
     line: 234
     text: LMU Munich for helpful feedback as well
     message: '"LMU" is used without an expansion (3 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: LMU is never tied to its full name in the document
   - rule: max-sentence-length
     line: 248
     text: Casper, X. Davies, C. Shi, T. K. Gilbert

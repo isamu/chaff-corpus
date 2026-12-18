@@ -18,7 +18,8 @@ findings:
   - rule: undefined-acronym
     line: 170
     sha256: 101ee884ea25dd0a9c3b6423df167d34e644f15e694f4c56e71cd76d20997c05
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 170
     sha256: c1f19192d71da31ee7760e92cf634537befcb73c5803a26ee77413b29a0f10c5
@@ -35,7 +36,9 @@ findings:
   - rule: undefined-acronym
     line: 284
     sha256: 5f2a80474932001ec150fdb2f1dc970ecd49fd2f1972d0943bca2d9e2bbcdc8d
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the name of a protocol that its specification says is not an acronym
   - rule: undefined-acronym
     line: 296
     sha256: a080f7c5e73cf9b428b28b91b67f7249d9ea154b7d536f2eb10ecbffd70f72a6
@@ -43,11 +46,13 @@ findings:
   - rule: undefined-acronym
     line: 296
     sha256: c1abf6e9b4654882977fbf479beb6edd4f8ba6e0381aed9175cd6f415cdfd2a7
-    verdict: unjudged
+    verdict: false-positive
+    note: half of a common abbreviation in the title of a linked page
   - rule: undefined-acronym
     line: 304
     sha256: 23a7fe3176625f091847bfd3332584601de176911591274dcc3a227fa628deb3
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: quote-style-consistency
     line: 306
     sha256: 061dcaf02378555c1aa7e2ed9c19105f706e36af42886e85681c872e60aac1d5
@@ -72,4 +77,5 @@ findings:
   - rule: undefined-acronym
     line: 594
     sha256: f0eef6944ea885fa92d0cd86648149fe091ec158ffb80dc76dbf1f52ee0d33ee
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name

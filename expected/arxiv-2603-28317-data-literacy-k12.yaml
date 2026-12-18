@@ -5,7 +5,8 @@ findings:
     line: 3
     text: CHI Conference on Human Factors in Compu
     message: '"CHI" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CHI is never tied to its full name in the document
   - rule: cliche
     line: 9
     text: However, understanding how data-driven s
@@ -34,7 +35,8 @@ findings:
     line: 21
     text: ML, yet in practice this relies on stude
     message: '"ML" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ML is never tied to its full name in the document
   - rule: max-sentence-length
     line: 41
     text: Following the PRISMA 2020 guidelines (Pa
@@ -55,7 +57,8 @@ findings:
     line: 63
     text: DD-T=36; DD-O=20) (Whyte et al., 2026).
     message: '"DD" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: DD is defined earlier in the hyphenated form "(DD-T)"
   - rule: latin-abbreviation-form
     line: 67
     text: e.g dessert reviews), to refining featur
@@ -82,7 +85,8 @@ findings:
     line: 79
     text: CT practices (e.g., decomposition) and “
     message: '"CT" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CT is never tied to its full name in the document
   - rule: figure-reference-order
     line: 81
     text: "Figure 3. Trajectory #3: Jumping"
@@ -98,7 +102,8 @@ findings:
     line: 87
     text: CODAP to visualise the data and provide
     message: '"CODAP" is used without an expansion (6 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CODAP is never tied to its full name in the document
   - rule: spelling-consistency
     line: 97
     text: characterizing the distinction between p

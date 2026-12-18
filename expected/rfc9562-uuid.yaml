@@ -8,7 +8,8 @@ findings:
   - rule: undefined-acronym
     line: 97
     sha256: b21b90cc5f00ccc3d1913fed6e0a32ac3f8c34166e4075094bbfd0300e5b7b28
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: list-item-form-mix
     line: 100
     sha256: b01b27c875506ccee01e984e4e56cef4fcdf7b9f1a8514370ed8e57894f6127d
@@ -16,35 +17,43 @@ findings:
   - rule: article-sound
     line: 105
     sha256: cbf94c00190d925a147cc5401d442dc20fec4affb705241f9582642d1b10cd0c
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 106
     sha256: 7ae0bf5ea7651c56566fc30748f5912607e6db6b7de6d2f4492e4bd8fc3220fc
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 107
     sha256: e70d5570d06ba180b11dd2e513245ce12225de820fe9eee9588ab836fa903520
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 108
     sha256: 437335ec6efb24ded0e9772cbd7395abd839a9a4318b5ab3d5210c95aab55e82
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 109
     sha256: b1fa2ec89ec5a49d74c259411bf3ec230e7b52672dbe83b3c56a335fc4b9b8ec
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 110
     sha256: 64a49696b02a136ee0582609f3ebb0efe680fef8a816706b88c6c32f4c95431b
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 112
     sha256: 9a7d074ac0bc477f19937eb683772987fef2a1f2b1dcdfb53bda9d940e82b14c
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 113
     sha256: a63b638749b78f8a956bbeecdf2289835f5da72f0ad0feddd091c2a3eff44315
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: undefined-acronym
     line: 135
     sha256: c186fcb93150391fcfdc8a24798a20ee4ed3de3f6de78fcbeadebaf6321debb6
@@ -52,7 +61,8 @@ findings:
   - rule: undefined-acronym
     line: 135
     sha256: fa6621789e769c85d84770a86e7b3316cc5180d3dfad41386a066762a6798b9e
-    verdict: unjudged
+    verdict: false-positive
+    note: the list of abbreviations gives the full name beside the letters
   - rule: undefined-acronym
     line: 145
     sha256: aed34ce87df069363b5843b2c0211b1703d392d483e90f5499dea01f71921792
@@ -72,7 +82,8 @@ findings:
   - rule: numbering-gap
     line: 278
     sha256: a7cd4bfce97a7552bc127bd24bea706cd3ad598cab44ee477ea41bf6ad79ed0f
-    verdict: unjudged
+    verdict: false-positive
+    note: a section number of the document compared with the items of a list inside the section before
   - rule: undefined-acronym
     line: 292
     sha256: dee585a56dd16918919d18b60e078b506013bc74d26a03e828c1bc3c33ba0a1a
@@ -80,7 +91,8 @@ findings:
   - rule: undefined-acronym
     line: 306
     sha256: 2a5993e1c9e2927ce0ac20ec635327dbacca5b2a59782fbcc916fa9168c4ea02
-    verdict: unjudged
+    verdict: false-positive
+    note: the list of abbreviations gives the full name beside the letters
   - rule: undefined-acronym
     line: 308
     sha256: a7195e263fa05123c28ab5897b8d1079bb3150185d101421535d4c5bb9eaf667
@@ -92,7 +104,9 @@ findings:
   - rule: undefined-acronym
     line: 326
     sha256: e9cd3cb6053c6d0739e6380db3598d38073ce6a0b93136122aae0e21e937f211
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the name of an algorithm set in capitals, not an initialism
   - rule: max-sentence-length
     line: 542
     sha256: 3dcfed79cdc6697334992ba2841b580ba32af6b894f29c66830084d3e33893f9
@@ -128,7 +142,8 @@ findings:
   - rule: numbering-gap
     line: 934
     sha256: 86ec7c318c419ce40473a66f613b4a15154ddbadf1ca1ff6677ff8b6aec74619
-    verdict: unjudged
+    verdict: false-positive
+    note: a reference to another section at the head of a hard-wrapped line is read as a label
   - rule: max-sentence-length
     line: 942
     sha256: 34d43c9cd4a2c83ee93dafadc97044914c6cde9b5b3e1a6fd254a1f4f70de1a2
@@ -148,7 +163,8 @@ findings:
   - rule: undefined-acronym
     line: 1155
     sha256: cd866dfe14b2283fcfba5f5f6baafcccd226436d9398d82198ce8549fdf373c3
-    verdict: unjudged
+    verdict: false-positive
+    note: the era after a year
   - rule: max-sentence-length
     line: 1159
     sha256: 572696f598d0400353e2f4b9b2f9d0e8a67ac5d745dce88789a4d2f0ff5198c5
@@ -205,11 +221,13 @@ findings:
   - rule: article-sound
     line: 1593
     sha256: 4760456bb66aa635c1e62220dc5f26732e120670bd496f6b71cac9986c51344c
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 1661
     sha256: 103e9c931ae14231ff37d1568cd0253e087629f8045abda4bfbf0c71db0b7e11
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: max-sentence-length
     line: 1668
     sha256: 2330c0465e1cd829e5f782bfa8fbd7842bb590163a151ce7afe3ee6c3a3e7308
@@ -253,11 +271,13 @@ findings:
   - rule: name-variant
     line: 1943
     sha256: 41683cbbd58f633cf71602c64884d7025723396b1a670639700e7932e7f6469b
-    verdict: unjudged
+    verdict: false-positive
+    note: the title of a cited work, which keeps its own spelling
   - rule: name-variant
     line: 1958
     sha256: 1f90b44f84e6da73cc43f0e396954d9efa646effc699b96758c5b0c75d1513be
-    verdict: unjudged
+    verdict: false-positive
+    note: the title of a cited work, which keeps its own spelling
   - rule: max-sentence-length
     line: 1993
     sha256: bcc9cbc29d88baca03b6800966b658312951f7f335649f9ebeb27ade4e124af5
@@ -277,11 +297,13 @@ findings:
   - rule: name-variant
     line: 2057
     sha256: cd6e95351a258986f1324a25b649e5c5a52e1b821e6f441f6f7e9699bba7fd04
-    verdict: unjudged
+    verdict: false-positive
+    note: the title of a cited work, which keeps its own spelling
   - rule: name-variant
     line: 2067
     sha256: 46683233d2797c4e670cdc3a5f55e341c317894888841fd719cf5f6a7d2d7249
-    verdict: unjudged
+    verdict: false-positive
+    note: the title of a cited work, which keeps its own spelling
   - rule: undefined-acronym
     line: 2145
     sha256: b0952f9b6e392eee124789883e5d76b14515acdd695efffbd0a14cb7207bd6f7
@@ -289,31 +311,38 @@ findings:
   - rule: article-sound
     line: 2179
     sha256: cbf94c00190d925a147cc5401d442dc20fec4affb705241f9582642d1b10cd0c
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 2198
     sha256: 7ae0bf5ea7651c56566fc30748f5912607e6db6b7de6d2f4492e4bd8fc3220fc
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 2233
     sha256: e70d5570d06ba180b11dd2e513245ce12225de820fe9eee9588ab836fa903520
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 2265
     sha256: 437335ec6efb24ded0e9772cbd7395abd839a9a4318b5ab3d5210c95aab55e82
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 2303
     sha256: b1fa2ec89ec5a49d74c259411bf3ec230e7b52672dbe83b3c56a335fc4b9b8ec
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 2322
     sha256: 64a49696b02a136ee0582609f3ebb0efe680fef8a816706b88c6c32f4c95431b
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: article-sound
     line: 2357
     sha256: 9a7d074ac0bc477f19937eb683772987fef2a1f2b1dcdfb53bda9d940e82b14c
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: max-sentence-length
     line: 2359
     sha256: 3b476c39032550e6ffa7576da34519cd677be1afd3b81bc2d938dea967a9ee38
@@ -321,7 +350,8 @@ findings:
   - rule: article-sound
     line: 2386
     sha256: a63b638749b78f8a956bbeecdf2289835f5da72f0ad0feddd091c2a3eff44315
-    verdict: unjudged
+    verdict: false-positive
+    note: an initialism with a version tail is read by its letters, and the first letter is said with a consonant sound
   - rule: spelling-consistency
     line: 2453
     sha256: c9015d53b90846454375a2fdf2829c66fad7a2e52de1e89e73949ca59c905e49

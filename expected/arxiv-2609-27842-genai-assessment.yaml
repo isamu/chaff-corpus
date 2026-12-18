@@ -5,7 +5,8 @@ findings:
     line: 5
     text: "SIGCSE Virtual Working Group: A Taxonomy"
     message: '"SIGCSE" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: SIGCSE is never tied to its full name in the document
   - rule: undefined-acronym
     line: 9
     text: NYU Tandon School of Engineering (engine
@@ -20,7 +21,8 @@ findings:
     line: 99
     text: 2 rooms that were cross-cutting by desig
     message: '"2" here, where the document usually writes numbers below ten like "two" (1 of 18)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the number names an hour of the schedule ("Hour 2 rooms"), not a count
   - rule: contraction-consistency
     line: 125
     text: How do we make a task specific enough th
@@ -36,7 +38,8 @@ findings:
     line: 161
     text: CIA World Factbook, or a historical data
     message: '"CIA" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CIA is never tied to its full name in the document
   - rule: max-sentence-length
     line: 169
     text: Students collaborate with AI agents on t
@@ -57,7 +60,8 @@ findings:
     line: 205
     text: ML feature inside an existing open-sourc
     message: '"ML" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: ML is never tied to its full name in the document
   - rule: wordy-phrase
     line: 211
     text: Several emphasized asking students to ex
@@ -128,7 +132,8 @@ findings:
     line: 521
     text: UTA assessors help carry the load, and h
     message: '"UTA" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: UTA is never tied to its full name in the document
   - rule: contraction-consistency
     line: 535
     text: How do we run oral exams that aren’t jus
@@ -215,7 +220,8 @@ findings:
     line: 703
     text: NSF-supported research infrastructure as
     message: '"NSF" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: NSF is never tied to its full name in the document
   - rule: spelling-consistency
     line: 723
     text: catalogued here are not the output of a

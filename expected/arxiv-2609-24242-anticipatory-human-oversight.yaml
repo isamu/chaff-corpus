@@ -310,12 +310,14 @@ findings:
     line: 257
     text: DFG, German Research Foundation) – Proje
     message: '"DFG" is used without an expansion (2 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the bracket gives the full name and then the letters after a comma
   - rule: undefined-acronym
     line: 257
     text: MAC-MERLin (grant no. 16IW24007) and SAg
     message: '"MAC" is used without an expansion (2 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: part of the hyphenated name of a project
   - rule: max-sentence-length
     line: 299
     text: Gaube, M. Langer, T. Miller, K. Baum, R.

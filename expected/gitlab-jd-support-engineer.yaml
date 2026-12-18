@@ -43,7 +43,8 @@ findings:
     line: 95
     text: CI/CD.
     message: '"CI" is used without an expansion (11 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: CI is never tied to its full name in the document
   - rule: undefined-acronym
     line: 96
     text: LFCE or RHCE equivalent knowledge).
@@ -71,7 +72,8 @@ findings:
     line: 114
     text: DIB Value](/handbook/values/#diversity-i
     message: '"DIB" is used without an expansion (11 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DIB is never tied to its full name in the document
   - rule: oxford-comma-consistency
     line: 125
     text: Prioritize a mix of Self-managed and Git
@@ -104,7 +106,8 @@ findings:
     line: 147
     text: SE Role?](https://youtu.be/H4352jlI2MQ?t
     message: '"SE" is used without an expansion (11 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    note: the title of a linked video in a list
   - rule: wordy-phrase
     line: 161
     text: This group works through the [US Governm
@@ -124,7 +127,8 @@ findings:
     line: 177
     text: PTO policy](/handbook/people-group/time-
     message: '"PTO" is used without an expansion (11 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: PTO is never tied to its full name in the document
   - rule: agentless-passive
     line: 183
     text: found in our [hiring process](#hiring-pr

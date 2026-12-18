@@ -42,7 +42,8 @@ findings:
   - rule: undefined-acronym
     line: 503
     sha256: 1aaf98d436f96a63c901c0e2617d32d5f89fd2b35282b4af5c77f4a1623e3bc2
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: undefined-acronym
     line: 509
     sha256: 126d1fe6322b157e9b6e898247514f4c0f43d2db0d44c7af4ed4b6ea7166c0fc
@@ -50,7 +51,9 @@ findings:
   - rule: undefined-acronym
     line: 517
     sha256: 27d82953b6b45f1b80d46c027b3bcdb3671590421051d2b343790ccead7f6c3d
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the name of a project that stands for nothing
   - rule: title-case-consistency
     line: 530
     sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
@@ -58,7 +61,8 @@ findings:
   - rule: use-before-definition
     line: 533
     sha256: 5ce8e23ecf0e899f8112a672f707f6b774a38e64d69354cdab85ae2d63e66be4
-    verdict: unjudged
+    verdict: false-positive
+    note: the sentence introduces the example by its name; the later place is another heading that mentions it
   - rule: max-sentence-length
     line: 593
     sha256: 7050d6563793c7f50fb1b8cfa6cfba33b6e927d48eb02917c844355ad00dd0b1
@@ -74,7 +78,8 @@ findings:
   - rule: undefined-acronym
     line: 685
     sha256: 8bd5b1dc95931e3de0b28dd437d87684693a0449e12152bd7f19d1ec2b2837de
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: sentence-spacing-consistency
     line: 711
     sha256: 8d0e1d6ff3b069fede0f8604bf911eff37d285b7ce982ccca73f21c5efcac585
@@ -127,7 +132,8 @@ findings:
   - rule: undefined-acronym
     line: 1209
     sha256: b574981d6240ebe8134ef5a18fd71c89aaac81faf10fd6cc60c5e65f00412d71
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 1346
     sha256: ec731a8cefc9d7b125ac34ada400bf64408f669246b0fbd8071caa9ffe8c1552
@@ -197,7 +203,8 @@ findings:
   - rule: undefined-acronym
     line: 2022
     sha256: 00169d5ff3f4f952a07824a7332015d43aa28c90595b15bd60547763363d4fc9
-    verdict: unjudged
+    verdict: correct
+    note: an acronym the document never ties to its full name
   - rule: max-sentence-length
     line: 2049
     sha256: e29a366be328360da0367114ccc8b3005dd20f0bcc0b06c56d01257d95500423

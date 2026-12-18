@@ -83,7 +83,8 @@ findings:
     line: 82
     text: MOT test results.
     message: '"MOT" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: MOT is never tied to its full name in the document
   - rule: agentless-passive
     line: 86
     text: downloaded more than 3 million times.
@@ -214,7 +215,8 @@ findings:
     line: 190
     text: IDS.
     message: '"IDS" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: IDS is never tied to its full name in the document
   - rule: agentless-passive
     line: 204
     text: identified and will conform to an agreed
@@ -224,7 +226,8 @@ findings:
     line: 212
     text: GDS, and departments will provide a join
     message: '"GDS" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: GDS is never tied to its full name in the document
   - rule: agentless-passive
     line: 226
     text: introduced via apprenticeships and early
@@ -261,9 +264,11 @@ findings:
     line: 400
     text: PAYE repayment from HMRC
     message: '"PAYE" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: PAYE is never tied to its full name in the document
   - rule: undefined-acronym
     line: 422
     text: DBS check
     message: '"DBS" is used without an expansion (9 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: DBS is never tied to its full name in the document
