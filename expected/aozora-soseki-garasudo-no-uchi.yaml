@@ -12,7 +12,7 @@ findings:
     text: これらの人々は火事や、泥棒や、人殺しや、すべてその日その日の出来事のうちで、自分
     message: 一文に読点が 7 個あります（6 個まで）
     verdict: false-positive
-    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
+    note: commas pacing the sentence are the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 10
     text: ――彼らは停留所で電車を待ち合わせる間に、新聞を買って、電車に乗っている間に、昨
@@ -28,7 +28,7 @@ findings:
     text: 電話口へ呼び出されたから受話器を耳へあてがって用事を訊いて見ると、ある雑誌社の男
     message: 一文に節が 7 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 52
     text: この手水鉢はいつ誰が持って来たとも知れず、裏庭の隅に転がっていたのを、引越した当
@@ -39,36 +39,30 @@ findings:
     text: その人の庭にある池の中に犬の死骸が浮いているから引き上げて頸輪を改ためて見ると、
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: repeated-sentence-ending
     line: 89
     text: 私は女が今広い世間の中にたった一人立って、一寸も身動きのできない位置にいる事を知
     message: 「〜いた」で終わる文が 3 文続いています（2 文まで）
     verdict: false-positive
-    note: "the repeated ending is the author's choice in literary prose or dialogue"
+    note: the repeated ending is the author's choice in literary prose or dialogue
   - rule: max-ten
     line: 101
     text: 私の父母、私の祖父母、私の曾祖父母、それから順次に溯ぼって、百年、二百年、乃至千
     message: 一文に読点が 7 個あります（6 個まで）
     verdict: false-positive
-    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
+    note: commas pacing the sentence are the author's choice in literary prose or dialogue
   - rule: adversative-ga-repeat
     line: 148
     text: ――
     message: 一文に逆接の「が」が 2 個あります（1 個まで）
     verdict: unjudged
-  - rule: bracket-nesting
-    line: 148
-    text: ――
-    message: 括弧が 4 重になっています（2 重まで）
-    verdict: false-positive
-    note: one speech carried over paragraphs, each opening with 「 again; the same quotation goes on
   - rule: clause-chain
     line: 148
     text: ――
     message: 一文に節が 22 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: max-ten
     line: 148
     text: ――
@@ -95,37 +89,37 @@ findings:
     text: その事があって以来、私の家では柱を切り組にして、その中へあり金を隠す方法を講じた
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: max-ten
     line: 184
     text: その事があって以来、私の家では柱を切り組にして、その中へあり金を隠す方法を講じた
     message: 一文に読点が 7 個あります（6 個まで）
     verdict: false-positive
-    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
+    note: commas pacing the sentence are the author's choice in literary prose or dialogue
   - rule: repeated-sentence-ending
     line: 191
     text: 一口でいうと、この金は私にとってけっして無用なものではなかったのである。世間の通
     message: 「〜である」で終わる文が 3 文続いています（2 文まで）
     verdict: false-positive
-    note: "the repeated ending is the author's choice in literary prose or dialogue"
+    note: the repeated ending is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 237
     text: 私はその頃まだ十七八だったろう、その上大変な羞恥屋で通っていたので、そんな所に居
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: repeated-sentence-ending
     line: 290
     text: このほかには棒屋が一軒あった。それから鍛冶屋も一軒あった。少し八幡坂の方へ寄った
     message: 「〜あった」で終わる文が 3 文続いています（2 文まで）
     verdict: false-positive
-    note: "the repeated ending is the author's choice in literary prose or dialogue"
+    note: the repeated ending is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 298
     text: 買物らしい買物はたいてい神楽坂まで出る例になっていたので、そうした必要に馴らされ
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 298
     text: 買物らしい買物はたいてい神楽坂まで出る例になっていたので、そうした必要に馴らされ
@@ -136,7 +130,7 @@ findings:
     text: 父は名主がなくなってから、一時区長という役を勤めていたので、あるいはそんな自由も
     message: 一文に節が 8 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 333
     text: 父は名主がなくなってから、一時区長という役を勤めていたので、あるいはそんな自由も
@@ -147,43 +141,43 @@ findings:
     text: しかしこの間、或人が来て、地図でこの辺の名前を調べたら、夏目坂というのがあったと
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 408
     text: 彼の主意をかいつまんで云うと、すべての芸術は同じ源から湧いて出るのだから、その内
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 426
     text: 昔し私の知っている西洋人が、ある伯爵から好い犬を貰って可愛がっていたところ、いつ
     message: 一文に節が 7 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 438
     text: それをある晩私の姉が何かのついでにそこを通りかかった時見つけて、可哀想とでも思っ
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 451
     text: ある日Ｔ君が来たから、この話をして、癒ったとも云えず、癒らないとも云えず、何と答
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 456
     text: 私の説明を聞いて、笑談だと思って笑う人、解らないで黙っている人、同情の念に駆られ
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 511
     text: それでは他はみな擦れ枯らしの嘘吐ばかりと思って、始めから相手の言葉に耳も借さず、
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 511
     text: それでは他はみな擦れ枯らしの嘘吐ばかりと思って、始めから相手の言葉に耳も借さず、
@@ -200,7 +194,7 @@ findings:
     text: 私はその頃この習慣を珍らしいもののように興がって眺めていたが、今となって見ると、
     message: 一文に節が 7 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: topic-predicate-distance
     line: 545
     text: 私はその頃この習慣を珍らしいもののように興がって眺めていたが、今となって見ると、
@@ -216,16 +210,16 @@ findings:
     text: 私の親指が見る間に大きくなって、いつまで経っても留らなかったり、あるいは仰向に眺
     message: 一文に節が 9 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue
   - rule: max-ten
     line: 584
     text: 私の親指が見る間に大きくなって、いつまで経っても留らなかったり、あるいは仰向に眺
     message: 一文に読点が 9 個あります（6 個まで）
     verdict: false-positive
-    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
+    note: commas pacing the sentence are the author's choice in literary prose or dialogue
   - rule: clause-chain
     line: 595
     text: 筆をとって書こうとすれば、書く種は無尽蔵にあるような心持もするし、あれにしようか
     message: 一文に節が 6 つつながっています（5 つまで）
     verdict: false-positive
-    note: "clause count is the author's choice in literary prose or dialogue"
+    note: clause count is the author's choice in literary prose or dialogue

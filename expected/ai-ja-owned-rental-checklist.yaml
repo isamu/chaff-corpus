@@ -1,6 +1,12 @@
 id: ai-ja-owned-rental-checklist
 chaff: 0.49.0
 findings:
+  - rule: cold-open
+    line: 3
+    text: 新生活に向けて部屋探しを始めると、間取り図や写真だけではわからないことがたくさん
+    message: 読み手の経験を言い当てる文（「ことがたくさんあります」）で書き出しています
+    verdict: correct
+    note: the first sentence guesses what the reader has met, before any situation or example
   - rule: paragraph-length-variance
     line: 3
     text: 新生活に向けて部屋探しを始めると、間取り図や写真だけではわからないことがたくさん

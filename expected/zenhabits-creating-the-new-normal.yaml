@@ -11,12 +11,6 @@ findings:
     text: simply a process of changing what’s norm
     message: 23 -ly adverbs per 1000 words (limit 15)
     verdict: correct
-  - rule: unknown-word
-    line: 7
-    text: "gajillion times over the last 7-8 years:"
-    message: '"gajillion" is not in the dictionary; did you mean "gazillion"?'
-    verdict: false-positive
-    note: an informal number word written on purpose, not a misspelling
   - rule: max-paragraph-length
     line: 41
     text: "Let’s take an example: I used to drink c"

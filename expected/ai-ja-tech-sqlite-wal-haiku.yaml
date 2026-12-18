@@ -1,6 +1,12 @@
 id: ai-ja-tech-sqlite-wal-haiku
 chaff: 1.0.0
 findings:
+  - rule: cold-open
+    line: 3
+    text: 業務でSQLiteを触るようになると、どこかで「WALモード」という言葉に出会い
+    message: 読み手の経験を言い当てる文（「出会います」）で書き出しています
+    verdict: correct
+    note: the first sentence guesses what the reader has met, before any situation or example
   - rule: sentence-rhythm
     line: 3
     text: 業務でSQLiteを触るようになると、どこかで「WALモード」という言葉に出会い
@@ -9,10 +15,16 @@ findings:
     note: the explanations keep one even pace (catalog J13)
   - rule: ai-generated-composite
     line: 29
-    text: まずは手元の小さなデータベースで、`PRAGMA journal_mode;`
-    message: 生成文の特徴が 2 種、同じ文書にそろっています（2 種から）。文の長さが単調、結びで励ます・請け合う文が重なる
+    text: WALモードは、書き込みと読み込みを同時に進めるための仕組みです。まずは手元の小
+    message: 生成文の特徴が 3 種、同じ文書にそろっています（2 種から）。文の長さが単調、定型の結び、結びで励ます・請け合う文が重なる
     verdict: correct
-    note: "given by lab main, not by the pinned chaffjs: it counts the closing-exhortation signal the pinned version lacks; both signals are judged correct here; found by chaffjs 1.5.0"
+    note: each sign it counts is judged correct here
+  - rule: closing-cliche
+    line: 29
+    text: WALモードは、書き込みと読み込みを同時に進めるための仕組みです。まずは手元の小
+    message: まとめの最初の文が、題をもう一度定義しています（「ための仕組みです」）
+    verdict: correct
+    note: the closing opens by defining the post's topic again
   - rule: closing-exhortation
     line: 29
     text: まずは手元の小さなデータベースで、`PRAGMA journal_mode;`

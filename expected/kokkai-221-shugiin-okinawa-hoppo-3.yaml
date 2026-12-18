@@ -33,11 +33,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: the topic gets its own predicate in the first clause; the rest is a question and its answer; clauses with no written subject continue the topic, so where its predicate is takes reading
-  - rule: orthographic-variant
-    line: 197
-    sha256: d55698edf56db1006eb2c54f4f2eca0deff0f7fbcc1d5a9354ce9545bcc8ccd3
-    verdict: false-positive
-    note: one character inside an agency's short name is compared with the honorific of the same reading; two words
   - rule: clause-chain
     line: 199
     sha256: 6a8f9f82041ed5a8422a685a0461ee54fe4f68a58794ff453abfae8081c1d347
@@ -54,11 +49,6 @@ findings:
     line: 201
     sha256: f19b64423ed401e59819f0e499644faa06c180e168e292e9a59934f74ab6637c
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 201
-    sha256: f19b64423ed401e59819f0e499644faa06c180e168e292e9a59934f74ab6637c
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: clause-chain
     line: 205
     sha256: 67786b4927ee37b0830683488982b764f3d40e3239d3dbcd7d59a228c8b9ff3b
@@ -143,11 +133,6 @@ findings:
     line: 243
     sha256: 9676f08f9db972cd237a17841d7692a2b47ca96f45f73d0b91119970c418c257
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 243
-    sha256: 9676f08f9db972cd237a17841d7692a2b47ca96f45f73d0b91119970c418c257
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: orthographic-variant
     line: 245
     sha256: efecda38c582ca9c0f9260bc4236b58f15253ed2a0eb8cd79e4df97b52f111c6
@@ -162,8 +147,3 @@ findings:
     line: 259
     sha256: 73de2446e46cc5a1a3dea0ded7d618b0c9f16e3faf685697b33c69c071585f61
     verdict: unjudged
-  - rule: orthographic-variant
-    line: 271
-    sha256: c4eb8d18c75803e1651f6d622d15d88e271ad521d67a365fcdb759cd11ed1ee3
-    verdict: false-positive
-    note: the particle phrase for by means of, not the verb for holding it is compared with

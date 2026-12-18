@@ -31,12 +31,6 @@ findings:
     verdict: missed
     needs: reading
     note: "candidate pattern: a benefits list that inverts the problems list"
-  - rule: agentless-passive
-    line: 59
-    text: designed to surface this early.
-    message: This sentence is passive ("designed") but never says who did it
-    verdict: false-positive
-    note: "are designed to surface this early: the proposal itself designs them; the actor is the writer"
   - rule: closing-cliche
     line: 63
     text: We would be happy to discuss any questio

@@ -75,11 +75,6 @@ findings:
     message: This sentence is passive ("made") but never says who did it
     verdict: unjudged
   - rule: agentless-passive
-    line: 68
-    text: outlined below, the most major of which
-    message: This sentence is passive ("outlined") but never says who did it
-    verdict: unjudged
-  - rule: agentless-passive
     line: 70
     text: derived from the number of supported ver
     message: This sentence is passive ("derived") but never says who did it
@@ -143,12 +138,6 @@ findings:
     text: treated as a project need orthogonal to
     message: This sentence is passive ("treated") but never says who did it
     verdict: unjudged
-  - rule: article-sound
-    line: 136
-    text: an n-1 kubectl to work against all suppo
-    message: '"an n" takes "a" before that sound'
-    verdict: false-positive
-    note: "\"an n-1\" is right: the letter n is read by its name"
   - rule: agentless-passive
     line: 143
     text: added to testgrid.  These are all copies

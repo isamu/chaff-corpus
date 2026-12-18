@@ -19,12 +19,6 @@ findings:
     verdict: correct
     note: a chain of の an editor would break up
   - rule: agentless-passive
-    line: 17
-    text: れ、我が国は、まさに社会機能を維持できるかどうかの瀬戸際と呼ぶべき状況に置かれて
-    message: この文は「予想され 置かれ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 人口の予測と、国が置かれた状況を言う
-  - rule: agentless-passive
     line: 18
     text: れています。
     message: この文は「推計され」と受け身で書かれていますが、誰がしたのかがありません

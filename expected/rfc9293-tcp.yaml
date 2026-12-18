@@ -88,11 +88,6 @@ findings:
     sha256: 29553d4259802571d59da4e98076fafbaca640a7426fd0b51cfd8e9080fc145a
     verdict: false-positive
     note: an entry of the list right after it explains what it stands for
-  - rule: all-caps-shouting
-    line: 727
-    sha256: 0d78d2842a1c988f4639963200d4b63002b0c61d5836175a33b49ce422784a43
-    verdict: false-positive
-    note: names of protocol states in a list, not words of the prose; a hyphen joins the first and the last to other names
   - rule: undefined-acronym
     line: 727
     sha256: df9d4e4993879ed86efffba38002aae54f95d697ba69023e7d735dfc202890b3
@@ -102,22 +97,6 @@ findings:
     line: 759
     sha256: 4bc621f5ba8e5b4c09c1c8adbfc93a200952dde25b7debebcf85da21fa1a63d4
     verdict: unjudged
-  - rule: all-caps-shouting
-    line: 773
-    sha256: 876017de87da236a005bedf54b777daa2fabacbeb4200d03665658757d686ada
-    verdict: false-positive
-    note: names of the calls of an interface in a list, not words of the prose
-  - rule: undefined-acronym
-    line: 792
-    sha256: 6d7ea6d2f5e85e87b99138ebfd642469cb7dd4c3b97bbee40a1301446e710447
-    verdict: false-positive
-    note: the Latin phrase nota bene in capitals, not an acronym
-  - rule: undefined-acronym
-    line: 792
-    sha256: e6a554a386ade907dbde2ab157f1fbc8fc7c3f1777e1875ad5514ab6356589a5
-    verdict: false-positive
-    needs: reading
-    note: a Latin phrase set in capitals, not an acronym
   - rule: max-sentence-length
     line: 943
     sha256: 98720500221f009f409fbcbb2d94826b50898e8525882a1d9bbbe3943139fc24
@@ -214,11 +193,6 @@ findings:
     line: 1283
     sha256: a65cc96df7c1baea118bc2db4ee4fb63ca824af1d4dceda4fefdd678ab840f8b
     verdict: unjudged
-  - rule: all-caps-shouting
-    line: 1318
-    sha256: 0e4d7ad2654d5fa4c53b205a93075b3b7a50c48656fee9a2543b0a531858d995
-    verdict: false-positive
-    note: names of protocol states in a list, not words of the prose; a hyphen joins the first and the last to other names
   - rule: max-paragraph-length
     line: 1342
     sha256: 887ee40424be34c377ac4857fbae6f33de52aa962e275d40e2925398e256eef0
@@ -252,11 +226,6 @@ findings:
     line: 1492
     sha256: e831007d35c09ccae215e584b0bf5e25307aafcdf4d06ecdefc960a589e52d29
     verdict: unjudged
-  - rule: all-caps-shouting
-    line: 1493
-    sha256: 4e7fe7ea2819fd391fbbcd4d935901fd15d247fd85a56bce87600cb60b33134c
-    verdict: false-positive
-    note: names of protocol states in a list, not words of the prose; a hyphen joins the first and the last to other names
   - rule: weasel-word
     line: 1524
     sha256: 77a0085082e50f5c3780b90813fd9ca2be4585fcd1acb9a8cf1cc4906e6d5f09

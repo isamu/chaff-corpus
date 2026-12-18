@@ -17,12 +17,6 @@ findings:
     text: STEAM教育支援補助教材を公開
     message: 「STEAM」が説明なしで使われています（説明のない略語 3 個）
     verdict: unjudged
-  - rule: agentless-passive
-    line: 17
-    text: れます
-    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 法律の施行は、誰がしたかを問わない決まった言い方
   - rule: max-sentence-length
     line: 32
     text: 4月号では「国語科」と「社会科」におけるワーキンググループの検討事項を分かりやす
@@ -53,12 +47,6 @@ findings:
     text: このたび、掲載中の動画シリーズ「ともにキヅク社会」をより活用いただくため、小学校
     message: この文は 82 文字あります（70 文字まで）
     verdict: unjudged
-  - rule: agentless-passive
-    line: 129
-    text: れます。法務省HP上のQ＆A形式の解説資料には、学校教育に関してはどのようなもの
-    message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: false-positive
-    note: 法律の施行は、誰がしたかを問わない決まった言い方
   - rule: max-sentence-length
     line: 129
     text: 法務省HP上のQ＆A形式の解説資料には、学校教育に関してはどのようなものが「監護

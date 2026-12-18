@@ -22,12 +22,6 @@ findings:
     text: 様に処理しているかについては、各事業者の判断で行われていますので、事業者にお問い
     message: 「様」と書いています（この文書はふつう「よう」と書く語です。7 箇所のうち 1 箇所が違う）
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 17
-    text: なお、警報に至らない場合でも気象庁は緊急地震速報（予報）を発表しており、それらを
-    message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (発表しており、); a new topic (処理しているかについては) takes the rest
   - rule: fullwidth-alnum-consistency
     line: 27
     text: NTT ドコモ、ａｕ、ソフトバンク、ワイモバイル、楽天モバイルがあります。他の手

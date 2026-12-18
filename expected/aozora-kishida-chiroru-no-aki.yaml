@@ -1,18 +1,12 @@
 id: aozora-kishida-chiroru-no-aki
 chaff: 0.36.0
 findings:
-  - rule: repeated-sentence-ending
-    line: 486
-    text: 道ばたで、あなたの靴を磨いた男です。
-    message: 「〜です」で終わる文が 3 文続いています（2 文まで）
-    verdict: false-positive
-    note: deliberate parallel lines (anaphora) in a play's dialogue
   - rule: max-ten
     line: 501
     text: さ、もつと、何か云つて頂戴……
     message: 一文に読点が 9 個あります（6 個まで）
     verdict: false-positive
-    note: "commas pacing the sentence are the author's choice in literary prose or dialogue"
+    note: commas pacing the sentence are the author's choice in literary prose or dialogue
   - rule: repeated-sentence-ending
     line: 595
     text: 僕には、ほんたうのあなたが、今、わかつたやうな気がするんです。

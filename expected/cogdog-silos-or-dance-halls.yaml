@@ -67,5 +67,7 @@ findings:
     verdict: correct
   - rule: unknown-word
     line: 38
-    what: slio, a misspelling of silo
-    verdict: missed
+    text: slio!
+    message: '"slio" is not in the dictionary; did you mean "silo"?'
+    verdict: correct
+    note: slio, a misspelling of silo; found by chaffjs 1.6.0
