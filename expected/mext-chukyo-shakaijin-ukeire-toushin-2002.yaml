@@ -572,7 +572,8 @@ findings:
     line: 113
     text: 従来の大学院修士課程における1年制コースは，主として実務の経験のある者に対し，履
     message: 「は」で出した主題から述語まで 107 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: vague-word-density
     line: 113
     text: 従来の大学院修士課程における1年制コースは，主として実務の経験のある者に対し，履
@@ -683,7 +684,8 @@ findings:
     line: 126
     text: 通信制博士課程の設置については，上記答申において，博士課程は研究課題に即した研究
     message: 「は」で出した主題から述語まで 147 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (中心であるため，); a new topic (得られるか否かについては) takes the rest
   - rule: max-sentence-length
     line: 127
     text: 平成12年の大学審議会答申「グローバル化時代に求められる高等教育の在り方について

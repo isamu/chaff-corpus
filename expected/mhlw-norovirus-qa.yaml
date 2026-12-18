@@ -150,7 +150,8 @@ findings:
     line: 175
     text: 二枚貝は大量の海水を取り込み、プランクトンなどのエサを体内に残し、出水管から排水
     message: 「は」で出した主題から述語まで 84 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (排水していますが、); a new subject (ウイルスも) takes the rest
   - rule: fullwidth-alnum-consistency
     line: 189
     text: Ｑ15からＱ18のとおりです。
@@ -227,7 +228,9 @@ findings:
     line: 233
     text: また、このウイルスは下痢等の症状がなくなっても、通常では１週間程度長いときには１
     message: 「は」で出した主題から述語まで 91 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (排泄が続くことがあるので、); the rest tells the reader what to do; form cannot tell whether a topic runs on past a reason clause
   - rule: no-doubled-joshi
     line: 237
     text: のノブ等の手指の触れる場所等の洗浄・消毒等の対策を取ることが大切です。消毒液を保
@@ -277,7 +280,9 @@ findings:
     line: 259
     text: また、ノロウイルスは乾燥すると容易に空中に漂い、これが口に入って感染することがあ
     message: 「は」で出した主題から述語まで 117 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (感染することがあるので、); new topics take the rest; form cannot tell whether a topic runs on past a reason clause
   - rule: heading-end-punctuation-mix
     line: 265
     text: "### Q21　吐ぶつやふん便が布団などのリネン類に付着した場合はどのように処理"

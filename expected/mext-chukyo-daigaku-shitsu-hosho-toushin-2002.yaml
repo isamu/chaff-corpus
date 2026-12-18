@@ -85,7 +85,8 @@ findings:
     line: 52
     text: (4)  また，この問題は総合規制改革会議等においても議論が行われ，国による規制
     message: 「は」で出した主題から述語まで 157 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (議論が行われ，); a new subject (将来構想部会では) takes the rest
   - rule: topic-predicate-distance
     line: 54
     text: (6)  本審議会は，その結果に基づき，更に総会及び大学分科会で審議を行い，この
@@ -349,7 +350,8 @@ findings:
     line: 160
     text: 大学は，第三者評価の推進に関する強い社会的要請にかんがみ，自己点検・評価に加えて
     message: 「は」で出した主題から述語まで 94 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: agentless-passive
     line: 162
     text: れておらず，現在，その整備充実に向けた努力が関係方面で進められているという状況に

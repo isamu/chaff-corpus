@@ -24,7 +24,8 @@ findings:
   - rule: topic-predicate-distance
     line: 15
     sha256: 6f6f9944cc7aad022b0e2a1db62965b07b708f95ff74066d947b14f63bf9e820
-    verdict: unjudged
+    verdict: correct
+    note: the topic is called something first, but the final predicate is said of it again, past the limit
   - rule: agentless-passive
     line: 17
     sha256: b710f42dca0af255b3678655f7730684964fb07412dc97fd9cc85544f958fe48

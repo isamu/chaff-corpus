@@ -48,7 +48,8 @@ findings:
   - rule: topic-predicate-distance
     line: 41
     sha256: 5f1fa19e306ff928ff2a86ec2bed4e506f321216c8f98fda1aa8c67a6cb5cd08
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: clause-chain
     line: 45
     sha256: 265f933c7c7205bc91177f900125164fe3ad20cd2decd338594b14b1376e59b8
@@ -76,7 +77,8 @@ findings:
   - rule: topic-predicate-distance
     line: 45
     sha256: b037def88ba89bfc51ba4541a99ae93aac3f581b9d5842ee49ee49b2c50a33ff
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: topic-predicate-distance
     line: 49
     sha256: 43cfc9bb7af9ccb96bf9c376767138f4c74bd8d2153f7affb9f8ee54fa5e7c73
@@ -124,7 +126,8 @@ findings:
   - rule: topic-predicate-distance
     line: 61
     sha256: 7ed4a193af09e845fbaf72dcdc475cfaf650ffceefa97e61e0fe513773b369d8
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause, right after it; a new topic or subject takes the rest of the sentence
   - rule: topic-predicate-distance
     line: 61
     sha256: 9b867fb0e8d38b0a01b23869791b19cc4af45dc5ac4aa1ac5769d45bcd3fe0b0
