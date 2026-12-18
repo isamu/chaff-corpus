@@ -20,7 +20,9 @@ findings:
   - rule: agentless-passive
     line: 42
     sha256: 905bd4b0288a5a9b27502aeb7ded1338327bc6338e47d9cdd7b421184faadbc4
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 履修登録の仕組みの動き
   - rule: no-doubled-joshi
     line: 56
     sha256: 30a1f2ce0dd27f7c190750d84864eec513764f7f547121e5196ea3b4e4f73e0d
@@ -40,7 +42,9 @@ findings:
   - rule: agentless-passive
     line: 81
     sha256: 601eab2ff93f741cf4c699884678e7db356d79c2b3ce24e25daf92dbe9d925ee
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 画面に何が出るかを言う文
   - rule: request-without-deadline
     line: 81
     sha256: a817a848efb6d257e6059fcee67c200c011bff9bbdb7ac0a1d673be62adea37e
@@ -48,7 +52,9 @@ findings:
   - rule: agentless-passive
     line: 85
     sha256: f6f180b77866e9291da5aaeec7bde741e5f78a4d4fc5adecd42a3ef86bbb5505
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 選抜するのは案内を出している大学
   - rule: kutoten-consistency
     line: 88
     sha256: 486973c8be452c7eabe295cce52bcb1ec13ee1798748eddb5ce703e6de507cf5

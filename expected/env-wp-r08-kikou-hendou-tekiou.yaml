@@ -5,12 +5,16 @@ findings:
     line: 5
     text: られています。この適応を適切に実施していくためには、科学的な知見に基づいて取組を
     message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 社会全体の必要を言う
   - rule: agentless-passive
     line: 9
     text: れました。同プラットフォームは、国立研究開発法人国立環境研究所が運営しており、気
     message: この文は「構築され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 次の文が運営する機関を挙げている
   - rule: max-sentence-length
     line: 9
     text: 同プラットフォームは、国立研究開発法人国立環境研究所が運営しており、気温、降水量
@@ -50,7 +54,9 @@ findings:
     line: 25
     text: れ、熱中症警戒情報及び熱中症特別警戒情報、指定暑熱避難施設（クーリングシェルター
     message: この文は「公布され 措置され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の公布と、その法律による措置を言う
   - rule: max-sentence-length
     line: 25
     text: また、気候変動への適応策として重要な熱中症対策については、気候変動適応法及び独立
@@ -103,7 +109,9 @@ findings:
     line: 31
     text: れます。近年では、「気候関連財務情報開示タスクフォース」（TCFD）の提言に基づ
     message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に担い手（事業者）が書いてあり、期待するのは書き手の省
   - rule: max-paragraph-length
     line: 31
     text: 気候変動による影響は事業者にも及ぶ可能性があります。事業者は、気候変動が事業に及

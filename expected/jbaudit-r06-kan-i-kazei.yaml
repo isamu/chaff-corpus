@@ -40,7 +40,9 @@ findings:
     line: 82
     text: られている。事業者は、(4)で後述する一部の場合等を除いて、基準期間（注2）にお
     message: この文は「設けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 国の制度があるという状態を言う
   - rule: max-sentence-length
     line: 82
     text: 事業者は、(4)で後述する一部の場合等を除いて、基準期間（注2）における課税売上
@@ -145,7 +147,9 @@ findings:
     line: 176
     text: られている。
     message: この文は「用いられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 判定の決まりの中身を言う
   - rule: no-doubled-joshi
     line: 176
     text: の適用の可否の判定においては、基準期間における課税売上高以外の指標も用いられてい
@@ -280,7 +284,8 @@ findings:
     line: 294
     text: られた。
     message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: max-sentence-length
     line: 294
     text: 延べ4,796法人のうち、基準期間がない延べ243法人について、①の指標である判
@@ -380,7 +385,8 @@ findings:
     line: 336
     text: られ、中には設立の日の翌日から41日で事業を承継しているものも見受けられた。
     message: この文は「見受けられ 見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: agentless-passive
     line: 338
     text: られた。そして、判定対象者の基準期間に相当する期間における課税売上高があることを

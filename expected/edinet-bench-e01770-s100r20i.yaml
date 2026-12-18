@@ -388,7 +388,9 @@ findings:
     line: 117
     text: れ、かつ当該損失額を合理的に見積もることが可能なものについて損失見込額を引当計上
     message: この文は「見込まれ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の会社が見込んでいる。会計方針の定型文
   - rule: max-kanji-continuous
     line: 117
     text: (ハ)受注損失引当金受注契約に係る損失に備えるため、当連結会計年度末において将来

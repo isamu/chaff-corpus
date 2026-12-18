@@ -39,7 +39,9 @@ findings:
     line: 33
     text: れており、分布範囲も拡大しています。
     message: この文は「推定され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 事業を進めた書き手の省の推定で、同じ文が根拠の取組を言う
   - rule: one-sentence-paragraph-run
     line: 35
     text: これらの保護増殖事業や調査研究、普及啓発を推進するための拠点となる野生生物保護セ
@@ -157,7 +159,9 @@ findings:
     line: 81
     text: れました。こうした対策強化を進める一方で、2025年度はクマの出没件数、クマによ
     message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の施行は、誰がしたかを問わない決まった言い方
   - rule: max-paragraph-length
     line: 81
     text: クマは、秋の堅果類の結実量の影響等もあり、数年おきに人里への大量出没を繰り返し、
@@ -267,7 +271,8 @@ findings:
     line: 113
     text: れています。我が国においても、生態系被害、食害等による農林水産業への被害、刺咬（
     message: この文は「報告され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: correct
+    note: 絶滅の数を「報告されている」とだけ書き、誰の報告かを示さない。数字の出どころが分からない
   - rule: teki-overuse
     line: 113
     text: 世界的な動植物の絶滅の6割は主に侵略的外来種が要因として引き起こされたものであり
@@ -365,7 +370,9 @@ findings:
     line: 145
     text: れました。引き続き動物取扱業の適正化に向けて今後の対応を検討したほか、市民向けに
     message: この文は「確認され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文の調査が確認した
   - rule: nominalization
     line: 145
     text: 調査を実施し、約8割で是正が確認されました。引き続き動物取扱業の適正化に向けて今

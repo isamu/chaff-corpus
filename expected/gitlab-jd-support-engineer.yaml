@@ -10,7 +10,8 @@ findings:
     line: 30
     text: outlined in the [Job Levels](https://doc
     message: This sentence is passive ("outlined") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: is outlined in says where to read something
   - rule: agentless-passive
     line: 43
     text: outlined in the [Job Levels](https://doc
@@ -133,7 +134,8 @@ findings:
     line: 187
     text: documented in [Engineer Career Developme
     message: This sentence is passive ("documented") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: is documented in says where to read something
   - rule: hyphen-as-dash
     line: 187
     text: " - Support Department](/handbook/enginee"
@@ -158,7 +160,8 @@ findings:
     line: 218
     text: known for their ability to develop simpl
     message: This sentence is passive ("known") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: are known for states a reputation
   - rule: agentless-passive
     line: 243
     text: declined from the position at any stage
@@ -178,7 +181,9 @@ findings:
     line: 254
     text: made an offer.
     message: This sentence is passive ("made") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the company hiring makes the offer
   - rule: agentless-passive
     line: 256
     text: found on our [hiring page](/handbook/hir

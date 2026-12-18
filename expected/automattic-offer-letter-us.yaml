@@ -124,7 +124,9 @@ findings:
   - rule: agentless-passive
     line: 73
     sha256: deed4ec74fb63e2035ae5757ead7089f0316763cf4891dd89e9fde380d3ad1b0
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "contract wording: the rights are owned by the party the clause assigns them to"
   - rule: max-paragraph-length
     line: 73
     sha256: 622a81fdb154570157261b637e159750eda736f222e69d9bbf786def8e0eb03b
@@ -216,7 +218,9 @@ findings:
   - rule: agentless-passive
     line: 89
     sha256: ff69200ab62a34c650451298a5b73699b1b7d9d656fd094dd951a01f2c4f84f8
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "contract wording: the governing law decides; no person is hidden"
   - rule: max-sentence-length
     line: 89
     sha256: d8c109db1209e8499671aa7f16122e24000e74b673abfdc0823ff62b2c085770
@@ -240,7 +244,9 @@ findings:
   - rule: agentless-passive
     line: 91
     sha256: c7c54b921d63697bcb1b62af42c3091bf0efedb3e6e4879b08c1433799eec9a3
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "contract wording: a legal effect, not an act someone did"
   - rule: agentless-passive
     line: 91
     sha256: e30af3b816749cc9d4d5705fb50804fe78ef1db4c1d843f7eae5946f0bbc33b9
@@ -284,7 +290,9 @@ findings:
   - rule: agentless-passive
     line: 119
     sha256: a291459e7253af83cdb178360bf1862f2be90321d020b9c0850f964a291578f6
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a paraphrase of a statute; the law requires, and the party is the employer the sentence names
   - rule: max-sentence-length
     line: 119
     sha256: 6f5c97a8efeffabb60cc4fd977cf219eb892232918009b1159ec03af4d6db046

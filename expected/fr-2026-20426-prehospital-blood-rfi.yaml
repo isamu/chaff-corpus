@@ -5,7 +5,9 @@ findings:
     line: 19
     text: submitted on or before November 5, 2026.
     message: This sentence is passive ("submitted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "must be submitted: the commenter the notice addresses submits"
   - rule: agentless-passive
     line: 29
     text: posted without change to http://www.regu
@@ -15,7 +17,9 @@ findings:
     line: 31
     text: reviewed at https://www.transportation.g
     message: This sentence is passive ("reviewed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "can be reviewed at: the reader reviews it; the phrase says where"
   - rule: invisible-character
     line: 31
     text: ​privacy. ( printed page 63651) Anyone i
@@ -38,7 +42,9 @@ findings:
     line: 53
     text: requested. Please provide references as
     message: This sentence is passive ("requested") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the agency issuing the notice requests the responses
   - rule: agentless-passive
     line: 79
     text: needed to advance data integration and l
@@ -54,4 +60,6 @@ findings:
     line: 83
     text: needed within the EMS education and trai
     message: This sentence is passive ("needed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a question about what is needed; a need has no actor

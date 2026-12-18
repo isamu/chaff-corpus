@@ -39,7 +39,9 @@ findings:
     line: 27
     text: asked to distribute this letter to the s
     message: This sentence is passive ("asked") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the writer of the letter does the asking; the form of every supervisory letter
   - rule: max-sentence-length
     line: 27
     text: Reserve Banks are asked to distribute th

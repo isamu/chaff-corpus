@@ -56,7 +56,9 @@ findings:
     line: 44
     text: created in [kubernetes/website], for pub
     message: This sentence is passive ("created") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a checklist item of the proposal template; its authors tick it
   - rule: agentless-passive
     line: 49
     text: reviewed and updated every time this enh
@@ -148,7 +150,9 @@ findings:
     line: 143
     text: added to testgrid.  These are all copies
     message: This sentence is passive ("added") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the work of the proposal itself; its authors add the jobs
   - rule: wordy-phrase
     line: 143
     text: In order to support the additional versi
@@ -215,7 +219,9 @@ findings:
     line: 176
     text: supported.  Also update internal documen
     message: This sentence is passive ("supported") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence names we, who document the versions
   - rule: bare-url-mix
     line: 180
     text: https://git.k8s.io/community/contributor
@@ -350,7 +356,9 @@ findings:
     line: 297
     text: supported for two years (that is, there
     message: This sentence is passive ("supported") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: supported for two years states a policy of the project
   - rule: agentless-passive
     line: 301
     text: extended, which we’ve tried to achieve w

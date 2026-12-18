@@ -27,7 +27,9 @@ findings:
     line: 44
     text: encouraged – we recommend taking time of
     message: This sentence is passive ("encouraged") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the same sentence names we, who encourage
   - rule: agentless-passive
     line: 45
     text: valued – whether [volunteering](/handboo
@@ -37,7 +39,9 @@ findings:
     line: 69
     text: expected that you provide your manager a
     message: This sentence is passive ("expected") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the company whose policy it is expects it of the reader
   - rule: undefined-acronym
     line: 69
     text: PTO, Public Holidays, Volunteer time), *
@@ -96,7 +100,9 @@ findings:
     line: 191
     text: expected that you provide your manager a
     message: This sentence is passive ("expected") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the company whose policy it is expects it of the reader
   - rule: agentless-passive
     line: 203
     text: sent to managers to track team absences
@@ -111,7 +117,9 @@ findings:
     line: 250
     text: approved; team members are responsible f
     message: This sentence is passive ("approved") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the team that receives the requests is named in the sentence before
   - rule: title-case-consistency
     line: 256
     text: ""

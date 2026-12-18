@@ -5,12 +5,16 @@ findings:
     line: 9
     text: られるとともに、就業を継続したり日常生活を送ったりする上でも社会の変化に対応して
     message: この文は「求められる される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 大綱の方針として、社会の必要を言う
   - rule: agentless-passive
     line: 9
     text: れている。
     message: この文は「認識され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 「再認識される」は世の中一般を言う
   - rule: topic-predicate-distance
     line: 15
     text: さらに、ボランティア活動やNPO活動等を通じた社会参加の機会は、生きがい、健康維
@@ -50,7 +54,9 @@ findings:
     line: 67
     text: れ、各種年金関係手続のほか、介護保険を始め高齢者福祉に関する手続において、従来必
     message: この文は「開始され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 国の制度の運用開始を経緯として言う
   - rule: max-sentence-length
     line: 75
     text: このため、関係府省庁や地方公共団体・関連 団体、ボランティア団体等と連携し、デジ
@@ -67,7 +73,8 @@ findings:
     line: 81
     text: れ、令和5年3月には、同法に基づく「消費者教育の推進に関する基本的な方針」の2回
     message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 法律の施行は、誰がしたかを問わない決まった言い方
   - rule: no-doubled-joshi
     line: 81
     text: の2回目の変更の閣議決定を行った。令和5年度には、高齢者を含む幅広い全世代に対す

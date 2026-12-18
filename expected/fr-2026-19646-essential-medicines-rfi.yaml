@@ -21,7 +21,9 @@ findings:
     line: 21
     text: accepted, and electronic submissions rec
     message: This sentence is passive ("accepted considered") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the office issuing the notice does not accept or consider them
   - rule: agentless-passive
     line: 21
     text: submitted electronically through regulat
@@ -47,7 +49,9 @@ findings:
     line: 25
     text: maintained under the OMB Public Input Sy
     message: This sentence is passive ("maintained") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the office named in the sentence before keeps the records
   - rule: invisible-character
     line: 25
     text: ​04/​07/​2023-07452/​privacy-act-of-1974
@@ -121,7 +125,9 @@ findings:
     line: 41
     text: shared with federal agencies that have r
     message: This sentence is passive ("shared") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the office asking for the responses shares them
   - rule: agentless-passive
     line: 41
     text: used to help inform near-term federal ac
@@ -141,7 +147,9 @@ findings:
     line: 53
     text: used to shape federal policies, programs
     message: This sentence is passive ("used") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the office asking for the information uses it
   - rule: agentless-passive
     line: 57
     text: distributed to interested parties upon r

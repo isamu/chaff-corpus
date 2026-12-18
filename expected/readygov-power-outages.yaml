@@ -5,12 +5,16 @@ findings:
     line: 31
     text: stored at higher temperatures and get sp
     message: This sentence is passive ("stored") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "how long medicine can be stored: the reader stores it"
   - rule: agentless-passive
     line: 35
     text: used outdoors and at least 20 feet away
     message: This sentence is passive ("used") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: safety advice to the reader, who uses the generator
   - rule: oxford-comma-consistency
     line: 35
     text: Turn off or disconnect appliances, equip
@@ -21,7 +25,9 @@ findings:
     line: 45
     text: used outdoors and at least 20 feet away
     message: This sentence is passive ("used") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: safety advice to the reader, who uses the generator
   - rule: list-item-form-mix
     line: 45
     text: Generators and fuel should always be use

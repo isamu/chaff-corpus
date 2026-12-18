@@ -37,7 +37,9 @@ findings:
     line: 37
     text: れていて、機構は、厚生労働省が定めた「求職者支援制度業務取扱要領」（平成23年職
     message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 「〜こととされている」は、国の決まりの中身を言う
   - rule: agentless-passive
     line: 37
     text: れている。
@@ -62,7 +64,9 @@ findings:
     line: 41
     text: れている。
     message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 「〜とされている」は、同じ文の要領が決めている内容を言う
   - rule: agentless-passive
     line: 41
     text: れている。そして、認定職業訓練実施奨励金支給要領（平成23年職発0930第18号
@@ -112,7 +116,8 @@ findings:
     line: 59
     text: られた。
     message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: max-sentence-length
     line: 61
     text: 訓練実施機関Aは、平成31年4月から令和6年9月までの間に東京都内又は大阪府内で
@@ -162,7 +167,9 @@ findings:
     line: 65
     text: られる。
     message: この文は「認められる」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 検査した書き手の判断を言う決まった言い方
   - rule: nominalization
     line: 67
     text: 認定を行っていたことなどによると認められる。

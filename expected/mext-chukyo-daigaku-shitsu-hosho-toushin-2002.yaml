@@ -95,7 +95,8 @@ findings:
     line: 60
     text: れる。
     message: この文は「予想される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 書き手の審議会が予想している。予測の言い方
   - rule: empty-intensifier
     line: 61
     text: そこで，大学が優れた人材の養成と独創的な学術研究の推進といった，言わば「知の創造
@@ -175,7 +176,9 @@ findings:
     line: 82
     text: れている。
     message: この文は「提言され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文が、提言した会議の名を挙げている
   - rule: no-doubled-joshi
     line: 86
     text: の教育研究の質の維持向上を図り，その一層の活性化が可能となるような新たなシステム
@@ -265,7 +268,8 @@ findings:
     line: 134
     text: られ，これらの点についても高等教育のグランドデザインを別途検討する中で検討する。
     message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: correct
+    note: 施策の検討が求められるとだけ書き、誰が検討するのかを示さない
   - rule: ngram-repetition
     line: 138
     text: 今回，これらの基準が設置審査の最低基準であるとの観点に立って，それぞれの規定の必
@@ -380,7 +384,9 @@ findings:
     line: 194
     text: れていない。
     message: この文は「整備され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 現行法に規定が無いという状態を言う
   - rule: max-sentence-length
     line: 194
     text: (2)  違法状態の大学に対する国の措置としては，行政指導以外には，現行法令上，

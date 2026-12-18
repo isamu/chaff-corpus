@@ -58,7 +58,9 @@ findings:
     line: 35
     text: routed through, correspondent accounts o
     message: This sentence is passive ("routed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: routed through an account describes a kind of transaction in a legal list
   - rule: max-sentence-length
     line: 35
     text: identify and obtain information comparab
@@ -80,7 +82,9 @@ findings:
     line: 39
     text: modeled on the Combating Russian Money L
     message: This sentence is passive ("modeled") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: is modeled on states a likeness between two statutes
   - rule: max-sentence-length
     line: 39
     text: Congress passed the Combating Russian Mo
@@ -138,7 +142,9 @@ findings:
     line: 47
     text: asked to distribute this SR letter to su
     message: This sentence is passive ("asked") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the writer of the letter does the asking; the form of every supervisory letter
   - rule: agentless-passive
     line: 47
     text: sent via the Board's public website.
@@ -166,7 +172,9 @@ findings:
     line: 63
     text: registered, with the Securities and Exch
     message: This sentence is passive ("registered registered registered required") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a quoted legal definition; registered and required describe kinds of institution
   - rule: bracket-nesting
     line: 63
     text: FinCEN's special measures rules (e.g. 31

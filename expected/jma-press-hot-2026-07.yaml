@@ -35,7 +35,9 @@ findings:
     line: 34
     text: れました。
     message: この文は「覆われ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 高気圧に覆われるという気象の現象
   - rule: fullwidth-alnum-consistency
     line: 38
     text: 9号や台風第12号および日本のはるか南東海上で活発だった対流活動からの上層の気流

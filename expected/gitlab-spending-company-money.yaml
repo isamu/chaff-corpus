@@ -5,12 +5,15 @@ findings:
     line: 11
     text: found in the [Internal Acceptable Use Po
     message: This sentence is passive ("found") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: can be found in says where to read something
   - rule: agentless-passive
     line: 12
     text: submitted, the sooner you will get reimb
     message: This sentence is passive ("submitted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the reader submits the report; the next clause addresses the reader
   - rule: oxford-comma-consistency
     line: 17
     text: This includes information of when to use

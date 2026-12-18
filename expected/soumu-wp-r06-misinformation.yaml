@@ -28,7 +28,9 @@ findings:
   - rule: agentless-passive
     line: 17
     sha256: b710f42dca0af255b3678655f7730684964fb07412dc97fd9cc85544f958fe48
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 各国の選挙の予定を言う
   - rule: no-doubled-joshi
     line: 17
     sha256: b9d78d515f57273a5334a7502b0e60a9213747774ee49f426a3caadfbddc0aa8
@@ -52,7 +54,9 @@ findings:
   - rule: agentless-passive
     line: 35
     sha256: 75819c7f598a429e12b62118bcec868b8152eab566ae0b1611cd19748adb6638
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 承認した機関が、場を示す助詞で同じ文に書いてある
   - rule: max-paragraph-length
     line: 35
     sha256: 998c41ed533aa1c38db4797dacdbc3202f779a75d993f63686caf5b10bc496c9
@@ -80,7 +84,9 @@ findings:
   - rule: agentless-passive
     line: 43
     sha256: cd4ca993337eaddbaae0557e1d56bd749420badf9ed46cfe04be2895980a91fc
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 議論する側（政権）が同じ文に書いてある
   - rule: max-paragraph-length
     line: 43
     sha256: 8c7832cd8e95073dfa8c385448a735c45a4c7d73c70b9f7074f56067a8a03275
@@ -120,7 +126,9 @@ findings:
   - rule: agentless-passive
     line: 75
     sha256: e2af7b73dc6f2526df3bd5069c5cf11ade6aefbf96bba2be2ff3b3a7f2cb3476
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の適用の開始を言う
   - rule: undefined-acronym
     line: 75
     sha256: 5c6a8ddb18e7c0d45f0e9d506564ca9109f89e07f942384c7217df53089be082

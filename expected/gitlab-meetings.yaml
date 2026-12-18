@@ -52,7 +52,9 @@ findings:
   - rule: agentless-passive
     line: 32
     sha256: 6395aa659eb09a9cfb3fca5bd8b2792c987087338def698ee70e4647b4f42a4a
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: how to say a person's name; no particular act
   - rule: agentless-passive
     line: 33
     sha256: 0b7bce281b76fadad6965e1f712f606767bc7cfeee6eba7d040422035a7731a9
@@ -121,7 +123,9 @@ findings:
   - rule: agentless-passive
     line: 104
     sha256: 510dbed9d51668286cb6785e9375b26b9844d7318c20fcf5bae2c9e6ecec8213
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: states a standing freedom of the team members
   - rule: agentless-passive
     line: 114
     sha256: 7434830724ffec40513ad2a57fb84b08ae248924869721e7ec123d37e1ab67b7
@@ -229,7 +233,9 @@ findings:
   - rule: agentless-passive
     line: 164
     sha256: e6494b8659b227a84d517aee319aeac573de3206b8caa34241696e2d23e92b04
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the participants of the meeting summarize; a general outcome
   - rule: undefined-acronym
     line: 164
     sha256: 8a503c85a6a7cd35a73e9c32832bab4fdb2c4ba731957205f239eb0375f5e625
@@ -297,7 +303,9 @@ findings:
   - rule: agentless-passive
     line: 285
     sha256: 1e8eeca2c6069f45ce5b0c32c7f18858bcb82f2f07442d3d486625d850d5aa32
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a general remark on meetings, whoever does it
   - rule: undefined-acronym
     line: 299
     sha256: e67a7460f6215aa172005b6a6026c3170826ea9e21bc43f154a3b6e4946c5999

@@ -70,7 +70,9 @@ findings:
     line: 23
     text: restored, the nearer the Union will be "
     message: This sentence is passive ("restored") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "may be restored: a wish about an outcome, and the writer's own effort is the subject of the letter"
   - rule: invisible-character
     line: 23
     text: ​do it; and if I could save it by freein
@@ -141,12 +143,16 @@ findings:
     line: 59
     text: made.
     message: This sentence is passive ("made") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the effort for peace is the writer's, named in the same sentence
   - rule: agentless-passive
     line: 59
     text: received, and I am disappointed that you
     message: This sentence is passive ("received disappointed shown") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "received: the writer received the letter; disappointed states a feeling"
   - rule: max-sentence-length
     line: 59
     text: I not only intend a sincere effort for p

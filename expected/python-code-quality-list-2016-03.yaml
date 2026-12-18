@@ -4,7 +4,9 @@ findings:
   - rule: agentless-passive
     line: 10
     sha256: bcee2d9aeb441eb4c396df11390474312890dcb2afcef658657dc3a4c1f2174d
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a new upstream release as background, and a request to the maintainers the mail goes to
   - rule: max-sentence-length
     line: 10
     sha256: 934f587c65aea071b8ff73bd100b8e4a436d244d945b7063a188c4b365e2e61d
@@ -16,7 +18,9 @@ findings:
   - rule: agentless-passive
     line: 35
     sha256: a8bd77f6457755926fa23e5c6279ce86ee633bb8ad6f1953e6d3daa3c2221eb8
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the maintainers answering the question do the testing; they are the writers
   - rule: agentless-passive
     line: 41
     sha256: 7f28c2bf59e306383ce8ec5433d505be91cc2c3734e52af87fb53b2c8c89f80e
@@ -48,7 +52,9 @@ findings:
   - rule: agentless-passive
     line: 222
     sha256: b6c671d3085a8e8f984c842f5c27e256c5ad5746b2e726841bc41b5a29288902
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a feature request to the maintainers the mail goes to
   - rule: max-sentence-length
     line: 225
     sha256: c7c2b3a39d16bd72af12d859fb14a7f5e82bd09431e0004004ed44219f4286ab
@@ -148,7 +154,9 @@ findings:
   - rule: agentless-passive
     line: 748
     sha256: 8b1fce420c0e76628be94ef9e57db02b6048f464501120aa4ab56e02d6cd7209
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: whether a tool fits a statement; the writers of the statement would do it
   - rule: max-sentence-length
     line: 808
     sha256: 5d2036d4749fe64f044c966f3929041f6a7d16f1775f03198c763183343cfe10

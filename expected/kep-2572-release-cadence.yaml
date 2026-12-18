@@ -47,7 +47,8 @@ findings:
     line: 112
     text: written, lightweight policy for creating
     message: This sentence is passive ("written") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: written is an adjective before policy, not a passive
   - rule: agentless-passive
     line: 114
     text: scheduled.
@@ -102,7 +103,9 @@ findings:
     line: 196
     text: discussed and addressed in
     message: This sentence is passive ("discussed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence says where the matter is taken up; the proposal's authors do so
   - rule: bare-url-mix
     line: 197
     text: https://github.com/kubernetes/sig-releas
@@ -185,7 +188,9 @@ findings:
     line: 374
     text: sent to the [k/dev](https://groups.googl
     message: This sentence is passive ("sent") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the line before names the group that performs the listed actions
   - rule: list-marker-mix
     line: 374
     text: "* Once this KEP has merged, an email wil"
@@ -241,7 +246,9 @@ findings:
     line: 430
     text: determined, but we welcome content sugge
     message: This sentence is passive ("determined") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: are to be determined states an open point; the same sentence names we
   - rule: agentless-passive
     line: 437
     text: opened to solicit community feedback, wh

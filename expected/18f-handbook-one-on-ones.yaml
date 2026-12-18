@@ -10,7 +10,9 @@ findings:
     line: 9
     text: written with
     message: This sentence is passive ("written applied") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the guide's own authors wrote it; could be applied is for any reader
   - rule: hyphen-as-dash
     line: 10
     text: " -- supervisors, facilitators, and possi"
@@ -120,7 +122,9 @@ findings:
     line: 131
     text: covered, and acts as a good bookend to t
     message: This sentence is passive ("covered") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: needs are covered states an outcome of the talk between the two people it is about
   - rule: hyphen-as-dash
     line: 146
     text: " -- it’d be weird to say “OK, your ten m"
@@ -150,7 +154,9 @@ findings:
     line: 189
     text: solved,
     message: This sentence is passive ("solved") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a problem to be solved describes a kind of problem
   - rule: hyphen-as-dash
     line: 191
     text: " -- and in practice"
@@ -225,7 +231,9 @@ findings:
     line: 397
     text: replicated with Slack
     message: This sentence is passive ("replicated") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: could be replicated states a possibility for any team
   - rule: excessive-hedging
     line: 397
     text: it seems likely that a similar model cou

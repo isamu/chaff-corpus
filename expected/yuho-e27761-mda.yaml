@@ -5,7 +5,9 @@ findings:
     line: 1
     text: れております。この財務諸表の作成において使用する仮定や見積りは、当社の過去の実績
     message: この文は「作成され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 自社の財務諸表が会計基準に沿うことを言う定型文
   - rule: bracket-width-consistency
     line: 1
     text: (営業活動によるキャッシュ・フロー)営業活動の結果得られた資金は、35億14百万

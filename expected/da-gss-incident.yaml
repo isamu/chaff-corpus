@@ -12,7 +12,9 @@ findings:
     line: 41
     text: れていません。
     message: この文は「確認され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 事故の報告の定型文。確認しているのは報告を出している組織
   - rule: latin-spacing
     line: 72
     text: " を掲載しました"

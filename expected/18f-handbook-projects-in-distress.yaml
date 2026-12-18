@@ -21,7 +21,9 @@ findings:
     line: 106
     text: "needed when:"
     message: This sentence is passive ("needed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: is needed when states a condition; a need has no actor
   - rule: undefined-acronym
     line: 117
     text: BD
@@ -65,7 +67,8 @@ findings:
     line: 190
     text: committed to unblocking them in a
     message: This sentence is passive ("committed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: is committed to unblocking states the partner's own intent
   - rule: agentless-passive
     line: 201
     text: staffed to other projects in the meantim
@@ -91,7 +94,9 @@ findings:
     line: 216
     text: factored into the timeline and budget af
     message: This sentence is passive ("factored") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the team the guide addresses plans its own timeline
   - rule: orthographic-variant
     line: 222
     text: re-start time.
@@ -123,7 +128,9 @@ findings:
     line: 267
     text: asked to engage in unethical or illegal
     message: This sentence is passive ("asked") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a warning sign in general, whoever asks; the list is about the project's partner
   - rule: undefined-acronym
     line: 272
     text: COTS software), etc.

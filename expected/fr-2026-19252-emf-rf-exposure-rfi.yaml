@@ -21,7 +21,9 @@ findings:
     line: 35
     text: encouraged to include supporting facts,
     message: This sentence is passive ("encouraged") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the agency asking for comments does the encouraging
   - rule: agentless-passive
     line: 39
     text: provided. In your response, please descr
@@ -41,7 +43,9 @@ findings:
     line: 43
     text: analyzed and may appear in anonymized re
     message: This sentence is passive ("analyzed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the agency asking for comments analyzes them
   - rule: agentless-passive
     line: 43
     text: construed as a policy, solicitation for
@@ -72,7 +76,9 @@ findings:
     line: 63
     text: taken and, if so, whether any subsequent
     message: This sentence is passive ("taken observed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: an item of data to report, whoever took the steps
   - rule: agentless-passive
     line: 77
     text: used to assess exposure or potential adv
@@ -98,7 +104,8 @@ findings:
     line: 99
     text: disclosed to consumers, residents, worke
     message: This sentence is passive ("disclosed") but never says who did it
-    verdict: unjudged
+    verdict: correct
+    note: asks what information should be disclosed to the public and never says who would have to disclose it; a respondent needs that to answer
   - rule: agentless-passive
     line: 101
     text: developed? Please discuss the benefits a

@@ -10,12 +10,16 @@ findings:
     line: 27
     text: られます。
     message: この文は「得られ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 「得られる」は可能で、受け身ではない
   - rule: agentless-passive
     line: 32
     text: れます。
     message: この文は「掲載され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 特典を出す運営が載せる。前の文が「掲載します」と言っている
   - rule: sasete-itadaku
     line: 38
     text: 著作権・肖像権への配慮のため、VimConf2019に参加される皆様および個人ス

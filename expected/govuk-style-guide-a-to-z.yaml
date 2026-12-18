@@ -78,7 +78,9 @@ findings:
     line: 148
     text: changed to Activation Code on outgoing c
     message: This sentence is passive ("changed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the department whose service it is changed the name; an entry of a style guide
   - rule: agentless-passive
     line: 148
     text: removed from the Online Services pages,
@@ -264,7 +266,9 @@ findings:
     line: 921
     text: understood. Try (re)writing sentences to
     message: This sentence is passive ("understood") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "is not always well understood: by readers in general"
   - rule: hyphen-as-dash
     line: 921
     text: " - is not always well understood. Try (r"
@@ -352,7 +356,9 @@ findings:
     line: 1443
     text: approved, rejected or withdrawn.
     message: This sentence is passive ("approved") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: an example of wording in a style guide, about capitals
   - rule: agentless-passive
     line: 1461
     text: bulleted to make them easier to read. Se
@@ -485,7 +491,9 @@ findings:
     line: 2380
     text: broken up into separate sentences instea
     message: This sentence is passive ("broken") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: an instruction to the writers the style guide addresses
   - rule: agentless-passive
     line: 2386
     text: confused with the Welsh Government.

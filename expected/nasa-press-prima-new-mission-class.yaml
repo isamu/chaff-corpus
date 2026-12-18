@@ -10,17 +10,23 @@ findings:
     line: 15
     text: updated on Sept. 24, 2026, to reflect cu
     message: This sentence is passive ("updated") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "an editor's note: the agency issuing the release updated it"
   - rule: agentless-passive
     line: 21
     text: capped at $1.2 billion, not including la
     message: This sentence is passive ("capped") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a project cost cap in the agency's own announcement
   - rule: agentless-passive
     line: 21
     text: targeted to launch in 2033, for a planne
     message: This sentence is passive ("targeted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: will be targeted to launch states the agency's own plan
   - rule: max-sentence-length
     line: 23
     text: This includes the origins of planets out

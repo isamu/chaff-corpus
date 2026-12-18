@@ -36,7 +36,8 @@ findings:
     line: 101
     text: outlined in the [Job Levels](https://doc
     message: This sentence is passive ("outlined") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: is outlined in says where to read something
   - rule: agentless-passive
     line: 107
     text: outlined in the [Job Levels](https://doc
@@ -71,7 +72,9 @@ findings:
     line: 165
     text: invited to schedule a 30 minute [screeni
     message: This sentence is passive ("invited") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the company hiring invites the candidates
   - rule: agentless-passive
     line: 166
     text: invited to schedule a 90 minute technica
@@ -101,7 +104,9 @@ findings:
     line: 176
     text: tasked with ensuring the components that
     message: This sentence is passive ("tasked") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: is tasked with states the team's job; the company describing it sets it
   - rule: undefined-acronym
     line: 183
     text: RHEL based systems
@@ -217,7 +222,8 @@ findings:
     line: 535
     text: experienced Ruby/GoLang developers who w
     message: This sentence is passive ("experienced") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: experienced is an adjective before a noun, not a passive
   - rule: name-variant
     line: 539
     text: Golang experience required

@@ -51,7 +51,9 @@ findings:
     line: 26
     text: れています。
     message: この文は「展開され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 授業をしているのは事例の学校で、文脈から分かる
   - rule: repeated-sentence-ending
     line: 26
     text: 「自分が思う平和について考えをまとめよう」という学習のめあてで、授業が展開されて

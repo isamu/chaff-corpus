@@ -27,7 +27,9 @@ findings:
     line: 27
     text: added to a list of unsafe sites that web
     message: This sentence is passive ("added") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the report names the browser list and its operator below
   - rule: agentless-passive
     line: 28
     text: used in the process to deliver file down
@@ -47,7 +49,9 @@ findings:
     line: 36
     text: tested, but any of our other internal to
     message: This sentence is passive ("tested") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the site being tested is the writers' own; any test
   - rule: title-case-consistency
     line: 38
     text: ""
@@ -73,7 +77,9 @@ findings:
     line: 44
     text: served a small icon called a favicon, wh
     message: This sentence is passive ("served") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a file served to a browser; a technical process
   - rule: agentless-passive
     line: 44
     text: served on the public internet, which mea
@@ -93,7 +99,9 @@ findings:
     line: 56
     text: removed from the Safe Browsing block lis
     message: This sentence is passive ("removed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence before names the company that reviews the domain
   - rule: agentless-passive
     line: 60
     text: trusted. As people working on GOV.UK, we

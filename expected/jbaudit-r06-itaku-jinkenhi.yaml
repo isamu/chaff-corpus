@@ -25,7 +25,8 @@ findings:
     line: 73
     text: れている。
     message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 「〜こととされている」は、同じ文の契約書が決めている内容を言う
   - rule: max-sentence-length
     line: 75
     text: 16部局等は、委託事業の終了後、委託契約書に基づき会社から提出された委託事業の実
@@ -45,7 +46,8 @@ findings:
     line: 85
     text: れている。
     message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 「〜こととされている」は、同じ文の要綱が決めている内容を言う
   - rule: max-sentence-length
     line: 87
     text: 7部局等は、補助事業の終了後、補助金の交付要綱に基づき会社から提出された補助事業
@@ -110,7 +112,8 @@ findings:
     line: 119
     text: られた。
     message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: max-sentence-length
     line: 121
     text: 会社は、83委託事業等に係る人件費について、延べ1,524人（委託事業延べ816
