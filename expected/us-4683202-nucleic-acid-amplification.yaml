@@ -156,7 +156,9 @@ findings:
     line: 481
     text: BIS, Bio-Rad) in Tris-boric acid-EDTA (T
     message: '"BIS" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the common name of a chemical in capitals, not an acronym
   - rule: undefined-acronym
     line: 481
     text: TCA precipitation of the reaction produc
@@ -233,7 +235,8 @@ findings:
     line: 633
     text: FMC Corp.) agarose gel and visuallized u
     message: '"FMC" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: FMC is never tied to its full name in the document
   - rule: unknown-word
     line: 633
     text: visuallized using ethidium bromide.
@@ -290,7 +293,8 @@ findings:
     line: 677
     text: "CTCC #0082) was deposited on Mar. 19, 19"
     message: '"CTCC" is used without an expansion (18 such acronyms)'
-    verdict: unjudged
+    verdict: correct
+    note: the letters match no name in the document; the depositary it names right after is written with other letters, so the reader cannot tell
   - rule: undefined-acronym
     line: 677
     text: OG 638). The assignee of the present app
