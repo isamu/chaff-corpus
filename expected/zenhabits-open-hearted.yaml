@@ -1,0 +1,13 @@
+id: zenhabits-open-hearted
+chaff: 1.5.2
+findings:
+  - rule: heading-level-skip
+    line: 3
+    text: "#### By Leo Babauta"
+    message: Heading "By Leo Babauta" goes from level 1 to level 4 (expected 2)
+    verdict: correct
+  - rule: hyphen-as-dash
+    line: 11
+    text: " - it’s for anyone who is in relationshi"
+    message: '"-" stands in for a dash'
+    verdict: correct

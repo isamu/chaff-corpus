@@ -1,0 +1,49 @@
+id: uchida-higashi-ni-nishi-ni
+chaff: 1.5.2
+findings:
+  - rule: max-paragraph-length
+    line: 5
+    sha256: a27c5a10e264a29f34ed521d29773b7fbd61693dd4b5fdc79145ee3297eb1ca9
+    verdict: correct
+  - rule: number-style-consistency
+    line: 5
+    sha256: cbba629c63dcaeba85e924de37b736854d5a4ae17d27fced5503d065e890ee6a
+    verdict: correct
+  - rule: taigen-dome-in-prose
+    line: 6
+    sha256: d2ee455dfdaf0829839c311b73d14d0f79e90998c9f6b202455b43afd1f1d948
+    verdict: false-positive
+    needs: reading
+    note: "a diary kept in clipped noun-ended sentences throughout; the form is the writer's choice"
+  - rule: max-paragraph-length
+    line: 24
+    sha256: 1b370044be0fb3b922cdf0a2ad6f91a2a6eed7703fcd22d5843bcce3a75db1b7
+    verdict: correct
+  - rule: number-style-consistency
+    line: 36
+    sha256: fb87502b860611c755425b3107fc3a571990cbd8432c6f8bdc40d27f803559f9
+    verdict: correct
+  - rule: comparative-without-baseline
+    line: 37
+    sha256: c73f985c09d50d61ff909c4c49b34840786a5d4fb37b71d1cd176f5f5d1eefa7
+    verdict: false-positive
+    needs: reading
+    note: "compared with the talk just described"
+  - rule: fullwidth-alnum-consistency
+    line: 46
+    sha256: 728096c9fb33b9445a043cd5041255e8748241f5b4c9b182379b504a13f93550
+    verdict: correct
+  - rule: fullwidth-alnum-consistency
+    line: 58
+    sha256: 28f033d029e2ec63193968680cdbb7292d37be1c38e9b2b52ee3afbb30d78a2c
+    verdict: correct
+  - rule: comparative-without-baseline
+    line: 70
+    sha256: 8488cca5d492d772cc975f486cf1209adbfc1ccfe8b3037fafece18f36dccdf8
+    verdict: false-positive
+    needs: reading
+    note: "compared with the toasts just described"
+  - rule: fullwidth-alnum-consistency
+    line: 72
+    sha256: ecc00587e5abc71a7506b566eef15c4f9566969db399bcb8ed7dfcdc2f33af5e
+    verdict: correct

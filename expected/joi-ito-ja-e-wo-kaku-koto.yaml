@@ -1,0 +1,43 @@
+id: joi-ito-ja-e-wo-kaku-koto
+chaff: 1.5.2
+findings:
+  - rule: unbalanced-bracket
+    line: 3
+    text: )
+    message: 「（」を「)」で閉じています（全角と半角が違います）
+    verdict: correct
+  - rule: tari-unpaired
+    line: 9
+    text: たり抽象的に考えることが好きで、目で見たものをシンボルに置き換えてしまうって。た
+    message: 「たり」が一つだけで、対になる「〜たり」がありません
+    verdict: correct
+  - rule: fullwidth-alnum-consistency
+    line: 12
+    text: ２Dの世界に置き換えた時にはすべてのパーツが違った形をしているのがわかる。
+    message: 全角の「２」と書いています（この文書はふつう半角の「2」。3 箇所のうち 1 箇所が違う）
+    verdict: correct
+  - rule: orthographic-variant
+    line: 12
+    text: 事になる。もちろん実際には壁にかかっている国旗を２Dの世界に置き換えた時にはすべ
+    message: 「事」と書いています（この文書はふつう「こと」と書く語です。30 箇所のうち 2 箇所が違う）
+    verdict: correct
+  - rule: orthographic-variant
+    line: 12
+    text: 事は左脳が星とかバーとかをパーツとしてシンボルとして描いてしまおうという考えに逆
+    message: 「事」と書いています（この文書はふつう「こと」と書く語です。30 箇所のうち 2 箇所が違う）
+    verdict: correct
+  - rule: orthographic-variant
+    line: 14
+    text: 為には、とても早く描く、とてもゆっくり描く、逆さになったイメージを描くっていうよ
+    message: 「為」と書いています（この文書はふつう「ため」と書く語です。3 箇所のうち 1 箇所が違う）
+    verdict: correct
+  - rule: tari-unpaired
+    line: 18
+    text: たり、方角を知る感覚を伸ばすことができると思うんだ。
+    message: 「たり」が一つだけで、対になる「〜たり」がありません
+    verdict: correct
+  - rule: orthographic-variant
+    line: 19
+    text: あたらしい趣味は「新しいライフスタイル」を持つことにとても貢献してくれる。　もし
+    message: 「あたらしい」と書いています（この文書はふつう「新しい」と書く語です。5 箇所のうち 1 箇所が違う）
+    verdict: correct

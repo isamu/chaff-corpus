@@ -1,0 +1,65 @@
+id: pha-mushoku-no-saino
+chaff: 1.5.2
+findings:
+  - rule: max-paragraph-length
+    line: 13
+    sha256: b0fc59cf7e2811209595b4aa3873361d87e1dc9ffbb53887d7a5fe2fe08b3889
+    verdict: correct
+  - rule: number-style-consistency
+    line: 18
+    sha256: 650a87fe2cdd5e75df1bcb7a44611ccb9e402a952190f1e318c724b49ea4bbe2
+    verdict: correct
+  - rule: topic-predicate-distance
+    line: 18
+    sha256: 7e12d288f09a443f605fa537326175ff393e63fdff409aaf7a0abd4b05ef20dd
+    verdict: false-positive
+    note: "the topic is an adverbial of time, and the clauses after it have their own subjects"
+  - rule: quote-without-source
+    line: 20
+    sha256: 59bb9e124329ccef81941a2eb37995412a8b02e5e6c2c11b42a48f16ae51a8d0
+    verdict: false-positive
+    needs: reading
+    note: "the speaker is named and the book it comes from is listed at the end of the post"
+  - rule: unused-definition
+    line: 20
+    sha256: 59bb9e124329ccef81941a2eb37995412a8b02e5e6c2c11b42a48f16ae51a8d0
+    verdict: false-positive
+    note: "the definition is inside another person's quoted words, not a term the document defines"
+  - rule: clause-chain
+    line: 22
+    sha256: f28fb3964e771e3406495323fb4556a55fa04eb940397654514abc068f0eb755
+    verdict: correct
+  - rule: topic-predicate-distance
+    line: 22
+    sha256: f28fb3964e771e3406495323fb4556a55fa04eb940397654514abc068f0eb755
+    verdict: false-positive
+    note: "the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause"
+  - rule: orthographic-variant
+    line: 24
+    sha256: 5d0eb07ba73eb9df73ed5223227a087772625a989669d13d2234148a1a09e5e3
+    verdict: correct
+  - rule: tari-unpaired
+    line: 24
+    sha256: 538479db86aa23de91c7ca70a985a001e0f43f26b15352d5d7f13cb5acc68b95
+    verdict: correct
+  - rule: demonstrative-opener-run
+    line: 26
+    sha256: 50bddc18cde286ea678df94e11e65ac676d2ef6bbaec33dcda526235d28ccd46
+    verdict: correct
+  - rule: topic-predicate-distance
+    line: 26
+    sha256: 7455185330ef1749be7ac26cb5ea1fe34afdee2a7493278a917a2b485cebc6d1
+    verdict: false-positive
+    note: "the topic gets its own predicate in the first clause, right after it; the rest of the sentence is another clause"
+  - rule: heading-level-skip
+    line: 30
+    sha256: 4e01096f437873b01cb09edb12bfb2a372331b452cf8d27cb0b90e18d9b6898e
+    verdict: correct
+  - rule: bracket-width-consistency
+    line: 32
+    sha256: 917c194ffa378a2b6a6d42e6faea67a3632a8cc7da2bd1ff4590394538827ea9
+    verdict: correct
+  - rule: bracket-width-consistency
+    line: 39
+    sha256: e24067cdb366a70f017898d96ff632d9f05cc3932e37dab54b492785d4311d3f
+    verdict: correct

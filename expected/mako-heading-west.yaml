@@ -1,0 +1,13 @@
+id: mako-heading-west
+chaff: 1.5.2
+findings:
+  - rule: max-sentence-length
+    line: 5
+    text: I’m not going to try to list all the gre
+    message: This sentence runs 61 words (limit 45)
+    verdict: correct
+  - rule: unknown-word
+    line: 5
+    text: enagement, and collective action, and tr
+    message: '"enagement" is not in the dictionary; did you mean "engagement"?'
+    verdict: correct

@@ -1,0 +1,14 @@
+id: mako-hydroplane-races
+chaff: 1.5.2
+findings:
+  - rule: name-variant
+    line: 11
+    text: Washinton-based supermarket that nobody
+    message: '"Washinton" is one letter away from "Washington", which the document uses more than once'
+    verdict: correct
+  - rule: unknown-word
+    line: 11
+    text: circa 1955 (Thriftway is a Washinton-bas
+    message: '"circa" is not in the dictionary; did you mean "circe"?'
+    verdict: false-positive
+    note: "circa before a year is an ordinary English word, not a misspelling"

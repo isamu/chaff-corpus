@@ -1,0 +1,36 @@
+id: yamagata-geijutsu-no-kansei
+chaff: 1.5.2
+findings:
+  - rule: clause-chain
+    line: 5
+    text: 仕掛かりのまま手放した作品があって、それがある美術館に展示されているんだけれど、
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: correct
+  - rule: clause-chain
+    line: 7
+    text: 憤るといっても別に激怒ではなく、委員会席上のお笑い半分として横尾さんが披露した話
+    message: 一文に節が 6 つつながっています（5 つまで）
+    verdict: correct
+  - rule: no-mixed-desumasu
+    line: 7
+    text: 憤るといっても別に激怒ではなく、委員会席上のお笑い半分として横尾さんが披露した話
+    message: この文だけ他と文末の調子が違います（本文の中で 1 文）
+    verdict: correct
+  - rule: max-paragraph-length
+    line: 9
+    text: これは何なんだ、所有権の問題なのか、あるいは著作人格権みたいなものの話ってことに
+    message: この段落は 8 文あります（5 文まで）
+    verdict: correct
+  - rule: quote-without-source
+    line: 11
+    text: モナリザには実は猫耳つけるつもりだったんで加筆するね」と言ったらほとんどの人は阻
+    message: 「モナリザには実は猫耳つけるつもりだったんで加筆するね」を人の言葉として引いていますが、出典（リンク、脚注、書誌）がありません
+    verdict: false-positive
+    needs: reading
+    note: "a line the writer imagines Leonardo saying, not a quotation; nothing to cite"
+  - rule: doubled-word
+    line: 13
+    text: さて、なんとか折り合いをつけられないものか。複製時代の芸術であればそんな心配はな
+    message: 「さてさて」で語が重なっています。どちらかが余分です
+    verdict: false-positive
+    note: "さてさて is one interjection, not a word typed twice"
