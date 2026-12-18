@@ -163,7 +163,8 @@ findings:
     line: 580
     text: （※1）法は、「個人情報」（2-1（個人情報）参照）、「要配慮個人情報」（2-3
     message: 一文に読点が 8 個あります（6 個まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the commas separate quoted terms that each carry a bracketed note; a list
   - rule: duplicate-definition
     line: 591
     text: 「個人に関する情報」とは、ある個人の身体、財産、職種、肩書等の属性に関して、事実
@@ -225,7 +226,8 @@ findings:
     line: 888
     text: 持ち、できるだけ具体的に明確にすることにより、個人情報が取り扱われる範囲を確定す
     message: 「持つ」と書いています（この文書はふつう「もつ」と書く語です。19 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: the verb 持つ is compared with をもって in the sense of 以て (書面をもって, 公表をもって); two words
   - rule: teki-overuse
     line: 901
     text: また、単に「事業活動」、「お客様のサービスの向上」等のように抽象的、一般的な内容
@@ -351,7 +353,7 @@ findings:
     line: 1741
     text: ２　個人情報取扱事業者は、第三者に提供される個人データについて、本人の求めに応じ
     message: 一文に読点が 10 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 1756
     text: おくこと。
@@ -382,7 +384,7 @@ findings:
     line: 1843
     text: おかなければならない（規則第11条第1項第1号）ため、本人に通知し又は本人が容易
     message: 「おく」と書いています（この文書はふつう「置く」と書く語です。58 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: missing-final-period
     line: 1847
     text: い
@@ -437,7 +439,7 @@ findings:
     line: 1956
     text: 見て、当該個人データを提供する事業者と一体のものとして取り扱われることに合理性が
     message: 「見る」と書いています（この文書はふつう「みる」と書く語です。15 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 2009
     text: 個人情報取扱事業者は、個人データを共同利用する場合において、「個人データの管理に
@@ -570,7 +572,7 @@ findings:
     line: 2962
     text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データの開示（存在し
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: topic-predicate-distance
     line: 2962
     text: 個人情報取扱事業者は、本人から、当該本人が識別される保有個人データの開示（存在し
@@ -720,7 +722,7 @@ findings:
     line: 3305
     text: なお、代理人による来所や送付等の場合にあっては、確認書類として、本人及び代理人に
     message: 一文に読点が 8 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: unbalanced-bracket
     line: 3312
     text: ）開示等の請求等を受け付ける方法を定めない場合には、自由な申請を認めることとなる
@@ -780,7 +782,8 @@ findings:
     line: 3363
     text: 見やすい場所への掲示等により公表し、あらかじめ、対外的に分かりやすく説明すること
     message: 「見る」と書いています（この文書はふつう「みる」と書く語です。15 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    note: 見やすい (easy to see) is compared with 〜からみて (from the standpoint of), which the document writes in kana throughout
   - rule: unbalanced-bracket
     line: 3363
     text: ）消費者等本人との信頼関係を構築し事業活動に対する社会の信頼を確保するためには、

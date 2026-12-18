@@ -64,11 +64,12 @@ findings:
   - rule: orthographic-variant
     line: 65
     sha256: a93c04ae74d62a21d99f6386f9bbc0fa87866fddbb0abc7277f59fe2c0cf47fc
-    verdict: unjudged
+    verdict: false-positive
+    note: "every place of the other spelling is a title or an institution name in the reference list; the writer's own prose uses one spelling"
   - rule: repeated-sentence-ending
     line: 65
     sha256: 77ef8be9d167f383dcafedd2043e8f85c24eb30a6a2863bd2e637685e6f0d914
-    verdict: unjudged
+    verdict: correct
   - rule: teki-overuse
     line: 65
     sha256: 096a6e6fb2cb6b504f349f8ae84c4af4f3a5f9d793539753f7d8239daf1ca13a
@@ -76,7 +77,7 @@ findings:
   - rule: orthographic-variant
     line: 103
     sha256: 45e57bf286416a4d279a990a7eb09f073554be64c8ce13a4a9ba35adb514c03e
-    verdict: unjudged
+    verdict: correct
   - rule: teki-overuse
     line: 121
     sha256: 48db74ac5a5189a415ad2b7acbf18022d740dee5a16f36bffe695a12e82ecd24

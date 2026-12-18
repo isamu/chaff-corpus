@@ -17,9 +17,11 @@ findings:
     line: 290
     text: 一文なしで帰って来ては誰にやってばかにされる……俺も五十の声がかかると国が恋しく
     message: 一文に節が 10 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "clause count is the author's choice in literary prose or dialogue"
   - rule: clause-chain
     line: 290
     text: 俺やってこの家に足踏ができる義理ではないんやけど、年が寄って弱ってくると、故郷の
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "clause count is the author's choice in literary prose or dialogue"

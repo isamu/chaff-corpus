@@ -57,7 +57,8 @@ findings:
     line: 1
     text: これは主に、配当金の支払額2,300百万円により資金が減少したことによるものであ
     message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: a bracketed label at the head of a sentence starts a new item, and the run goes across it
   - rule: repeated-sentence-ending
     line: 1
     text: 総資産の増加1,233百万円は、流動資産の減少1,315百万円及び固定資産の増加
@@ -67,7 +68,9 @@ findings:
     line: 1
     text: 連結財務諸表の作成に当たって用いた会計上の見積り及び仮定のうち、重要なものは以下
     message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: every sentence after the first opens a numbered item of its own, so the endings belong to separate entries; the same shape is judged correct elsewhere
   - rule: topic-predicate-distance
     line: 1
     text: このような経営環境の中で、当社グループは2022年11月21日より、暮らしの課題

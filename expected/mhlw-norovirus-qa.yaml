@@ -113,7 +113,7 @@ findings:
     line: 129
     text: みると、一年を通して発生はみられますが11月くらいから発生件数は増加しはじめ、1
     message: 「みる」と書いています（この文書はふつう「見る」と書く語です。3 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 149
     text: 物を喉に詰まらせて窒息する場合など、ノロウイルスが関係したと思われる場合であって
@@ -123,7 +123,9 @@ findings:
     line: 149
     text: 物を誤嚥することによる誤嚥性肺炎や吐いた物を喉に詰まらせて窒息する場合など、ノロ
     message: 「物」と書いています（この文書はふつう「もの」と書く語です。13 箇所のうち 2 箇所が違う）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 物 here is a substance (吐いた物), compared with the formal noun もの; whether a thing or the formal noun is meant takes reading
   - rule: undefined-acronym
     line: 167
     text: PCR法などの遺伝子を検出する方法でウイルスの検出を行い、診断します（リアルタイ
@@ -202,7 +204,7 @@ findings:
     line: 209
     text: 出来ないような場合、あくまで一般的な感染症対策の観点から手洗いの補助として用いて
     message: 「出来る」と書いています（この文書はふつう「できる」と書く語です。17 箇所のうち 1 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: orthographic-variant
     line: 215
     text: 石鹸（塩化ベンザルコニウム）が用いられることがありますが、ノロウイルスを完全に失
@@ -326,7 +328,7 @@ findings:
     line: 299
     text: 下さい。
     message: 「下さる」と書いています（この文書はふつう「くださる」と書く語です。12 箇所のうち 3 箇所が違う）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 312
     text: 上間　匡　　先生（国立医薬品食品衛生研究所食品衛生管理部第四室長＊＊＊＊＊）

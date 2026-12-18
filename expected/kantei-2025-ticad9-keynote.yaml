@@ -30,7 +30,7 @@ findings:
     line: 8
     text: 私は非常に自分の発言を恥ずかしく思ったことであります。我々は相手のことを知り、そ
     message: 「〜であります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-sentence-length
     line: 9
     text: つまり、課題解決策を共に創る、共創と言います、課題解決策を共に創るに当たって、今
@@ -75,7 +75,7 @@ findings:
     line: 15
     text: そして、２８万人の雇用を生み、１万８，０００の会社の生産性を高めるために多くの役
     message: 「〜います」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 17
     text: 若い方々と女性について申し上げます。先ほど２５年前にセネガルを訪問したお話をいた
@@ -90,7 +90,9 @@ findings:
     line: 17
     text: 私はお医者さんになりたい。私は学校の先生になりたい。私は外交官になりたい。私は学
     message: 「〜なりたい」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "the sentences give the children's wishes one after another in their own words; the parallel is the point, and the same frame elsewhere is a monotone run"
   - rule: no-doubled-joshi
     line: 18
     text: の人口の年齢の中央値は１９歳です。アフリカには若い人たちの活力があふれています。
@@ -115,12 +117,12 @@ findings:
     line: 25
     text: 国際社会において、アフリカ諸国の声が一層反映されるように責任あるグローバル・ガバ
     message: 「〜まいります」で終わる文が 3 文続いています（2 文まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-ten
     line: 27
     text: 我々日本人は、かつてアジアでそうであったように、アフリカにおいて、アフリカの皆様
     message: 一文に読点が 7 個あります（6 個まで）
-    verdict: unjudged
+    verdict: correct
   - rule: max-paragraph-length
     line: 28
     text: 野口英世という人がいました。冒頭で御紹介した中南米やガーナで黄熱病の研究に取り組

@@ -11,7 +11,8 @@ findings:
     line: 166
     text: 小さい時から高い所へ上りたがって、四つ五つの頃には床の間へ上る、御仏壇へ上る、棚
     message: 一文に節が 7 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "clause count is the author's choice in literary prose or dialogue"
   - rule: topic-predicate-distance
     line: 246
     text: 私はな、ちっとも学問がないもんやけにな、学校でようできるお前のいうことはなんでも
@@ -21,4 +22,5 @@ findings:
     line: 252
     text: 二十四にもなって何も知らんし、いろはのいの字も知らんし、ちっとも経験はなし、おま
     message: 一文に節が 6 つつながっています（5 つまで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "clause count is the author's choice in literary prose or dialogue"
