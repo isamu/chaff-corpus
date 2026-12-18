@@ -67,12 +67,6 @@ findings:
     text: Employee agrees that during the term of
     message: This sentence runs 82 words (limit 60)
     verdict: unjudged
-  - rule: max-ten
-    line: 41
-    text: Employee agrees that during the term of
-    message: 8 commas in one sentence (limit 6)
-    verdict: false-positive
-    note: five of the counted commas separate two verb series whose last item carries its object, so the closing item is too long to close the series
   - rule: max-sentence-length
     line: 43
     text: Employee agrees that during the term of
