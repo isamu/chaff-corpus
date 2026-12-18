@@ -13,7 +13,8 @@ findings:
   - rule: topic-predicate-distance
     line: 78
     sha256: aaa8988b1aa215058c7c572d7ee1ce9ace1443f48aacb9cf2466042e6256ce07
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic's sentence ends at its own full stop, inside a passage in brackets; the sentences after it are counted with it
   - rule: ngram-repetition
     line: 210
     sha256: af5ddea8a2152fde489275e983edb750f446e7442f92a0361fb218bf640c9855

@@ -51,7 +51,8 @@ findings:
     line: 95
     text: の毎正時24回の観測値の平均。月（年）平均気温は毎日（月）の平均気温の月（年）間
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: unbalanced-bracket
     line: 142
     text: )さ」と混同して用いないこと。
@@ -105,7 +106,8 @@ findings:
     line: 400
     text: の24回の観測値の平均。月（年）平均湿度は毎日（月）の平均湿度の月（年）間の平均
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: hankaku-kana
     line: 430
     text: ･････。

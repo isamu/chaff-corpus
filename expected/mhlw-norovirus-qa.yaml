@@ -78,7 +78,8 @@ findings:
     line: 113
     text: ノロウイルスは世界中に広く分布しているとされ、アメリカ、イギリス、ニュージーラン
     message: 「は」で出した主題から述語まで 91 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (分布しているとされ、); a new subject (感染が) takes the rest
   - rule: fullwidth-alnum-consistency
     line: 119
     text: 2つの遺伝子群（GIとGII）、さらにGIは9種類（GI.1～GI.9）、GII
@@ -215,12 +216,14 @@ findings:
     line: 217
     text: 調理器具等は洗剤などを使用し十分に洗浄した後、次亜塩素酸ナトリウム※（塩素濃度約
     message: 「は」で出した主題から述語まで 106 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 221
     text: なお、二枚貝などを取り扱うときは、専用の調理器具（まな板、包丁等）を使用するか、
     message: 「は」で出した主題から述語まで 84 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: repeated-conjunction
     line: 231
     text: そして調理施設等の責任者は、下痢やおう吐等の症状がある方を、食品を直接取り扱う作
@@ -237,7 +240,8 @@ findings:
     line: 237
     text: のノブ等の手指の触れる場所等の洗浄・消毒等の対策を取ることが大切です。消毒液を保
     message: 「の」が読点を挟まずに 4 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: tari-unpaired
     line: 237
     text: たり、調理従事者間の相互汚染を防止するためにまかない食の衛生的な調理、ドアのノブ
@@ -247,7 +251,8 @@ findings:
     line: 237
     text: 調理施設等の責任者は、外部からの汚染を防ぐために客用とは別に従事者専用のトイレを
     message: 「は」で出した主題から述語まで 102 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: fullwidth-alnum-consistency
     line: 245
     text: ２０～２３の通りです。
@@ -262,7 +267,8 @@ findings:
     line: 255
     text: 拭き取った後は、次亜塩素酸ナトリウム※（塩素濃度約200 ppm）や亜塩素酸水（
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the time the topic sets frames the one clause that follows, and that clause's predicate is past the limit
   - rule: bracket-nesting
     line: 257
     text: （この際、ビニール袋に廃棄物が充分に浸る量の次亜塩素酸ナトリウム※（塩素濃度約1
@@ -306,7 +312,8 @@ findings:
     line: 277
     text: の厨房等多人数の食事の調理、配食等をする部署へ感染者の使用した食器類や吐ぶつが付
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: orthographic-variant
     line: 295
     text: 下さい。

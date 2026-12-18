@@ -13,7 +13,9 @@ findings:
   - rule: no-doubled-joshi
     line: 33
     sha256: 7ffd1c0506734240a2d9539de2fc8c0792f523fe03468786cac094b75b414b68
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the の of a closing のため/のために counted toward a chain of two; the phrase reads naturally; the の of のため/のための is judged both ways in the corpus, so only reading decides it
   - rule: sasete-itadaku
     line: 33
     sha256: 83ae69251f3e508cedb1505ceff0a2fb02e9933c03aed460b4c60f216e7f65d4
@@ -22,7 +24,9 @@ findings:
   - rule: no-doubled-joshi
     line: 38
     sha256: 25dfbe86e17429bc6a5c15b325ad467e18cafe85bbc1f821b2bc3254cec9c61e
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the の of a closing のため/のために counted toward a chain of two; the phrase reads naturally; the の of のため/のための is judged both ways in the corpus, so only reading decides it
   - rule: max-kanji-continuous
     line: 40
     sha256: c67f966ec7675c934d5b209b179411eed397142c912bf837ad87fd9de995993d
@@ -201,7 +205,8 @@ findings:
   - rule: topic-predicate-distance
     line: 282
     sha256: ef4057184ad36d1f3482091ecd0088d058c94e586733890918408acb36713f4d
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 284
     sha256: 3e0150f015ef58e81f26b8be7f0a38378ceb89f80394b9e0bd67bbaa7a170447
@@ -245,7 +250,9 @@ findings:
   - rule: topic-predicate-distance
     line: 307
     sha256: ce87f2ed9154b96f7ed3c78e1ed2fcc62cf044fcd6ae9285ae01529a06a4a989
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (a polite contrast); the rest takes up another matter; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: sasete-itadaku
     line: 313
     sha256: edd62e48ef59ad7763827a355265ae17093893d513f26bdc24d5e25c8baf789e
@@ -282,7 +289,8 @@ findings:
   - rule: no-doubled-joshi
     line: 320
     sha256: 0c6e9ed8c3197f953ca16cdddea4776360bfc93239e5ac0e515b607dc27be781
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: max-sentence-length
     line: 328
     sha256: 4998fa9e6db2b09997bb1cca8b8422e7c80e8a2b96fa457fb36f0607fe4c3711
@@ -290,7 +298,8 @@ findings:
   - rule: no-doubled-joshi
     line: 328
     sha256: b07c3f41dbe906c05b48fef38fdafe7e3d8a8e0b7c79a961ddb0bd88d3c489ec
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it
   - rule: max-sentence-length
     line: 333
     sha256: 6920dbc1a7d4e10afe280a5f377515e36c09c2cea8d2a9395a5e65f2cced5899

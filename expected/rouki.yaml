@@ -52,7 +52,8 @@ findings:
     line: 139
     text: 第三十二条の三　使用者は、就業規則その他これに準ずるものにより、その労働者に係る
     message: 「は」で出した主題から述語まで 292 字あります（200 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 145
     text: 一週間の所定労働日数が五日の労働者について第一項の規定により労働させる場合におけ
@@ -94,7 +95,8 @@ findings:
     line: 181
     text: 第三十六条　使用者は、当該事業場に、労働者の過半数で組織する労働組合がある場合に
     message: 「は」で出した主題から述語まで 248 字あります（200 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 204
     text: 使用者が、当該事業場に、労働者の過半数で組織する労働組合があるときはその労働組合
@@ -159,7 +161,8 @@ findings:
     line: 239
     text: 第一項の委員会においてその委員の五分の四以上の多数による議決により第三十二条の二
     message: 「は」で出した主題から述語まで 233 字あります（200 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: "a table of readings written as a sentence: each 「…」とあるのは gets its own 「…」と at once"
   - rule: orthographic-variant
     line: 245
     text: 少ないものとして厚生労働省令で定める日数以下の労働者
@@ -243,7 +246,8 @@ findings:
     line: 543
     text: 第百六条　使用者は、この法律及びこれに基づく命令の要旨、就業規則、第十八条第二項
     message: 「は」で出した主題から述語まで 312 字あります（200 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 594
     text: 一　第十四条、第十五条第一項若しくは第三項、第十八条第七項、第二十二条第一項から

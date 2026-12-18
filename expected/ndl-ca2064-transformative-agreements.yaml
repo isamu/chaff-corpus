@@ -34,7 +34,9 @@ findings:
     line: 37
     text: RAPモデルを選択した機関は、フルタイム換算値（FTE）の階層毎に定められた購読
     message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (支払うことで、); a new topic (著者は) takes the rest; 〜ことで、 is as often a means the topic's own predicate follows
   - rule: latin-spacing
     line: 55
     text: " に転換契約の提案がない出版社との間で独自に転換契約を締結する大学等が現れた状況"
@@ -60,7 +62,8 @@ findings:
     line: 67
     text: これは2024年12月までのパイロットプロジェクトとして開始され、その後JUST
     message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: undefined-acronym
     line: 95
     text: R&P提案に合意”. JUSTICE. 2022-11-18.

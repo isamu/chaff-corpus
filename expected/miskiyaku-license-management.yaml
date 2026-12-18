@@ -62,7 +62,8 @@ findings:
     line: 76
     text: こちらは著作者を保護するためのお約束となる他、ライセンスに反したコンテンツを消去
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (根拠となりますので); the rest is the writer's advice; a polite reason before a request ends the topic's clause
   - rule: orthographic-variant
     line: 84
     text: 事を控えて頂く記載と併せて、どこまでなら責任を負うのかといった部分も明確に記載し
@@ -88,4 +89,5 @@ findings:
     line: 134
     text: の専門家の監修のもと運営されることをお勧めします。
     message: 「の」が読点を挟まずに 3 回続いています（2 回まで）
-    verdict: unjudged
+    verdict: correct
+    note: three or more の nested in one phrase with no break; an editor would split it

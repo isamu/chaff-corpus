@@ -15,7 +15,8 @@ findings:
     line: 11
     text: 気象庁は、最大震度が５弱以上または最大長周期地震動階級が３以上と予想された場合に
     message: 「は」で出した主題から述語まで 82 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: orthographic-variant
     line: 17
     text: 様に処理しているかについては、各事業者の判断で行われていますので、事業者にお問い
@@ -62,7 +63,8 @@ findings:
     line: 41
     text: なお、本件は、工場等においてこのチャイム音が聞こえにくい等、その施設での対応状況
     message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: clause-chain
     line: 47
     text: また、地震による強い揺れは、東北地方太平洋沖地震のように数分続く事例もありますが
@@ -72,7 +74,8 @@ findings:
     line: 47
     text: また、地震による強い揺れは、東北地方太平洋沖地震のように数分続く事例もありますが
     message: 「は」で出した主題から述語まで 82 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (１分程度ですので、); the rest tells the reader what to do; a polite reason before a request ends the topic's clause
   - rule: fullwidth-alnum-consistency
     line: 53
     text: 5～10回程度）発表されます。

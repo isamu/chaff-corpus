@@ -83,12 +83,14 @@ findings:
     line: 1
     text: （親会社株主に帰属する当期純利益）経常利益に特別損益を加えた税金等調整前当期純利
     message: 「は」で出した主題から述語まで 103 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (増加となり、); a new topic (当期純利益は) takes the rest
   - rule: topic-predicate-distance
     line: 1
     text: ｂ．経営成績当連結会計年度の経営成績は、半導体製造装置向け及び工作機械向けで一部
     message: 「は」で出した主題から述語まで 179 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic frames the whole sentence; the figures it announces come only past the limit
   - rule: topic-predicate-distance
     line: 1
     text: これは主に定期預金の払戻による収入1,270百万円、保険積立金の解約による収入1
@@ -98,7 +100,8 @@ findings:
     line: 1
     text: これは主に税金等調整前当期純利益8,766百万円、仕入債務の増加1,793百万円
     message: 「は」で出した主題から述語まで 123 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 1
     text: 当連結会計年度におけるわが国経済は、雇用・所得環境が改善する下で、各種政策の効果
@@ -121,4 +124,5 @@ findings:
     line: 1
     text: 経営方針・経営戦略、経営上の目標の達成状況を判断するための客観的な指標等につきま
     message: 「は」で出した主題から述語まで 114 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit

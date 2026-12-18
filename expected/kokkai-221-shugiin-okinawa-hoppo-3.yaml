@@ -8,7 +8,8 @@ findings:
   - rule: topic-predicate-distance
     line: 85
     sha256: a7313504f1962fcc549a43d88754e98adf0a8ee5c1aab5cd2e88e0451bcdfde0
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: adversative-ga-repeat
     line: 117
     sha256: 7744041a0383bd6022cd7ffaf490255120e1be1d6748a1907515ebf3650f5576
@@ -16,7 +17,8 @@ findings:
   - rule: topic-predicate-distance
     line: 145
     sha256: 936c6423dec9bcc082d47e876ad7d0d10922c73889ce78d651f6690b4a779971
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause; a new topic takes the rest
   - rule: clause-chain
     line: 193
     sha256: 0c0cc7c5349d3a615a2d174cb6e87d1386e15208f2ea6c55585e67b9a97a23bc
@@ -28,12 +30,14 @@ findings:
   - rule: topic-predicate-distance
     line: 193
     sha256: 0c0cc7c5349d3a615a2d174cb6e87d1386e15208f2ea6c55585e67b9a97a23bc
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; the rest is a question and its answer; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: orthographic-variant
     line: 197
     sha256: d55698edf56db1006eb2c54f4f2eca0deff0f7fbcc1d5a9354ce9545bcc8ccd3
     verdict: false-positive
-    note: "one character inside an agency's short name is compared with the honorific of the same reading; two words"
+    note: one character inside an agency's short name is compared with the honorific of the same reading; two words
   - rule: clause-chain
     line: 199
     sha256: 6a8f9f82041ed5a8422a685a0461ee54fe4f68a58794ff453abfae8081c1d347
@@ -62,11 +66,14 @@ findings:
   - rule: topic-predicate-distance
     line: 205
     sha256: 67786b4927ee37b0830683488982b764f3d40e3239d3dbcd7d59a228c8b9ff3b
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 211
     sha256: 7219ffd9597b602a43edf552d72f586c89519b21404e1e32d59d5b33993ce620
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause; the speaker, set off by も, takes the rest; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: max-ten
     line: 213
     sha256: 358b5c4a9b9849751b3787cd3d38b9c4eb19fcaa588edfb226b2d69c701de11f
@@ -92,7 +99,9 @@ findings:
   - rule: topic-predicate-distance
     line: 225
     sha256: 3e1eaa4ebc7c2767b92e20fda911cdf94af67ab20d9246ed5fc91a8269baab44
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic, an act made a noun, gets its own predicate at once; the rest is about other things; clauses with no written subject continue the topic, so where its predicate is takes reading
   - rule: tari-unpaired
     line: 233
     sha256: 7b5ce48f0c8b69296effea9a2c3af67414503f7bc3725ddf26574fcc29f2174c
@@ -108,7 +117,8 @@ findings:
   - rule: topic-predicate-distance
     line: 239
     sha256: 3b596b4100f2851bee8b022fdb16d574db4d92b26b7468fd16fc0bb5a048eed1
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: clause-chain
     line: 241
     sha256: 02b95c328e4ddc48db15212ad2e30dae1af00e7b3b18484c59138638dbd3e770
