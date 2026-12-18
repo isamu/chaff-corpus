@@ -46,7 +46,8 @@ findings:
     line: 17
     text: れ、2021年３月31日現在の組合員数は497名で上部団体の日本化学エネルギー産
     message: この文は「置かれ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 労働組合の支部が置かれている状態を言う
   - rule: topic-predicate-distance
     line: 17
     text: 当社の労働組合は日本化学工業労働組合と称し、本社及び工場ごとに支部が置かれ、20
@@ -72,7 +73,9 @@ findings:
     line: 21
     text: れ、第１四半期連結会計期間は大幅に景気が悪化しました。第２四半期以降は経済活動の
     message: この文は「制限され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 感染症で経済活動が制限されたという世の中の状況を言う
   - rule: agentless-passive
     line: 21
     text: れ、関東珪曹硝子株式会社での製品の生産を終了させ、会社を解散することにいたしまし
@@ -176,7 +179,9 @@ findings:
     line: 25
     text: れ、新たな税負担が生じた場合、当社グループの財政状態及び経営成績等に影響を及ぼす
     message: この文は「強化され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 規制が強まる場合という仮の話
   - rule: max-sentence-length
     line: 25
     text: しかしながら、事業展開エリアにおいて経済成長の鈍化をはじめ、政情不安、労働問題、
@@ -225,7 +230,9 @@ findings:
     line: 29
     text: れます。なお、当連結会計年度の機能品事業に係る研究開発費は、1,120百万円とな
     message: この文は「期待され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の会社が市場の拡大を期待している
   - rule: repeated-sentence-ending
     line: 29
     text: 半導体製造設備向けの高性能ケミカルフィルターの開発を継続して行っております。その

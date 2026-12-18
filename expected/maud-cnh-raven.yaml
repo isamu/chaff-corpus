@@ -60,11 +60,6 @@ findings:
     line: 175
     sha256: b0247bbfbafc5e7636eab4570f666e839975d3f24c96b01ebf4e19c5d767ab3a
     verdict: unjudged
-  - rule: max-ten
-    line: 175
-    sha256: b0247bbfbafc5e7636eab4570f666e839975d3f24c96b01ebf4e19c5d767ab3a
-    verdict: false-positive
-    note: most counted commas separate noun series and a participle series whose last item runs on
   - rule: max-sentence-length
     line: 178
     sha256: e80fce8201e3ce8dd9eb6510c49c111afbbae5650ad4eeaab424b5ac94c4502f
@@ -325,11 +320,6 @@ findings:
     line: 511
     sha256: 3d2582be212494a5b10811f0b497247172e4482546b327057e49d5b313d58887
     verdict: unjudged
-  - rule: max-ten
-    line: 511
-    sha256: 3d2582be212494a5b10811f0b497247172e4482546b327057e49d5b313d58887
-    verdict: false-positive
-    note: most counted commas separate numbered items (i)-(v) and noun series; the clause commas alone stay within the limit
   - rule: max-sentence-length
     line: 514
     sha256: 3d2582be212494a5b10811f0b497247172e4482546b327057e49d5b313d58887
@@ -501,11 +491,6 @@ findings:
     line: 631
     sha256: cd18e1e1e313836bff7071293664bee5e0460127f46e7dd7727c8363a957e1ba
     verdict: unjudged
-  - rule: max-ten
-    line: 631
-    sha256: 499fcba15ad8385dfb8a4857707b80a5ed451b20a3d9a4503c464e21b28fb9e6
-    verdict: false-positive
-    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: numbering-gap
     line: 631
     sha256: f41afb1ccc9a0f0478540e11e9f56a7b5dc0e6f13396f205d1e594f78d840206
@@ -753,11 +738,6 @@ findings:
     line: 868
     sha256: af0ea12b4e424e13f10b81efb6feabab6ff01bb4c89e638393098c35312b7a9c
     verdict: unjudged
-  - rule: max-ten
-    line: 868
-    sha256: af0ea12b4e424e13f10b81efb6feabab6ff01bb4c89e638393098c35312b7a9c
-    verdict: false-positive
-    note: numbered sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: numbering-gap
     line: 880
     sha256: 8a46bfbf7bf50117f2308e48b18c023304e233538856e5b7e1811e046bc04a90
@@ -981,11 +961,6 @@ findings:
     line: 1015
     sha256: e74af793d4b8c6376c28ceab4eb7a97f0c8cd24bcec94cc7a34b3af0218e5439
     verdict: unjudged
-  - rule: max-ten
-    line: 1015
-    sha256: e74af793d4b8c6376c28ceab4eb7a97f0c8cd24bcec94cc7a34b3af0218e5439
-    verdict: false-positive
-    note: most counted commas separate noun and participle series whose last item runs on, and a numbered item
   - rule: max-sentence-length
     line: 1027
     sha256: 2c222b09968e17e0242d208c8cb81343f7c9d02adf6e7ffbd1a5cea297a9b25c

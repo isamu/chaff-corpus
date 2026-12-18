@@ -110,7 +110,9 @@ findings:
     line: 35
     text: れている。具体的には，例えば家庭科，技術・家庭科においてはバランスのとれた食事の
     message: この文は「行われ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、指導する人（学級担任）が書いてある
   - rule: tari-unpaired
     line: 35
     text: たり，地域の伝統的な料理を提供することを通じ，地域の文化や伝統に対する理解と関心
@@ -182,7 +184,9 @@ findings:
     line: 49
     text: れる。このため，（1）食に関する指導と，（2）学校給食の管理を一体のものとしてそ
     message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に担い手（栄養教諭）が書いてあり、期待するのは書き手の審議会
   - rule: ngram-repetition
     line: 49
     text: 栄養教諭は，教育に関する資質と栄養に関する専門性を併せ持つ職員として，学校給食を
@@ -254,7 +258,9 @@ findings:
     line: 78
     text: れる。
     message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に担い手（栄養教諭）が書いてあり、期待するのは書き手の審議会
   - rule: agentless-passive
     line: 79
     text: れる。
@@ -422,7 +428,9 @@ findings:
     line: 180
     text: れる。
     message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に担い手（栄養教諭）が書いてあり、期待するのは書き手の審議会
   - rule: agentless-passive
     line: 181
     text: られる。同時に，栄養教諭がその資質を十分に発揮するためには，校長をはじめとする学

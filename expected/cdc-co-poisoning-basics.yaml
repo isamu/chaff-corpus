@@ -5,7 +5,9 @@ findings:
     line: 8
     text: done to prevent it.
     message: This sentence is passive ("done") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "what can be done: anyone can; the idiom asks what helps"
   - rule: agentless-passive
     line: 18
     text: described as “flu-like.”
@@ -15,12 +17,16 @@ findings:
     line: 26
     text: hospitalized.
     message: This sentence is passive ("hospitalized") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a count of people hospitalized; who admitted them does not matter
   - rule: agentless-passive
     line: 30
     text: found in fumes produced any time you bur
     message: This sentence is passive ("found") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: is found in states where a gas occurs
   - rule: agentless-passive
     line: 50
     text: vented properly. Horizontal vent pipes f
@@ -42,4 +48,6 @@ findings:
     line: 92
     text: pulled into the car or SUV.
     message: This sentence is passive ("pulled") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the gas is pulled in by air flow; a physical process

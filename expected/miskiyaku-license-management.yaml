@@ -20,7 +20,9 @@ findings:
     line: 10
     text: 私の運営するサーバーは趣味用だから、特定のコミュニティー、ローカル向けだからとい
     message: 「は」で出した主題から述語まで 95 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the topic gets its own predicate in the first clause (趣味用だから、); the rest is another clause; form cannot tell whether a topic runs on past a reason clause
   - rule: undefined-acronym
     line: 31
     text: CC-BY-SA

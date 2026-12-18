@@ -255,7 +255,8 @@ findings:
     line: 25
     text: 当社グループは、情報システム部門の強化やＩＴ環境の整備等に努めておりますが、サイ
     message: 「は」で出した主題から述語まで 128 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: another topic stands between, but the final predicate (努めております) is the first topic's, past the limit
   - rule: topic-predicate-distance
     line: 25
     text: 当社グループは主力の鉄道信号システムや道路交通システムについて、国内事業の製品納
@@ -405,7 +406,9 @@ findings:
     line: 117
     text: れ、かつ当該損失額を合理的に見積もることが可能なものについて損失見込額を引当計上
     message: この文は「見込まれ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の会社が見込んでいる。会計方針の定型文
   - rule: max-kanji-continuous
     line: 117
     text: (ハ)受注損失引当金受注契約に係る損失に備えるため、当連結会計年度末において将来
@@ -486,7 +489,8 @@ findings:
     line: 117
     text: 当社グループは、信号システム事業においては鉄道信号システム、道路交通管制システム
     message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 117
     text: 持分法適用会社である安徽三聯京三智能科技有限公司は、2021年10月27日開催の

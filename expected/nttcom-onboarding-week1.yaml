@@ -29,7 +29,9 @@ findings:
   - rule: agentless-passive
     line: 90
     sha256: 5a4a04b2e2e3e65aa486fa9e7eb3b8828a59ab9ba18ac65538ba36e0f350c52c
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 配属は会社がするもので、誰が決めたかは話に関わらない
   - rule: hiragana-fukushi
     line: 96
     sha256: 05b5bab535d3df4bf4b2eb44a8c04cf94b89dff01a25de17187337312a9e1671

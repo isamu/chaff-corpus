@@ -40,7 +40,9 @@ findings:
     line: 82
     text: られている。事業者は、(4)で後述する一部の場合等を除いて、基準期間（注2）にお
     message: この文は「設けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 国の制度があるという状態を言う
   - rule: max-sentence-length
     line: 82
     text: 事業者は、(4)で後述する一部の場合等を除いて、基準期間（注2）における課税売上
@@ -70,7 +72,8 @@ findings:
     line: 122
     text: また、消費税率は、26年4月に4％（消費税及び地方消費税（注4）の税率5％）から
     message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 132
     text: 一方、法人の新設分割があった場合には、次のとおり、基準期間における課税売上高以外
@@ -140,12 +143,15 @@ findings:
     line: 174
     text: 24年報告の後、みなし仕入率の見直しは行われているが、簡易課税制度の適用の可否の
     message: 「は」で出した主題から述語まで 150 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (行われているが、); a new topic (可否の判定は) takes the rest
   - rule: agentless-passive
     line: 176
     text: られている。
     message: この文は「用いられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 判定の決まりの中身を言う
   - rule: no-doubled-joshi
     line: 176
     text: の適用の可否の判定においては、基準期間における課税売上高以外の指標も用いられてい
@@ -210,7 +216,8 @@ findings:
     line: 240
     text: そして、B法人は分割1期目には基準期間がなく、また分割2期目における基準期間は4
     message: 「は」で出した主題から述語まで 100 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the same topic is said again with は after a comma, so the first one's clause has ended well within the limit
   - rule: max-sentence-length
     line: 242
     text: 一方、仮にA法人が4年4月に事業の一部を分割してB法人を設立していた場合、B法人
@@ -220,7 +227,8 @@ findings:
     line: 242
     text: このため、B法人は分割1期目及び分割2期目において簡易課税制度を選択して適用する
     message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (できないことになり、); a new topic (差額は) takes the rest
   - rule: topic-predicate-distance
     line: 242
     text: 一方、仮にA法人が4年4月に事業の一部を分割してB法人を設立していた場合、B法人
@@ -280,7 +288,8 @@ findings:
     line: 294
     text: られた。
     message: この文は「見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: max-sentence-length
     line: 294
     text: 延べ4,796法人のうち、基準期間がない延べ243法人について、①の指標である判
@@ -350,7 +359,8 @@ findings:
     line: 330
     text: 24年報告の後、みなし仕入率の見直しは行われているが、簡易課税制度の適用の可否の
     message: 「は」で出した主題から述語まで 150 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (行われているが、); a new topic (可否の判定は) takes the rest
   - rule: agentless-passive
     line: 332
     text: られており、消費税の納税義務の判定においても同様の指標が用いられている。
@@ -380,7 +390,8 @@ findings:
     line: 336
     text: られ、中には設立の日の翌日から41日で事業を承継しているものも見受けられた。
     message: この文は「見受けられ 見受けられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 「見受けられる」は検査した書き手の目に入ったことを言う。隠れた人はいない
   - rule: agentless-passive
     line: 338
     text: られた。そして、判定対象者の基準期間に相当する期間における課税売上高があることを

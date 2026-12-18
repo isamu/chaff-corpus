@@ -30,7 +30,9 @@ findings:
     line: 83
     text: られ、その執行を終わるまで又はその執行を受けることがなくなるまでの者
     message: この文は「処せられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の欠格事由の定型文
   - rule: dangling-reference
     line: 85
     text: 第60条から第63条までに規定する罪を犯し、刑に処せられた者
@@ -77,7 +79,9 @@ findings:
     line: 180
     text: れます。
     message: この文は「登載され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 採用試験をする市が載せる。募集の定型文
   - rule: topic-predicate-distance
     line: 182
     text: 「採用候補者名簿」の登載は令和9年4月1日までとなり、採用決定者の採用辞退や退職
@@ -87,7 +91,9 @@ findings:
     line: 188
     text: れます。
     message: この文は「行われ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 公務員の任用の決まりを言う
   - rule: max-sentence-length
     line: 195
     text: 学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に
@@ -97,7 +103,9 @@ findings:
     line: 211
     text: られませんので、採用期日までに退職等の手続きを完了する必要があります。
     message: この文は「認められ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 兼業の決まりを言う。認めないのは募集している市
   - rule: no-mixed-desumasu
     line: 224
     text: 第4条　職員は、自らの行動が市政に対する市民の信用に大きな影響を与えることを深く

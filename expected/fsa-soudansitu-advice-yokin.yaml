@@ -124,4 +124,5 @@ findings:
     line: 180
     text: 金融庁は金融機関の業務の健全性及び適切性の確保のため、金融検査を行っていますが、
     message: 「は」で出した主題から述語まで 123 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (行っていますが、); a new topic takes the next clause and the first one is said again (金融庁は) at the end

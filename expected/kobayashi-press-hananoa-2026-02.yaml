@@ -19,11 +19,15 @@ findings:
   - rule: agentless-passive
     line: 27
     sha256: e0c8d8e66f93bbd44068a2101542b42db1dfdbb6e7dccc5275d8e01833e28bf8
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、慕っている人たちが「に」で書いてある
   - rule: agentless-passive
     line: 27
     sha256: e502308c3a3fb40ff2548aaeb0746d6829880b8c7188cc2703d27ee4c94b3a1f
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 可能の言い方で、受け身ではない
   - rule: name-variant
     line: 35
     sha256: 79558846675df88696ae5f6ee7f1b6ff6b3c56f2aec9b1025e7f05880f95606e

@@ -20,7 +20,8 @@ findings:
     line: 23
     text: 被上告人は，Eから交渉の方針等の連絡を受け，同人に交渉経緯を報告して意思決定を求
     message: 「は」で出した主題から述語まで 204 字あります（200 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-ten
     line: 29
     text: そこで，被上告人はG弁護士に対し，本件建物の売却についての疑問等を指摘し，造作買
@@ -30,7 +31,8 @@ findings:
     line: 29
     text: そこで，被上告人はG弁護士に対し，本件建物の売却についての疑問等を指摘し，造作買
     message: 「は」で出した主題から述語まで 208 字あります（200 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: another party stands between, but the final predicate (要求を受けるなどした) is the first topic's, past the limit
   - rule: max-ten
     line: 37
     text: オ　被上告人は，同月28日，ファクシミリで，G弁護士に対し，本件建物の使用者がF
@@ -110,4 +112,5 @@ findings:
     line: 88
     text: また，被上告人は，第二東京弁護士会綱紀委員会において変更後の事由 (すなわち本件
     message: 「は」で出した主題から述語まで 399 字あります（200 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (主張するが，); a new topic (綱紀委員会は) takes the rest

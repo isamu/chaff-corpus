@@ -5,7 +5,9 @@ findings:
     line: 1
     text: れております。この連結財務諸表の作成にあたって、必要と思われる見積りは、合理的な
     message: この文は「作成され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 自社の財務諸表が会計基準に沿うことを言う定型文
   - rule: bracket-width-consistency
     line: 1
     text: )経営成績等の状況の概要当連結会計年度における当社グループ（当社及び連結子会社）
@@ -75,7 +77,8 @@ findings:
     line: 1
     text: （固定資産の減損）当社グループは、固定資産のうち減損の兆候がある資産又は資産グル
     message: 「は」で出した主題から述語まで 116 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 1
     text: （親会社株主に帰属する当期純利益）経常利益に特別損益を加えた税金等調整前当期純利
@@ -106,12 +109,14 @@ findings:
     line: 1
     text: 流動負債は47,713百万円で仕入債務が増加したことなどにより、前連結会計年度末
     message: 「は」で出した主題から述語まで 94 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (増加となり、); a new topic (固定負債は) takes the rest
   - rule: topic-predicate-distance
     line: 1
     text: 流動資産は70,830百万円で現金及び預金、売上債権及び棚卸資産が増加したことな
     message: 「は」で出した主題から述語まで 140 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (増加となり、); a new topic (固定資産は) takes the rest
   - rule: topic-predicate-distance
     line: 1
     text: 経営方針・経営戦略、経営上の目標の達成状況を判断するための客観的な指標等につきま

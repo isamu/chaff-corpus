@@ -53,7 +53,9 @@ findings:
     line: 43
     text: placed in the docket and, except for tho
     message: This sentence is passive ("placed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the agency receiving the comments places them in its docket
   - rule: agentless-passive
     line: 45
     text: disclosed except in accordance with 21 C
@@ -185,7 +187,9 @@ findings:
     line: 93
     text: approved for marketing in the United Sta
     message: This sentence is passive ("approved") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence names the agency that approves the drug
   - rule: agentless-passive
     line: 93
     text: managed or outweighs the benefit, especi
@@ -293,7 +297,9 @@ findings:
     line: 127
     text: considered to establish each participant
     message: This sentence is passive ("considered") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a recommendation to the trial sponsors the notice addresses
   - rule: agentless-passive
     line: 129
     text: assessed for potential adverse events, w
@@ -383,7 +389,9 @@ findings:
     line: 203
     text: cleared slowly; and (iv) managing QTc pr
     message: This sentence is passive ("cleared given") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a drug cleared by the body and a dose given in a trial; who does it does not matter
   - rule: max-sentence-length
     line: 203
     text: Potential safety monitoring requirements

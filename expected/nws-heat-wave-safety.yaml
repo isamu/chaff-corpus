@@ -12,17 +12,23 @@ findings:
     line: 11
     text: damaged, reducing production which leads
     message: This sentence is passive ("damaged") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: crops damaged by the heat the sentence names
   - rule: agentless-passive
     line: 11
     text: reduced during high temperatures, furthe
     message: This sentence is passive ("reduced") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: capacity reduced by high temperatures; a physical effect
   - rule: agentless-passive
     line: 11
     text: strained as conventional power plants re
     message: This sentence is passive ("strained") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: water strained by demand; the clause after it gives the cause
   - rule: hyphen-as-dash
     line: 11
     text: " - from transportation to utilities to c"
@@ -75,4 +81,6 @@ findings:
     line: 69
     text: prepared.
     message: This sentence is passive ("prepared") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: be better prepared is a state of the reader

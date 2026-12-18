@@ -15,7 +15,9 @@ findings:
     line: 13
     text: permitted to use, such as your inbox, co
     message: This sentence is passive ("permitted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "what you are permitted to use: a general state of an account"
   - rule: undefined-acronym
     line: 15
     text: IR 8587), provides implementation guidel
@@ -30,7 +32,8 @@ findings:
     line: 21
     text: made up of remote computer servers that
     message: This sentence is passive ("made") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: is made up of states what something consists of
   - rule: agentless-passive
     line: 23
     text: used in many other ways in digital infra
@@ -40,7 +43,9 @@ findings:
     line: 29
     text: included on cryptographic key usage, pro
     message: This sentence is passive ("included") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: is included says what the new edition contains
   - rule: agentless-passive
     line: 30
     text: included. The publication does not offer
@@ -50,4 +55,6 @@ findings:
     line: 31
     text: included so that organizations can find
     message: This sentence is passive ("included") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: are included says what the new edition contains

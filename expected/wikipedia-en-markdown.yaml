@@ -14,7 +14,9 @@ findings:
   - rule: agentless-passive
     line: 3
     sha256: a0b4449c3133c2188304018475471ff806ac5fe1accf83f5c4bae162d87c2930
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the same sentence names who did it
   - rule: agentless-passive
     line: 10
     sha256: e2bbb0fd57ba308f3aa91ac3746b944eb2706d0063025b399c0b6c491df0a425
@@ -32,7 +34,9 @@ findings:
   - rule: agentless-passive
     line: 12
     sha256: b78723c177561b0c771a63d349bea43b5a2016e67045fe882462f4ee01ab46b6
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the actor is the languages the sentence names
   - rule: spelling-consistency
     line: 17
     sha256: f4c595c11e028829fe139519880d823cc216ce5d7d87aa61f84f06bb5d1dbca7
@@ -54,7 +58,9 @@ findings:
   - rule: agentless-passive
     line: 41
     sha256: bd819d73c2e6bc445ddbc4f5288a37e6bd1fc36a175efa5714dcc0a73f4f61b4
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the actor is the software the sentence names
   - rule: agentless-passive
     line: 52
     sha256: 48109ae28840855cbb5c0f2c2b47cb9befd7b5a2f6ea58f1caae4d3408a93472
@@ -62,7 +68,9 @@ findings:
   - rule: agentless-passive
     line: 65
     sha256: 86604b66a3a6d98c55d20f179c5871e5972edfa05b93933e0f37ed5e4d4e6e75
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the systems the sentence names support it
   - rule: vague-link-text
     line: 74
     sha256: 0bc01f00db6e9975d1fa6f67232435352dce05bbe3ff404d79887a70db5b4814

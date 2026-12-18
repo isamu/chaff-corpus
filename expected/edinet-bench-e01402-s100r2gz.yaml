@@ -217,12 +217,15 @@ findings:
     line: 21
     text: (3)経営環境　世界経済は、新型コロナウイルス感染症からの回復が一巡する一方で、
     message: 「は」で出した主題から述語まで 87 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: agentless-passive
     line: 25
     text: れます。　対応策として、当社グループは、非常時の初期対応他災害発生の際に適切な対
     message: この文は「想定され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の会社が想定している
   - rule: clause-chain
     line: 25
     text: また災害の発生を防ぎ、万が一災害が発生した場合の被害を最小限に抑えるために、防災
@@ -650,7 +653,8 @@ findings:
     line: 77
     text: また、当社は2022～2024年度の「中期経営計画GLOBAL GROWTH P
     message: 「は」で出した主題から述語まで 416 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (公表しておりますが、); a new topic (配当政策は) takes the rest
   - rule: unbalanced-bracket
     line: 77
     text: )を公表しておりますが、当社の配当政策は、業績連動型配当の継続実施であり、ROE
@@ -827,7 +831,8 @@ findings:
     line: 121
     text: (3) 持分法を適用しない非連結子会社及び関連会社　関連会社（沢根スプリング株式
     message: 「は」で出した主題から述語まで 102 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: topic-predicate-distance
     line: 121
     text: ４．会計方針に関する事項(1) 重要な資産の評価基準及び評価方法① 有価証券　そ

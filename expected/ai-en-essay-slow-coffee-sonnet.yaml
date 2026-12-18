@@ -1,6 +1,12 @@
 id: ai-en-essay-slow-coffee-sonnet
 chaff: 1.0.0
 findings:
+  - rule: unprompted-denial
+    line: 3
+    text: It is not a ritual I planned. I bought a
+    message: '"it is not" and other denials of a premise nobody stated: 7.1% of sentences (limit 3%)'
+    verdict: correct
+    note: the first of the two denials of a premise nobody stated (the other is on line 9)
   - rule: contrast-framing
     line: 9
     text: What I have come to value is not the tas
@@ -9,9 +15,10 @@ findings:
     note: the not-X-but-Y reframe, echoed at line 13 (The details matter less than the fact of …); found by chaffjs 1.5.0
   - rule: unprompted-denial
     line: 9
-    what: "denials of premises nobody stated: It is not a ritual I planned. (line 3), I am not a coffee snob. (line 9)"
-    verdict: missed
-    note: two in a six-paragraph essay; the rule did not count them
+    text: I am not a coffee snob. My beans come fr
+    message: '"i am not" and other denials of a premise nobody stated: 7.1% of sentences (limit 3%)'
+    verdict: correct
+    note: two in a six-paragraph essay; the rule did not count them; found by chaffjs 1.5.3
   - rule: contrast-framing
     line: 13
     text: The details matter less than the fact of

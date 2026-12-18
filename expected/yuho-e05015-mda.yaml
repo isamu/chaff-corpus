@@ -5,17 +5,22 @@ findings:
     line: 1
     text: れ、敬愛される会社になることを理想としています。
     message: この文は「信頼され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、信頼する人たちが「に」で書いてある
   - rule: agentless-passive
     line: 1
     text: れております。連結財務諸表を作成するにあたり重要となる会計方針については、『「第
     message: この文は「作成され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 自社の財務諸表が会計基準に沿うことを言う定型文
   - rule: agentless-passive
     line: 1
     text: れます。当社グループといたしましては、「地質調査業」及び「建設コンサルタント業」
     message: この文は「予想され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 書き手の会社が予想している
   - rule: bracket-nesting
     line: 1
     text: 連結財務諸表を作成するにあたり重要となる会計方針については、『「第５経理の状況１

@@ -30,7 +30,8 @@ findings:
     line: 23
     text: scheduled to revert to $10,000 for taxpa
     message: This sentence is passive ("scheduled") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: "is scheduled to revert: the law sets the date; no actor is missing"
   - rule: agentless-passive
     line: 23
     text: set to (1) $40,000 for most filers with
@@ -90,7 +91,9 @@ findings:
     line: 52
     text: set to $5,000 for married individuals fi
     message: This sentence is passive ("set") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence before names the act that set the limit
   - rule: max-paragraph-length
     line: 52
     text: The TCJA established a temporary limit,
@@ -165,7 +168,9 @@ findings:
     line: 124
     text: added to the state sales taxes paid tabl
     message: This sentence is passive ("added") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a step of a calculation
   - rule: agentless-passive
     line: 124
     text: reinstated in 2004 with enactment of the
@@ -235,7 +240,9 @@ findings:
     line: 211
     text: discussed that would include modificatio
     message: This sentence is passive ("discussed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: proposals discussed in the legislature the report is about
   - rule: max-sentence-length
     line: 222
     text: The effect of such a proposal would like

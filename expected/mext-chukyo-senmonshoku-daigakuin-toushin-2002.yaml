@@ -30,7 +30,9 @@ findings:
     line: 40
     text: れた。
     message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 国の制度ができたことを経緯として言う
   - rule: max-sentence-length
     line: 40
     text: （2）このような高度専門職業人養成については，平成10年に大学審議会が「21世紀
@@ -70,7 +72,8 @@ findings:
     line: 53
     text: （8）本審議会は，その結果に基づき，更に総会及び大学分科会で審議を行い，高度専門
     message: 「は」で出した主題から述語まで 89 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: agentless-passive
     line: 59
     text: れる。
@@ -80,7 +83,9 @@ findings:
     line: 61
     text: れた。修士課程は当初，研究者養成という役割を担っており，博士課程の前段階という性
     message: この文は「導入され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 国の制度の歴史を言う
   - rule: tari-unpaired
     line: 69
     text: たり，職業資格を取得する者の養成についてのみならず，既に職業に就いている者や資格
@@ -125,7 +130,8 @@ findings:
     line: 79
     text: れている。
     message: この文は「指摘され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: correct
+    note: 制約になることが指摘されているとだけ書き、誰の指摘かを示さない。見直しの根拠の出どころが分からない
   - rule: agentless-passive
     line: 79
     text: れている。また，従来の大学院修士課程における研究指導，修士論文との関係から，修了
@@ -195,7 +201,9 @@ findings:
     line: 117
     text: れる。国家資格等の職業資格と関連した専攻分野だけでなく，社会的に特定の高度な職業
     message: この文は「期待される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 書き手の審議会が期待している
   - rule: comparative-without-baseline
     line: 117
     text: より広い分野で多様なニーズが増大していくことも想定されることから，専門職大学院の
@@ -250,7 +258,8 @@ findings:
     line: 139
     text: （1）既存の大学院の課程の修了者については，「修士（○○）」，「博士（○○）」（
     message: 「は」で出した主題から述語まで 115 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the first は is inside a note in brackets (○○は…), not the sentence's topic; its predicate follows at once and a new topic takes the rest
   - rule: max-sentence-length
     line: 141
     text: その結果，「○○修士（専門職）」（例えば，経営管理修士（専門職））や「○○修士（

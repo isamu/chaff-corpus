@@ -10,7 +10,9 @@ findings:
     line: 16
     text: られます。
     message: この文は「求められ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、力を身に付ける側（子供たち）が書いてある
   - rule: agentless-passive
     line: 19
     text: れてきました。平成二十年及び平成二十一年に行われた前回の改訂では，教育基本法の改
@@ -50,7 +52,9 @@ findings:
     line: 20
     text: られており，その成果の一端は，近年改善傾向にある国内外の学力調査の結果にも表れて
     message: この文は「重ねられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、取り組む側（各学校）が書いてある
   - rule: agentless-passive
     line: 21
     text: られます。
@@ -72,7 +76,9 @@ findings:
     line: 24
     text: れています。さらに，未曾有（みぞう）の大災害となった東日本大震災における困難を克
     message: この文は「実施され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: これまでの取組の例を背景として挙げる文
   - rule: hankaku-kana
     line: 24
     text: ･コンピテンシーの育成に関する取組や，論理的思考力や表現力，探究心等を備えた人間
@@ -304,7 +310,9 @@ findings:
     line: 47
     text: れるなど，満18歳をもって「大人」として扱おうとする議論がなされていることも踏ま
     message: この文は「検討される」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法改正の検討を背景として言う文。検討の場は自明
   - rule: max-sentence-length
     line: 47
     text: ・今後，国民投票の投票権年齢が満18歳以上となることや，選挙権年齢についても同様

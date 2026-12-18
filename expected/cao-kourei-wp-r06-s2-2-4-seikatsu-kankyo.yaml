@@ -41,7 +41,9 @@ findings:
     line: 39
     text: れ、令和3年5月に公布、令和4年10月に全面施行された。
     message: この文は「改正され 施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の改正・施行は、誰がしたかを問わない決まった言い方
   - rule: max-sentence-length
     line: 41
     text: さらに、住宅リフォーム事業の健全な発達及び消費者が安心してリフォームを行うことが
@@ -172,7 +174,9 @@ findings:
     line: 111
     text: れた。
     message: この文は「盛り込まれ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、盛り込んだ文書（総合戦略）が書いてある
   - rule: max-sentence-length
     line: 111
     text: 「誰一人取り残さない」社会の実現を目指す持続可能な開発目標（SDGs）の達成に向

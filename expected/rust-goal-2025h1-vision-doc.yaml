@@ -15,7 +15,9 @@ findings:
     line: 29
     text: used for all kinds of things. What are t
     message: This sentence is passive ("used") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: can be used for states what a language is good for
   - rule: doubled-word
     line: 35
     text: the little tips and tricks that can get
@@ -56,7 +58,9 @@ findings:
     line: 67
     text: accepted in 2025H2.
     message: This sentence is passive ("accepted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: acceptance of an RFC by the project's known process
   - rule: agentless-passive
     line: 80
     text: done is building up a **small support te
@@ -86,7 +90,9 @@ findings:
     line: 122
     text: expected to be unduly large or complicat
     message: This sentence is passive ("expected") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: are not expected to be large describes a kind of change
   - rule: agentless-passive
     line: 124
     text: expected to require significant context.
@@ -101,7 +107,9 @@ findings:
     line: 126
     text: used to resolve design details such that
     message: This sentence is passive ("used written") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: are used to, can be written describe a process step in general
   - rule: agentless-passive
     line: 127
     text: used to propose a 'larger than average'

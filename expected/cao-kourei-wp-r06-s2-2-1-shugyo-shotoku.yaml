@@ -40,7 +40,9 @@ findings:
     line: 25
     text: れた。
     message: この文は「なされ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 同じ文に、指定した人（都道府県知事）が書いてある
   - rule: max-sentence-length
     line: 25
     text: 定年退職後等の高年齢者の多様な就業ニーズに応じ、就業機会を確保提供し、高年齢者の
@@ -157,7 +159,9 @@ findings:
     line: 41
     text: れている。そのため、関係府省庁では、テレワークの一層の普及拡大に向けた環境整備、
     message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 「〜とされている」は、同じ文の計画の中身の引用
   - rule: max-sentence-length
     line: 41
     text: 「デジタル社会の実現に向けた重点計画」（令和5年6月9日閣議決定）においては、「
@@ -407,7 +411,8 @@ findings:
     line: 105
     text: れており、その円滑な施行に向けた取組を行った。
     message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    note: 法律の施行は、誰がしたかを問わない決まった言い方
   - rule: agentless-passive
     line: 105
     text: れる。こうした社会・経済の変化を年金制度に反映し、長期化する高齢期の経済基盤の充
@@ -464,7 +469,9 @@ findings:
     line: 121
     text: れ、関係法令の整備等を行った。また、若年層から高齢層までの幅広い層にとって使い勝
     message: この文は「され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 「〜こととされ」は、同じ文の大綱が決めている内容を言う
   - rule: agentless-passive
     line: 121
     text: れた、新しい少額投資非課税制度（以下「NISA」という。）が、令和6年1月から開

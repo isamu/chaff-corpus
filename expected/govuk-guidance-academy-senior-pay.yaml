@@ -50,7 +50,8 @@ findings:
     line: 51
     text: defined as primarily non-teaching staff
     message: This sentence is passive ("defined held") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: are defined as gives a definition of the guidance's own terms
   - rule: agentless-passive
     line: 51
     text: defined as staff employed in teaching po
@@ -125,7 +126,9 @@ findings:
     line: 89
     text: assessed based on consideration of evide
     message: This sentence is passive ("assessed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the department whose guidance it is assesses the applications
   - rule: vague-word-density
     line: 91
     text: DfE will assess the strength of the evid
@@ -200,7 +203,9 @@ findings:
     line: 137
     text: provided where labour market conditions,
     message: This sentence is passive ("provided") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the sentence before names the academy trusts, who provide the evidence
   - rule: agentless-passive
     line: 137
     text: used where relevant.
@@ -250,7 +255,9 @@ findings:
     line: 204
     text: submitted via email within two-calendar
     message: This sentence is passive ("submitted given") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the same sentence names the trust that submits and the department that decides
   - rule: agentless-passive
     line: 208
     text: "requested where:"

@@ -110,7 +110,9 @@ findings:
     line: 191
     text: required for males born after 12/31/1959
     message: This sentence is passive ("required") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a legal duty of the people the sentence names
   - rule: agentless-passive
     line: 193
     text: required to complete an online onboardin
@@ -276,7 +278,9 @@ findings:
     line: 297
     text: construed as granting an entitlement to
     message: This sentence is passive ("construed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: legal wording that bars a reading, whoever reads
   - rule: agentless-passive
     line: 299
     text: requested and approved prior to the appo
@@ -489,7 +493,9 @@ findings:
     line: 401
     text: provided in your application submission
     message: This sentence is passive ("provided") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the hiring site sends the notification, as the instructions make plain
   - rule: agentless-passive
     line: 402
     text: granted through your USAJOBS login crede
@@ -644,7 +650,9 @@ findings:
     line: 505
     text: granted through your USAJOBS login crede
     message: This sentence is passive ("granted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: access is granted through a login; an automatic step
   - rule: agentless-passive
     line: 507
     text: reused for one year (in most cases) from

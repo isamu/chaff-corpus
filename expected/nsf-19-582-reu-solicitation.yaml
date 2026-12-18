@@ -147,7 +147,9 @@ findings:
     line: 170
     text: considered so that a project can increas
     message: This sentence is passive ("considered") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the agency issuing the solicitation considers the arrangements
   - rule: agentless-passive
     line: 172
     text: recruited from academic institutions whe
@@ -404,7 +406,9 @@ findings:
     line: 317
     text: achieved. In addition, it is highly desi
     message: This sentence is passive ("achieved") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "learning that has been achieved: the students named in the phrase achieve it"
   - rule: agentless-passive
     line: 317
     text: expanded. Evaluation may involve periodi
@@ -695,7 +699,9 @@ findings:
     line: 406
     text: completed, the Authorized Organizational
     message: This sentence is passive ("completed submitted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "once documents are completed: the proposer preparing the proposal completes them"
   - rule: agentless-passive
     line: 406
     text: transferred to the NSF FastLane system f
@@ -925,7 +931,9 @@ findings:
     line: 512
     text: identified as an "REU Participant," and
     message: This sentence is passive ("identified") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the investigator named in the same sentence identifies the student
   - rule: agentless-passive
     line: 512
     text: required to provide additional informati

@@ -17,7 +17,9 @@ findings:
     line: 5
     text: recommended for an option to purchase **
     message: This sentence is passive ("recommended") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the company writing the offer makes the recommendation
   - rule: max-sentence-length
     line: 5
     text: In our conversation, you said you wanted
@@ -32,7 +34,9 @@ findings:
     line: 7
     text: complicated, so we’ve created a [Guide t
     message: This sentence is passive ("complicated issued") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: how options are issued and exercised in general; no particular act
   - rule: max-sentence-length
     line: 7
     text: Equity at startups is complicated, so we
@@ -78,7 +82,8 @@ findings:
     line: 37
     text: convinced that you’re the right person f
     message: This sentence is passive ("convinced") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: is convinced that states what the team thinks; the team is the subject
   - rule: max-sentence-length
     line: 37
     text: The whole Clef team is convinced that yo

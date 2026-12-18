@@ -15,7 +15,9 @@ findings:
     line: 24
     text: submitted electronically via the Federal
     message: This sentence is passive ("submitted") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "must be submitted: the commenter the notice addresses submits"
   - rule: invisible-character
     line: 32
     text: ​faq. If you require an accommodation or
@@ -45,7 +47,9 @@ findings:
     line: 72
     text: needed to improve the responsible and ti
     message: This sentence is passive ("needed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a question about what is needed; a need has no actor
   - rule: agentless-passive
     line: 74
     text: prioritized?
@@ -65,7 +69,9 @@ findings:
     line: 96
     text: needed to prevent erroneous AI-generated
     message: This sentence is passive ("needed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a question about what is needed; a need has no actor
   - rule: agentless-passive
     line: 106
     text: needed in organizational structures, pro
@@ -85,7 +91,9 @@ findings:
     line: 120
     text: needed to processes, procedures, standar
     message: This sentence is passive ("needed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a question about what is needed; a need has no actor
   - rule: agentless-passive
     line: 126
     text: integrated into the NVD to increase its

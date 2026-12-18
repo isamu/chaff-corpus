@@ -75,7 +75,8 @@ findings:
     line: 202
     text: 委員会は、行政機関等の事務及び事業の適正かつ円滑な運営を図り、並びに個人情報の適
     message: 「は」で出した主題から述語まで 267 字あります（200 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: unused-definition
     line: 202
     text: 以下「番号利用法」という。）第12条に規定する個人番号利用事務等実施者をいう。）
@@ -294,7 +295,8 @@ findings:
     line: 1290
     text: 個人情報取扱事業者は、その取り扱う個人データの漏えい、滅失又は毀損（以下「漏えい
     message: 「は」で出した主題から述語まで 207 字あります（200 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (講じなければならないが、); a new topic (当該措置は) takes the rest
   - rule: bracket-nesting
     line: 1324
     text: 委託先の選定に当たっては、委託先の安全管理措置が、少なくとも法第23条及び本ガイ
@@ -512,7 +514,8 @@ findings:
     line: 2424
     text: 複数回にわたって同一「本人」の個人関連情報を提供する場合において、同一の内容であ
     message: 「は」で出した主題から述語まで 217 字あります（200 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the predicate stands right after the topic (合理性はないため、); the rest is another clause
   - rule: use-before-definition
     line: 2851
     text: 管理区域の入退室管理方法
@@ -798,7 +801,8 @@ findings:
     line: 3390
     text: ２　個人情報取扱事業者は、仮名加工情報を作成したとき、又は仮名加工情報及び当該仮
     message: 「は」で出した主題から述語まで 225 字あります（200 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-ten
     line: 3442
     text: ８　仮名加工情報取扱事業者は、仮名加工情報を取り扱うに当たっては、電話をかけ、郵

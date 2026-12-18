@@ -51,7 +51,8 @@ findings:
     line: 57
     text: 商業誌にまで査読制度が普及した経緯は拙稿（CA2001参照）でも紹介したが、制度
     message: 「は」で出した主題から述語まで 91 字あります（80 字まで）
-    verdict: unjudged
+    verdict: false-positive
+    note: the topic gets its own predicate in the first clause (紹介したが、); a new topic (重視され始めるのは) takes the rest
   - rule: double-negative
     line: 69
     text: ここまで査読は無償である経緯を述べてきたが、実際には査読者になんらかの報酬を支払
@@ -66,7 +67,8 @@ findings:
     line: 85
     text: 一方で、若手の研究者は外発的動機の影響も大きく、特に自身がコミュニティ内で認めら
     message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 87
     text: また、Wiley社が実施した査読に関する質問紙調査でも、同様の問いに対して、「自

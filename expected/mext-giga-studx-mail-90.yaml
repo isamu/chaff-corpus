@@ -28,7 +28,9 @@ findings:
     line: 18
     text: られました。
     message: この文は「みられ」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 「場面が多くみられる」は様子を言うもので、動作をした人を隠していない
   - rule: max-sentence-length
     line: 21
     text: 生徒は、試合を見ながら「サーブ・レシーブなどの基本技能は出来ているか」「ポジショ

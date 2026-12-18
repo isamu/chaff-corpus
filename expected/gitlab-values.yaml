@@ -84,7 +84,9 @@ findings:
   - rule: agentless-passive
     line: 136
     sha256: 136df0b44a0e689bc6d603184d4279f9b2411a1baf371cf86af690ae5f60142f
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: points presented by the opponent the sentence names
   - rule: agentless-passive
     line: 136
     sha256: 3ef67f060eaf90472b9aceab5264fadd376711f523c0dbce04e11e1702ac513b
@@ -339,7 +341,9 @@ findings:
   - rule: agentless-passive
     line: 444
     sha256: 83b82247cff0b265f14b845bd3e2d183003ebcc7d66b037e8c5a65744c316c45
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: how a term was used; the wording of a past example, not an act to account for
   - rule: max-paragraph-length
     line: 444
     sha256: 2d9038c4e52c3043a1a5d6f7b8df37b87e293ba3f93b5fad9973abf1fce2c04c
@@ -590,7 +594,9 @@ findings:
   - rule: agentless-passive
     line: 733
     sha256: 21d6ace8f5c800649f9e8f3f88dd2109906313db036d5349996351e43b9d9e76
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: "work canceled because of its size: a general risk"
   - rule: expletive-construction
     line: 733
     sha256: cb2b6e0670e95054fe18bbae38e9bac0bcdf8d03adeb333330d8afd149ab1186
@@ -762,7 +768,9 @@ findings:
   - rule: agentless-passive
     line: 949
     sha256: efc08d62405374a22c77803ca315a66ad09583d437088d1cad1b4feeae18e141
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a licence to anyone
   - rule: agentless-passive
     line: 951
     sha256: 0d7cff99774632ceaa1a5cf2564a5953486455668f5d3bd779b29d555ecbe3e9

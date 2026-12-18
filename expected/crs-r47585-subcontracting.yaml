@@ -61,7 +61,8 @@ findings:
     line: 53
     text: found under "Subcontracting Plans."
     message: This sentence is passive ("found") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: can be found under says where to read something
   - rule: agentless-passive
     line: 53
     text: known as a small business subcontracting
@@ -106,7 +107,8 @@ findings:
     line: 97
     text: referred to as the "Test Program for Neg
     message: This sentence is passive ("referred") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: what is referred to as gives a name
   - rule: max-paragraph-length
     line: 97
     text: There are two types of subcontracting pl
@@ -166,7 +168,9 @@ findings:
     line: 137
     text: introduced and referred to the Committee
     message: This sentence is passive ("introduced") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a bill introduced and referred in the known procedure
   - rule: agentless-passive
     line: 138
     text: introduced and referred to the Small Bus
@@ -273,7 +277,9 @@ findings:
     line: 265
     text: completed as a supplement to a contracti
     message: This sentence is passive ("completed") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the agency whose evaluations they are completes them
   - rule: max-sentence-length
     line: 265
     text: According to SBA standard operating proc

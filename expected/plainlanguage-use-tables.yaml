@@ -5,9 +5,13 @@ findings:
     line: 53
     text: decreased to not less than one percent (
     message: This sentence is passive ("decreased waived") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the same sentence names the official with the discretion
   - rule: agentless-passive
     line: 82
     text: made with each proposal for the purchase
     message: This sentence is passive ("made") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: a legal clause quoted as an example; the maker of each proposal makes the deposit

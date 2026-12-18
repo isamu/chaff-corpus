@@ -40,7 +40,8 @@ findings:
     line: 27
     text: intended to guide the timing and sequenc
     message: This sentence is passive ("intended") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    note: are intended to states the purpose of the dates
   - rule: max-sentence-length
     line: 29
     text: This report does not cover budgetary mea
@@ -145,7 +146,9 @@ findings:
     line: 137
     text: amended to eliminate the second budget r
     message: This sentence is passive ("amended") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the amendment of a statute; everyone knows who amends one
   - rule: agentless-passive
     line: 139
     text: adopted for FY2017, FY2018, FY2021, and
@@ -230,7 +233,9 @@ findings:
     line: 191
     text: enacted for all fiscal years but three s
     message: This sentence is passive ("enacted set") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: the enactment of statutes; everyone knows who enacts them
   - rule: agentless-passive
     line: 201
     text: considered full-year appropriations meas
@@ -330,7 +335,9 @@ findings:
     line: 263
     text: considered at the subcommittee level in
     message: This sentence is passive ("considered") but never says who did it
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: considered at the subcommittee level in the Senate says who
   - rule: agentless-passive
     line: 265
     text: considered in the Senate at the subcommi

@@ -5,7 +5,9 @@ findings:
     line: 43
     text: れました。
     message: この文は「施行され」と受け身で書かれていますが、誰がしたのかがありません
-    verdict: unjudged
+    verdict: false-positive
+    needs: reading
+    note: 法律の公布・施行は、誰がしたかを問わない決まった言い方
   - rule: max-sentence-length
     line: 43
     text: 第193回国会（常会）において成立した「文化芸術振興基本法の一部を改正する法律」
@@ -170,7 +172,8 @@ findings:
     line: 163
     text: 政府は，文化芸術に関する施策の総合的，一体的かつ効果的な推進を図るため，文化芸術
     message: 「は」で出した主題から述語まで 112 字あります（80 字まで）
-    verdict: unjudged
+    verdict: correct
+    note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: max-sentence-length
     line: 167
     text: 都道府県及び市町村に，地方文化芸術推進基本計画その他の文化芸術の推進に関する重要
