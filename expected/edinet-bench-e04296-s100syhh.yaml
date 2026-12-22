@@ -289,15 +289,8 @@ findings:
     text: (7) 連結キャッシュ・フロー計算書における資金の範囲資金に含めた現金同等物は、
     message: 「は」で出した主題から述語まで 93 字あります（80 字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 121
-    text: ①　物流事業倉庫業務主な履行義務は、寄託を受けた貨物の保管及び入出庫荷役業務を行
-    message: 「は」で出した主題から述語まで 112 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (行うことであり、); new topics (保管業務では、入出庫荷役業務では) take the rest
-  - rule: topic-predicate-distance
-    line: 121
-    text: ４　会計方針に関する事項(1) 重要な資産の評価基準及び評価方法有価証券満期保有
-    message: 「は」で出した主題から述語まで 93 字あります（80 字まで）
-    verdict: false-positive
-    note: the first は is inside a note in brackets (評価差額は…処理し、), whose predicate follows at once; the sentence outside the brackets is another
+  - rule: unbalanced-bracket
+    line: 202
+    text: ) | 1170401000 | 1158800000 |
+    message: 「（」を「)」で閉じています（全角と半角が違います）
+    verdict: unjudged

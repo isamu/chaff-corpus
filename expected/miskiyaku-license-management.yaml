@@ -20,9 +20,10 @@ findings:
     verdict: unjudged
   - rule: idiom-misuse
     line: 8
-    what: 「有無に問わず」（「有無を問わず」）
-    verdict: missed
-    note: the form was not in the lexicon, and the rule read no headings
+    text: 収益の有無に問わずライセンスは検討する必要がある。
+    message: 「有無に問わず」は誤用とされる形です。「有無を問わず」と書きます
+    verdict: correct
+    note: the form was not in the lexicon, and the rule read no headings; found by chaffjs 1.6.1
   - rule: topic-predicate-distance
     line: 10
     text: 私の運営するサーバーは趣味用だから、特定のコミュニティー、ローカル向けだからとい
@@ -63,12 +64,6 @@ findings:
     message: 「事」と書いています（この文書はふつう「こと」と書く語です。28 箇所のうち 3 箇所が違う）
     verdict: correct
     note: 設ける事 beside こと
-  - rule: topic-predicate-distance
-    line: 76
-    text: こちらは著作者を保護するためのお約束となる他、ライセンスに反したコンテンツを消去
-    message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (根拠となりますので); the rest is the writer's advice; a polite reason before a request ends the topic's clause
   - rule: orthographic-variant
     line: 84
     text: 事を控えて頂く記載と併せて、どこまでなら責任を負うのかといった部分も明確に記載し
@@ -76,9 +71,10 @@ findings:
     verdict: correct
   - rule: misconversion
     line: 86
-    what: 「意義申し立て」（「異議申し立て」）
-    verdict: missed
-    note: the form is in the lexicon, but the rule read no headings
+    text: 意義申し立ての経路
+    message: 「意義」は「異議」の変換の誤りです
+    verdict: correct
+    note: the form is in the lexicon, but the rule read no headings; found by chaffjs 1.6.1
   - rule: orthographic-variant
     line: 100
     text: 事が必要です。
@@ -91,9 +87,10 @@ findings:
     verdict: correct
   - rule: redundant-expression
     line: 124
-    what: 「明確に明記」
-    verdict: missed
-    note: not in the lexicon
+    text: 自身の運営するサーバーの公式サイトや案内ページで、利用しているコンテンツのライセ
+    message: 「明確に明記」は同じ意味の語を重ねています
+    verdict: correct
+    note: not in the lexicon; found by chaffjs 1.6.1
   - rule: agreement-slip
     line: 126
     what: 「問題されていないと判明しても」（「問題とされていない」）

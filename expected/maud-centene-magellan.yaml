@@ -607,12 +607,6 @@ findings:
     message: '"RSA" is used without an expansion (16 such acronyms)'
     verdict: false-positive
     note: part of a short name the clause defines in quotes right after the full term
-  - rule: undefined-acronym
-    line: 89
-    text: RSU that is outstanding immediately prio
-    message: '"RSU" is used without an expansion (16 such acronyms)'
-    verdict: false-positive
-    note: the full name stands right before a bracket that defines a short name ending in the letters
   - rule: unused-definition
     line: 89
     text: (each, an “Adjusted RSA”) with the same
@@ -643,12 +637,6 @@ findings:
     text: Prior to the Effective Time, the Company
     message: This sentence runs 129 words (limit 60)
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 97
-    text: PCU that is outstanding immediately prio
-    message: '"PCU" is used without an expansion (16 such acronyms)'
-    verdict: false-positive
-    note: the full name stands right before a bracket that defines a short name ending in the letters
   - rule: unused-definition
     line: 97
     text: (each, an “Adjusted PCU”) with the same

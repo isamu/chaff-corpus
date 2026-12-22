@@ -1,16 +1,16 @@
 id: gitlab-jd-backend-engineer
 chaff: 0.34.0
 findings:
-  - rule: heading-echo
-    line: 10
-    text: Backend Engineers at GitLab work on our
-    message: The first sentence repeats the heading "Backend Engineering Roles at GitLab"
-    verdict: unjudged
   - rule: agreement-slip
     line: 10
     what: '"both the open source version of GitLab, the enterprise editions, and the GitLab.com service": both before three things'
     verdict: missed
     note: no rule reads this shape yet
+  - rule: heading-echo
+    line: 10
+    text: Backend Engineers at GitLab work on our
+    message: The first sentence repeats the heading "Backend Engineering Roles at GitLab"
+    verdict: unjudged
   - rule: agentless-passive
     line: 68
     text: expected to have **significant** profess
@@ -120,18 +120,18 @@ findings:
     message: '"APT" is used without an expansion (13 such acronyms)'
     verdict: correct
     note: APT is never tied to its full name in the document
-  - rule: undefined-acronym
-    line: 253
-    text: OSI network model and common network pro
-    message: '"OSI" is used without an expansion (13 such acronyms)'
-    verdict: correct
-    note: OSI is never tied to its full name in the document
   - rule: agreement-slip
     line: 253
     what: '"all levels of OSI network model" without "the"'
     verdict: missed
     needs: reading
     note: whether a noun needs an article takes reading
+  - rule: undefined-acronym
+    line: 253
+    text: OSI network model and common network pro
+    message: '"OSI" is used without an expansion (13 such acronyms)'
+    verdict: correct
+    note: OSI is never tied to its full name in the document
   - rule: redundant-expression
     line: 263
     text: Develop security components from proposa

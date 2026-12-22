@@ -11,6 +11,11 @@ findings:
     what: '"as hereinafter defined below" says below twice'
     verdict: missed
     note: the pair is not in the word list
+  - rule: agreement-slip
+    line: 11
+    what: "\"the Licensed Mark are owned\" and \"the Licensed Mark are used\"; \"shall include at Licensor's option, a notice\" with one comma of a pair"
+    verdict: missed
+    note: "no rule reads this shape yet: subject and verb"
   - rule: max-sentence-length
     line: 11
     text: For the avoidance of doubt, Licensor als
@@ -37,21 +42,22 @@ findings:
     message: '"Affliates" is one letter away from "Affiliates", which the document uses more than once'
     verdict: correct
     note: a real typo (Affliates) in the source
+  - rule: orthographic-variant
+    line: 11
+    what: '"one-hundred twenty (120) days" here, "one hundred twenty (120) days" on line 21'
+    verdict: missed
+    note: one use each, so there is no minority
   - rule: requirement-smell
     line: 11
     text: and/or Confidential Information. To the
     message: '"and/or" does not say whether both are meant or either is enough'
     verdict: correct
   - rule: agreement-slip
-    line: 11
-    what: "\"the Licensed Mark are owned\" and \"the Licensed Mark are used\"; \"shall include at Licensor's option, a notice\" with one comma of a pair"
+    line: 21
+    what: "\"the other party's making assignment for the benefit\" without \"an\""
     verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
-  - rule: orthographic-variant
-    line: 11
-    what: '"one-hundred twenty (120) days" here, "one hundred twenty (120) days" on line 21'
-    verdict: missed
-    note: one use each, so there is no minority
+    needs: reading
+    note: whether a noun needs an article takes reading
   - rule: max-paragraph-length
     line: 21
     text: 1.6 Compliance with Trademark Usage Guid
@@ -69,11 +75,15 @@ findings:
     message: This sentence runs 95 words (limit 60)
     verdict: unjudged
   - rule: agreement-slip
-    line: 21
-    what: "\"the other party's making assignment for the benefit\" without \"an\""
+    line: 31
+    what: "\"Licensee's performance of its obligations … are not in conflict\""
     verdict: missed
-    needs: reading
-    note: whether a noun needs an article takes reading
+    note: "no rule reads this shape yet: subject and verb"
+  - rule: doubled-punctuation
+    line: 31
+    what: '"section 5.1., supra"'
+    verdict: missed
+    note: a full stop after a number and before a comma reads as an abbreviation
   - rule: max-paragraph-length
     line: 31
     text: 4.4 Survival of Obligations; Return of C
@@ -101,15 +111,10 @@ findings:
     message: This sentence runs 98 words (limit 60)
     verdict: unjudged
   - rule: agreement-slip
-    line: 31
-    what: "\"Licensee's performance of its obligations … are not in conflict\""
+    line: 41
+    what: '"This Agreement and the … Agreement together contain … and supersedes"'
     verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
-  - rule: doubled-punctuation
-    line: 31
-    what: '"section 5.1., supra"'
-    verdict: missed
-    note: a full stop after a number and before a comma reads as an abbreviation
+    note: "no rule reads this shape yet: two verbs of one subject differ in number"
   - rule: max-paragraph-length
     line: 41
     text: 6.3 Waiver. The waiver by one party of a
@@ -121,11 +126,12 @@ findings:
     text: The waiver by one party of a breach or a
     message: This sentence runs 82 words (limit 60)
     verdict: unjudged
-  - rule: agreement-slip
-    line: 41
-    what: '"This Agreement and the … Agreement together contain … and supersedes"'
+  - rule: known-misspelling
+    line: 51
+    what: '"Counterparts; Images Signatures" for "Image Signatures" or "Imaged Signatures"'
     verdict: missed
-    note: "no rule reads this shape yet: two verbs of one subject differ in number"
+    needs: reading
+    note: both are words; the sense shows the slip
   - rule: max-paragraph-length
     line: 51
     text: 6.9 Severability. In the event that any
@@ -137,9 +143,3 @@ findings:
     text: Notwithstanding the foregoing, no such c
     message: This sentence runs 88 words (limit 60)
     verdict: unjudged
-  - rule: known-misspelling
-    line: 51
-    what: '"Counterparts; Images Signatures" for "Image Signatures" or "Imaged Signatures"'
-    verdict: missed
-    needs: reading
-    note: both are words; the sense shows the slip

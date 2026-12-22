@@ -67,6 +67,11 @@ findings:
     message: A space before "."
     verdict: correct
     note: a space before the full stop
+  - rule: agreement-slip
+    line: 82
+    what: '"no later than 30 days of the Agreement Effective Date": of for after'
+    verdict: missed
+    note: no rule reads this shape yet
   - rule: reference-title-mismatch
     line: 82
     text: “Trademark Release”). All Partner Materi
@@ -74,10 +79,10 @@ findings:
     verdict: correct
     note: the cross-reference names the trademark section by the wrong number
   - rule: agreement-slip
-    line: 82
-    what: '"no later than 30 days of the Agreement Effective Date": of for after'
+    line: 86
+    what: '"for GitHub to communication with": a noun after to where a verb belongs'
     verdict: missed
-    note: no rule reads this shape yet
+    note: "no rule reads this shape yet: to and verb form"
   - rule: defined-term-form
     line: 86
     text: GitHub products and services to Qualifie
@@ -85,10 +90,10 @@ findings:
     verdict: correct
     note: the defined term written in lower case
   - rule: agreement-slip
-    line: 86
-    what: '"for GitHub to communication with": a noun after to where a verb belongs'
+    line: 96
+    what: '"in any way (iv) to support": no semicolon before (iv), though every other item has one'
     verdict: missed
-    note: "no rule reads this shape yet: to and verb form"
+    note: "no rule reads this shape yet: separators of a run-in list"
   - rule: doubled-punctuation
     line: 96
     text: ",; and (v) only your Designated Admin sh"
@@ -113,20 +118,15 @@ findings:
     verdict: correct
     note: a straight apostrophe among curly ones
   - rule: agreement-slip
-    line: 96
-    what: '"in any way (iv) to support": no semicolon before (iv), though every other item has one'
+    line: 106
+    what: '"GitHub is not obligated to use the Partner Materials, however, any Partner Materials …": two sentences joined by a comma'
     verdict: missed
-    note: "no rule reads this shape yet: separators of a run-in list"
+    note: no rule reads this shape yet
   - rule: max-sentence-length
     line: 106
     text: You grant GitHub, during the Agreement T
     message: This sentence runs 62 words (limit 60)
     verdict: unjudged
-  - rule: agreement-slip
-    line: 106
-    what: '"GitHub is not obligated to use the Partner Materials, however, any Partner Materials …": two sentences joined by a comma'
-    verdict: missed
-    note: no rule reads this shape yet
   - rule: max-ten
     line: 110
     text: Education Partner grants to GitHub, duri
@@ -138,6 +138,12 @@ findings:
     what: '"each Renewal Term" is never defined; only "Initial Term" is'
     verdict: missed
     note: only terms after a possessive are read
+  - rule: dangling-reference
+    line: 136
+    text: 9 will survive the termination or expira
+    message: '"9" (address 9) is not in this document'
+    verdict: correct
+    note: the end of a run written with through is not read; found by chaffjs 1.6.1
   - rule: doubled-punctuation
     line: 136
     text: .. Sections 1 and 3 through 9 will survi
@@ -149,11 +155,6 @@ findings:
     text: "Upon termination or expiration: (i) your"
     message: This sentence runs 79 words (limit 60)
     verdict: unjudged
-  - rule: dangling-reference
-    line: 136
-    what: '"Sections 1 and 3 through 9": the agreement ends at Section 8'
-    verdict: missed
-    note: the end of a run written with through is not read
   - rule: max-sentence-length
     line: 150
     text: IN NO EVENT WILL EITHER PARTY BE LIABLE
@@ -161,17 +162,18 @@ findings:
     verdict: unjudged
   - rule: nonstandard-word
     line: 176
-    what: '"regardless if" for "regardless of whether"'
+    text: regardless if a party is described as a
+    message: '"regardless if" is nonstandard in formal writing; write "regardless of whether"'
+    verdict: correct
+    note: not in the word list; found by chaffjs 1.6.1
+  - rule: agreement-slip
+    line: 184
+    what: '"Should GitHub materially amends" and "these … represent … and governs"'
     verdict: missed
-    note: not in the word list
+    note: "no rule reads this shape yet: modal and verb form, two verbs of one subject"
   - rule: quote-style-consistency
     line: 184
     text: "'s Privacy Statement, and Order Forms re"
     message: The quote mark ' here, where the document usually writes ’‘ (3 of 19)
     verdict: correct
     note: a straight apostrophe among curly ones
-  - rule: agreement-slip
-    line: 184
-    what: '"Should GitHub materially amends" and "these … represent … and governs"'
-    verdict: missed
-    note: "no rule reads this shape yet: modal and verb form, two verbs of one subject"

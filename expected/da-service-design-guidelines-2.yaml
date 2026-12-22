@@ -148,12 +148,6 @@ findings:
     text: ほうが良い。
     message: 「ほう」と書いています（この文書はふつう「方」と書く語です。30 箇所のうち 7 箇所が違う）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 147
-    text: 行政において悪意を持ったダークパターンが入ることは前提としていないと思うが、意図
-    message: 「は」で出した主題から述語まで 97 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate at once (前提としていないと思うが、); a new subject takes the rest
   - rule: orthographic-variant
     line: 174
     text: よいかが分かりづらいと感じた。なぜ困っているか等の具体例をもう少し説明した方が良

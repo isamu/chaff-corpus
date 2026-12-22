@@ -3,9 +3,10 @@ chaff: 0.35.0
 findings:
   - rule: orthographic-variant
     line: 30
-    what: 「モビリティーワーキンググループ」（ほかは「モビリティワーキンググループ」）
-    verdict: missed
-    note: the other uses are in headings, whose Japanese words the rule did not count
+    text: モビリティーワーキンググループ出席者一覧（PDF／129KB）（2024年4月1
+    message: 「モビリティーワーキンググループ」と書いています（この文書はふつう「モビリティワーキンググループ」と書く語です。3 箇所のうち 1 箇所が違う）
+    verdict: correct
+    note: the other uses are in headings, whose Japanese words the rule did not count; found by chaffjs 1.6.1
   - rule: adversative-ga-repeat
     line: 44
     text: 自動運転の社会実装に向けては、様々な課題を同時に、かつ全体的に整合性を取りながら

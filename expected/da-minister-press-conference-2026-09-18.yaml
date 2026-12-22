@@ -48,11 +48,6 @@ findings:
     line: 41
     sha256: 7a98673cd795d438dc79c08e84fe34893b9df97edb3426f2849cc7fc831e5059
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 41
-    sha256: 5aa0885203d8c81affc63f955538372e5885067cff0a7eb86816625dc5f43d7e
-    verdict: false-positive
-    note: the time the topic sets frames the first clause; the next one has a subject of its own
   - rule: clause-chain
     line: 45
     sha256: 265f933c7c7205bc91177f900125164fe3ad20cd2decd338594b14b1376e59b8
@@ -101,11 +96,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: the topic gets its own predicate in a reason clause; a new subject takes the rest; form cannot tell whether a topic runs on past a reason clause
-  - rule: topic-predicate-distance
-    line: 57
-    sha256: a74f2d6089c6c98aefe232b8acfacbc86107ddf6b9e3fc286ef526d1b5cf96fa
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause; a new topic takes the rest
   - rule: clause-chain
     line: 61
     sha256: 185b67f70b64405dec2e840831e3f88c88a4255b092d83183b940ab1b2136720

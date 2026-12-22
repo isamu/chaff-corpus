@@ -74,12 +74,6 @@ findings:
     text: 参考：人口動態統計とは出生、死亡、婚姻等に関する統計であり、死亡については、死亡
     message: この文だけ他と文末の調子が違います（本文の中で 3 文）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 113
-    text: ノロウイルスは世界中に広く分布しているとされ、アメリカ、イギリス、ニュージーラン
-    message: 「は」で出した主題から述語まで 91 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (分布しているとされ、); a new subject (感染が) takes the rest
   - rule: fullwidth-alnum-consistency
     line: 119
     text: 2つの遺伝子群（GIとGII）、さらにGIは9種類（GI.1～GI.9）、GII

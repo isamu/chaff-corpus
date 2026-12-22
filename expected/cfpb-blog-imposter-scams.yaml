@@ -1,6 +1,12 @@
 id: cfpb-blog-imposter-scams
 chaff: 0.33.0
 findings:
+  - rule: agreement-slip
+    line: 5
+    what: '"CFPB employee’s names" for "employees’ names", and "defrauded thousands of dollars" without "of"'
+    verdict: missed
+    needs: reading
+    note: whether one employee or several is meant, and what the verb needs, takes reading
   - rule: preamble-length
     line: 5
     text: This week we confirmed that scammers are
@@ -14,12 +20,6 @@ findings:
     verdict: missed
     needs: reading
     note: CFPB, the publisher's name, is never expanded on the page; organisation names stay reported by the maintainer's decision (names in chaff.yaml, the rule's how_to_fix); lost when the ET false positive went and CFPB was left alone below the rule's minimum count; below the genre's minimum count a single instance stays quiet by the rule's design, so only reading catches it
-  - rule: agreement-slip
-    line: 5
-    what: '"CFPB employee’s names" for "employees’ names", and "defrauded thousands of dollars" without "of"'
-    verdict: missed
-    needs: reading
-    note: whether one employee or several is meant, and what the verb needs, takes reading
   - rule: agreement-slip
     line: 7
     what: '"to confirm that you have won …, or about any other fees": the second half does not follow from "to confirm"'

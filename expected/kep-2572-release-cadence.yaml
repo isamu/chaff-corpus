@@ -174,9 +174,10 @@ findings:
     note: '"Sechedule" is a misspelling of "Schedule"; found by chaffjs 0.53.0'
   - rule: unbalanced-bracket
     line: 266
-    what: '"(August 22" in a table cell is never closed'
-    verdict: missed
-    note: table cells are not read
+    text: (August 22 | Probably KubeCon NA |
+    message: '"(" is never closed'
+    verdict: correct
+    note: table cells are not read; found by chaffjs 1.6.1
   - rule: table-row-overflow
     line: 267
     what: the row ends after three cells; the table has four columns

@@ -11,17 +11,17 @@ findings:
     text: "##### OpenAPI Document"
     message: Heading "OpenAPI Document" goes from level 2 to level 5 (expected 3)
     verdict: unjudged
-  - rule: requirement-smell
-    line: 77
-    text: and/or in each of the Path Item's [Opera
-    message: '"and/or" does not say whether both are meant or either is enough'
-    verdict: unjudged
   - rule: agreement-slip
     line: 77
     what: '"An exception is if the path item is empty, …, matching path parameters are not required": two sentences run together'
     verdict: missed
     needs: reading
     note: seen only by reading the sentence
+  - rule: requirement-smell
+    line: 77
+    text: and/or in each of the Path Item's [Opera
+    message: '"and/or" does not say whether both are meant or either is enough'
+    verdict: unjudged
   - rule: wordy-phrase
     line: 130
     text: In order to preserve the ability to roun
@@ -50,9 +50,10 @@ findings:
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 198
-    what: an extra "]" at the end of the type in a table cell
-    verdict: missed
-    note: table cells are not read
+    text: "] | The incoming webhooks that MAY be re"
+    message: '"]" closes nothing that was opened'
+    verdict: correct
+    note: table cells are not read; found by chaffjs 1.6.1
   - rule: agreement-slip
     line: 200
     what: '"Only one of the security requirement objects need to be satisfied"'

@@ -83,12 +83,6 @@ findings:
     text: aligned to the following NICE Cybersecur
     message: This sentence is passive ("aligned") but never says who did it
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 169
-    text: "PD#: IT Specialist (System Analyst/Custo"
-    message: '"PD" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: the full name stands right before the slash and the letters
   - rule: agentless-passive
     line: 174
     text: required as needed for this position.
@@ -279,18 +273,6 @@ findings:
     text: used in determining the rate at which th
     message: This sentence is passive ("used") but never says who did it
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 301
-    text: HRA/OSP) at The Fair Chance Act.
-    message: '"HRA" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: one half of a pair joined by a slash, right after the two names the pair stands for
-  - rule: undefined-acronym
-    line: 301
-    text: OSP) at The Fair Chance Act.
-    message: '"OSP" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: the bracket pairs two names and two acronyms across a slash
   - rule: sentence-spacing-consistency
     line: 309
     text: "  Learn more about federal benefits."
@@ -529,12 +511,6 @@ findings:
     message: '"DAS" is used without an expansion (18 such acronyms)'
     verdict: correct
     note: DAS is never tied to its full name in the document
-  - rule: undefined-acronym
-    line: 432
-    text: NW
-    message: '"NW" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: the compass point of a street in a postal address
   - rule: agentless-passive
     line: 438
     text: made.

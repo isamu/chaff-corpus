@@ -91,6 +91,12 @@ findings:
     message: 「ICT」が説明なしで使われています（説明のない略語 8 個）
     verdict: correct
     note: ICT は何の略かが節の中で書かれていない
+  - rule: agreement-slip
+    line: 29
+    what: 「…及び「がんとの共生」の3本の柱とし」（「3本を柱とし」）：「とし」が受ける語が無い
+    verdict: missed
+    needs: reading
+    note: の and を are both grammatical there; only the missing object tells
   - rule: max-sentence-length
     line: 29
     text: がん研究については、「がん対策推進基本計画」に基づき策定された「がん研究10か年
@@ -110,12 +116,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: 「基本計画は」の述語「柱とし」は 30 字ほど後にあり、文末の「進めてきた」は国のもの; clauses with no written subject continue the topic, so where its predicate is takes reading
-  - rule: agreement-slip
-    line: 29
-    what: 「…及び「がんとの共生」の3本の柱とし」（「3本を柱とし」）：「とし」が受ける語が無い
-    verdict: missed
-    needs: reading
-    note: の and を are both grammatical there; only the missing object tells
   - rule: nominalization
     line: 35
     text: 開発を行う必要がある。
