@@ -183,12 +183,6 @@ findings:
     text: それでは他はみな擦れ枯らしの嘘吐ばかりと思って、始めから相手の言葉に耳も借さず、
     message: 「は」で出した主題から述語まで 103 字あります（80 字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 537
-    text: 〔この稿が新聞に出た二三日あとで、私は高等工業の学生から四五通の手紙を受取った。
-    message: 「は」で出した主題から述語まで 214 字あります（80 字まで）
-    verdict: false-positive
-    note: several sentences inside 〔〕 are read as one; the topic's own sentence is short
   - rule: clause-chain
     line: 545
     text: 私はその頃この習慣を珍らしいもののように興がって眺めていたが、今となって見ると、

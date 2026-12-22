@@ -414,12 +414,6 @@ findings:
     verdict: correct
   - rule: topic-predicate-distance
     line: 117
-    text: ４　会計方針に関する事項（１）重要な資産の評価基準および評価方法(イ)有価証券そ
-    message: 「は」で出した主題から述語まで 97 字あります（80 字まで）
-    verdict: false-positive
-    note: the first は is inside a note in brackets (評価差額は…処理し、), whose predicate follows at once; the sentence outside the brackets is another
-  - rule: topic-predicate-distance
-    line: 117
     text: 当社グループは、信号システム事業においては鉄道信号システム、道路交通管制システム
     message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
     verdict: correct
@@ -429,3 +423,9 @@ findings:
     text: 持分法適用会社である安徽三聯京三智能科技有限公司は、2021年10月27日開催の
     message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
     verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 201
+    text: ) | 14671000000 | 14682000000 |
+    message: 「（」を「)」で閉じています（全角と半角が違います）
+    verdict: correct
+    note: a full-width （ closed by a half-width ) in a table row

@@ -12,12 +12,6 @@ findings:
     text: 先には反時代的な詩風であり、珍奇な異端的なものであつた私等の詩のスタイルは、今日
     message: 一文に「〜的」が 3 個あります（2 個まで）
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 1369
-    text: （この詩集に入した金泥の口絵と、赤地に赤いインキで薄く画いた線画がその形見である
-    message: 「は」で出した主題から述語まで 81 字あります（80 字まで）
-    verdict: false-positive
-    note: the sentence ends at its own full stop (描かれてあつた。) inside the note in brackets; the rest is other sentences
   - rule: clause-chain
     line: 1370
     text: 世にも稀有な鬼才をもちながら、不幸にして現代に認められることが出来ないで、あまつ

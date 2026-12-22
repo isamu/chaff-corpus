@@ -933,12 +933,6 @@ findings:
     sha256: 149089cfbb6a035436461023cf86623385d7c01c5c25700a864609f25adc0a8e
     verdict: unjudged
   - rule: undefined-acronym
-    line: 3566
-    sha256: a2232ab473881122e36e921157a87647d84b214e8b5d2d33008b020c36e965f8
-    verdict: false-positive
-    needs: reading
-    note: an ordinary word written in capitals, not an acronym
-  - rule: undefined-acronym
     line: 3575
     sha256: 1cbc18314e8ab33c4af7fd912f41c61f7531486e31e7bebe9b16072d68b1658b
     verdict: correct
@@ -976,11 +970,6 @@ findings:
     sha256: 7c0a09b3234830902fbad1f17e17ec0a3a21c1ddd7af286152beca76aabb3686
     verdict: correct
     note: an acronym the document never ties to its full name
-  - rule: undefined-acronym
-    line: 3872
-    sha256: 187af304bbcca8d704c7a8554590b8a87bb3e4f830b72aa7f3fd04bbae6247d4
-    verdict: false-positive
-    note: the full name stands right before a bracket that opens with the letters and goes on after a comma
   - rule: undefined-acronym
     line: 3872
     sha256: e04805c9f8a6ae66339466418943ac0de71e2742cbcaf3b26ffb81293706e60a
@@ -1070,11 +1059,6 @@ findings:
     line: 4355
     sha256: b27adf10ff3d646519c103a43e32eb490ef0caecdbc4e6b82fee96bcfa8c5a8c
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 4359
-    sha256: 5e07d6aa3399a41c727fdd49933fdc2e5e3e990aa1ced15d9996a32e60bc80fe
-    verdict: false-positive
-    note: the bracket pairs two names and two acronyms across a slash
   - rule: contraction-consistency
     line: 4383
     sha256: b8dabb5d11b1cf834c26bc7feedf36a802104885d27d3f9b3913c27b04c595ee

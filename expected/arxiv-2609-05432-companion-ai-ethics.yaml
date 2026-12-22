@@ -25,12 +25,6 @@ findings:
     message: This paragraph runs 10 sentences (limit 9)
     verdict: correct
     note: a ten-sentence paragraph
-  - rule: undefined-acronym
-    line: 39
-    text: GPT models available today. Although the
-    message: '"GPT" is used without an expansion (4 such acronyms)'
-    verdict: false-positive
-    note: GPT is spelled out earlier before "(GPT3)"
   - rule: quote-style-consistency
     line: 49
     text: '"LOL"), and slang (e.g., "meh") to emoti'

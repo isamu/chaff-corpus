@@ -708,3 +708,9 @@ findings:
     text: 1社連結子会社の名称　ノックス株式会社
     message: 半角の「1」と書いています（この文書はふつう全角の「１」。287 箇所のうち 83 箇所が違う）
     verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 196
+    text: ) | 1340708000 | 1389632000 |
+    message: 「（」を「)」で閉じています（全角と半角が違います）
+    verdict: correct
+    note: a full-width （ closed by a half-width ) in a table row

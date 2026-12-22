@@ -19,6 +19,12 @@ findings:
     message: This sentence runs 42 words (limit 40)
     verdict: correct
     note: a 42-word sentence with a seven-name parenthetical and a semicolon join
+  - rule: nonstandard-word
+    line: 31
+    text: first-come, first-serve sites, there may
+    message: '"first-come, first-serve" is nonstandard in formal writing; write "first-come, first-served"'
+    verdict: correct
+    note: '"first-come, first-serve" for "first-come, first-served"'
   - rule: doubled-punctuation
     line: 37
     text: .. For reservations at St. Mary and Apga

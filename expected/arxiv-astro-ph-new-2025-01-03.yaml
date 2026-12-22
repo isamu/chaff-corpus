@@ -757,21 +757,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: "a digest: each abstract is the text of other authors, so one style cannot be asked of the whole"
-  - rule: undefined-acronym
-    line: 651
-    sha256: 42c2aba07c0bfe03a78707b26c0014a51d220219bdd228fa2d496f906d3c432b
-    verdict: false-positive
-    note: the full name stands right before a bracket that holds the letters and a model number
-  - rule: undefined-acronym
-    line: 651
-    sha256: 53139275c4a8eaa15339ff6468fdd84b3aa088893e1c39a1f0c980b9f9ae1240
-    verdict: false-positive
-    note: the full name stands right before a bracket that holds a lower-case prefix and the letters
-  - rule: undefined-acronym
-    line: 651
-    sha256: cd9a58245f1513c94056a07b4cbd02e41fdde9876fc0a920722ef96ff3b31f6f
-    verdict: false-positive
-    note: the full name stands right before a bracket that holds the letters and a model number
   - rule: hyphen-as-dash
     line: 659
     sha256: 7c67c2348e6521beb8092c1da295a8d8cca97264ed2328a6da1aeed5d7b7ce5c
@@ -780,11 +765,6 @@ findings:
     line: 659
     sha256: f775dbef822ac47f2b771416734fd183bc1b343a45831d1fc5d7f3c95c29eaa8
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 661
-    sha256: 4c2815b682467a28fda3aa9c0c3133711ad1439fc29a562fada2e1a1c28ad975
-    verdict: false-positive
-    note: the full name stands right before a bracket that repeats its first word before the letters
   - rule: undefined-acronym
     line: 661
     sha256: e1c96f062523bf23644183c7af61ff73a1afc51bab06ca0355301063c4415da1

@@ -395,3 +395,9 @@ findings:
     text: ）重要な資産の評価基準及び評価方法①有価証券その他有価証券時価のあるもの　連結決
     message: 「(」を「）」で閉じています（全角と半角が違います）
     verdict: correct
+  - rule: unbalanced-bracket
+    line: 213
+    text: ) | 7785000000 | 7843000000 |
+    message: 「（」を「)」で閉じています（全角と半角が違います）
+    verdict: correct
+    note: a full-width （ closed by a half-width ) in a table row

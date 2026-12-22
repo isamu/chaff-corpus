@@ -50,19 +50,27 @@ findings:
     note: "no rule reads this shape yet: modal and verb form"
   - rule: nonstandard-word
     line: 90
-    what: '"first-come, first-serve" in a heading, "first-served" on lines 83 and 96'
-    verdict: missed
-    note: not in the word list
+    text: first-come, first-serve site on the week
+    message: '"first-come, first-serve" is nonstandard in formal writing; write "first-come, first-served"'
+    verdict: correct
+    note: not in the word list; found by chaffjs 1.6.1
   - rule: nonstandard-word
     line: 92
-    what: '"First-come, first-serve campsites"'
-    verdict: missed
-    note: not in the word list
+    text: First-come, first-serve campsites are hi
+    message: '"First-come, first-serve" is nonstandard in formal writing; write "First-come, first-served"'
+    verdict: correct
+    note: not in the word list; found by chaffjs 1.6.1
   - rule: range-notation-consistency
     line: 92
     what: '"from Sept-May": from needs to'
     verdict: missed
     note: ranges of names after from are not read
+  - rule: nonstandard-word
+    line: 104
+    text: first-come, first-serve sites, it’s a tw
+    message: '"first-come, first-serve" is nonstandard in formal writing; write "first-come, first-served"'
+    verdict: correct
+    note: not in the word list; found by chaffjs 1.6.1
   - rule: quote-style-consistency
     line: 104
     text: ’s a two-vehicle limit if they fit. The
@@ -73,11 +81,6 @@ findings:
     text: ’s typically two and sometimes one. For
     message: The quote mark ’ here, where the document usually writes ' (4 of 18)
     verdict: unjudged
-  - rule: nonstandard-word
-    line: 104
-    what: '"first-come, first-serve sites"'
-    verdict: missed
-    note: not in the word list
   - rule: orthographic-variant
     line: 118
     what: "\"How do I check-in\": the noun's hyphen on the verb"

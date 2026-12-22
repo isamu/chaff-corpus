@@ -101,11 +101,6 @@ findings:
     line: 143
     sha256: ea6e4dd5813493b061c4f4adbdff4c5e7e057af9f21533bd6ba22e55ce3bef97
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 143
-    sha256: 7e6f5baa0cb77727bde89c9402492dbbd9a57b8dc18abe4bea30fb3b52893dd1
-    verdict: false-positive
-    note: the topic is asked about at once; the rest of the sentence is the answer
   - rule: clause-chain
     line: 149
     sha256: 35de357b3066d9f6e6841014df9546f62964237ee32fdad76192b2c787942b24
@@ -306,11 +301,6 @@ findings:
     line: 367
     sha256: 402ee3f22f7df664604024270ba25d7b2a07b59f4ad0b16160c40badc9c58804
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 369
-    sha256: 2454ad252d472b3c9a16a53591a64baa776cc461b86c598098a30e6d836a66f1
-    verdict: false-positive
-    note: the same topic is said again with は after a comma, so the first one's clause has ended well within the limit
   - rule: orthographic-variant
     line: 397
     sha256: cc09d6552e00d0a8012fe11fe1738ac0091a72a4de10ba00ef96579fc009a280
@@ -551,11 +541,6 @@ findings:
     line: 595
     sha256: db9dd27c78de60f43c0026ff6066308d8e81ed24e792ceaadaee5b49bebf7eb0
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 595
-    sha256: db9dd27c78de60f43c0026ff6066308d8e81ed24e792ceaadaee5b49bebf7eb0
-    verdict: false-positive
-    note: the topic is inside a question made a noun's content, which ends at once; the rest is the speaker's request
   - rule: max-ten
     line: 603
     sha256: c52581f71a0b3e5a98e0d957173fb95a9af243bf5ebed3438615e4bb3cde8f80

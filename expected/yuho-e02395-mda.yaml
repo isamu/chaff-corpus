@@ -110,12 +110,6 @@ findings:
     text: 純資産4,020百万円の増加は主に、親会社株主に帰属する当期純利益の計上4,44
     message: 「は」で出した主題から述語まで 115 字あります（80 字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 1
-    text: 経常利益は6,496百万円（同11.7％増）となり、グループ内の各社の利益構成比
-    message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (6,496百万円となり、); a new topic (当期純利益は) takes the rest
   - rule: unbalanced-bracket
     line: 1
     text: )は、前連結会計年度末と比較して134百万円増加し、31,211百万円となりまし

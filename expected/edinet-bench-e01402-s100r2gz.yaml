@@ -794,14 +794,14 @@ findings:
     message: 「は」で出した主題から述語まで 102 字あります（80 字まで）
     verdict: correct
     note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
-  - rule: topic-predicate-distance
-    line: 121
-    text: ４．会計方針に関する事項(1) 重要な資産の評価基準及び評価方法① 有価証券　そ
-    message: 「は」で出した主題から述語まで 233 字あります（80 字まで）
-    verdict: false-positive
-    note: the first は is inside a note in brackets (評価差額は…処理し、), whose predicate follows at once; the sentence outside the brackets is another
   - rule: max-sentence-length
     line: 125
     text: １．連結の範囲に関する事項連結子会社の数　11社連結子会社の名称サンコールエンジ
     message: この文は 314 文字あります（140 文字まで）
     verdict: unjudged
+  - rule: unbalanced-bracket
+    line: 204
+    text: ) | 5871000000 | 5756000000 |
+    message: 「（」を「)」で閉じています（全角と半角が違います）
+    verdict: correct
+    note: a full-width （ closed by a half-width ) in a table row
