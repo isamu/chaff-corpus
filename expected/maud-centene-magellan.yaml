@@ -959,6 +959,7 @@ findings:
     text: (v)          (1) each Company Entity has
     message: 22 commas in one sentence (limit 6)
     verdict: false-positive
+    needs: reading
     note: sub-items ending in semicolons are read as one sentence; no single sub-item passes the limit once its series is set aside
   - rule: max-sentence-length
     line: 193

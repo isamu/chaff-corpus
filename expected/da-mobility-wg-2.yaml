@@ -26,7 +26,8 @@ findings:
     line: 45
     what: 「移動目的をより精度を上げて」（「を」が二つ、動詞は一つ）
     verdict: missed
-    note: "no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it: two を before one verb"
+    needs: reading
+    note: two を before one verb is mostly correct Japanese (AをBを用いて検索する), so whether it is a slip takes reading
   - rule: agreement-slip
     line: 45
     what: 「需要の可視化する方法」（「需要を可視化する」）

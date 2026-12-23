@@ -15,7 +15,8 @@ findings:
     line: 11
     what: "\"the Licensed Mark are owned\" and \"the Licensed Mark are used\"; \"shall include at Licensor's option, a notice\" with one comma of a pair"
     verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
+    needs: reading
+    note: the number of the subject is shown by the sense of Mark in this contract, not by its form; a wider reading also hits collective nouns
   - rule: max-sentence-length
     line: 11
     text: For the avoidance of doubt, Licensor als
@@ -78,7 +79,8 @@ findings:
     line: 31
     what: "\"Licensee's performance of its obligations … are not in conflict\""
     verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
+    needs: reading
+    note: the subject and the verb stand far apart, with plural nouns between; which noun the verb belongs to takes reading
   - rule: doubled-punctuation
     line: 31
     what: '"section 5.1., supra"'
@@ -114,7 +116,8 @@ findings:
     line: 41
     what: '"This Agreement and the … Agreement together contain … and supersedes"'
     verdict: missed
-    note: "no rule reads this shape yet: two verbs of one subject differ in number"
+    needs: reading
+    note: the two verbs of one subject stand far apart; that supersedes shares the subject of contain takes reading
   - rule: max-paragraph-length
     line: 41
     text: 6.3 Waiver. The waiver by one party of a
