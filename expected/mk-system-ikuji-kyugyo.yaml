@@ -1,6 +1,11 @@
 id: mk-system-ikuji-kyugyo
 chaff: 0.34.0
 findings:
+  - rule: self-name-mismatch
+    line: 10
+    text: この規則に定めるところにより育児休業をすることができる。
+    message: 「この規則」と書いていますが、題名の語は「規程」です（1 箇所）
+    verdict: unjudged
   - rule: orthographic-variant
     line: 22
     text: 申し出期限とする。

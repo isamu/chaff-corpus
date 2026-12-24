@@ -114,6 +114,11 @@ findings:
     text: Finally, as generative AI expands the re
     message: This sentence runs 52 words (limit 50)
     verdict: unjudged
+  - rule: empty-section
+    line: 211
+    text: A record may satisfy the membership cond
+    message: The lead-in "A record may satisfy the membership condition for multiple categories simultaneously. To avoid double-counting of overlapping terms, S(Cj) is sorted in descending order of string length prior to matching, so that longer phrases are consumed before shorter substrings (e.g., scripted response before scripted). The within-record frequency of term s, denoted f(s,r), is the count of non-overlapping, case-insensitive occurrences of s in T(r). The term load for record r within category Cj is:" ends with a colon, but nothing follows it before the next heading
+    verdict: unjudged
   - rule: max-sentence-length
     line: 235
     text: "(i) Functional errors (k1=50): error, bu"

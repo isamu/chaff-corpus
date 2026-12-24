@@ -110,9 +110,10 @@ findings:
     verdict: correct
   - rule: agreement-slip
     line: 206
-    what: '"the unemployment rate had showed": had takes shown'
-    verdict: missed
-    note: "no rule reads this shape yet: have and verb form"
+    text: had showed some signs of stabilization.
+    message: '"had showed" needs the past participle after "have" ("shown")'
+    verdict: correct
+    note: "no rule reads this shape yet: have and verb form; found by chaffjs 1.7.2"
   - rule: ngram-repetition
     line: 206
     text: In their discussions of monetary policy

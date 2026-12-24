@@ -119,6 +119,10 @@ findings:
     verdict: false-positive
     needs: reading
     note: a product's name written in capitals, not an acronym
+  - rule: agreement-slip
+    line: 873
+    sha256: 71015f521c4aa50cf0b1d1f8659b9b64a84b7330dd4b7f8e1043e5af9e00ff0f
+    verdict: unjudged
   - rule: quote-style-consistency
     line: 876
     sha256: c48639100b61dc3d1e70ae3a53ce0cf01178fad0b481eb3444abd0324f0fdc21
@@ -681,11 +685,6 @@ findings:
     line: 2616
     sha256: b3290dfa0b532d9a2107e0a497f4f4941f3d09e2355ee3665100c0682ed421da
     verdict: correct
-  - rule: undefined-acronym
-    line: 2621
-    sha256: 9fc4508238942e7cf40354d962db0c18c5ceec7320e0a3b9f69a0a7836efa50c
-    verdict: false-positive
-    note: letters joined by a hyphen to a product's name
   - rule: hyphen-as-dash
     line: 2631
     sha256: 8224acf83623f9e3d511411ecc4654766a90dabc42b2d667512a8cdc50ab4b48
@@ -1154,11 +1153,6 @@ findings:
     sha256: fe17938d116af73c7978c60237f5b4a56adddf1fb0be442b0383386486b3b5a7
     verdict: unjudged
   - rule: undefined-acronym
-    line: 4578
-    sha256: 1e5774c97b695a723c7f6ff09310880a5f4936225504c90cc6eeff4f9f67330e
-    verdict: false-positive
-    note: an everyday word of informal writing that needs no expansion
-  - rule: undefined-acronym
     line: 4587
     sha256: d32683be88c944984f3658440f09bdc24f49e4edbf16502cd4038ed9661dc092
     verdict: correct
@@ -1282,11 +1276,6 @@ findings:
     line: 5041
     sha256: f6a9c4ea15eaf265118f23b7d21a06a71ca0b6f18749b776b1a17ffef1362edb
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 5058
-    sha256: 5a718345483067720365d29196c9cb5b1f1b32d1ec34fb8d2de9d1dd2f7b7d3f
-    verdict: false-positive
-    note: letters joined by a hyphen to a product's name
   - rule: name-variant
     line: 5077
     sha256: 895c312c6c409dbf533402ed6659bb174a1237be26f0e93b5ba38881d38dd363

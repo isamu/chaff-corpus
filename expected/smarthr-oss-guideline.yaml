@@ -41,6 +41,11 @@ findings:
     text: " など、SmartHR以外が利用することを想定していないが公開されているソースコ"
     message: 日本語と英字のあいだを空けています（この文書はふつう詰める。441 箇所のうち 7 箇所が違う）
     verdict: correct
+  - rule: redundant-expression
+    line: 216
+    text: 最低でも1時間以上の休憩を、勤務時間の間に必ず取得してください。
+    message: 「最低でも1時間以上」は同じ意味の語を重ねています
+    verdict: unjudged
   - rule: latin-spacing
     line: 218
     text: " 1-(7) で定められています。これは従業員の安全配慮義務を確保するための義務"

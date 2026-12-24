@@ -13,18 +13,6 @@ findings:
     message: '"CPC" is used without an expansion (10 such acronyms)'
     verdict: correct
     note: CPC is never spelled out in this part of the glossary
-  - rule: article-sound
-    line: 9
-    text: A AMS
-    message: '"A AMS" takes "An" before that sound'
-    verdict: false-positive
-    note: the letter A as the name of the index page or as a headword, not an article
-  - rule: article-sound
-    line: 13
-    text: A Index
-    message: '"A Index" takes "An" before that sound'
-    verdict: false-positive
-    note: the letter A as the name of the index page or as a headword, not an article
   - rule: hyphen-as-dash
     line: 63
     text: " - a cloud of a class characterized by g"

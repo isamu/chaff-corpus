@@ -109,9 +109,3 @@ findings:
     text: また，被上告人は，第二東京弁護士会綱紀委員会において変更後の事由 (すなわち本件
     message: 一文に「〜的」が 3 個あります（2 個まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 88
-    text: また，被上告人は，第二東京弁護士会綱紀委員会において変更後の事由 (すなわち本件
-    message: 「は」で出した主題から述語まで 399 字あります（200 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (主張するが，); a new topic (綱紀委員会は) takes the rest

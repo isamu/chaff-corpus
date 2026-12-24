@@ -235,12 +235,6 @@ findings:
     message: 「履修を行う」は「履修する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: correct
     note: 「履修を行う」 where 「履修する」 says the same; the text itself writes 履修する elsewhere
-  - rule: topic-predicate-distance
-    line: 73
-    text: 大学等は，本来，学生が計画的に履修を行い学位等の取得を目指す場であることにかんが
-    message: 「は」で出した主題から述語まで 113 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate within a clause made a noun (目指す場であることにかんがみれば，); a new topic takes the rest
   - rule: max-paragraph-length
     line: 74
     text: また，長期履修学生の年間修得単位数については，より柔軟に履修できるようにする観点
@@ -500,12 +494,6 @@ findings:
     text: 助言を行っていくことであると考えられ，ケーススタディ，フィールドワークなどを取り
     message: 「助言を行う」は「助言する」で足ります（動詞を名詞にした言い方が 1000 字あたり 3 個、2 個まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 106
-    text: 専門大学院における研究指導は，「特定の課題についての研究の成果」の作成・実行の各
-    message: 「は」で出した主題から述語まで 85 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (考えられ，); a new subject (努めることが) takes the rest
   - rule: vague-word-density
     line: 106
     text: 専門大学院における研究指導は，「特定の課題についての研究の成果」の作成・実行の各

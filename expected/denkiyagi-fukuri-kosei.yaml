@@ -6,6 +6,11 @@ findings:
     text: "### 第1条　目的"
     message: 見出し「第1条　目的」の深さが 1 から 3 へ飛んでいます（2 のはず）
     verdict: correct
+  - rule: self-name-mismatch
+    line: 5
+    text: 本規則は、デンキヤギ株式会社（以下、会社という）の福利厚生規程に関する事項を定め
+    message: 「本規則」と書いていますが、題名の語は「規程」です（2 箇所）
+    verdict: unjudged
   - rule: numbering-gap
     line: 56
     text: 6. 補助額は、原則として1月につき5,000円を上限とし、その額は都度会社が決

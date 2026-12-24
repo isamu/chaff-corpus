@@ -181,12 +181,6 @@ findings:
     text: したがって、委託費の支払額6,828,403,747円及び国庫補助金交付額14,
     message: この文は 201 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 151
-    text: このため、委託事業等の業務に従事していたことが確認できた社員延べ371人（345
-    message: 「は」で出した主題から述語まで 111 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic's figure follows at once, and a parallel topic (補助事業分は) and then others take the rest
   - rule: max-sentence-length
     line: 153
     text: このような事態が生じていたのは、会社において人件費の算定は社員の実際の従事状況の

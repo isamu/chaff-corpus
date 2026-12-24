@@ -248,11 +248,6 @@ findings:
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 307
-    sha256: 67f5a97de345c9c057221f76f3ad90b0bbc2b05890a3ebe2d6d5cc2714771743
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause; a new topic takes the rest
-  - rule: topic-predicate-distance
-    line: 307
     sha256: 8e6e7f5b5c8632ec311f897c1aaf2ba31e1b75f59bb236b916a114a50d3857cb
     verdict: false-positive
     needs: reading
@@ -605,11 +600,6 @@ findings:
     line: 643
     sha256: a1b29991bb43121de3ed740a6645d7c086b321a6fbd40add89f0c25a438eb087
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 643
-    sha256: a1b29991bb43121de3ed740a6645d7c086b321a6fbd40add89f0c25a438eb087
-    verdict: false-positive
-    note: は on a word that stands as an adverb is not a topic waiting for a predicate
   - rule: orthographic-variant
     line: 645
     sha256: 160233dbebfae434b155a9c88fa8e4c13177860eef049223b3c498ddd4831fa5

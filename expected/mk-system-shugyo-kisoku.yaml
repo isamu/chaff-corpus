@@ -630,6 +630,11 @@ findings:
     text: 6条に定めるところにより
     message: 半角の「6」と書いています（この文書はふつう全角の「６」。186 箇所のうち 48 箇所が違う）
     verdict: correct
+  - rule: self-name-mismatch
+    line: 520
+    text: この規程による教育訓練の対象者は就業規則第5条乃至6条に定めるところにより
+    message: 「この規程」と書いていますが、題名の語は「規則」です（2 箇所）
+    verdict: unjudged
   - rule: duplicate-definition
     line: 550
     text: 「会社」とは、派遣元事業所のみならず派遣先事業所も含めるも

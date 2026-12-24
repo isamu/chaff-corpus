@@ -160,6 +160,11 @@ findings:
     text: 6.1 This Agreement will commence on the
     message: This sentence runs 62 words (limit 60)
     verdict: unjudged
+  - rule: undefined-term
+    line: 115
+    text: Initial Term of five (5) years, and will
+    message: '"Initial Term" is written like a defined term, but the document defines it nowhere'
+    verdict: unjudged
   - rule: max-sentence-length
     line: 127
     text: 6.3 This Agreement will automatically te

@@ -11,6 +11,11 @@ findings:
     text: ３項に該当する場合は適用する。
     message: 全角の「３」と書いています（この文書はふつう半角の「3」。37 箇所のうち 12 箇所が違う）
     verdict: correct
+  - rule: self-name-mismatch
+    line: 9
+    text: この規則に定めるところにより介護休業をすることができる。
+    message: 「この規則」と書いていますが、題名の語は「規程」です（1 箇所）
+    verdict: unjudged
   - rule: fullwidth-alnum-consistency
     line: 12
     text: ８週間以内に雇用関係が終了することが明らかな従業員

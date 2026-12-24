@@ -18,12 +18,6 @@ findings:
     message: 「あらわれる」と書いています（この文書はふつう「現れる」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: あらわれる beside 現れる
-  - rule: topic-predicate-distance
-    line: 33
-    text: 古くから指摘されているのは査読者の不正で、ライバルの論文を査読でわざと却下したり
-    message: 「は」で出した主題から述語まで 99 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (不正で、); a new subject takes the rest
   - rule: bracket-width-consistency
     line: 41
     text: (3)であげた問題点の多くは、査読のさまざまな「不透明さ」に由来する。すなわち、
@@ -141,12 +135,6 @@ findings:
     text: これも逆に言えば、米国での一連の動向がなければ、外部の専門家が審査する、現在のよ
     message: この文は 160 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 117
-    text: これも逆に言えば、米国での一連の動向がなければ、外部の専門家が審査する、現在のよ
-    message: 「は」で出した主題から述語まで 104 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (普及していなかったかもしれず、); a new topic (重視されたのは) takes the rest
   - rule: clause-chain
     line: 119
     text: ボールドウィンの論考を踏まえて考えれば、もしNSFをめぐる議論がないままであれば

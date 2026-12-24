@@ -143,12 +143,6 @@ findings:
     text: １４参照）。
     message: 全角の「１４」と書いています（この文書はふつう半角の「14」。85 箇所のうち 3 箇所が違う）
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 175
-    text: 二枚貝は大量の海水を取り込み、プランクトンなどのエサを体内に残し、出水管から排水
-    message: 「は」で出した主題から述語まで 84 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (排水していますが、); a new subject (ウイルスも) takes the rest
   - rule: fullwidth-alnum-consistency
     line: 189
     text: Ｑ15からＱ18のとおりです。
@@ -319,12 +313,6 @@ findings:
     text: 下さい。
     message: 「下さる」と書いています（この文書はふつう「くださる」と書く語です。12 箇所のうち 3 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 299
-    text: 社会福祉施設等においては、「社会福祉施設等における感染症発生時に係る報告について
-    message: 「付厚生労働省健康局長」は漢字が 10 字続いています（8 字まで）
-    verdict: false-positive
-    note: a ministry's bureau chief, with the 付 of the date before it glued on
   - rule: orthographic-variant
     line: 299
     text: 下さい。

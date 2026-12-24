@@ -11,6 +11,11 @@ findings:
     text: １日から翌年3月31日までの1年間につき3日を限度とする。
     message: 全角の「１」と書いています（この文書はふつう半角の「1」。8 箇所のうち 1 箇所が違う）
     verdict: correct
+  - rule: self-name-mismatch
+    line: 42
+    text: 本規則は、2017年9月25日より施行する。
+    message: 「本規則」と書いていますが、題名の語は「規程」です（1 箇所）
+    verdict: unjudged
   - rule: yori-as-from
     line: 42
     text: より施行する。

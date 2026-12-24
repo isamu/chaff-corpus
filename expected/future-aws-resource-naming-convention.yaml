@@ -26,9 +26,10 @@ findings:
     note: ELB は文書の中で説明されていない
   - rule: known-misspelling
     line: 93
-    what: 「多くならないず、」（「多くならず」）
-    verdict: missed
-    note: "candidate pattern: ない followed by ず, which no grammar gives"
+    text: ないず、またよく用いられるため、利用者にとっての認識負荷は少なく覚えるコストも低
+    message: 「ないず」は「ず」の書き誤りです
+    verdict: correct
+    note: "candidate pattern: ない followed by ず, which no grammar gives; found by chaffjs 1.7.2"
   - rule: undefined-acronym
     line: 121
     text: CI/CD サーバに `jenkins` といった名称を使っても良い。
@@ -59,9 +60,10 @@ findings:
     note: DWH is not expanded anywhere
   - rule: undefined-term
     line: 259
-    what: 要素の一覧（37〜51行目）に無い「{aws_service}」を259・260・709・745・779行目で使っている
-    verdict: missed
-    note: "candidate rule: a placeholder in a pattern that the table of placeholders does not list"
+    text: "{aws_service}`         | stg-fuga-s3"
+    message: 「{aws_service}」はプレースホルダーの形ですが、要素の一覧に載っていません
+    verdict: correct
+    note: "candidate rule: a placeholder in a pattern that the table of placeholders does not list; found by chaffjs 1.7.2"
   - rule: agreement-slip
     line: 266
     what: 「ドキュメントは確認できなかったら、…指定可能」（「確認できなかったが」）
@@ -142,9 +144,15 @@ findings:
     note: RDB は文書の中で説明されていない
   - rule: undefined-term
     line: 518
-    what: 「{use}」（518・530行目）と「{service}」（524行目）：一覧は「{usage}」
-    verdict: missed
-    note: "candidate rule: a placeholder in a pattern that the table of placeholders does not list"
+    text: "{use}"
+    message: 「{use}」はプレースホルダーの形ですが、要素の一覧に載っていません
+    verdict: correct
+    note: "candidate rule: a placeholder in a pattern that the table of placeholders does not list; found by chaffjs 1.7.2"
+  - rule: undefined-term
+    line: 524
+    text: "{service}-logs"
+    message: 「{service}」はプレースホルダーの形ですが、要素の一覧に載っていません
+    verdict: unjudged
   - rule: orthographic-variant
     line: 551
     text: 毎に分離することもあるため、デバイス名やセンサー名などの発生源の名前を持たせる。

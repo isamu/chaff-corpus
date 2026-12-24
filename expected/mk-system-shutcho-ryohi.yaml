@@ -6,6 +6,11 @@ findings:
     text: "### 第1条 目的"
     message: 見出し「第1条 目的」の深さが 1 から 3 へ飛んでいます（2 のはず）
     verdict: correct
+  - rule: self-name-mismatch
+    line: 8
+    text: 本規定を準用することができる。
+    message: 「本規定」と書いていますが、題名の語は「規程」です（4 箇所）
+    verdict: unjudged
   - rule: term-consistency
     line: 8
     what: 題名は「規程」、4・7・61行目も「規程」なのに、8・11・16・22行目は「本規定」
@@ -43,6 +48,16 @@ findings:
     what: 「前項まで定めによらず」（「前項までの」の「の」が抜けている）
     verdict: missed
     note: no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it
+  - rule: particle-slip
+    line: 38
+    text: 前項まで定めによらず、会社が許可した、又は、やむを得ない事由があると認められる場
+    message: 「前項まで定めによらず」で、助詞と名詞のあいだの「の」が抜けています
+    verdict: unjudged
+  - rule: self-name-mismatch
+    line: 65
+    text: 本規則は、2025年09月01日より施行する。
+    message: 「本規則」と書いていますが、題名の語は「規程」です（1 箇所）
+    verdict: unjudged
   - rule: term-consistency
     line: 65
     what: 題名は「規程」なのに「本規則は…施行する」

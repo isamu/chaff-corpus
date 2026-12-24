@@ -618,12 +618,6 @@ findings:
     text: 行なうことを基本方針としております。これらの剰余金の配当の決定機関は、期末配当に
     message: 「行なう」と書いています（この文書はふつう「行う」と書く語です。34 箇所のうち 1 箇所が違う）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 77
-    text: また、当社は2022～2024年度の「中期経営計画GLOBAL GROWTH P
-    message: 「は」で出した主題から述語まで 416 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (公表しておりますが、); a new topic (配当政策は) takes the rest
   - rule: unbalanced-bracket
     line: 77
     text: )を公表しておりますが、当社の配当政策は、業績連動型配当の継続実施であり、ROE

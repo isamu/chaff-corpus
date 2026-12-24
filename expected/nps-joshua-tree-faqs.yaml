@@ -18,9 +18,10 @@ findings:
     verdict: correct
   - rule: number-without-unit
     line: 15
-    what: '"70-85°F (21-29°C) and lows around 50 (10°C)": 50 without °F'
-    verdict: missed
-    note: a figure glossed in another unit is not read
+    text: 50 (10°C). In the winter, highs are usua
+    message: "\"50\" has no unit (the bracket after it converts from \"°F\", as the line's other values do)"
+    verdict: correct
+    note: a figure glossed in another unit is not read; found by chaffjs 1.7.2
   - rule: name-variant
     line: 39
     what: '"Black Rock Visitor Center" for the "Black Rock Nature Center" of lines 11 and 35'
@@ -45,9 +46,10 @@ findings:
     verdict: correct
   - rule: agreement-slip
     line: 79
-    what: '"reservations can only made" and "Reservations be made"'
-    verdict: missed
-    note: "no rule reads this shape yet: modal and verb form"
+    text: can only made on recreation.gov or by ca
+    message: '"can only made" needs the plain form of the verb after the modal'
+    verdict: correct
+    note: "no rule reads this shape yet: modal and verb form; found by chaffjs 1.7.2"
   - rule: nonstandard-word
     line: 90
     text: first-come, first-serve site on the week
@@ -62,9 +64,10 @@ findings:
     note: not in the word list; found by chaffjs 1.6.1
   - rule: range-notation-consistency
     line: 92
-    what: '"from Sept-May": from needs to'
-    verdict: missed
-    note: ranges of names after from are not read
+    text: from Sept-May and most weeknights during
+    message: '"from Sept-May" opens the range with "from" and closes it with a mark; write "to" in place of the mark'
+    verdict: correct
+    note: ranges of names after from are not read; found by chaffjs 1.7.2
   - rule: nonstandard-word
     line: 104
     text: first-come, first-serve sites, it’s a tw
@@ -83,9 +86,10 @@ findings:
     verdict: unjudged
   - rule: orthographic-variant
     line: 118
-    what: "\"How do I check-in\": the noun's hyphen on the verb"
-    verdict: missed
-    note: "no rule reads this shape yet: a hyphenated noun used as a verb"
+    text: check-in if I’m arriving late?
+    message: '"check-in" is used as a verb here; the hyphen belongs to the noun, and the verb is two words ("check in")'
+    verdict: correct
+    note: "no rule reads this shape yet: a hyphenated noun used as a verb; found by chaffjs 1.7.2"
   - rule: max-paragraph-length
     line: 132
     text: Campfires are allowed in the provided ca
@@ -93,9 +97,10 @@ findings:
     verdict: correct
   - rule: range-notation-consistency
     line: 152
-    what: '"between $5-$30": between needs and'
-    verdict: missed
-    note: a range mark after between is not read
+    text: between $5-$30. If you are looking for a
+    message: '"between $5-$30" opens the range with "between" and closes it with a mark; write "and" in place of the mark'
+    verdict: correct
+    note: a range mark after between is not read; found by chaffjs 1.7.2
   - rule: heading-level-skip
     line: 156
     text: "#### Are there dump stations?"
@@ -140,14 +145,16 @@ findings:
     verdict: correct
   - rule: range-notation-consistency
     line: 217
-    what: '"run from October-April": from needs to; line 213 writes "from October to April"'
-    verdict: missed
-    note: ranges of names after from are not read
+    text: from October-April. Tickets are availabl
+    message: '"from October-April" opens the range with "from" and closes it with a mark; write "to" in place of the mark'
+    verdict: correct
+    note: ranges of names after from are not read; found by chaffjs 1.7.2
   - rule: name-variant
     line: 219
-    what: "\"Key's Ranch\" for the \"Keys Ranch\" of lines 43, 213, 215 and 217"
-    verdict: missed
-    note: the 's is read as a possessive
+    text: Key's Ranch tours more than two months i
+    message: "\"Key's Ranch\" is written \"Keys Ranch\" elsewhere in the document (case, width or punctuation)"
+    verdict: correct
+    note: the 's is read as a possessive; found by chaffjs 1.7.2
   - rule: less-for-fewer
     line: 221
     what: '"The amount of tours" for "The number of tours"'
@@ -201,6 +208,7 @@ findings:
     verdict: unjudged
   - rule: phone-number-variant
     line: 270
-    what: '"760 367-5500" where line 213 writes "760-367-5500"'
-    verdict: missed
-    note: the digits agree; only the grouping differs
+    text: 760 367-5500
+    message: The phone number 760 367-5500 is grouped as 760-367-5500 elsewhere
+    verdict: correct
+    note: the digits agree; only the grouping differs; found by chaffjs 1.7.2

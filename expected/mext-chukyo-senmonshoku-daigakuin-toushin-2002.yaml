@@ -23,12 +23,6 @@ findings:
     text: 21世紀は「知」の時代とも言われるが，複雑化・高度化したこれらの問題の解決のため
     message: 「は」で出した主題から述語まで 92 字あります（80 字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 38
-    text: それらの人材は，社会経済の各分野において指導的役割を果たすとともに，国際的にも活
-    message: 「は」で出した主題から述語まで 90 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (期待され，); a new subject (養成が) takes the rest
   - rule: agentless-passive
     line: 40
     text: れた。

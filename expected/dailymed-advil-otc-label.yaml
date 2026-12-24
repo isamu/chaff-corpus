@@ -7,11 +7,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: DailyMed's own panel title over the label's codes and packager, kept as a heading since the accordion change; not one of the label's headings; nothing in the text tells the site's panel title from the label's headings
-  - rule: all-caps-shouting
-    line: 21
-    sha256: 21c3a945395154a823b5a4aad82e7192b87c0b81e3003695340751e97db74f5c
-    verdict: false-positive
-    note: the name of a download at the head of a list item, ending in a colon
   - rule: heading-end-punctuation-mix
     line: 50
     sha256: 15badf76b3540c704e26e08df14309088bf3354f985709ba3c2f5883a767ee12
@@ -41,3 +36,7 @@ findings:
     sha256: 4ed9abfb972f7a86cfcd2d9ce1ed3fc639971c91dbd16e046df0a78e12dbb0cb
     verdict: correct
     note: the article does not fit the sound of the next word
+  - rule: agreement-slip
+    line: 398
+    sha256: 0df61abd9ea7685384abf51bb9e789570e12195d7dce620e5159b5527ae0fc8c
+    verdict: unjudged

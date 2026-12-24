@@ -20,9 +20,10 @@ findings:
     verdict: correct
   - rule: agreement-slip
     line: 32
-    what: '"if the circumstances of the sale meets certain rules"'
-    verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
+    text: the circumstances of the sale meets cert
+    message: '"the circumstances of the sale meets" puts a singular verb after a plural subject'
+    verdict: correct
+    note: "no rule reads this shape yet: subject and verb; found by chaffjs 1.7.2"
   - rule: hyphen-as-dash
     line: 50
     text: " - you can check if the VAT number is va"
@@ -31,9 +32,10 @@ findings:
     note: a spaced hyphen standing in for a dash
   - rule: orthographic-variant
     line: 50
-    what: '"a VAT registered EU business" where lines 3 and 5 write "VAT-registered"'
-    verdict: missed
-    note: two uses each, so there is no minority
+    text: VAT registered EU business - you can che
+    message: '"VAT registered" before a noun here, where the document writes "VAT-registered" there (2 times)'
+    verdict: correct
+    note: two uses each, so there is no minority; found by chaffjs 1.7.2
   - rule: quote-style-consistency
     line: 110
     text: "'re moving goods permanently from:"
@@ -41,15 +43,10 @@ findings:
     verdict: unjudged
   - rule: empty-section
     line: 115
-    what: '"What you need to do is different if you are:" is followed by a heading, and no case is listed'
-    verdict: missed
-    note: a lead-in with nothing after it is not read
-  - rule: numbering-gap
-    line: 121
-    text: "### 3 Get your business ready to export"
-    message: '"3" follows "1" (expected number 2)'
-    verdict: false-positive
-    note: the step between is labelled "and", as GOV.UK step lists do, and takes the number between
+    text: What you need to do is different if you
+    message: The lead-in "What you need to do is different if you are:" ends with a colon, but nothing follows it before the next heading
+    verdict: correct
+    note: a lead-in with nothing after it is not read; found by chaffjs 1.7.2
   - rule: undefined-acronym
     line: 123
     text: EORI number that starts with GB to expor

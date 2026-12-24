@@ -45,12 +45,6 @@ findings:
     text: (注)
     message: 括弧を「(」と書いています（この文書はふつう「（」。33 箇所のうち 5 箇所が違う）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 37
-    text: 外国為替証拠金取引を取扱うには金融商品取引業（旧金融先物取引法上の金融先物取引業
-    message: 「外国為替証拠金取引」は漢字が 9 字続いています（8 字まで）
-    verdict: false-positive
-    note: a statutory term (外国為替証拠金取引) the page title it cites also uses
   - rule: bracket-width-consistency
     line: 40
     text: (注)　取引所を介する外国為替証拠金取引については、この規制はありません。
@@ -63,9 +57,10 @@ findings:
     verdict: unjudged
   - rule: number-style-consistency
     line: 51
-    what: 「第１種金融商品取引業者」（ほかは「第一種金融商品取引業」）
-    verdict: missed
-    note: the number is inside a term, where the rule does not count; a term compared with its numerals evened out would find it
+    text: 第１種金融商品取引業者及び協定事業者並びに特定事業者とのトラブルに限ります。）。
+    message: 番号を含む語を「第１種金融商品取引業」と書いています（この文書はふつう「第一種金融商品取引業」と書く語です。4 箇所のうち 1 箇所が違う）
+    verdict: correct
+    note: the number is inside a term, where the rule does not count; a term compared with its numerals evened out would find it; found by chaffjs 1.7.2
   - rule: topic-predicate-distance
     line: 51
     text: 外国為替証拠金取引に関する個別の取引に関するトラブルについては、会社とよく話し合
@@ -74,9 +69,10 @@ findings:
     note: the topic carries on to the final predicate, with no other topic taking over, and that predicate is past the limit
   - rule: heading-numbering-mix
     line: 55
-    what: 見出しの番号が、4〜9だけ全角（「４.」）で、1〜3と10は半角（「1.」）
-    verdict: missed
-    note: the rule compares the form of the number (1. and 第1章), not its width
+    text: "## ４.  自社発行未公開株に関する相談等"
+    message: 見出し「４.  自社発行未公開株に関する相談等」から 6 個の番号が、前後の兄弟の見出し（「1.  金融商品の購入に関する相談等」など）と違う幅の字で書かれています
+    verdict: correct
+    note: the rule compares the form of the number (1. and 第1章), not its width; found by chaffjs 1.7.2
   - rule: bracket-width-consistency
     line: 79
     text: )コードであり、登録番号ではありません。

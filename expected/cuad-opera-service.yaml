@@ -54,6 +54,11 @@ findings:
     message: The sentence opens with the numeral "2.3"
     verdict: correct
     note: "extraction artefact: the clause number 2.3 starts a new clause in the source; extraction ran it into the previous sentence; chaff is right about the text as extracted"
+  - rule: agreement-slip
+    line: 13
+    text: rights (f) use the Services to knowingly
+    message: '"rights (f)" has no semicolon before the item, though every other item has one'
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 13
     text: 3.4 Except as set forth in this Section

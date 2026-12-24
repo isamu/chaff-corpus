@@ -16,6 +16,11 @@ findings:
     text: ２３区・・・1泊あたり8,000円
     message: 全角の「２３」と書いています（この文書はふつう半角の「23」。17 箇所のうち 1 箇所が違う）
     verdict: correct
+  - rule: self-name-mismatch
+    line: 141
+    text: 本規則は、2015年8月20日より施行する。
+    message: 「本規則」と書いていますが、題名の語は「規程」です（1 箇所）
+    verdict: unjudged
   - rule: yori-as-from
     line: 141
     text: より施行する。

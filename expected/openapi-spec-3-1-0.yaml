@@ -32,11 +32,17 @@ findings:
     what: '"a.k.a long" without its last full stop'
     verdict: missed
     note: "no rule reads this shape yet: an abbreviation cut short"
+  - rule: latin-abbreviation-form
+    line: 157
+    text: a.k.a long)
+    message: '"a.k.a" has some of its periods but not all'
+    verdict: unjudged
   - rule: name-variant
     line: 170
-    what: '"PathItem Object" for "Path Item Object"'
-    verdict: missed
-    note: a space inside a name that is also a link label is not compared
+    text: PathItem Object`](#path-item-object) `$r
+    message: '"PathItem Object" is written "Path Item Object" elsewhere in the document (case, width or punctuation)'
+    verdict: correct
+    note: a space inside a name that is also a link label is not compared; found by chaffjs 1.7.2
   - rule: sentence-spacing-consistency
     line: 172
     text: "  If the representation of the reference"
@@ -56,9 +62,10 @@ findings:
     note: table cells are not read; found by chaffjs 1.6.1
   - rule: agreement-slip
     line: 200
-    what: '"Only one of the security requirement objects need to be satisfied"'
-    verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
+    text: one of the security requirement objects
+    message: '"one of the security requirement objects need" makes the verb agree with the plural noun, not with "one" or "each"'
+    verdict: correct
+    note: "no rule reads this shape yet: subject and verb; found by chaffjs 1.7.2"
   - rule: ngram-repetition
     line: 205
     text: This object MAY be extended with [Specif
@@ -73,6 +80,11 @@ findings:
     line: 658
     text: The path is appended to the URL from the
     message: '"in order to" can be said in fewer words'
+    verdict: unjudged
+  - rule: agreement-slip
+    line: 862
+    text: one of the security requirement objects
+    message: '"one of the security requirement objects need" makes the verb agree with the plural noun, not with "one" or "each"'
     verdict: unjudged
   - rule: hyphen-as-dash
     line: 1013
