@@ -27,16 +27,12 @@ findings:
     text: In order to preserve the ability to roun
     message: '"in order to" can be said in fewer words'
     verdict: unjudged
-  - rule: agreement-slip
-    line: 157
-    what: '"a.k.a long" without its last full stop'
-    verdict: missed
-    note: "no rule reads this shape yet: an abbreviation cut short"
   - rule: latin-abbreviation-form
     line: 157
     text: a.k.a long)
     message: '"a.k.a" has some of its periods but not all'
-    verdict: unjudged
+    verdict: correct
+    note: "a.k.a without its last full stop"
   - rule: name-variant
     line: 170
     text: PathItem Object`](#path-item-object) `$r
@@ -85,7 +81,8 @@ findings:
     line: 862
     text: one of the security requirement objects
     message: '"one of the security requirement objects need" makes the verb agree with the plural noun, not with "one" or "each"'
-    verdict: unjudged
+    verdict: correct
+    note: "the same sentence as on line 200"
   - rule: hyphen-as-dash
     line: 1013
     text: " - Used together with [Path Templating]("

@@ -305,7 +305,8 @@ findings:
     text: PRO InMode System 2 Color 2 Triton Fract
     message: '"PRO" is used without an expansion (36 such acronyms)'
     verdict: false-positive
-    note: an ordinary word in capitals in the name of a product
+    needs: reading
+    note: "PRO in the name of a product: only the product tells a word from an acronym"
   - rule: undefined-acronym
     line: 139
     text: PSU Card Assy. Gear Pump Assy. Heat Exch

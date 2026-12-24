@@ -190,12 +190,8 @@ findings:
     line: 287
     text: The technical aspects—for example,
     message: '"The technical aspects—for example, the release automation—reflects" puts a singular verb after a plural subject'
-    verdict: unjudged
-  - rule: agreement-slip
-    line: 289
-    what: '"The technical aspects—for example, the release automation—reflects": plural subject, singular verb'
-    verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
+    verdict: correct
+    note: "plural subject, singular verb"
   - rule: hyphen-as-dash
     line: 295
     text: " - only 3 releases per year will relax t"
@@ -292,12 +288,8 @@ findings:
     line: 384
     text: a
     message: '"a 3-phase features" mixes singular and plural'
-    verdict: unjudged
-  - rule: agreement-slip
-    line: 385
-    what: '"a 3-phase features" (the article is on line 384)'
-    verdict: missed
-    note: a number and noun joined by a hyphen between the article and the noun stop the rule
+    verdict: correct
+    note: "a before a plural noun"
   - rule: doubled-word
     line: 406
     text: of ~15 weeks.
