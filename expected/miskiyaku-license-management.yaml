@@ -91,17 +91,18 @@ findings:
     message: 「明確に明記」は同じ意味の語を重ねています
     verdict: correct
     note: not in the lexicon; found by chaffjs 1.6.1
-  - rule: agreement-slip
-    line: 126
-    what: 「問題されていないと判明しても」（「問題とされていない」）
-    verdict: missed
-    note: "no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it: 問題 is not a noun used with する"
   - rule: orthographic-variant
     line: 126
     text: なお、他のサーバーのライセンスで Misskey 上で問題されていないと判明して
     message: 「なお」と書いています（この文書はふつう「尚」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: なお beside 尚
+  - rule: particle-slip
+    line: 126
+    text: 問題されていないと判明しても、それは該当するサーバーと著作者が結んだ契約に基づい
+    message: 「問題され」で、「する」の前の「と」（または「に」）が抜けています
+    verdict: correct
+    note: "「問題とされていない」の「と」が抜けている"
   - rule: no-doubled-joshi
     line: 134
     text: の専門家の監修のもと運営されることをお勧めします。

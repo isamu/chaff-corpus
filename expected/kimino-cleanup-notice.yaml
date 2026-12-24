@@ -1,11 +1,12 @@
 id: kimino-cleanup-notice
 chaff: 0.33.0
 findings:
-  - rule: agreement-slip
+  - rule: particle-slip
     line: 17
-    what: 「ごみの処理ついて」（「処理に」の「に」が抜けている）
-    verdict: missed
-    note: no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it
+    text: 処理ついて
+    message: 「処理ついて」で、「について」の「に」が抜けています
+    verdict: correct
+    note: "「処理について」の「に」が抜けている"
   - rule: name-variant
     line: 42
     what: 「中央公民館の北駐車場」と56・62行目の「北側駐車場」：同じ場所の名前が二通り

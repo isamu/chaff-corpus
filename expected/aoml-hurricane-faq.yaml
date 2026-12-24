@@ -184,11 +184,6 @@ findings:
     line: 196
     sha256: 2f32600bad2252a13b8535c3590ba344463ee5f6ee567d36d658ff67376c1ca3
     verdict: unjudged
-  - rule: name-variant
-    line: 241
-    sha256: 85c0484d6904b02519e958fc3940ca253de7e2a2887923d1495bfade2976905a
-    verdict: false-positive
-    note: two names of the same list, each its own entry
   - rule: max-paragraph-length
     line: 330
     sha256: 068372b976745788aa4a8e1a87b50a68ef2c41653b8768d560b47911940dc4cf
@@ -378,6 +373,10 @@ findings:
     sha256: 8621853921fae25ff5b15b8490cabb86052080180f896cbb33f91894aec22ab4
     verdict: correct
     note: 41-word sentence, one prose sentence over the limit of 40 that docs/faq sets
+  - rule: range-notation-consistency
+    line: 512
+    sha256: 099c7f84a06292ae05cf0a089ac0879acabcb009d37564f419fcbba363f1273a
+    verdict: unjudged
   - rule: max-paragraph-length
     line: 514
     sha256: 3d05b7398a5cb45ec494f43ce94f6b62e1351c486bc824d367f990f29b3f2e90
@@ -464,15 +463,18 @@ findings:
     line: 611
     sha256: b170d468b042e732426e4bb31cac2edb1537db7dc648d66001d00c241959e0bf
     verdict: unjudged
+  - rule: agreement-slip
+    line: 643
+    sha256: 265ece26437ad39b22c596190ab214553d67a7351554a1f79d8431993c3f16a2
+    verdict: unjudged
+  - rule: agreement-slip
+    line: 643
+    sha256: b5d7e42b41bbcc80faa5c2fac8a04f0d294b5f9ee1617e35147740a82d333f51
+    verdict: unjudged
   - rule: amount-scale-consistency
     line: 645
     sha256: fdb0d4d870d8c0d47cd81e8e83df484c5848da29ea8ec0639fb3c5b8692ea513
     verdict: unjudged
-  - rule: number-style-consistency
-    line: 651
-    sha256: 75749b8468339f8ddae67e19c9b13089f61d0e803f526c2ec2e4941e5d236483
-    verdict: false-positive
-    note: the number names a category of a scale, so it is a figure by convention
   - rule: person-consistency
     line: 661
     sha256: 7f7be5bc7e516ee83c748734ccf9244758e6a4cb3cbb2e65789d91808ea65d48
@@ -549,11 +551,6 @@ findings:
     line: 813
     sha256: c5b76f149f7acb7158f90692f5d0cddddf2b4663ac5f191b9285da8b1accfe4a
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 815
-    sha256: e214e01793a0e7715e9aa798986afc98680ca715b993760a610789411a15cca1
-    verdict: false-positive
-    note: defined two lines above with the expansion followed by the letters in square brackets; chaff reads round brackets only
   - rule: undefined-acronym
     line: 820
     sha256: a9518b367fdbce68ab733cb8817b653b63db772fdc87cfed105d54db0b748238
@@ -921,6 +918,10 @@ findings:
     line: 1287
     sha256: 356393e4152a3ccc445051d49f9c9baaa3fc288ca7dea9b487c09b159b416406
     verdict: unjudged
+  - rule: orthographic-variant
+    line: 1298
+    sha256: 70511860e5ef3ca6c8ed9e4d9479e1cbefe189d5e27304d8543bbdbe57185564
+    verdict: unjudged
   - rule: heading-level-skip
     line: 1302
     sha256: 3e321e64495ba0691822eb73fedadbbc7d2fc2011131566a12bb1c4fc6e1b277
@@ -1085,11 +1086,6 @@ findings:
     line: 1728
     sha256: 39dcb31cb0b1e539c84f6e9ccf6a86884b23657318a9835a1dd1a7b55ab88ae1
     verdict: unjudged
-  - rule: name-variant
-    line: 1755
-    sha256: 6d84e0fefe7e4ff2cbee710c13a856f5f95005e0bdfd7a9b8a67261308777c30
-    verdict: false-positive
-    note: a place name inside the title of a cited book
   - rule: undefined-acronym
     line: 1771
     sha256: 2892716b6345fec2a5eaef00897dd66064e91ab805a368c78e55c4bbf3f73901
@@ -1131,11 +1127,6 @@ findings:
     line: 1796
     sha256: e2427e9e7245fd76e41613c7a81990b8af5a29d830aa45fb53e1c15ea95694bd
     verdict: unjudged
-  - rule: name-variant
-    line: 1842
-    sha256: 01a77a7675d0253b6c90cc076a4271141925b3b8fb69fdb6ef83dec98900a5d4
-    verdict: false-positive
-    note: a surname beside a given name that differs from it by one letter; two people
   - rule: unknown-word
     line: 1854
     sha256: b115ad96d1a7884766dc7ee3e9198f6fe31b51127e778477ae2cfe3d8969642e
@@ -1229,6 +1220,10 @@ findings:
   - rule: unbalanced-bracket
     line: 2036
     sha256: 3d7cad612c276521aee6b20ee0474b204938b7fc3dc7092b7b02390761b44bfe
+    verdict: unjudged
+  - rule: range-notation-consistency
+    line: 2044
+    sha256: 51b45ef0069db276a41453df9b85bc72f5aeffe8d81fdade91e657b8a4eb7365
     verdict: unjudged
   - rule: unbalanced-bracket
     line: 2052
@@ -1337,6 +1332,10 @@ findings:
   - rule: numeral-sentence-start
     line: 2217
     sha256: 7ff5a088058cc3eef54004a050dbda48408571484dc0550a9a78d32c43dff113
+    verdict: unjudged
+  - rule: latin-abbreviation-form
+    line: 2218
+    sha256: d767714858c81d53036bdf0bec97f346192f084da8e993583e2d47e29eb62717
     verdict: unjudged
   - rule: contraction-consistency
     line: 2224

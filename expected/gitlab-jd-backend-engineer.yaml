@@ -3,14 +3,21 @@ chaff: 0.34.0
 findings:
   - rule: agreement-slip
     line: 10
-    what: '"both the open source version of GitLab, the enterprise editions, and the GitLab.com service": both before three things'
-    verdict: missed
-    note: no rule reads this shape yet
+    text: both the open source version of GitLab,
+    message: '"both the open source version of GitLab, the enterprise editions, and" puts "both" before three things ("both" is for two)'
+    verdict: correct
+    note: no rule reads this shape yet; found by chaffjs 1.7.2
   - rule: heading-echo
     line: 10
     text: Backend Engineers at GitLab work on our
     message: The first sentence repeats the heading "Backend Engineering Roles at GitLab"
     verdict: unjudged
+  - rule: orthographic-variant
+    line: 10
+    text: open source version of GitLab, the enter
+    message: '"open source" before a noun here, where the document writes "open-source" there (2 times)'
+    verdict: correct
+    note: "open source beside open-source before a noun"
   - rule: agentless-passive
     line: 68
     text: expected to have **significant** profess
@@ -34,9 +41,10 @@ findings:
     verdict: unjudged
   - rule: agreement-slip
     line: 85
-    what: '"Ruby and, Ruby on Rails": a comma after and, between two names'
-    verdict: missed
-    note: no rule reads this shape yet
+    text: Ruby and, Ruby on Rails.
+    message: '"Ruby and, Ruby" puts a comma right after "and"'
+    verdict: correct
+    note: no rule reads this shape yet; found by chaffjs 1.7.2
   - rule: undefined-acronym
     line: 92
     text: MR Review Time (OMRT)](/handbook/enginee
@@ -65,11 +73,6 @@ findings:
     verdict: false-positive
     needs: reading
     note: the company hiring invites the candidates
-  - rule: orthographic-variant
-    line: 165
-    what: '"a 30 minute screening call" without its hyphen (also 166, 167 and 168)'
-    verdict: missed
-    note: "no rule reads this shape yet: a number and a unit before a noun"
   - rule: agentless-passive
     line: 166
     text: invited to schedule a 90 minute technica
@@ -153,6 +156,12 @@ findings:
     text: Develop security tools from proposal to
     message: '"end result" says the same thing twice'
     verdict: correct
+  - rule: list-item-form-mix
+    line: 279
+    text: Integrating 3rd party security tools int
+    message: '"Integrating 3rd party security tools into GitLab." is in a different form from the other items in this list (1 of 6)'
+    verdict: correct
+    note: "Integrating among imperatives"
   - rule: undefined-acronym
     line: 300
     text: PM team to execute on the roadmap.
@@ -171,9 +180,10 @@ findings:
     verdict: unjudged
   - rule: agreement-slip
     line: 338
-    what: '"a few million of CI/CD jobs": no "of" after a few million'
-    verdict: missed
-    note: no rule reads this shape yet
+    text: a few million of CI/CD jobs on GitLab.co
+    message: '"a few million of" needs no "of" before a noun without "the" ("a few million jobs", or "a few million of the jobs")'
+    verdict: correct
+    note: no rule reads this shape yet; found by chaffjs 1.7.2
   - rule: agentless-passive
     line: 339
     text: interlaced with a number of teams across
@@ -181,9 +191,16 @@ findings:
     verdict: unjudged
   - rule: missing-space-after-comma
     line: 351
-    what: '"ex.:by allowing" with no space after the colon (also 352)'
-    verdict: missed
-    note: the rule reads commas only
+    text: :by allowing us to run 10-100x more in o
+    message: No space after the colon in "ex.:by"
+    verdict: correct
+    note: the rule reads commas only; found by chaffjs 1.7.2
+  - rule: missing-space-after-comma
+    line: 352
+    text: :to allow us to test more reliably and s
+    message: No space after the colon in "ex.:to"
+    verdict: correct
+    note: "no space after the colon"
   - rule: agreement-slip
     line: 354
     what: '"with infrastructure team" and "talk about plan for the work" without "the"'
@@ -201,11 +218,18 @@ findings:
     verdict: missed
     needs: reading
     note: seen only by reading the sentence
+  - rule: list-item-form-mix
+    line: 409
+    text: Setting standards that changes are not a
+    message: '"Setting standards that changes are not affecting memory utilization and can be validated." is in a different form from the other items in this list (1 of 5)'
+    verdict: correct
+    note: "Setting among imperatives"
   - rule: agreement-slip
     line: 421
-    what: '"some of the following qualifications, may not": a comma between subject and verb'
-    verdict: missed
-    note: no rule reads this shape yet
+    text: qualifications, may not necessarily be a
+    message: '"qualifications, may" puts a comma between the subject and its verb'
+    verdict: correct
+    note: no rule reads this shape yet; found by chaffjs 1.7.2
   - rule: undefined-acronym
     line: 426
     text: OOP languages (e.g. Python, C++, Java, C
@@ -323,6 +347,13 @@ findings:
     note: a spaced hyphen standing in for a dash
   - rule: list-item-form-mix
     line: 611
-    what: '"Building" before "Improve and implement"'
-    verdict: missed
-    note: the rule counts an -ing word as neither form
+    text: Building a first class global search imp
+    message: '"Building a first class global search implementation" is in a different form from the other items in this list (1 of 5)'
+    verdict: correct
+    note: the rule counts an -ing word as neither form; found by chaffjs 1.7.2
+  - rule: list-item-form-mix
+    line: 615
+    text: Self-managed installation mechanisms
+    message: '"Self-managed installation mechanisms" opens with a noun phrase; the other items in this list open with a verb (1 of 4)'
+    verdict: correct
+    note: "a noun phrase among imperatives"

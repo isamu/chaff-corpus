@@ -488,12 +488,6 @@ findings:
     text: "[1]政府は，文部科学省，外務省その他の関係行政機関（以下「関係行政機関」という"
     message: 「は」で出した主題から述語まで 89 字あります（80 字まで）
     verdict: unjudged
-  - rule: max-kanji-continuous
-    line: 196
-    text: "[2]関係行政機関は，日本語教育に関し専門的知識を有する者，日本語教育に従事する"
-    message: 「日本語教育推進関係者会議」は漢字が 12 字続いています（10 字まで）
-    verdict: false-positive
-    note: the name the notice gives to a meeting body
   - rule: max-sentence-length
     line: 196
     text: "[2]関係行政機関は，日本語教育に関し専門的知識を有する者，日本語教育に従事する"

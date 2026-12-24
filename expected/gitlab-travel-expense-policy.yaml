@@ -198,6 +198,11 @@ findings:
     text: SKO, President's Club, Team Off-site), p
     message: '"SKO" is used without an expansion (15 such acronyms)'
     verdict: correct
+  - rule: orthographic-variant
+    line: 302
+    text: work related business. For example, if y
+    message: '"work related" before a noun here, where the document writes "work-related" there (2 times)'
+    verdict: unjudged
   - rule: currency-notation-consistency
     line: 306
     text: 50 USD (or local equivalent currency) pe
@@ -222,12 +227,6 @@ findings:
     message: '"GL" is used without an expansion (15 such acronyms)'
     verdict: correct
     note: GL is never tied to its full name in the document
-  - rule: undefined-acronym
-    line: 336
-    text: NON-COGS:** 6080 - Other Travel- Visas,
-    message: '"NON-COGS" is used without an expansion (15 such acronyms)'
-    verdict: false-positive
-    note: a prefix on an acronym that is reported on its own
   - rule: undefined-acronym
     line: 337
     text: COGS:** 5080 - Other Travel- Visas, Perm

@@ -133,11 +133,6 @@ findings:
     needs: reading
     note: a product's name written in capitals, not an acronym
   - rule: undefined-acronym
-    line: 779
-    sha256: 5d837d35776ef983664e02c66db780ef178df76195ac880e3b1731632450e6a1
-    verdict: false-positive
-    note: a product's name written in capitals here and in its own spelling elsewhere in the document
-  - rule: undefined-acronym
     line: 781
     sha256: 50404e9041923b5eaccaecd0e6302a805ce660d2484dc091211d831dbc1f798e
     verdict: false-positive
@@ -247,7 +242,8 @@ findings:
     line: 1062
     sha256: a8af320c74cf4a592774acb9bd14ef1a60be588780e489a7a2756427b50c1470
     verdict: false-positive
-    note: the full name stands right after the letters
+    needs: reading
+    note: "the words behind the letters are its full name, but the last letter stands for none of them, so only a reader can tell"
   - rule: undefined-acronym
     line: 1063
     sha256: 3d98d2cacb53f722612f273ffdc94ae936bd92a8cf3e01f58cf7b21bf6ed1ee6
@@ -414,11 +410,6 @@ findings:
     line: 1799
     sha256: 5bb037040b58e55abf0eff84d3ac9fe001e0a61ee14dbf22658b091b046a65f1
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 1801
-    sha256: d6112cb5e6728837833acdb789233876ab05241fe81af66fff3b64be4226f623
-    verdict: false-positive
-    note: a keyword of a query language, not an acronym
   - rule: expletive-construction
     line: 1806
     sha256: c8d5e52724c4f687a4574299271260e981cf8358674875a6facc90ad923a8221
@@ -650,6 +641,10 @@ findings:
   - rule: quote-style-consistency
     line: 2320
     sha256: 46acffba893752581706d9c9e49f234cb66ca75893cda7a4b2ea564ea6b7779e
+    verdict: unjudged
+  - rule: agreement-slip
+    line: 2324
+    sha256: 3813cf1da08f463ab06691be206cebb0e9e3f6bc9b7e2e6debb093d182fb5aa3
     verdict: unjudged
   - rule: quote-style-consistency
     line: 2326

@@ -13,6 +13,18 @@ findings:
     message: '"cancelled" here, where the document usually spells it "canceled" (1 of 46)'
     verdict: correct
     note: the minority spelling in the record
+  - rule: latin-abbreviation-form
+    line: 3785
+    text: U.S economic growth is evaporating, than
+    message: '"U.S" has some of its periods but not all'
+    verdict: correct
+    note: "U.S without its last full stop"
+  - rule: latin-abbreviation-form
+    line: 3813
+    text: U.S companies that are ensnared by
+    message: '"U.S" has some of its periods but not all'
+    verdict: correct
+    note: "U.S without its last full stop"
   - rule: name-variant
     line: 5065
     text: Mullen, who joined our Subcommittee this

@@ -42,12 +42,6 @@ findings:
     text: It is not necessary that the sequence to
     message: This sentence runs 66 words (limit 60)
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 99
-    text: DNA-RNA hybrid which contains one strand
-    message: '"DNA-RNA" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: two acronyms joined by a hyphen, each reported or common on its own
   - rule: max-sentence-length
     line: 103
     text: It is only necessary that a sufficient n
@@ -260,12 +254,6 @@ findings:
     text: The biotinylated hybridization probe may
     message: This sentence runs 149 words (limit 60)
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 673
-    text: CHO group, R" is --H, x is a number from
-    message: '"CHO" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: a chemical group, written with the symbols of its elements
   - rule: max-sentence-length
     line: 677
     text: The contract with ATCC provides for perm
@@ -277,12 +265,11 @@ findings:
     message: '"CTCC" is used without an expansion (18 such acronyms)'
     verdict: correct
     note: the letters match no name in the document; the depositary it names right after is written with other letters, so the reader cannot tell
-  - rule: undefined-acronym
-    line: 677
-    text: OG 638). The assignee of the present app
-    message: '"OG" is used without an expansion (18 such acronyms)'
-    verdict: false-positive
-    note: a gazette cited by volume and page
+  - rule: orthographic-variant
+    line: 681
+    text: above described embodiments of the inven
+    message: '"above described" before a noun here, where the document writes "above-described" there (2 times)'
+    verdict: unjudged
   - rule: max-sentence-length
     line: 689
     text: (a) treating the strands with two oligon

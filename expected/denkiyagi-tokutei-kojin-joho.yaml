@@ -97,6 +97,12 @@ findings:
     text: または社内規程に違反し、情報漏えい等を招いた従業員等に対し、会社が受けた損害に基
     message: 「または」と書いています（この文書はふつう「又は」と書く語です。20 箇所のうち 4 箇所が違う）
     verdict: correct
+  - rule: self-name-mismatch
+    line: 179
+    text: 本規則は2019年4月1日より施行する。
+    message: 「本規則」と書いていますが、題名の語は「規程」です（1 箇所）
+    verdict: correct
+    note: "題名は「規程」"
   - rule: yori-as-from
     line: 179
     text: より施行する。

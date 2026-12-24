@@ -8,9 +8,10 @@ findings:
     verdict: unjudged
   - rule: redundant-expression
     line: 1
-    what: '"as hereinafter defined below" says below twice'
-    verdict: missed
-    note: the pair is not in the word list
+    text: WHEREAS, Licensor formerly operated as a
+    message: '"hereinafter defined below" says the same thing twice'
+    verdict: correct
+    note: the pair is not in the word list; found by chaffjs 1.7.2
   - rule: agreement-slip
     line: 11
     what: "\"the Licensed Mark are owned\" and \"the Licensed Mark are used\"; \"shall include at Licensor's option, a notice\" with one comma of a pair"
@@ -45,9 +46,10 @@ findings:
     note: a real typo (Affliates) in the source
   - rule: orthographic-variant
     line: 11
-    what: '"one-hundred twenty (120) days" here, "one hundred twenty (120) days" on line 21'
-    verdict: missed
-    note: one use each, so there is no minority
+    text: one-hundred twenty (120) days after noti
+    message: '"one-hundred" here; in a number written out, the hyphen joins only tens and units ("one hundred")'
+    verdict: correct
+    note: one use each, so there is no minority; found by chaffjs 1.7.2
   - rule: requirement-smell
     line: 11
     text: and/or Confidential Information. To the
@@ -83,9 +85,10 @@ findings:
     note: the subject and the verb stand far apart, with plural nouns between; which noun the verb belongs to takes reading
   - rule: doubled-punctuation
     line: 31
-    what: '"section 5.1., supra"'
-    verdict: missed
-    note: a full stop after a number and before a comma reads as an abbreviation
+    text: ., supra, Licensor, by this Agreement, m
+    message: 'Punctuation is doubled: ".,"'
+    verdict: correct
+    note: a full stop after a number and before a comma reads as an abbreviation; found by chaffjs 1.7.2
   - rule: max-paragraph-length
     line: 31
     text: 4.4 Survival of Obligations; Return of C

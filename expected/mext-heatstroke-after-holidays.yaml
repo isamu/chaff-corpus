@@ -26,12 +26,6 @@ findings:
     text: 7月～8月にかけては休業日を設定している学校も多いと思いますが、休業日明けの時期
     message: この文は 152 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 30
-    text: 7月～8月にかけては休業日を設定している学校も多いと思いますが、休業日明けの時期
-    message: 「は」で出した主題から述語まで 108 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (考えられることから、); a new subject (注意が) takes the rest
   - rule: request-without-deadline
     line: 31
     text: ついては、各学校や学校設置者等において御留意いただきたい点を改めて周知しますので
@@ -114,11 +108,12 @@ findings:
     text: また、同サイトでは、環境省による熱中症警戒アラート（暑さ指数予測値に基づき、前日
     message: この文は 197 文字あります（140 文字まで）
     verdict: unjudged
-  - rule: agreement-slip
+  - rule: particle-slip
     line: 58
-    what: 「重要であるにことに」（余計な「に」）
-    verdict: missed
-    note: "no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it: に between an attributive form and こと"
+    text: 重要であるにことに十分留意してください。
+    message: 「重要であるにことに」で、述語と「こと」のあいだに余計な「に」があります
+    verdict: correct
+    note: "余計な「に」"
   - rule: vague-word-density
     line: 58
     text: なお、域内の暑さ指数の実況値・予測値、熱中症警戒アラート・熱中症特別警戒アラート

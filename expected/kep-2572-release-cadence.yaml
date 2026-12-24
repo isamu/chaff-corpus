@@ -18,9 +18,10 @@ findings:
     verdict: correct
   - rule: agreement-slip
     line: 49
-    what: '"Graduation criteria is": criteria is plural'
-    verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
+    text: Graduation criteria is in place
+    message: '"Graduation criteria is" puts a singular verb after a plural subject'
+    verdict: correct
+    note: "no rule reads this shape yet: subject and verb; found by chaffjs 1.7.2"
   - rule: agentless-passive
     line: 53
     text: created in [kubernetes/website], for pub
@@ -45,9 +46,10 @@ findings:
     verdict: correct
   - rule: agreement-slip
     line: 78
-    what: '"need to be able plan ahead" without "to"'
-    verdict: missed
-    note: "no rule reads this shape yet: able before a base verb"
+    text: be able plan ahead and expect a predicta
+    message: '"be able plan" has no "to" between "able" and the verb'
+    verdict: correct
+    note: "no rule reads this shape yet: able before a base verb; found by chaffjs 1.7.2"
   - rule: oxford-comma-consistency
     line: 87
     text: Going
@@ -180,14 +182,16 @@ findings:
     note: table cells are not read; found by chaffjs 1.6.1
   - rule: table-row-overflow
     line: 267
-    what: the row ends after three cells; the table has four columns
-    verdict: missed
-    note: the rule reads rows with too many cells, not too few
+    text: "| 49 | 3 | 14 (December 06) |"
+    message: This row has 3 cells where the header and the other rows have 4
+    verdict: correct
+    note: the rule reads rows with too many cells, not too few; found by chaffjs 1.7.2
   - rule: agreement-slip
-    line: 289
-    what: '"The technical aspects—for example, the release automation—reflects": plural subject, singular verb'
-    verdict: missed
-    note: "no rule reads this shape yet: subject and verb"
+    line: 287
+    text: The technical aspects—for example,
+    message: '"The technical aspects—for example, the release automation—reflects" puts a singular verb after a plural subject'
+    verdict: correct
+    note: "plural subject, singular verb"
   - rule: hyphen-as-dash
     line: 295
     text: " - only 3 releases per year will relax t"
@@ -243,9 +247,10 @@ findings:
     verdict: correct
   - rule: agreement-slip
     line: 368
-    what: '"Some downstream projects, such as Helm have already begun": the aside opened by a comma is never closed'
-    verdict: missed
-    note: no rule reads this shape yet
+    text: projects, such as Helm have already begu
+    message: '"projects, such as Helm have" opens an example with a comma and does not close it before the verb'
+    verdict: correct
+    note: no rule reads this shape yet; found by chaffjs 1.7.2
   - rule: agentless-passive
     line: 374
     text: sent to the [k/dev](https://groups.googl
@@ -275,14 +280,16 @@ findings:
     verdict: correct
   - rule: agreement-slip
     line: 378
-    what: '"A tweet … will sent": a participle after will'
-    verdict: missed
-    note: "no rule reads this shape yet: modal and verb form"
+    text: will sent from the k8scontributors twitt
+    message: '"will sent" needs the plain form of the verb after the modal'
+    verdict: correct
+    note: "no rule reads this shape yet: modal and verb form; found by chaffjs 1.7.2"
   - rule: agreement-slip
-    line: 385
-    what: '"a 3-phase features" (the article is on line 384)'
-    verdict: missed
-    note: a number and noun joined by a hyphen between the article and the noun stop the rule
+    line: 384
+    text: a
+    message: '"a 3-phase features" mixes singular and plural'
+    verdict: correct
+    note: "a before a plural noun"
   - rule: doubled-word
     line: 406
     text: of ~15 weeks.

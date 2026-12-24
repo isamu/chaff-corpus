@@ -6,6 +6,12 @@ findings:
     text: "### 第1条　目的"
     message: 見出し「第1条　目的」の深さが 1 から 3 へ飛んでいます（2 のはず）
     verdict: correct
+  - rule: self-name-mismatch
+    line: 4
+    text: この規則は、従業員の多様な働き方を実現するため、就業規則第32条第1項に定める休
+    message: 「この規則」と書いていますが、題名の語は「規程」です（5 箇所）
+    verdict: correct
+    note: "題名は「規程」"
   - rule: orthographic-variant
     line: 10
     text: 事を申出ることができる。

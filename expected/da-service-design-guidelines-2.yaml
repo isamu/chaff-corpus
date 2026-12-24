@@ -163,21 +163,9 @@ findings:
     text: ほうが良い
     message: 「ほう」と書いています（この文書はふつう「方」と書く語です。30 箇所のうち 7 箇所が違う）
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 189
-    text: これはアクセシビリティと地続きの話で、普段スクリーンリーダーや拡張機能を入れてウ
-    message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (地続きの話で、); the rest is the speaker's request
   - rule: orthographic-variant
     line: 190
     text: 過ぎてしまい全部読まれない、どこに情報があるか発見できなくなってしまうという問題
     message: 「過ぎる」と書いています（この文書はふつう「すぎる」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 多くなり過ぎて beside すぎる
-  - rule: topic-predicate-distance
-    line: 195
-    text: 本ガイドラインは行政情報の維持管理や開示を行うためのものだが、国民の利用が促進さ
-    message: 「は」で出した主題から述語まで 93 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (ためのものだが、); the rest is another clause about the discussion

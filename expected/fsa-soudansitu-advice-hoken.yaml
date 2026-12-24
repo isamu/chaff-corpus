@@ -61,12 +61,6 @@ findings:
     text: 保険業法第186条第１項においては、一部の例外を除き原則として、日本に支店等を設
     message: この文は 174 文字あります（140 文字まで）
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 105
-    text: 保険業法第186条第１項においては、一部の例外を除き原則として、日本に支店等を設
-    message: 「は」で出した主題から述語まで 122 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (定められており、); a new topic (申込みをしようとする方は) takes the rest
   - rule: clause-chain
     line: 148
     text: 例えば、「特定疾病保障保険」や「リビング・ニーズ特約」など、被保険者本人が受取人

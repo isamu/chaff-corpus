@@ -34,16 +34,17 @@ findings:
     verdict: missed
     needs: reading
     note: の before a noun used with する also marks the subject (委員会の決定したこと), so whether it is a slip takes reading
-  - rule: agreement-slip
-    line: 70
-    what: 「付加価値を創出ができるか」（「創出できるか」）
-    verdict: missed
-    note: "no rule reads Japanese particles for a slip (agreement-slip is English only); the parser gives the words around it: を, a noun used with する, then ができる"
   - rule: empty-intensifier
     line: 70
     text: ビジネスモデルの確立というのは非常に重要。初期投資を抑え、複合的なベネフィットや
     message: 「非常に重要」は、中身を言わずに強調だけしています
     verdict: correct
+  - rule: particle-slip
+    line: 70
+    text: 価値を創出ができるかが大事。
+    message: 「価値を創出ができる」で、「を」で受けた語を受ける動詞がありません
+    verdict: correct
+    note: "「創出できるか」か「創出が」の書き誤り"
   - rule: no-doubled-joshi
     line: 107
     text: の生成AIの活用の仕方について、業界での協調も必要になると思う。

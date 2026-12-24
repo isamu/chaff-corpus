@@ -217,12 +217,6 @@ findings:
     verdict: unjudged
   - rule: topic-predicate-distance
     line: 242
-    text: このため、B法人は分割1期目及び分割2期目において簡易課税制度を選択して適用する
-    message: 「は」で出した主題から述語まで 98 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (できないことになり、); a new topic (差額は) takes the rest
-  - rule: topic-predicate-distance
-    line: 242
     text: 一方、仮にA法人が4年4月に事業の一部を分割してB法人を設立していた場合、B法人
     message: 「は」で出した主題から述語まで 146 字あります（80 字まで）
     verdict: unjudged

@@ -69,9 +69,10 @@ findings:
     note: a space before the full stop
   - rule: agreement-slip
     line: 82
-    what: '"no later than 30 days of the Agreement Effective Date": of for after'
-    verdict: missed
-    note: no rule reads this shape yet
+    text: no later than 30 days of the Agreement E
+    message: '"no later than 30 days of" ends the deadline with "of" ("after" may be meant)'
+    verdict: correct
+    note: no rule reads this shape yet; found by chaffjs 1.7.2
   - rule: reference-title-mismatch
     line: 82
     text: “Trademark Release”). All Partner Materi
@@ -92,9 +93,10 @@ findings:
     note: the defined term written in lower case
   - rule: agreement-slip
     line: 96
-    what: '"in any way (iv) to support": no semicolon before (iv), though every other item has one'
-    verdict: missed
-    note: "no rule reads this shape yet: separators of a run-in list"
+    text: way (iv) to support Qualified Users in t
+    message: '"way (iv)" has no semicolon before the item, though every other item has one'
+    verdict: correct
+    note: "no rule reads this shape yet: separators of a run-in list; found by chaffjs 1.7.2"
   - rule: doubled-punctuation
     line: 96
     text: ",; and (v) only your Designated Admin sh"
@@ -120,9 +122,10 @@ findings:
     note: a straight apostrophe among curly ones
   - rule: agreement-slip
     line: 106
-    what: '"GitHub is not obligated to use the Partner Materials, however, any Partner Materials …": two sentences joined by a comma'
-    verdict: missed
-    note: no rule reads this shape yet
+    text: Materials, however, any Partner Material
+    message: '"Materials, however, any" joins two sentences with only commas around "however"'
+    verdict: correct
+    note: no rule reads this shape yet; found by chaffjs 1.7.2
   - rule: max-sentence-length
     line: 106
     text: You grant GitHub, during the Agreement T
@@ -136,9 +139,10 @@ findings:
     note: asides (during the Agreement Term, if at all) and clause commas outnumber the two adjective-series commas
   - rule: undefined-term
     line: 124
-    what: '"each Renewal Term" is never defined; only "Initial Term" is'
-    verdict: missed
-    note: only terms after a possessive are read
+    text: Renewal Term shall be referred to collec
+    message: '"Renewal Term" is written like a defined term, but the document defines it nowhere'
+    verdict: correct
+    note: only terms after a possessive are read; found by chaffjs 1.7.2
   - rule: dangling-reference
     line: 136
     text: 9 will survive the termination or expira
@@ -169,9 +173,10 @@ findings:
     note: not in the word list; found by chaffjs 1.6.1
   - rule: agreement-slip
     line: 184
-    what: '"Should GitHub materially amends" and "these … represent … and governs"'
-    verdict: missed
-    note: "no rule reads this shape yet: modal and verb form, two verbs of one subject"
+    text: Should GitHub materially amends this Agr
+    message: '"Should GitHub materially amends" needs the plain form of the verb after the modal'
+    verdict: correct
+    note: "no rule reads this shape yet: modal and verb form, two verbs of one subject; found by chaffjs 1.7.2"
   - rule: quote-style-consistency
     line: 184
     text: "'s Privacy Statement, and Order Forms re"

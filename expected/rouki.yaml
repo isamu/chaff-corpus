@@ -157,12 +157,6 @@ findings:
     text: 第一項の委員会においてその委員の五分の四以上の多数による議決により第三十二条の二
     message: 一文に読点が 11 個あります（6 個まで）
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 239
-    text: 第一項の委員会においてその委員の五分の四以上の多数による議決により第三十二条の二
-    message: 「は」で出した主題から述語まで 233 字あります（200 字まで）
-    verdict: false-positive
-    note: "a table of readings written as a sentence: each 「…」とあるのは gets its own 「…」と at once"
   - rule: orthographic-variant
     line: 245
     text: 少ないものとして厚生労働省令で定める日数以下の労働者

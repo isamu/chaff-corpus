@@ -48,9 +48,10 @@ findings:
     note: only reading the sentence tells that 法定外労働 was meant
   - rule: dangling-reference
     line: 127
-    what: 「第１項2号から5号」：第1項には番号の付いた号が無く、算出の号は第2項にある
-    verdict: missed
-    note: the items under 第1項 are unnumbered, so the reference has no target; the rule did not report it
+    text: 第１項2号から5号により算出した手当額の総計
+    message: 「第１項2号」（番地 15.1.2）はこの文書にありません
+    verdict: correct
+    note: the items under 第1項 are unnumbered, so the reference has no target; the rule did not report it; found by chaffjs 1.7.2
   - rule: fullwidth-alnum-consistency
     line: 127
     text: １項2号から5号により算出した手当額の総計
@@ -61,11 +62,12 @@ findings:
     text: ｡
     message: 半角の片仮名「｡」があります（全角は「。」）
     verdict: correct
-  - rule: term-consistency
+  - rule: self-name-mismatch
     line: 151
-    what: 題名も7・11・39行目も「規程」なのに「本規則は…」
-    verdict: missed
-    note: "candidate rule: the self-name of the document against the last word of its title, as in mk-system-shutcho-ryohi"
+    text: 本規則は、2015年8月20日より施行する。
+    message: 「本規則」と書いていますが、題名の語は「規程」です（1 箇所）
+    verdict: correct
+    note: "題名は「規程」"
   - rule: yori-as-from
     line: 151
     text: より施行する。

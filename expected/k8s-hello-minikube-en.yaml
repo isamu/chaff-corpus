@@ -21,6 +21,13 @@ findings:
     note: 「add-on」 in prose where the page writes addon(s) elsewhere
   - rule: name-variant
     line: 354
-    what: '"the Minikube cluster" for "minikube cluster" everywhere else (also 360)'
-    verdict: missed
-    note: the case of a name's first letter is not compared
+    text: Minikube cluster
+    message: '"Minikube" is written "minikube" elsewhere in the document (case, width or punctuation)'
+    verdict: correct
+    note: the case of a name's first letter is not compared; found by chaffjs 1.7.2
+  - rule: name-variant
+    line: 360
+    text: "Minikube VM:"
+    message: '"Minikube" is written "minikube" elsewhere in the document (case, width or punctuation)'
+    verdict: correct
+    note: "Minikube beside minikube in the prose"

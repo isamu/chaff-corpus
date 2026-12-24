@@ -47,11 +47,6 @@ findings:
     line: 265
     sha256: 4ccafaee17e02e644f772a681c0678d88493399144c6c655f2d8963868372e99
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 265
-    sha256: 5ca585737a6b5237b65c82067e4f4e4436a1b767a3fa4ffd3fd676a20b547710
-    verdict: false-positive
-    note: a legal form after a company's name
   - rule: undefined-term
     line: 265
     sha256: a4b082bc41127f645ac9b5f93003ed57cda94922e231ea9a874f5223cb603215
@@ -158,11 +153,6 @@ findings:
     line: 526
     sha256: 48e46a17d12f1f4020d494d5b85cb410971f214f8ee1fe6461ede48268b69fea
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 529
-    sha256: b7a7bb526f2e412a885f4285fe7d3c5b372966a37ca67e2a9c187725b44e4818
-    verdict: false-positive
-    note: the paragraph writes the full name before a bracket that defines a short name holding the letters
   - rule: max-paragraph-length
     line: 553
     sha256: 36bfebd02243b41663ca491fbd2b7baf73cd41f3738168b88289e36b4f2afc0b
@@ -595,11 +585,6 @@ findings:
     sha256: 57b4acf2f44fc4cb171c191e56e28113f1be389efab43fb2bd6f4c9e4904e6f3
     verdict: correct
     note: clause and aside commas cut the sentence
-  - rule: undefined-acronym
-    line: 1210
-    sha256: 7c15072b8dcbb022f21eaa17988ac6f8b2da572f69317f7eeab4ae4bebe5e9f7
-    verdict: false-positive
-    note: a legal form after a company's name
   - rule: max-sentence-length
     line: 1213
     sha256: f7f1bfbf6d5b06972673026a80e47e491a409d093a29a0bbdc0b5082d9315870
@@ -1238,11 +1223,6 @@ findings:
     line: 1969
     sha256: 64f561d47e9be37dba73f6589e69a0918cf1cdd4dd390b3a4ad53fffaf248bd4
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 2053
-    sha256: 270826d41d0a807d41e14d413e764fd30dab7a7bcd1e478ea94b9e812671042b
-    verdict: false-positive
-    note: an ordinary word of a heading in capitals
   - rule: max-sentence-length
     line: 2101
     sha256: 21ea6899d1a7d3f0b15cd7defa4bb295eb2a905910ce4c8a0da05eb589340e49
@@ -1321,8 +1301,3 @@ findings:
     line: 2191
     sha256: 6c5ea3e48d42497e1b96dc7968cb5cd09f9c4c81c796406170ac66725e741339
     verdict: unjudged
-  - rule: undefined-acronym
-    line: 2197
-    sha256: 703890c701a7cbf9ef80d11f379769b55d800a7a0461184382f2b6a744bdeac5
-    verdict: false-positive
-    note: the document says the term has the meaning another agreement gives it

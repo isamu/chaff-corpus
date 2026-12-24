@@ -197,12 +197,6 @@ findings:
     message: 「すすめる」と書いています（この文書はふつう「進める」と書く語です。11 箇所のうち 1 箇所が違う）
     verdict: correct
     note: 確認をすすめる beside 進める elsewhere
-  - rule: topic-predicate-distance
-    line: 119
-    text: AIは地理的な境界を持たないという中で、越境規制の困難さを見ると、王室認可英国品
-    message: 「は」で出した主題から述語まで 103 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic is said within the clause という makes a noun's content (持たないという中で、); the rest is about something else
   - rule: orthographic-variant
     line: 123
     text: よいか等、日本政府としてのデータに関する指針を示すことは重要。行政では思想のバイ

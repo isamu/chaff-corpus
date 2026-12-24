@@ -41,6 +41,11 @@ findings:
     message: Exhibit A is referred to, but the document has no Exhibit A
     verdict: correct
     note: Exhibit A is not in the filed text
+  - rule: latin-abbreviation-form
+    line: 37
+    text: a.m to 6:00 p.m. Pacific time, Monday th
+    message: '"a.m" has some of its periods but not all'
+    verdict: unjudged
   - rule: max-sentence-length
     line: 43
     text: 6.2 eGain represents and warrants that,

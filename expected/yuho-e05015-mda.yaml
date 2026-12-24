@@ -100,9 +100,3 @@ findings:
     message: 「は」で出した主題から述語まで 201 字あります（80 字まで）
     verdict: correct
     note: the topic's own first predicate is itself past the limit
-  - rule: topic-predicate-distance
-    line: 1
-    text: 連結財務諸表の作成において、損益または資産の状況に影響を与える見積りの判断は、過
-    message: 「は」で出した主題から述語まで 96 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (行っておりますが、); a new topic (実際の結果は) takes the rest

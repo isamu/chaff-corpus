@@ -32,12 +32,6 @@ findings:
     message: 「は」で出した主題から述語まで 91 字あります（80 字まで）
     verdict: correct
     note: the time the topic sets frames the whole sentence, and its predicate is past the limit, after a long aside
-  - rule: topic-predicate-distance
-    line: 8
-    text: その時念のためこの次はいつごろになりますかと岡田さんに伺いましたら、此年の十月だ
-    message: 「は」で出した主題から述語まで 128 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic is inside the question the speaker asked (いつごろになりますかと), which ends at once
   - rule: max-paragraph-length
     line: 9
     text: そのうちひょろひょろもついに癒ってしまったけれども、こちらからは十月末まで何のご
@@ -69,12 +63,6 @@ findings:
     text: えらいものが描けるように聞えるかも知れませんが、実は他愛もないものを描いて、それ
     message: 「えらい」と書いています（この文書はふつう「偉い」と書く語です。3 箇所のうち 1 箇所が違う）
     verdict: correct
-  - rule: orthographic-variant
-    line: 11
-    text: できかねますから、そのつもりでご辛防を願います。
-    message: 「できる」と書いています（この文書はふつう「出来る」と書く語です。4 箇所のうち 1 箇所が違う）
-    verdict: false-positive
-    note: できかねる is the verb できる with a helper, compared with 出来上る (be finished), a compound verb of its own; two words
   - rule: adversative-ga-repeat
     line: 12
     text: この会はいつごろから始まって今日まで続いているのか存じませんが、そのつどあなたが
@@ -346,12 +334,6 @@ findings:
     text: 私が独立した一個の日本人であって、けっして英国人の奴婢でない以上はこれくらいの見
     message: この文は 109 文字あります（100 文字まで）
     verdict: unjudged
-  - rule: topic-predicate-distance
-    line: 32
-    text: たとえば西洋人がこれは立派な詩だとか、口調が大変好いとか云っても、それはその西洋
-    message: 「は」で出した主題から述語まで 86 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (立派な詩だとか、); that clause is quoted words, and a new topic (それは) takes the rest
   - rule: max-paragraph-length
     line: 33
     text: しかし私は英文学を専攻する。その本場の批評家のいうところと私の考と矛盾してはどう
@@ -484,12 +466,6 @@ findings:
     text: 前申した、仕事をして何かに掘りあてるまで進んで行くという事は、つまりあなた方の幸
     message: 「〜でしょう」で終わる文が 3 文続いています（2 文まで）
     verdict: correct
-  - rule: topic-predicate-distance
-    line: 43
-    text: 前申した、仕事をして何かに掘りあてるまで進んで行くという事は、つまりあなた方の幸
-    message: 「は」で出した主題から述語まで 87 字あります（80 字まで）
-    verdict: false-positive
-    note: the topic gets its own predicate in the first clause (相違ありませんが、); the rest asks why and answers
   - rule: clause-chain
     line: 46
     text: 弟はまたそれが不愉快でたまらないのだけれども、兄が高圧的に釣竿を担がしたり、魚籃

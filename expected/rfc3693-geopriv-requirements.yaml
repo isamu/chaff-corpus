@@ -119,22 +119,6 @@ findings:
     sha256: 929821829f4eac118e885318aad6cf96828c4545836189925659b73306e80d21
     verdict: correct
     note: the series is cited once by number, and its name is never tied to the letters
-  - rule: undefined-acronym
-    line: 1580
-    sha256: 3230c519ff2f97d00bc4c023ac8b503aba7e38f19cd11155f4f18237a069e7ea
-    verdict: false-positive
-    note: part of a postal address
-  - rule: undefined-acronym
-    line: 1580
-    sha256: 65460597668e7953e724a6b79c83557065071cd9a9173379d870142977767dd0
-    verdict: false-positive
-    needs: reading
-    note: a department's code in an author's postal address
-  - rule: undefined-acronym
-    line: 1589
-    sha256: 6e7255e0950edebdded543e7ba5c505326bfea2b54fb4a4490cf98abfe3d2d42
-    verdict: false-positive
-    note: part of a postal address
   - rule: max-sentence-length
     line: 1637
     sha256: 28e914e818f004ee495aeb61bf3e6491f323537a3ff3579cf6eaa35d02bad28b
